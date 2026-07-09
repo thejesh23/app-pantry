@@ -1,0 +1,37 @@
+{
+  "regions": [
+    {"id": "upper-body", "name": "Upper body"},
+    {"id": "core", "name": "Core"},
+    {"id": "lower-body", "name": "Lower body"}
+  ],
+  "groups": [
+    {"id": "chest", "name": "Chest"},
+    {"id": "back", "name": "Back"},
+    {"id": "shoulders", "name": "Shoulders"},
+    {"id": "arms", "name": "Arms"},
+    {"id": "core", "name": "Core"},
+    {"id": "glutes", "name": "Glutes"},
+    {"id": "legs", "name": "Legs"}
+  ],
+  "muscles": [
+    {"id": "neck", "name": "Neck", "scientific_name": "Sternocleidomastoid and neck extensors", "region": "upper-body", "group": "back", "views": ["front", "back"]},
+    {"id": "traps", "name": "Traps", "scientific_name": "Trapezius", "region": "upper-body", "group": "back", "views": ["front", "back"]},
+    {"id": "shoulders", "name": "Shoulders", "scientific_name": "Deltoids", "region": "upper-body", "group": "shoulders", "views": ["front", "back"]},
+    {"id": "chest", "name": "Chest", "scientific_name": "Pectoralis major", "region": "upper-body", "group": "chest", "views": ["front"]},
+    {"id": "biceps", "name": "Biceps", "scientific_name": "Biceps brachii", "region": "upper-body", "group": "arms", "views": ["front"]},
+    {"id": "triceps", "name": "Triceps", "scientific_name": "Triceps brachii", "region": "upper-body", "group": "arms", "views": ["back"]},
+    {"id": "forearms", "name": "Forearms", "scientific_name": "Forearm flexors and extensors", "region": "upper-body", "group": "arms", "views": ["front", "back"]},
+    {"id": "lats", "name": "Lats", "scientific_name": "Latissimus dorsi", "region": "upper-body", "group": "back", "views": ["back"]},
+    {"id": "middle-back", "name": "Middle back", "scientific_name": "Rhomboids and middle trapezius", "region": "upper-body", "group": "back", "views": ["back"]},
+    {"id": "lower-back", "name": "Lower back", "scientific_name": "Erector spinae", "region": "core", "group": "back", "views": ["back"]},
+    {"id": "abs", "name": "Abs", "scientific_name": "Rectus abdominis", "region": "core", "group": "core", "views": ["front"]},
+    {"id": "obliques", "name": "Obliques", "scientific_name": "External and internal obliques", "region": "core", "group": "core", "views": ["front"]},
+    {"id": "hip-flexors", "name": "Hip flexors", "scientific_name": "Iliopsoas", "region": "lower-body", "group": "legs", "views": ["front"]},
+    {"id": "glutes", "name": "Glutes", "scientific_name": "Gluteus maximus", "region": "lower-body", "group": "glutes", "views": ["back"]},
+    {"id": "abductors", "name": "Abductors", "scientific_name": "Gluteus medius and minimus", "region": "lower-body", "group": "glutes", "views": ["front", "back"]},
+    {"id": "adductors", "name": "Adductors", "scientific_name": "Hip adductors", "region": "lower-body", "group": "legs", "views": ["front", "back"]},
+    {"id": "quadriceps", "name": "Quadriceps", "scientific_name": "Quadriceps femoris", "region": "lower-body", "group": "legs", "views": ["front"]},
+    {"id": "hamstrings", "name": "Hamstrings", "scientific_name": "Biceps femoris, semitendinosus and semimembranosus", "region": "lower-body", "group": "legs", "views": ["back"]},
+    {"id": "calves", "name": "Calves", "scientific_name": "Gastrocnemius and soleus", "region": "lower-body", "group": "legs", "views": ["front", "back"]}
+  ]
+}
