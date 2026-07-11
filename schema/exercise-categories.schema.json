@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Exercise categories",
+  "description": "The fixed vocabularies an exercise is described with.",
+  "type": "object",
+  "required": ["categories", "mechanics", "forces", "levels", "tracking_types"],
+  "additionalProperties": false,
+  "properties": {
+    "categories": {"$ref": "#/$defs/terms"},
+    "mechanics": {"$ref": "#/$defs/terms"},
+    "forces": {"$ref": "#/$defs/terms"},
+    "levels": {"$ref": "#/$defs/terms"},
+    "tracking_types": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "description", "fields"],
+        "additionalProperties": false,
+        "properties": {
+          "id": {"$ref": "#/$defs/id"},
+          "name": {"type": "string", "minLength": 1},
+          "description": {"type": "string", "minLength": 1},
+          "fields": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {"enum": ["reps", "weight", "seconds", "distance"]}
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "id": {"type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"},
+    "terms": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "description"],
+        "additionalProperties": false,
+        "properties": {
+          "id": {"$ref": "#/$defs/id"},
+          "name": {"type": "string", "minLength": 1},
+          "description": {"type": "string", "minLength": 1}
+        }
+      }
+    }
+  }
+}
