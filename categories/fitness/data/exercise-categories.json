@@ -1,0 +1,29 @@
+{
+  "categories": [
+    {"id": "strength", "name": "Strength", "description": "Resistance work for muscle and strength, counted in sets and reps."},
+    {"id": "cardio", "name": "Cardio", "description": "Sustained effort that raises the heart rate, counted in time or distance."},
+    {"id": "plyometric", "name": "Plyometric", "description": "Jumps and explosive moves that train power."},
+    {"id": "mobility", "name": "Mobility", "description": "Controlled movement through a joint's range, good for warm-ups."},
+    {"id": "stretching", "name": "Stretching", "description": "Held positions that lengthen a muscle, good for cool-downs."}
+  ],
+  "mechanics": [
+    {"id": "compound", "name": "Compound", "description": "Moves more than one joint and works several muscles at once."},
+    {"id": "isolation", "name": "Isolation", "description": "Moves one joint and targets one muscle."}
+  ],
+  "forces": [
+    {"id": "push", "name": "Push", "description": "The working phase moves the load away from the body."},
+    {"id": "pull", "name": "Pull", "description": "The working phase moves the load towards the body."},
+    {"id": "static", "name": "Static", "description": "A position is held without moving."}
+  ],
+  "levels": [
+    {"id": "beginner", "name": "Beginner", "description": "Safe to learn in a first month of training."},
+    {"id": "intermediate", "name": "Intermediate", "description": "Needs some strength or practice with the basic patterns first."},
+    {"id": "advanced", "name": "Advanced", "description": "Needs solid technique, strength or mobility built over time."}
+  ],
+  "tracking_types": [
+    {"id": "reps-weight", "name": "Reps and weight", "description": "Log reps and the weight used for each set.", "fields": ["reps", "weight"]},
+    {"id": "reps", "name": "Reps only", "description": "Log reps for each set. Added weight is optional.", "fields": ["reps"]},
+    {"id": "duration", "name": "Time", "description": "Log how long each set or hold lasted.", "fields": ["seconds"]},
+    {"id": "distance-duration", "name": "Distance and time", "description": "Log distance covered and time taken.", "fields": ["distance", "seconds"]}
+  ]
+}
