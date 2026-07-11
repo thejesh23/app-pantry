@@ -1,0 +1,40 @@
+{
+  "kinds": [
+    {"id": "none", "name": "No equipment"},
+    {"id": "free-weight", "name": "Free weights"},
+    {"id": "station", "name": "Benches, racks and bars"},
+    {"id": "machine", "name": "Strength machines"},
+    {"id": "cardio-machine", "name": "Cardio machines"},
+    {"id": "accessory", "name": "Accessories"}
+  ],
+  "equipment": [
+    {"id": "bodyweight", "name": "Bodyweight", "kind": "none", "home_friendly": true, "description": "No gear. Your own body is the resistance."},
+    {"id": "dumbbell", "name": "Dumbbell", "kind": "free-weight", "home_friendly": true, "description": "A short bar with a weight at each end, held in one hand."},
+    {"id": "barbell", "name": "Barbell", "kind": "free-weight", "home_friendly": false, "description": "A long straight bar loaded with weight plates."},
+    {"id": "ez-bar", "name": "EZ bar", "kind": "free-weight", "home_friendly": false, "description": "A short bar with angled grips that is easier on the wrists."},
+    {"id": "trap-bar", "name": "Trap bar", "kind": "free-weight", "home_friendly": false, "description": "A hexagonal bar you stand inside, with handles at your sides."},
+    {"id": "kettlebell", "name": "Kettlebell", "kind": "free-weight", "home_friendly": true, "description": "A ball-shaped weight with a handle on top."},
+    {"id": "weight-plate", "name": "Weight plate", "kind": "free-weight", "home_friendly": false, "description": "A flat disc that loads a barbell or is held on its own."},
+    {"id": "medicine-ball", "name": "Medicine ball", "kind": "free-weight", "home_friendly": true, "description": "A weighted ball for throws, slams and core work."},
+    {"id": "bench", "name": "Bench", "kind": "station", "home_friendly": false, "description": "A flat or adjustable padded bench."},
+    {"id": "squat-rack", "name": "Squat rack", "kind": "station", "home_friendly": false, "description": "Uprights that hold a barbell at a set height."},
+    {"id": "pull-up-bar", "name": "Pull-up bar", "kind": "station", "home_friendly": true, "description": "A fixed overhead bar to hang from."},
+    {"id": "dip-bars", "name": "Dip bars", "kind": "station", "home_friendly": false, "description": "Two parallel bars at about waist height."},
+    {"id": "plyo-box", "name": "Plyo box", "kind": "station", "home_friendly": false, "description": "A sturdy box or step to jump or step onto."},
+    {"id": "cable-machine", "name": "Cable machine", "kind": "machine", "home_friendly": false, "description": "An adjustable pulley with a weight stack and swappable handles."},
+    {"id": "machine", "name": "Machine", "kind": "machine", "home_friendly": false, "description": "Any strength machine with a fixed path, pin-loaded or plate-loaded."},
+    {"id": "smith-machine", "name": "Smith machine", "kind": "machine", "home_friendly": false, "description": "A barbell that slides on fixed vertical rails."},
+    {"id": "treadmill", "name": "Treadmill", "kind": "cardio-machine", "home_friendly": false, "description": "A moving belt for walking and running indoors."},
+    {"id": "stationary-bike", "name": "Stationary bike", "kind": "cardio-machine", "home_friendly": false, "description": "An indoor cycle with adjustable resistance."},
+    {"id": "rowing-machine", "name": "Rowing machine", "kind": "cardio-machine", "home_friendly": false, "description": "A sliding seat and handle that mimic rowing a boat."},
+    {"id": "elliptical", "name": "Elliptical", "kind": "cardio-machine", "home_friendly": false, "description": "A low-impact trainer with pedals that move in an oval path."},
+    {"id": "resistance-band", "name": "Resistance band", "kind": "accessory", "home_friendly": true, "description": "An elastic band or loop that gets harder the further it stretches."},
+    {"id": "suspension-trainer", "name": "Suspension trainer", "kind": "accessory", "home_friendly": true, "description": "Two straps with handles anchored overhead."},
+    {"id": "stability-ball", "name": "Stability ball", "kind": "accessory", "home_friendly": true, "description": "A large inflatable ball."},
+    {"id": "ab-wheel", "name": "Ab wheel", "kind": "accessory", "home_friendly": true, "description": "A small wheel with a handle on each side."},
+    {"id": "foam-roller", "name": "Foam roller", "kind": "accessory", "home_friendly": true, "description": "A firm foam cylinder for self-massage and mobility."},
+    {"id": "jump-rope", "name": "Jump rope", "kind": "accessory", "home_friendly": true, "description": "A rope with two handles for skipping."},
+    {"id": "battle-ropes", "name": "Battle ropes", "kind": "accessory", "home_friendly": false, "description": "A long heavy rope anchored in the middle."},
+    {"id": "yoga-mat", "name": "Yoga mat", "kind": "accessory", "home_friendly": true, "description": "A thin non-slip mat for floor work."}
+  ]
+}
