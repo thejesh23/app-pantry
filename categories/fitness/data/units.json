@@ -1,0 +1,57 @@
+{
+  "quantities": [
+    {
+      "id": "weight",
+      "name": "Weight",
+      "base_unit": "kg",
+      "units": [
+        {"id": "kg", "name": "Kilogram", "symbol": "kg", "to_base": 1},
+        {"id": "lb", "name": "Pound", "symbol": "lb", "to_base": 0.45359237}
+      ]
+    },
+    {
+      "id": "distance",
+      "name": "Distance",
+      "base_unit": "m",
+      "units": [
+        {"id": "m", "name": "Metre", "symbol": "m", "to_base": 1},
+        {"id": "km", "name": "Kilometre", "symbol": "km", "to_base": 1000},
+        {"id": "mi", "name": "Mile", "symbol": "mi", "to_base": 1609.344},
+        {"id": "yd", "name": "Yard", "symbol": "yd", "to_base": 0.9144},
+        {"id": "ft", "name": "Foot", "symbol": "ft", "to_base": 0.3048}
+      ]
+    },
+    {
+      "id": "body-length",
+      "name": "Body length",
+      "base_unit": "cm",
+      "units": [
+        {"id": "cm", "name": "Centimetre", "symbol": "cm", "to_base": 1},
+        {"id": "in", "name": "Inch", "symbol": "in", "to_base": 2.54}
+      ]
+    },
+    {
+      "id": "energy",
+      "name": "Energy",
+      "base_unit": "kcal",
+      "units": [
+        {"id": "kcal", "name": "Kilocalorie", "symbol": "kcal", "to_base": 1},
+        {"id": "kj", "name": "Kilojoule", "symbol": "kJ", "to_base": 0.239006}
+      ]
+    },
+    {
+      "id": "duration",
+      "name": "Duration",
+      "base_unit": "s",
+      "units": [
+        {"id": "s", "name": "Second", "symbol": "s", "to_base": 1},
+        {"id": "min", "name": "Minute", "symbol": "min", "to_base": 60},
+        {"id": "h", "name": "Hour", "symbol": "h", "to_base": 3600}
+      ]
+    }
+  ],
+  "systems": [
+    {"id": "metric", "name": "Metric", "defaults": {"weight": "kg", "distance": "km", "body-length": "cm", "energy": "kcal"}},
+    {"id": "imperial", "name": "Imperial", "defaults": {"weight": "lb", "distance": "mi", "body-length": "in", "energy": "kcal"}}
+  ]
+}
