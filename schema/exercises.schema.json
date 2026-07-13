@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Exercises",
+  "description": "One file per group. The group id matches the file name.",
+  "type": "object",
+  "required": ["group", "name", "exercises"],
+  "additionalProperties": false,
+  "properties": {
+    "group": {"$ref": "#/$defs/id"},
+    "name": {"type": "string", "minLength": 1},
+    "exercises": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "id", "name", "aliases", "category", "primary_muscles", "secondary_muscles",
+          "equipment", "mechanic", "force", "level", "tracking", "unilateral",
+          "instructions", "tips", "common_mistakes"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {"$ref": "#/$defs/id"},
+          "name": {"type": "string", "minLength": 1},
+          "aliases": {"$ref": "#/$defs/strings"},
+          "category": {"$ref": "#/$defs/id"},
+          "primary_muscles": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"$ref": "#/$defs/id"}},
+          "secondary_muscles": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/id"}},
+          "equipment": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"$ref": "#/$defs/id"}},
+          "mechanic": {"type": ["string", "null"]},
+          "force": {"type": ["string", "null"]},
+          "level": {"$ref": "#/$defs/id"},
+          "tracking": {"$ref": "#/$defs/id"},
+          "unilateral": {"type": "boolean"},
+          "instructions": {"type": "array", "minItems": 2, "items": {"type": "string", "minLength": 1}},
+          "tips": {"$ref": "#/$defs/strings"},
+          "common_mistakes": {"$ref": "#/$defs/strings"},
+          "free_exercise_db_id": {"type": "string", "minLength": 1}
+        }
+      }
+    }
+  },
+  "$defs": {
+    "id": {"type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"},
+    "strings": {"type": "array", "uniqueItems": true, "items": {"type": "string", "minLength": 1}}
+  }
+}
