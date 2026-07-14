@@ -1,0 +1,237 @@
+{
+  "group": "triceps",
+  "name": "Triceps",
+  "exercises": [
+    {
+      "id": "close-grip-bench-press",
+      "name": "Close-Grip Bench Press",
+      "aliases": [],
+      "category": "strength",
+      "primary_muscles": [
+        "triceps"
+      ],
+      "secondary_muscles": [
+        "chest",
+        "shoulders"
+      ],
+      "equipment": [
+        "barbell",
+        "bench"
+      ],
+      "mechanic": "compound",
+      "force": "push",
+      "level": "intermediate",
+      "tracking": "reps-weight",
+      "unilateral": false,
+      "instructions": [
+        "Lie on a bench and grip the bar with your hands about shoulder width apart.",
+        "Unrack the bar and lower it to your lower chest with your elbows close to your sides.",
+        "Press the bar back up until your arms are straight."
+      ],
+      "tips": [
+        "Shoulder width is close enough. A very narrow grip strains the wrists."
+      ],
+      "common_mistakes": [
+        "Flaring the elbows out.",
+        "Gripping so narrow the hands touch."
+      ]
+    },
+    {
+      "id": "triceps-pushdown",
+      "name": "Triceps Pushdown",
+      "aliases": [
+        "Cable Pushdown"
+      ],
+      "category": "strength",
+      "primary_muscles": [
+        "triceps"
+      ],
+      "secondary_muscles": [],
+      "equipment": [
+        "cable-machine"
+      ],
+      "mechanic": "isolation",
+      "force": "push",
+      "level": "beginner",
+      "tracking": "reps-weight",
+      "unilateral": false,
+      "instructions": [
+        "Attach a bar or rope to the high pulley and hold it with your elbows bent at your sides.",
+        "Push the handle down until your arms are straight.",
+        "Squeeze, then let it rise slowly until your forearms are just above parallel to the floor."
+      ],
+      "tips": [
+        "Pin your elbows to your ribs for the whole set."
+      ],
+      "common_mistakes": [
+        "Leaning over the bar and pushing with body weight.",
+        "Letting the elbows swing forward."
+      ]
+    },
+    {
+      "id": "overhead-triceps-extension",
+      "name": "Overhead Triceps Extension",
+      "aliases": [],
+      "category": "strength",
+      "primary_muscles": [
+        "triceps"
+      ],
+      "secondary_muscles": [],
+      "equipment": [
+        "dumbbell"
+      ],
+      "mechanic": "isolation",
+      "force": "push",
+      "level": "beginner",
+      "tracking": "reps-weight",
+      "unilateral": false,
+      "instructions": [
+        "Hold one dumbbell with both hands and press it overhead.",
+        "Keeping your upper arms close to your ears, bend your elbows to lower the dumbbell behind your head.",
+        "Straighten your arms to lift it back up."
+      ],
+      "tips": [
+        "Keep your ribs down so your lower back does not arch."
+      ],
+      "common_mistakes": [
+        "Letting the elbows flare wide.",
+        "Moving the upper arms."
+      ]
+    },
+    {
+      "id": "skull-crusher",
+      "name": "Skull Crusher",
+      "aliases": [
+        "Lying Triceps Extension"
+      ],
+      "category": "strength",
+      "primary_muscles": [
+        "triceps"
+      ],
+      "secondary_muscles": [],
+      "equipment": [
+        "ez-bar",
+        "bench"
+      ],
+      "mechanic": "isolation",
+      "force": "push",
+      "level": "intermediate",
+      "tracking": "reps-weight",
+      "unilateral": false,
+      "instructions": [
+        "Lie on a bench holding the bar above your chest with straight arms.",
+        "Bend only at the elbows to lower the bar towards your forehead.",
+        "Straighten your arms to return to the start."
+      ],
+      "tips": [
+        "Tilting your upper arms slightly back keeps tension on the triceps at the top."
+      ],
+      "common_mistakes": [
+        "Letting the elbows drift out to the sides.",
+        "Lowering the bar too fast."
+      ]
+    },
+    {
+      "id": "bench-dip",
+      "name": "Bench Dip",
+      "aliases": [
+        "Triceps Dip",
+        "Chair Dip"
+      ],
+      "category": "strength",
+      "primary_muscles": [
+        "triceps"
+      ],
+      "secondary_muscles": [
+        "chest",
+        "shoulders"
+      ],
+      "equipment": [
+        "bodyweight",
+        "bench"
+      ],
+      "mechanic": "compound",
+      "force": "push",
+      "level": "beginner",
+      "tracking": "reps",
+      "unilateral": false,
+      "instructions": [
+        "Sit on the edge of a bench or chair and place your hands beside your hips.",
+        "Slide your hips forward off the edge with your legs out in front.",
+        "Bend your elbows to lower your hips until your upper arms are about parallel to the floor.",
+        "Press back up to straight arms."
+      ],
+      "tips": [
+        "Bend your knees to make it easier."
+      ],
+      "common_mistakes": [
+        "Lowering too far and straining the shoulders.",
+        "Letting the hips move away from the bench."
+      ]
+    },
+    {
+      "id": "diamond-push-up",
+      "name": "Diamond Push-Up",
+      "aliases": [
+        "Close-Grip Push-Up"
+      ],
+      "category": "strength",
+      "primary_muscles": [
+        "triceps"
+      ],
+      "secondary_muscles": [
+        "chest",
+        "shoulders"
+      ],
+      "equipment": [
+        "bodyweight"
+      ],
+      "mechanic": "compound",
+      "force": "push",
+      "level": "intermediate",
+      "tracking": "reps",
+      "unilateral": false,
+      "instructions": [
+        "Get into a push-up position with your hands together under your chest, thumbs and index fingers touching.",
+        "Lower your chest to your hands with your elbows close to your body.",
+        "Push back up until your arms are straight."
+      ],
+      "tips": [
+        "Do them from your knees until you can keep your body straight."
+      ],
+      "common_mistakes": [
+        "Flaring the elbows.",
+        "Letting the hips sag."
+      ]
+    },
+    {
+      "id": "triceps-kickback",
+      "name": "Triceps Kickback",
+      "aliases": [],
+      "category": "strength",
+      "primary_muscles": [
+        "triceps"
+      ],
+      "secondary_muscles": [],
+      "equipment": [
+        "dumbbell"
+      ],
+      "mechanic": "isolation",
+      "force": "push",
+      "level": "beginner",
+      "tracking": "reps-weight",
+      "unilateral": true,
+      "instructions": [
+        "Hinge forward with a flat back and hold a dumbbell with your upper arm parallel to the floor and elbow bent.",
+        "Straighten your arm behind you without moving your upper arm.",
+        "Pause, then bend the elbow again."
+      ],
+      "tips": [
+        "Light weights and a pause at the top work best."
+      ],
+      "common_mistakes": [
+        "Swinging the whole arm."
+      ]
+    }
+  ]
+}
