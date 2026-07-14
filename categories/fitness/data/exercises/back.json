@@ -1,0 +1,361 @@
+{
+  "group": "back",
+  "name": "Back",
+  "exercises": [
+    {
+      "id": "pull-up",
+      "name": "Pull-Up",
+      "aliases": [],
+      "category": "strength",
+      "primary_muscles": [
+        "lats"
+      ],
+      "secondary_muscles": [
+        "biceps",
+        "middle-back",
+        "forearms"
+      ],
+      "equipment": [
+        "pull-up-bar"
+      ],
+      "mechanic": "compound",
+      "force": "pull",
+      "level": "intermediate",
+      "tracking": "reps",
+      "unilateral": false,
+      "instructions": [
+        "Hang from the bar with an overhand grip slightly wider than your shoulders.",
+        "Pull your shoulder blades down, then pull your chest towards the bar.",
+        "Stop when your chin clears the bar.",
+        "Lower yourself under control to a full hang."
+      ],
+      "tips": [
+        "Think about driving your elbows down to your hips.",
+        "Use a resistance band under your feet if you cannot do a full rep yet."
+      ],
+      "common_mistakes": [
+        "Kicking or swinging to get up.",
+        "Stopping short of a full hang at the bottom."
+      ]
+    },
+    {
+      "id": "chin-up",
+      "name": "Chin-Up",
+      "aliases": [],
+      "category": "strength",
+      "primary_muscles": [
+        "lats",
+        "biceps"
+      ],
+      "secondary_muscles": [
+        "middle-back",
+        "forearms"
+      ],
+      "equipment": [
+        "pull-up-bar"
+      ],
+      "mechanic": "compound",
+      "force": "pull",
+      "level": "intermediate",
+      "tracking": "reps",
+      "unilateral": false,
+      "instructions": [
+        "Hang from the bar with an underhand grip at shoulder width.",
+        "Pull yourself up until your chin is over the bar.",
+        "Lower yourself slowly to straight arms."
+      ],
+      "tips": [
+        "Usually a little easier than a pull-up because the biceps help more."
+      ],
+      "common_mistakes": [
+        "Craning the neck to reach the bar.",
+        "Dropping quickly from the top."
+      ]
+    },
+    {
+      "id": "lat-pulldown",
+      "name": "Lat Pulldown",
+      "aliases": [],
+      "category": "strength",
+      "primary_muscles": [
+        "lats"
+      ],
+      "secondary_muscles": [
+        "biceps",
+        "middle-back"
+      ],
+      "equipment": [
+        "cable-machine"
+      ],
+      "mechanic": "compound",
+      "force": "pull",
+      "level": "beginner",
+      "tracking": "reps-weight",
+      "unilateral": false,
+      "instructions": [
+        "Sit at the machine and lock your thighs under the pads.",
+        "Grip the bar wider than your shoulders with palms facing away.",
+        "Pull the bar down to your upper chest while keeping your torso almost upright.",
+        "Let the bar rise slowly until your arms are straight."
+      ],
+      "tips": [
+        "Lead with your elbows, not your hands."
+      ],
+      "common_mistakes": [
+        "Leaning far back and rowing the bar.",
+        "Pulling the bar behind the neck."
+      ]
+    },
+    {
+      "id": "barbell-row",
+      "name": "Barbell Row",
+      "aliases": [
+        "Bent-Over Row"
+      ],
+      "category": "strength",
+      "primary_muscles": [
+        "middle-back",
+        "lats"
+      ],
+      "secondary_muscles": [
+        "biceps",
+        "lower-back",
+        "forearms"
+      ],
+      "equipment": [
+        "barbell"
+      ],
+      "mechanic": "compound",
+      "force": "pull",
+      "level": "intermediate",
+      "tracking": "reps-weight",
+      "unilateral": false,
+      "instructions": [
+        "Stand with the bar over your mid-foot and hinge at the hips until your torso is close to parallel with the floor.",
+        "Grip the bar just outside your knees with a flat back.",
+        "Pull the bar to your lower ribs.",
+        "Lower it under control until your arms are straight."
+      ],
+      "tips": [
+        "Keep your knees slightly bent and your back flat throughout."
+      ],
+      "common_mistakes": [
+        "Standing up more with every rep.",
+        "Jerking the bar with the hips."
+      ]
+    },
+    {
+      "id": "dumbbell-row",
+      "name": "Dumbbell Row",
+      "aliases": [
+        "Single-Arm Row"
+      ],
+      "category": "strength",
+      "primary_muscles": [
+        "lats",
+        "middle-back"
+      ],
+      "secondary_muscles": [
+        "biceps",
+        "forearms"
+      ],
+      "equipment": [
+        "dumbbell",
+        "bench"
+      ],
+      "mechanic": "compound",
+      "force": "pull",
+      "level": "beginner",
+      "tracking": "reps-weight",
+      "unilateral": true,
+      "instructions": [
+        "Place one knee and the same-side hand on a bench with your back flat.",
+        "Hold a dumbbell in the other hand with the arm hanging straight down.",
+        "Pull the dumbbell up towards your hip.",
+        "Lower it slowly, then finish your reps and switch sides."
+      ],
+      "tips": [
+        "Keep your shoulders square to the floor."
+      ],
+      "common_mistakes": [
+        "Twisting the torso open to lift the weight.",
+        "Pulling to the shoulder instead of the hip."
+      ]
+    },
+    {
+      "id": "seated-cable-row",
+      "name": "Seated Cable Row",
+      "aliases": [],
+      "category": "strength",
+      "primary_muscles": [
+        "middle-back"
+      ],
+      "secondary_muscles": [
+        "lats",
+        "biceps"
+      ],
+      "equipment": [
+        "cable-machine"
+      ],
+      "mechanic": "compound",
+      "force": "pull",
+      "level": "beginner",
+      "tracking": "reps-weight",
+      "unilateral": false,
+      "instructions": [
+        "Sit with your feet on the platform and knees slightly bent, holding the handle with straight arms.",
+        "Sit tall, then pull the handle to your stomach.",
+        "Squeeze your shoulder blades together for a moment.",
+        "Reach forward again under control."
+      ],
+      "tips": [
+        "Keep your torso still. The arms and shoulder blades do the work."
+      ],
+      "common_mistakes": [
+        "Rocking back and forth.",
+        "Rounding the lower back on the reach."
+      ]
+    },
+    {
+      "id": "inverted-row",
+      "name": "Inverted Row",
+      "aliases": [
+        "Body Row",
+        "Australian Pull-Up"
+      ],
+      "category": "strength",
+      "primary_muscles": [
+        "middle-back"
+      ],
+      "secondary_muscles": [
+        "lats",
+        "biceps",
+        "abs"
+      ],
+      "equipment": [
+        "bodyweight",
+        "smith-machine"
+      ],
+      "mechanic": "compound",
+      "force": "pull",
+      "level": "beginner",
+      "tracking": "reps",
+      "unilateral": false,
+      "instructions": [
+        "Set a bar at about waist height and lie underneath it.",
+        "Grip the bar slightly wider than your shoulders and straighten your body from head to heels.",
+        "Pull your chest up to the bar.",
+        "Lower yourself until your arms are straight."
+      ],
+      "tips": [
+        "Walk your feet forward to make it harder, or bend your knees to make it easier."
+      ],
+      "common_mistakes": [
+        "Letting the hips drop.",
+        "Pulling with the chin instead of the chest."
+      ]
+    },
+    {
+      "id": "face-pull",
+      "name": "Face Pull",
+      "aliases": [],
+      "category": "strength",
+      "primary_muscles": [
+        "shoulders",
+        "middle-back"
+      ],
+      "secondary_muscles": [
+        "traps"
+      ],
+      "equipment": [
+        "cable-machine"
+      ],
+      "mechanic": "isolation",
+      "force": "pull",
+      "level": "beginner",
+      "tracking": "reps-weight",
+      "unilateral": false,
+      "instructions": [
+        "Set a rope attachment at upper-chest height.",
+        "Hold the rope with thumbs pointing back and step away until your arms are straight.",
+        "Pull the rope towards your face, spreading the ends apart as your elbows go high and wide.",
+        "Return slowly to straight arms."
+      ],
+      "tips": [
+        "Use a light weight and pause at the end of each rep."
+      ],
+      "common_mistakes": [
+        "Leaning back to move more weight.",
+        "Letting the elbows drop below the shoulders."
+      ]
+    },
+    {
+      "id": "barbell-shrug",
+      "name": "Barbell Shrug",
+      "aliases": [
+        "Shrug"
+      ],
+      "category": "strength",
+      "primary_muscles": [
+        "traps"
+      ],
+      "secondary_muscles": [
+        "forearms"
+      ],
+      "equipment": [
+        "barbell"
+      ],
+      "mechanic": "isolation",
+      "force": "pull",
+      "level": "beginner",
+      "tracking": "reps-weight",
+      "unilateral": false,
+      "instructions": [
+        "Stand tall holding a barbell in front of your thighs with straight arms.",
+        "Lift your shoulders straight up towards your ears.",
+        "Hold for a moment at the top.",
+        "Lower your shoulders slowly."
+      ],
+      "tips": [
+        "Keep your arms straight. Only the shoulders move."
+      ],
+      "common_mistakes": [
+        "Rolling the shoulders in circles.",
+        "Bending the elbows to help."
+      ]
+    },
+    {
+      "id": "straight-arm-pulldown",
+      "name": "Straight-Arm Pulldown",
+      "aliases": [],
+      "category": "strength",
+      "primary_muscles": [
+        "lats"
+      ],
+      "secondary_muscles": [
+        "triceps",
+        "abs"
+      ],
+      "equipment": [
+        "cable-machine"
+      ],
+      "mechanic": "isolation",
+      "force": "pull",
+      "level": "beginner",
+      "tracking": "reps-weight",
+      "unilateral": false,
+      "instructions": [
+        "Set a bar or rope at the top of the cable machine and hold it with straight arms at shoulder height.",
+        "Hinge slightly forward at the hips.",
+        "Sweep the bar down to your thighs without bending your elbows.",
+        "Let it rise slowly back to shoulder height."
+      ],
+      "tips": [
+        "A good way to learn what your lats feel like when they work."
+      ],
+      "common_mistakes": [
+        "Bending the elbows and turning it into a pushdown."
+      ]
+    }
+  ]
+}
