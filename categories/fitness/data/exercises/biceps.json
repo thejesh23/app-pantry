@@ -1,0 +1,231 @@
+{
+  "group": "biceps",
+  "name": "Biceps",
+  "exercises": [
+    {
+      "id": "barbell-curl",
+      "name": "Barbell Curl",
+      "aliases": [],
+      "category": "strength",
+      "primary_muscles": [
+        "biceps"
+      ],
+      "secondary_muscles": [
+        "forearms"
+      ],
+      "equipment": [
+        "barbell"
+      ],
+      "mechanic": "isolation",
+      "force": "pull",
+      "level": "beginner",
+      "tracking": "reps-weight",
+      "unilateral": false,
+      "instructions": [
+        "Stand holding a barbell with an underhand, shoulder-width grip and your arms straight.",
+        "Keeping your elbows at your sides, curl the bar up towards your shoulders.",
+        "Squeeze at the top.",
+        "Lower the bar slowly until your arms are straight."
+      ],
+      "tips": [
+        "Stand with your back against a wall to stop yourself from swinging."
+      ],
+      "common_mistakes": [
+        "Swinging the hips to start the rep.",
+        "Letting the elbows drift forward."
+      ]
+    },
+    {
+      "id": "dumbbell-curl",
+      "name": "Dumbbell Curl",
+      "aliases": [
+        "Biceps Curl"
+      ],
+      "category": "strength",
+      "primary_muscles": [
+        "biceps"
+      ],
+      "secondary_muscles": [
+        "forearms"
+      ],
+      "equipment": [
+        "dumbbell"
+      ],
+      "mechanic": "isolation",
+      "force": "pull",
+      "level": "beginner",
+      "tracking": "reps-weight",
+      "unilateral": false,
+      "instructions": [
+        "Stand with a dumbbell in each hand, arms straight and palms facing forward.",
+        "Curl both dumbbells up to shoulder height without moving your upper arms.",
+        "Lower them slowly."
+      ],
+      "tips": [
+        "You can also alternate arms to focus on one side at a time."
+      ],
+      "common_mistakes": [
+        "Dropping the weights quickly on the way down."
+      ]
+    },
+    {
+      "id": "hammer-curl",
+      "name": "Hammer Curl",
+      "aliases": [],
+      "category": "strength",
+      "primary_muscles": [
+        "biceps",
+        "forearms"
+      ],
+      "secondary_muscles": [],
+      "equipment": [
+        "dumbbell"
+      ],
+      "mechanic": "isolation",
+      "force": "pull",
+      "level": "beginner",
+      "tracking": "reps-weight",
+      "unilateral": false,
+      "instructions": [
+        "Stand with a dumbbell in each hand and palms facing your thighs.",
+        "Curl the dumbbells up while keeping your palms facing each other.",
+        "Lower them slowly."
+      ],
+      "tips": [
+        "The neutral grip puts more work on the forearms and the outer arm."
+      ],
+      "common_mistakes": [
+        "Rotating the wrists during the curl."
+      ]
+    },
+    {
+      "id": "incline-dumbbell-curl",
+      "name": "Incline Dumbbell Curl",
+      "aliases": [],
+      "category": "strength",
+      "primary_muscles": [
+        "biceps"
+      ],
+      "secondary_muscles": [
+        "forearms"
+      ],
+      "equipment": [
+        "dumbbell",
+        "bench"
+      ],
+      "mechanic": "isolation",
+      "force": "pull",
+      "level": "intermediate",
+      "tracking": "reps-weight",
+      "unilateral": false,
+      "instructions": [
+        "Set a bench to about 60 degrees and sit back with a dumbbell in each hand, arms hanging straight down.",
+        "Curl the dumbbells up without letting your elbows move forward.",
+        "Lower them all the way down to a full stretch."
+      ],
+      "tips": [
+        "Use less weight than your standing curl. The stretched position is harder."
+      ],
+      "common_mistakes": [
+        "Lifting the shoulders off the bench."
+      ]
+    },
+    {
+      "id": "preacher-curl",
+      "name": "Preacher Curl",
+      "aliases": [],
+      "category": "strength",
+      "primary_muscles": [
+        "biceps"
+      ],
+      "secondary_muscles": [
+        "forearms"
+      ],
+      "equipment": [
+        "ez-bar",
+        "bench"
+      ],
+      "mechanic": "isolation",
+      "force": "pull",
+      "level": "beginner",
+      "tracking": "reps-weight",
+      "unilateral": false,
+      "instructions": [
+        "Sit at a preacher bench with the backs of your upper arms flat on the pad.",
+        "Hold the bar with an underhand grip and arms almost straight.",
+        "Curl the bar up towards your shoulders.",
+        "Lower it slowly until your arms are nearly straight."
+      ],
+      "tips": [
+        "The pad stops you from cheating, so start light."
+      ],
+      "common_mistakes": [
+        "Bouncing out of the bottom.",
+        "Lifting the elbows off the pad."
+      ]
+    },
+    {
+      "id": "concentration-curl",
+      "name": "Concentration Curl",
+      "aliases": [],
+      "category": "strength",
+      "primary_muscles": [
+        "biceps"
+      ],
+      "secondary_muscles": [],
+      "equipment": [
+        "dumbbell",
+        "bench"
+      ],
+      "mechanic": "isolation",
+      "force": "pull",
+      "level": "beginner",
+      "tracking": "reps-weight",
+      "unilateral": true,
+      "instructions": [
+        "Sit on a bench with your feet wide and hold a dumbbell in one hand.",
+        "Rest the back of that upper arm against the inside of your thigh.",
+        "Curl the dumbbell up towards your shoulder.",
+        "Lower it slowly, finish your reps and switch arms."
+      ],
+      "tips": [
+        "Pause and squeeze at the top of each rep."
+      ],
+      "common_mistakes": [
+        "Using the leg to push the arm up."
+      ]
+    },
+    {
+      "id": "cable-curl",
+      "name": "Cable Curl",
+      "aliases": [],
+      "category": "strength",
+      "primary_muscles": [
+        "biceps"
+      ],
+      "secondary_muscles": [
+        "forearms"
+      ],
+      "equipment": [
+        "cable-machine"
+      ],
+      "mechanic": "isolation",
+      "force": "pull",
+      "level": "beginner",
+      "tracking": "reps-weight",
+      "unilateral": false,
+      "instructions": [
+        "Attach a straight bar to the low pulley and hold it with an underhand grip.",
+        "Stand tall with your elbows at your sides.",
+        "Curl the bar up to your shoulders.",
+        "Lower it slowly, keeping tension on the cable."
+      ],
+      "tips": [
+        "The cable keeps the biceps loaded through the whole rep."
+      ],
+      "common_mistakes": [
+        "Leaning back as the bar comes up."
+      ]
+    }
+  ]
+}
