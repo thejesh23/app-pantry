@@ -1,0 +1,278 @@
+{
+  "group": "shoulders",
+  "name": "Shoulders",
+  "exercises": [
+    {
+      "id": "overhead-press",
+      "name": "Overhead Press",
+      "aliases": [
+        "Military Press",
+        "Shoulder Press"
+      ],
+      "category": "strength",
+      "primary_muscles": [
+        "shoulders"
+      ],
+      "secondary_muscles": [
+        "triceps",
+        "traps",
+        "abs"
+      ],
+      "equipment": [
+        "barbell"
+      ],
+      "mechanic": "compound",
+      "force": "push",
+      "level": "intermediate",
+      "tracking": "reps-weight",
+      "unilateral": false,
+      "instructions": [
+        "Stand with the bar resting on your upper chest and your hands just outside your shoulders.",
+        "Brace your abs and squeeze your glutes.",
+        "Press the bar straight up, moving your head back slightly so it clears your chin.",
+        "Finish with the bar over the middle of your feet and your arms straight.",
+        "Lower it back to your upper chest."
+      ],
+      "tips": [
+        "Keep your forearms vertical when viewed from the front."
+      ],
+      "common_mistakes": [
+        "Leaning back and turning it into an incline press.",
+        "Pressing the bar forward instead of straight up."
+      ]
+    },
+    {
+      "id": "dumbbell-shoulder-press",
+      "name": "Dumbbell Shoulder Press",
+      "aliases": [],
+      "category": "strength",
+      "primary_muscles": [
+        "shoulders"
+      ],
+      "secondary_muscles": [
+        "triceps",
+        "traps"
+      ],
+      "equipment": [
+        "dumbbell"
+      ],
+      "mechanic": "compound",
+      "force": "push",
+      "level": "beginner",
+      "tracking": "reps-weight",
+      "unilateral": false,
+      "instructions": [
+        "Sit or stand with a dumbbell in each hand at shoulder height, palms facing forward.",
+        "Press both dumbbells up until your arms are straight overhead.",
+        "Lower them slowly back to shoulder height."
+      ],
+      "tips": [
+        "Sitting on a bench with back support makes it easier to stay upright."
+      ],
+      "common_mistakes": [
+        "Arching the lower back.",
+        "Stopping well above shoulder height on the way down."
+      ]
+    },
+    {
+      "id": "arnold-press",
+      "name": "Arnold Press",
+      "aliases": [],
+      "category": "strength",
+      "primary_muscles": [
+        "shoulders"
+      ],
+      "secondary_muscles": [
+        "triceps"
+      ],
+      "equipment": [
+        "dumbbell"
+      ],
+      "mechanic": "compound",
+      "force": "push",
+      "level": "intermediate",
+      "tracking": "reps-weight",
+      "unilateral": false,
+      "instructions": [
+        "Hold the dumbbells in front of your shoulders with palms facing you.",
+        "Press up while rotating your palms to face forward.",
+        "Finish with straight arms overhead.",
+        "Reverse the rotation as you lower the dumbbells."
+      ],
+      "tips": [
+        "Move smoothly. The turn and the press happen together."
+      ],
+      "common_mistakes": [
+        "Rushing the rotation with heavy weights."
+      ]
+    },
+    {
+      "id": "lateral-raise",
+      "name": "Lateral Raise",
+      "aliases": [
+        "Side Raise"
+      ],
+      "category": "strength",
+      "primary_muscles": [
+        "shoulders"
+      ],
+      "secondary_muscles": [
+        "traps"
+      ],
+      "equipment": [
+        "dumbbell"
+      ],
+      "mechanic": "isolation",
+      "force": "push",
+      "level": "beginner",
+      "tracking": "reps-weight",
+      "unilateral": false,
+      "instructions": [
+        "Stand with a dumbbell in each hand at your sides and a slight bend in your elbows.",
+        "Raise your arms out to the sides until they reach shoulder height.",
+        "Pause briefly.",
+        "Lower the dumbbells slowly."
+      ],
+      "tips": [
+        "Lead with your elbows and keep the weights light."
+      ],
+      "common_mistakes": [
+        "Swinging the weights up with the body.",
+        "Shrugging the shoulders.",
+        "Raising the hands higher than the elbows."
+      ]
+    },
+    {
+      "id": "front-raise",
+      "name": "Front Raise",
+      "aliases": [],
+      "category": "strength",
+      "primary_muscles": [
+        "shoulders"
+      ],
+      "secondary_muscles": [
+        "chest"
+      ],
+      "equipment": [
+        "dumbbell"
+      ],
+      "mechanic": "isolation",
+      "force": "push",
+      "level": "beginner",
+      "tracking": "reps-weight",
+      "unilateral": false,
+      "instructions": [
+        "Stand holding the dumbbells in front of your thighs.",
+        "Raise one or both arms straight in front of you to shoulder height.",
+        "Lower slowly."
+      ],
+      "tips": [
+        "Keep your torso still and your ribs down."
+      ],
+      "common_mistakes": [
+        "Leaning back as the weights go up."
+      ]
+    },
+    {
+      "id": "reverse-fly",
+      "name": "Reverse Fly",
+      "aliases": [
+        "Rear Delt Fly"
+      ],
+      "category": "strength",
+      "primary_muscles": [
+        "shoulders"
+      ],
+      "secondary_muscles": [
+        "middle-back",
+        "traps"
+      ],
+      "equipment": [
+        "dumbbell"
+      ],
+      "mechanic": "isolation",
+      "force": "pull",
+      "level": "beginner",
+      "tracking": "reps-weight",
+      "unilateral": false,
+      "instructions": [
+        "Hinge at the hips with a flat back and let the dumbbells hang under your chest.",
+        "With a slight bend in your elbows, raise your arms out to the sides.",
+        "Squeeze your shoulder blades together at the top.",
+        "Lower slowly."
+      ],
+      "tips": [
+        "Works the rear of the shoulder, which pressing misses."
+      ],
+      "common_mistakes": [
+        "Standing up during the rep.",
+        "Using weights that are too heavy to control."
+      ]
+    },
+    {
+      "id": "pike-push-up",
+      "name": "Pike Push-Up",
+      "aliases": [],
+      "category": "strength",
+      "primary_muscles": [
+        "shoulders"
+      ],
+      "secondary_muscles": [
+        "triceps",
+        "chest"
+      ],
+      "equipment": [
+        "bodyweight"
+      ],
+      "mechanic": "compound",
+      "force": "push",
+      "level": "intermediate",
+      "tracking": "reps",
+      "unilateral": false,
+      "instructions": [
+        "Start in a push-up position and walk your feet towards your hands until your hips are high.",
+        "Bend your elbows and lower the top of your head towards the floor between your hands.",
+        "Press back up until your arms are straight."
+      ],
+      "tips": [
+        "Put your feet on a bench to make it harder."
+      ],
+      "common_mistakes": [
+        "Letting the hips drop so it becomes a normal push-up."
+      ]
+    },
+    {
+      "id": "upright-row",
+      "name": "Upright Row",
+      "aliases": [],
+      "category": "strength",
+      "primary_muscles": [
+        "shoulders",
+        "traps"
+      ],
+      "secondary_muscles": [
+        "biceps"
+      ],
+      "equipment": [
+        "barbell"
+      ],
+      "mechanic": "compound",
+      "force": "pull",
+      "level": "intermediate",
+      "tracking": "reps-weight",
+      "unilateral": false,
+      "instructions": [
+        "Stand holding a barbell in front of your thighs with a shoulder-width grip.",
+        "Pull the bar straight up along your body, leading with your elbows.",
+        "Stop when your elbows reach shoulder height.",
+        "Lower slowly."
+      ],
+      "tips": [
+        "A wider grip and a lower finish are kinder to the shoulders."
+      ],
+      "common_mistakes": [
+        "Pulling the bar up to the chin with a narrow grip."
+      ]
+    }
+  ]
+}
