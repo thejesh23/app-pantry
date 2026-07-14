@@ -1,0 +1,416 @@
+{
+  "group": "core",
+  "name": "Core",
+  "exercises": [
+    {
+      "id": "plank",
+      "name": "Plank",
+      "aliases": [
+        "Forearm Plank"
+      ],
+      "category": "strength",
+      "primary_muscles": [
+        "abs"
+      ],
+      "secondary_muscles": [
+        "obliques",
+        "shoulders",
+        "glutes"
+      ],
+      "equipment": [
+        "bodyweight"
+      ],
+      "mechanic": "isolation",
+      "force": "static",
+      "level": "beginner",
+      "tracking": "duration",
+      "unilateral": false,
+      "instructions": [
+        "Place your forearms on the floor with your elbows under your shoulders.",
+        "Step your feet back so your body forms a straight line from head to heels.",
+        "Brace your abs and squeeze your glutes.",
+        "Hold the position for time."
+      ],
+      "tips": [
+        "Stop the set when your hips start to sag."
+      ],
+      "common_mistakes": [
+        "Hips too high or too low.",
+        "Holding your breath."
+      ]
+    },
+    {
+      "id": "side-plank",
+      "name": "Side Plank",
+      "aliases": [],
+      "category": "strength",
+      "primary_muscles": [
+        "obliques"
+      ],
+      "secondary_muscles": [
+        "abs",
+        "abductors",
+        "shoulders"
+      ],
+      "equipment": [
+        "bodyweight"
+      ],
+      "mechanic": "isolation",
+      "force": "static",
+      "level": "beginner",
+      "tracking": "duration",
+      "unilateral": true,
+      "instructions": [
+        "Lie on your side with your elbow under your shoulder and your legs stacked.",
+        "Lift your hips until your body is a straight line.",
+        "Hold for time, then switch sides."
+      ],
+      "tips": [
+        "Drop the bottom knee to the floor to make it easier."
+      ],
+      "common_mistakes": [
+        "Letting the hips sink or roll forward."
+      ]
+    },
+    {
+      "id": "crunch",
+      "name": "Crunch",
+      "aliases": [
+        "Abdominal Crunch"
+      ],
+      "category": "strength",
+      "primary_muscles": [
+        "abs"
+      ],
+      "secondary_muscles": [
+        "obliques"
+      ],
+      "equipment": [
+        "bodyweight"
+      ],
+      "mechanic": "isolation",
+      "force": "pull",
+      "level": "beginner",
+      "tracking": "reps",
+      "unilateral": false,
+      "instructions": [
+        "Lie on your back with your knees bent and feet flat on the floor.",
+        "Place your hands across your chest or lightly behind your head.",
+        "Curl your shoulders off the floor by bringing your ribs towards your hips.",
+        "Lower slowly."
+      ],
+      "tips": [
+        "Your lower back stays on the floor. It is a short movement."
+      ],
+      "common_mistakes": [
+        "Pulling on the neck.",
+        "Sitting all the way up with the hip flexors."
+      ]
+    },
+    {
+      "id": "bicycle-crunch",
+      "name": "Bicycle Crunch",
+      "aliases": [],
+      "category": "strength",
+      "primary_muscles": [
+        "abs",
+        "obliques"
+      ],
+      "secondary_muscles": [
+        "hip-flexors"
+      ],
+      "equipment": [
+        "bodyweight"
+      ],
+      "mechanic": "compound",
+      "force": "pull",
+      "level": "beginner",
+      "tracking": "reps",
+      "unilateral": false,
+      "instructions": [
+        "Lie on your back with your hands behind your head and your knees lifted to 90 degrees.",
+        "Bring one elbow towards the opposite knee while straightening the other leg.",
+        "Switch sides in a smooth pedalling motion."
+      ],
+      "tips": [
+        "Go slowly and rotate from the ribs, not just the elbows."
+      ],
+      "common_mistakes": [
+        "Racing through the reps.",
+        "Yanking the head forward."
+      ]
+    },
+    {
+      "id": "lying-leg-raise",
+      "name": "Lying Leg Raise",
+      "aliases": [],
+      "category": "strength",
+      "primary_muscles": [
+        "abs"
+      ],
+      "secondary_muscles": [
+        "hip-flexors"
+      ],
+      "equipment": [
+        "bodyweight"
+      ],
+      "mechanic": "isolation",
+      "force": "pull",
+      "level": "beginner",
+      "tracking": "reps",
+      "unilateral": false,
+      "instructions": [
+        "Lie on your back with your legs straight and your hands by your sides.",
+        "Press your lower back into the floor.",
+        "Raise your legs until they point at the ceiling.",
+        "Lower them slowly without letting your lower back lift."
+      ],
+      "tips": [
+        "Bend your knees if your back arches."
+      ],
+      "common_mistakes": [
+        "Letting the lower back arch off the floor.",
+        "Dropping the legs quickly."
+      ]
+    },
+    {
+      "id": "hanging-leg-raise",
+      "name": "Hanging Leg Raise",
+      "aliases": [],
+      "category": "strength",
+      "primary_muscles": [
+        "abs"
+      ],
+      "secondary_muscles": [
+        "hip-flexors",
+        "forearms"
+      ],
+      "equipment": [
+        "pull-up-bar"
+      ],
+      "mechanic": "isolation",
+      "force": "pull",
+      "level": "advanced",
+      "tracking": "reps",
+      "unilateral": false,
+      "instructions": [
+        "Hang from a pull-up bar with straight arms.",
+        "Keeping your legs straight, raise them until they are parallel to the floor or higher.",
+        "Lower them slowly without swinging."
+      ],
+      "tips": [
+        "Start with hanging knee raises and build up."
+      ],
+      "common_mistakes": [
+        "Swinging to use momentum."
+      ]
+    },
+    {
+      "id": "russian-twist",
+      "name": "Russian Twist",
+      "aliases": [],
+      "category": "strength",
+      "primary_muscles": [
+        "obliques"
+      ],
+      "secondary_muscles": [
+        "abs",
+        "hip-flexors"
+      ],
+      "equipment": [
+        "bodyweight"
+      ],
+      "mechanic": "isolation",
+      "force": "pull",
+      "level": "beginner",
+      "tracking": "reps",
+      "unilateral": false,
+      "instructions": [
+        "Sit with your knees bent and lean back until your abs are working, keeping your back straight.",
+        "Clasp your hands or hold a weight in front of your chest.",
+        "Rotate your torso to one side, then the other."
+      ],
+      "tips": [
+        "Lift your feet off the floor to make it harder."
+      ],
+      "common_mistakes": [
+        "Rounding the back.",
+        "Moving only the arms."
+      ]
+    },
+    {
+      "id": "mountain-climber",
+      "name": "Mountain Climber",
+      "aliases": [],
+      "category": "cardio",
+      "primary_muscles": [
+        "abs"
+      ],
+      "secondary_muscles": [
+        "hip-flexors",
+        "shoulders",
+        "quadriceps"
+      ],
+      "equipment": [
+        "bodyweight"
+      ],
+      "mechanic": "compound",
+      "force": null,
+      "level": "beginner",
+      "tracking": "duration",
+      "unilateral": false,
+      "instructions": [
+        "Start in a push-up position with straight arms.",
+        "Drive one knee towards your chest.",
+        "Quickly switch legs, as if running in place.",
+        "Keep going at a steady pace."
+      ],
+      "tips": [
+        "Keep your shoulders over your wrists."
+      ],
+      "common_mistakes": [
+        "Hips bouncing up and down.",
+        "Hands creeping forward."
+      ]
+    },
+    {
+      "id": "dead-bug",
+      "name": "Dead Bug",
+      "aliases": [],
+      "category": "strength",
+      "primary_muscles": [
+        "abs"
+      ],
+      "secondary_muscles": [
+        "hip-flexors",
+        "obliques"
+      ],
+      "equipment": [
+        "bodyweight"
+      ],
+      "mechanic": "isolation",
+      "force": "static",
+      "level": "beginner",
+      "tracking": "reps",
+      "unilateral": false,
+      "instructions": [
+        "Lie on your back with your arms pointing at the ceiling and your knees bent at 90 degrees above your hips.",
+        "Press your lower back into the floor.",
+        "Slowly lower one arm behind you and straighten the opposite leg.",
+        "Return and repeat on the other side."
+      ],
+      "tips": [
+        "Only reach as far as you can without your back lifting."
+      ],
+      "common_mistakes": [
+        "Letting the lower back arch.",
+        "Moving too fast."
+      ]
+    },
+    {
+      "id": "bird-dog",
+      "name": "Bird Dog",
+      "aliases": [],
+      "category": "strength",
+      "primary_muscles": [
+        "lower-back"
+      ],
+      "secondary_muscles": [
+        "abs",
+        "glutes",
+        "shoulders"
+      ],
+      "equipment": [
+        "bodyweight"
+      ],
+      "mechanic": "isolation",
+      "force": "static",
+      "level": "beginner",
+      "tracking": "reps",
+      "unilateral": false,
+      "instructions": [
+        "Start on your hands and knees with a flat back.",
+        "Reach one arm forward and the opposite leg back until both are level with your torso.",
+        "Pause, then return.",
+        "Repeat on the other side."
+      ],
+      "tips": [
+        "Imagine balancing a glass of water on your lower back."
+      ],
+      "common_mistakes": [
+        "Rotating the hips open.",
+        "Arching the back to lift the leg higher."
+      ]
+    },
+    {
+      "id": "ab-wheel-rollout",
+      "name": "Ab Wheel Rollout",
+      "aliases": [],
+      "category": "strength",
+      "primary_muscles": [
+        "abs"
+      ],
+      "secondary_muscles": [
+        "lats",
+        "shoulders",
+        "obliques"
+      ],
+      "equipment": [
+        "ab-wheel"
+      ],
+      "mechanic": "compound",
+      "force": "pull",
+      "level": "advanced",
+      "tracking": "reps",
+      "unilateral": false,
+      "instructions": [
+        "Kneel on the floor holding the wheel under your shoulders.",
+        "Brace your abs and roll the wheel forward, letting your hips follow.",
+        "Go as far as you can without your lower back sagging.",
+        "Pull the wheel back to the start with your abs."
+      ],
+      "tips": [
+        "Roll towards a wall to limit the range while you learn it."
+      ],
+      "common_mistakes": [
+        "Letting the lower back collapse.",
+        "Pulling back with the hips first."
+      ]
+    },
+    {
+      "id": "hollow-hold",
+      "name": "Hollow Hold",
+      "aliases": [
+        "Hollow Body Hold"
+      ],
+      "category": "strength",
+      "primary_muscles": [
+        "abs"
+      ],
+      "secondary_muscles": [
+        "hip-flexors",
+        "obliques"
+      ],
+      "equipment": [
+        "bodyweight"
+      ],
+      "mechanic": "isolation",
+      "force": "static",
+      "level": "intermediate",
+      "tracking": "duration",
+      "unilateral": false,
+      "instructions": [
+        "Lie on your back and press your lower back into the floor.",
+        "Lift your shoulders and legs a few inches off the floor.",
+        "Reach your arms overhead or keep them by your sides.",
+        "Hold the position for time."
+      ],
+      "tips": [
+        "Bend your knees or raise your legs higher to make it easier."
+      ],
+      "common_mistakes": [
+        "Lower back lifting off the floor."
+      ]
+    }
+  ]
+}
