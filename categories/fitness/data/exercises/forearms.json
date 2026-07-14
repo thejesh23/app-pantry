@@ -1,0 +1,170 @@
+{
+  "group": "forearms",
+  "name": "Forearms and Grip",
+  "exercises": [
+    {
+      "id": "wrist-curl",
+      "name": "Wrist Curl",
+      "aliases": [],
+      "category": "strength",
+      "primary_muscles": [
+        "forearms"
+      ],
+      "secondary_muscles": [],
+      "equipment": [
+        "dumbbell",
+        "bench"
+      ],
+      "mechanic": "isolation",
+      "force": "pull",
+      "level": "beginner",
+      "tracking": "reps-weight",
+      "unilateral": false,
+      "instructions": [
+        "Sit and rest your forearms on your thighs or a bench with your palms up and wrists just past the edge.",
+        "Let the dumbbells roll down towards your fingertips.",
+        "Curl your wrists up as far as they go.",
+        "Lower slowly."
+      ],
+      "tips": [
+        "High reps with light weights suit this exercise."
+      ],
+      "common_mistakes": [
+        "Lifting the forearms off the support."
+      ]
+    },
+    {
+      "id": "reverse-wrist-curl",
+      "name": "Reverse Wrist Curl",
+      "aliases": [],
+      "category": "strength",
+      "primary_muscles": [
+        "forearms"
+      ],
+      "secondary_muscles": [],
+      "equipment": [
+        "dumbbell",
+        "bench"
+      ],
+      "mechanic": "isolation",
+      "force": "pull",
+      "level": "beginner",
+      "tracking": "reps-weight",
+      "unilateral": false,
+      "instructions": [
+        "Rest your forearms on your thighs or a bench with your palms down and wrists past the edge.",
+        "Lift the backs of your hands up as far as they go.",
+        "Lower slowly."
+      ],
+      "tips": [
+        "Expect to use much less weight than a normal wrist curl."
+      ],
+      "common_mistakes": [
+        "Using momentum to flick the weights up."
+      ]
+    },
+    {
+      "id": "reverse-curl",
+      "name": "Reverse Curl",
+      "aliases": [],
+      "category": "strength",
+      "primary_muscles": [
+        "forearms"
+      ],
+      "secondary_muscles": [
+        "biceps"
+      ],
+      "equipment": [
+        "ez-bar"
+      ],
+      "mechanic": "isolation",
+      "force": "pull",
+      "level": "beginner",
+      "tracking": "reps-weight",
+      "unilateral": false,
+      "instructions": [
+        "Stand holding the bar with an overhand grip and straight arms.",
+        "Curl the bar up to shoulder height with your elbows at your sides.",
+        "Lower it slowly."
+      ],
+      "tips": [
+        "Keep your wrists straight in line with your forearms."
+      ],
+      "common_mistakes": [
+        "Letting the wrists bend back."
+      ]
+    },
+    {
+      "id": "farmers-carry",
+      "name": "Farmer's Carry",
+      "aliases": [
+        "Farmer's Walk"
+      ],
+      "category": "strength",
+      "primary_muscles": [
+        "forearms"
+      ],
+      "secondary_muscles": [
+        "traps",
+        "abs",
+        "glutes"
+      ],
+      "equipment": [
+        "dumbbell"
+      ],
+      "mechanic": "compound",
+      "force": "static",
+      "level": "beginner",
+      "tracking": "distance-duration",
+      "unilateral": false,
+      "instructions": [
+        "Stand between two heavy dumbbells or kettlebells and pick them up with a flat back.",
+        "Stand tall with your shoulders back.",
+        "Walk with short, steady steps for a set distance or time.",
+        "Set the weights down under control."
+      ],
+      "tips": [
+        "Pick a weight you can hold for 30 to 60 seconds."
+      ],
+      "common_mistakes": [
+        "Leaning to one side.",
+        "Rounding the shoulders forward."
+      ]
+    },
+    {
+      "id": "dead-hang",
+      "name": "Dead Hang",
+      "aliases": [
+        "Bar Hang"
+      ],
+      "category": "strength",
+      "primary_muscles": [
+        "forearms"
+      ],
+      "secondary_muscles": [
+        "lats",
+        "shoulders"
+      ],
+      "equipment": [
+        "pull-up-bar"
+      ],
+      "mechanic": "isolation",
+      "force": "static",
+      "level": "beginner",
+      "tracking": "duration",
+      "unilateral": false,
+      "instructions": [
+        "Grip a pull-up bar with both hands at shoulder width.",
+        "Lift your feet and hang with straight arms.",
+        "Hold for time while breathing steadily."
+      ],
+      "tips": [
+        "Builds grip and loosens the shoulders. Work up to 60 seconds."
+      ],
+      "common_mistakes": [
+        "Holding your breath.",
+        "Shrugging up hard instead of relaxing into the hang."
+      ]
+    }
+  ]
+}
