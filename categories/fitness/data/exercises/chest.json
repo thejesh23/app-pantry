@@ -1,0 +1,330 @@
+{
+  "group": "chest",
+  "name": "Chest",
+  "exercises": [
+    {
+      "id": "barbell-bench-press",
+      "name": "Barbell Bench Press",
+      "aliases": [
+        "Bench Press",
+        "Flat Bench"
+      ],
+      "category": "strength",
+      "primary_muscles": [
+        "chest"
+      ],
+      "secondary_muscles": [
+        "triceps",
+        "shoulders"
+      ],
+      "equipment": [
+        "barbell",
+        "bench"
+      ],
+      "mechanic": "compound",
+      "force": "push",
+      "level": "intermediate",
+      "tracking": "reps-weight",
+      "unilateral": false,
+      "instructions": [
+        "Lie on the bench with your eyes under the bar and your feet flat on the floor.",
+        "Grip the bar slightly wider than shoulder width and squeeze your shoulder blades together.",
+        "Unrack the bar and lower it under control to the middle of your chest.",
+        "Press the bar back up until your arms are straight."
+      ],
+      "tips": [
+        "Keep your wrists stacked over your elbows.",
+        "Use a spotter or safety arms when the weight is heavy."
+      ],
+      "common_mistakes": [
+        "Bouncing the bar off the chest.",
+        "Lifting the hips off the bench.",
+        "Flaring the elbows straight out to the sides."
+      ]
+    },
+    {
+      "id": "dumbbell-bench-press",
+      "name": "Dumbbell Bench Press",
+      "aliases": [],
+      "category": "strength",
+      "primary_muscles": [
+        "chest"
+      ],
+      "secondary_muscles": [
+        "triceps",
+        "shoulders"
+      ],
+      "equipment": [
+        "dumbbell",
+        "bench"
+      ],
+      "mechanic": "compound",
+      "force": "push",
+      "level": "beginner",
+      "tracking": "reps-weight",
+      "unilateral": false,
+      "instructions": [
+        "Sit on the bench with a dumbbell on each thigh, then lie back and bring them to chest level.",
+        "Press both dumbbells up until your arms are straight above your chest.",
+        "Lower them slowly until your upper arms are just below parallel to the floor.",
+        "Press back up and repeat."
+      ],
+      "tips": [
+        "Keep your shoulder blades pulled back the whole set."
+      ],
+      "common_mistakes": [
+        "Letting the dumbbells drift towards the face.",
+        "Cutting the range short at the bottom."
+      ]
+    },
+    {
+      "id": "incline-dumbbell-press",
+      "name": "Incline Dumbbell Press",
+      "aliases": [
+        "Incline Press"
+      ],
+      "category": "strength",
+      "primary_muscles": [
+        "chest"
+      ],
+      "secondary_muscles": [
+        "shoulders",
+        "triceps"
+      ],
+      "equipment": [
+        "dumbbell",
+        "bench"
+      ],
+      "mechanic": "compound",
+      "force": "push",
+      "level": "beginner",
+      "tracking": "reps-weight",
+      "unilateral": false,
+      "instructions": [
+        "Set the bench to a 30 to 45 degree incline.",
+        "Lie back with a dumbbell in each hand at chest level, palms facing forward.",
+        "Press the dumbbells up and slightly together until your arms are straight.",
+        "Lower them under control to the sides of your upper chest."
+      ],
+      "tips": [
+        "A lower incline keeps more of the work on the chest."
+      ],
+      "common_mistakes": [
+        "Setting the bench so steep it becomes a shoulder press.",
+        "Arching the lower back off the pad."
+      ]
+    },
+    {
+      "id": "push-up",
+      "name": "Push-Up",
+      "aliases": [
+        "Press-Up"
+      ],
+      "category": "strength",
+      "primary_muscles": [
+        "chest"
+      ],
+      "secondary_muscles": [
+        "triceps",
+        "shoulders",
+        "abs"
+      ],
+      "equipment": [
+        "bodyweight"
+      ],
+      "mechanic": "compound",
+      "force": "push",
+      "level": "beginner",
+      "tracking": "reps",
+      "unilateral": false,
+      "instructions": [
+        "Place your hands on the floor slightly wider than your shoulders and step back into a straight line from head to heels.",
+        "Bend your elbows and lower your chest until it is just above the floor.",
+        "Push the floor away until your arms are straight."
+      ],
+      "tips": [
+        "Squeeze your glutes and brace your abs to keep the body rigid.",
+        "Point your elbows about 45 degrees from your sides."
+      ],
+      "common_mistakes": [
+        "Sagging hips.",
+        "Dropping the head forward.",
+        "Only doing half the range."
+      ]
+    },
+    {
+      "id": "incline-push-up",
+      "name": "Incline Push-Up",
+      "aliases": [],
+      "category": "strength",
+      "primary_muscles": [
+        "chest"
+      ],
+      "secondary_muscles": [
+        "triceps",
+        "shoulders"
+      ],
+      "equipment": [
+        "bodyweight",
+        "bench"
+      ],
+      "mechanic": "compound",
+      "force": "push",
+      "level": "beginner",
+      "tracking": "reps",
+      "unilateral": false,
+      "instructions": [
+        "Place your hands on a bench or sturdy raised surface, slightly wider than your shoulders.",
+        "Step back until your body is a straight line.",
+        "Lower your chest to the edge of the bench.",
+        "Push back up until your arms are straight."
+      ],
+      "tips": [
+        "The higher the surface, the easier the push-up. Lower it as you get stronger."
+      ],
+      "common_mistakes": [
+        "Bending at the hips instead of lowering the whole body."
+      ]
+    },
+    {
+      "id": "dumbbell-fly",
+      "name": "Dumbbell Fly",
+      "aliases": [
+        "Chest Fly"
+      ],
+      "category": "strength",
+      "primary_muscles": [
+        "chest"
+      ],
+      "secondary_muscles": [
+        "shoulders"
+      ],
+      "equipment": [
+        "dumbbell",
+        "bench"
+      ],
+      "mechanic": "isolation",
+      "force": "push",
+      "level": "beginner",
+      "tracking": "reps-weight",
+      "unilateral": false,
+      "instructions": [
+        "Lie on a flat bench holding the dumbbells above your chest with palms facing each other and elbows slightly bent.",
+        "Open your arms out to the sides in a wide arc until you feel a stretch across your chest.",
+        "Bring the dumbbells back together along the same arc."
+      ],
+      "tips": [
+        "Keep the same slight bend in your elbows from start to finish."
+      ],
+      "common_mistakes": [
+        "Going too heavy and turning the fly into a press.",
+        "Lowering the weights far below shoulder level."
+      ]
+    },
+    {
+      "id": "cable-crossover",
+      "name": "Cable Crossover",
+      "aliases": [
+        "Cable Fly"
+      ],
+      "category": "strength",
+      "primary_muscles": [
+        "chest"
+      ],
+      "secondary_muscles": [
+        "shoulders"
+      ],
+      "equipment": [
+        "cable-machine"
+      ],
+      "mechanic": "isolation",
+      "force": "push",
+      "level": "intermediate",
+      "tracking": "reps-weight",
+      "unilateral": false,
+      "instructions": [
+        "Set both pulleys above head height and take a handle in each hand.",
+        "Step forward into a split stance with your arms out to the sides and elbows slightly bent.",
+        "Sweep your hands down and together in front of your hips.",
+        "Return slowly until you feel a stretch in your chest."
+      ],
+      "tips": [
+        "Lean your torso slightly forward and keep it still."
+      ],
+      "common_mistakes": [
+        "Using body weight to swing the handles together.",
+        "Straightening and bending the elbows during the rep."
+      ]
+    },
+    {
+      "id": "chest-dip",
+      "name": "Chest Dip",
+      "aliases": [
+        "Dip"
+      ],
+      "category": "strength",
+      "primary_muscles": [
+        "chest"
+      ],
+      "secondary_muscles": [
+        "triceps",
+        "shoulders"
+      ],
+      "equipment": [
+        "dip-bars"
+      ],
+      "mechanic": "compound",
+      "force": "push",
+      "level": "intermediate",
+      "tracking": "reps",
+      "unilateral": false,
+      "instructions": [
+        "Support yourself on the bars with straight arms.",
+        "Lean your torso forward and bend your knees behind you.",
+        "Lower yourself until your shoulders are just below your elbows.",
+        "Press back up to straight arms."
+      ],
+      "tips": [
+        "The forward lean is what moves the work from the triceps to the chest."
+      ],
+      "common_mistakes": [
+        "Dropping too deep with loose shoulders.",
+        "Shrugging the shoulders up towards the ears."
+      ]
+    },
+    {
+      "id": "machine-chest-press",
+      "name": "Machine Chest Press",
+      "aliases": [],
+      "category": "strength",
+      "primary_muscles": [
+        "chest"
+      ],
+      "secondary_muscles": [
+        "triceps",
+        "shoulders"
+      ],
+      "equipment": [
+        "machine"
+      ],
+      "mechanic": "compound",
+      "force": "push",
+      "level": "beginner",
+      "tracking": "reps-weight",
+      "unilateral": false,
+      "instructions": [
+        "Adjust the seat so the handles line up with the middle of your chest.",
+        "Sit with your back flat against the pad and grip the handles.",
+        "Press the handles forward until your arms are straight.",
+        "Return slowly without letting the weight stack touch down."
+      ],
+      "tips": [
+        "A good first pressing exercise because the machine guides the path."
+      ],
+      "common_mistakes": [
+        "Seat set too low, so the shoulders do the pushing.",
+        "Locking the elbows hard at the end."
+      ]
+    }
+  ]
+}
