@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Workout",
+  "description": "One workout template per file. The id matches the file name. Each item has either a rep range or a duration. For unilateral exercises both are per side.",
+  "type": "object",
+  "required": ["id", "name", "description", "level", "goal", "duration_minutes", "blocks"],
+  "additionalProperties": false,
+  "properties": {
+    "id": {"$ref": "#/$defs/id"},
+    "name": {"type": "string", "minLength": 1},
+    "description": {"type": "string", "minLength": 1},
+    "level": {"$ref": "#/$defs/id"},
+    "goal": {"enum": ["strength", "muscle", "endurance", "fat-loss", "mobility", "general"]},
+    "duration_minutes": {"type": "integer", "minimum": 1},
+    "blocks": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["name", "kind", "rounds", "items"],
+        "additionalProperties": false,
+        "properties": {
+          "name": {"type": "string", "minLength": 1},
+          "kind": {"enum": ["warm-up", "main", "circuit", "cool-down"]},
+          "rounds": {"type": "integer", "minimum": 1},
+          "rest_between_rounds_seconds": {"type": "integer", "minimum": 0},
+          "items": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": ["exercise", "sets", "rest_seconds"],
+              "additionalProperties": false,
+              "properties": {
+                "exercise": {"$ref": "#/$defs/id"},
+                "sets": {"type": "integer", "minimum": 1},
+                "reps_min": {"type": "integer", "minimum": 1},
+                "reps_max": {"type": "integer", "minimum": 1},
+                "duration_seconds": {"type": "integer", "minimum": 1},
+                "rest_seconds": {"type": "integer", "minimum": 0},
+                "note": {"type": "string", "minLength": 1}
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "id": {"type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"}
+  }
+}
