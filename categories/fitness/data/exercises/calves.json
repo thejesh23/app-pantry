@@ -1,0 +1,129 @@
+{
+  "group": "calves",
+  "name": "Calves",
+  "exercises": [
+    {
+      "id": "standing-calf-raise",
+      "name": "Standing Calf Raise",
+      "aliases": [
+        "Calf Raise"
+      ],
+      "category": "strength",
+      "primary_muscles": [
+        "calves"
+      ],
+      "secondary_muscles": [],
+      "equipment": [
+        "bodyweight"
+      ],
+      "mechanic": "isolation",
+      "force": "push",
+      "level": "beginner",
+      "tracking": "reps",
+      "unilateral": false,
+      "instructions": [
+        "Stand with the balls of your feet on the edge of a step and your heels hanging off.",
+        "Lower your heels below the step for a stretch.",
+        "Rise up onto your toes as high as you can.",
+        "Pause, then lower slowly."
+      ],
+      "tips": [
+        "Hold a dumbbell or use a calf machine to add weight."
+      ],
+      "common_mistakes": [
+        "Bouncing at the bottom.",
+        "Cutting the range short."
+      ]
+    },
+    {
+      "id": "single-leg-calf-raise",
+      "name": "Single-Leg Calf Raise",
+      "aliases": [],
+      "category": "strength",
+      "primary_muscles": [
+        "calves"
+      ],
+      "secondary_muscles": [],
+      "equipment": [
+        "bodyweight"
+      ],
+      "mechanic": "isolation",
+      "force": "push",
+      "level": "intermediate",
+      "tracking": "reps",
+      "unilateral": true,
+      "instructions": [
+        "Stand on one foot on the edge of a step, holding something for balance.",
+        "Lower your heel below the step.",
+        "Rise up onto your toes as high as you can.",
+        "Lower slowly, finish your reps and switch legs."
+      ],
+      "tips": [
+        "Use your hand only for balance, not to pull yourself up."
+      ],
+      "common_mistakes": [
+        "Bending the knee to help."
+      ]
+    },
+    {
+      "id": "seated-calf-raise",
+      "name": "Seated Calf Raise",
+      "aliases": [],
+      "category": "strength",
+      "primary_muscles": [
+        "calves"
+      ],
+      "secondary_muscles": [],
+      "equipment": [
+        "machine"
+      ],
+      "mechanic": "isolation",
+      "force": "push",
+      "level": "beginner",
+      "tracking": "reps-weight",
+      "unilateral": false,
+      "instructions": [
+        "Sit at the machine with the pads on your lower thighs and the balls of your feet on the platform.",
+        "Release the safety and lower your heels for a stretch.",
+        "Push up onto your toes.",
+        "Pause, then lower slowly."
+      ],
+      "tips": [
+        "The bent knee shifts the work to the deeper calf muscle."
+      ],
+      "common_mistakes": [
+        "Short, fast, bouncing reps."
+      ]
+    },
+    {
+      "id": "leg-press-calf-raise",
+      "name": "Leg Press Calf Raise",
+      "aliases": [],
+      "category": "strength",
+      "primary_muscles": [
+        "calves"
+      ],
+      "secondary_muscles": [],
+      "equipment": [
+        "machine"
+      ],
+      "mechanic": "isolation",
+      "force": "push",
+      "level": "beginner",
+      "tracking": "reps-weight",
+      "unilateral": false,
+      "instructions": [
+        "Sit in a leg press with your legs almost straight and only the balls of your feet on the bottom edge of the platform.",
+        "Let your toes come back towards you for a stretch.",
+        "Push the platform away by pointing your toes.",
+        "Return slowly."
+      ],
+      "tips": [
+        "Keep the safety catches engaged so the platform cannot drop."
+      ],
+      "common_mistakes": [
+        "Bending and straightening the knees."
+      ]
+    }
+  ]
+}
