@@ -1,0 +1,383 @@
+{
+  "group": "stretching",
+  "name": "Stretching",
+  "exercises": [
+    {
+      "id": "standing-hamstring-stretch",
+      "name": "Standing Hamstring Stretch",
+      "aliases": [],
+      "category": "stretching",
+      "primary_muscles": [
+        "hamstrings"
+      ],
+      "secondary_muscles": [
+        "calves",
+        "lower-back"
+      ],
+      "equipment": [
+        "bodyweight"
+      ],
+      "mechanic": null,
+      "force": "static",
+      "level": "beginner",
+      "tracking": "duration",
+      "unilateral": true,
+      "instructions": [
+        "Stand and place one heel on the floor in front of you with that leg straight.",
+        "Bend the other knee slightly.",
+        "Hinge forward at the hips with a flat back until you feel a stretch behind the front thigh.",
+        "Hold, then switch legs."
+      ],
+      "tips": [
+        "Lead with your chest, not your head."
+      ],
+      "common_mistakes": [
+        "Rounding the back to reach the toes."
+      ]
+    },
+    {
+      "id": "standing-quad-stretch",
+      "name": "Standing Quad Stretch",
+      "aliases": [],
+      "category": "stretching",
+      "primary_muscles": [
+        "quadriceps"
+      ],
+      "secondary_muscles": [
+        "hip-flexors"
+      ],
+      "equipment": [
+        "bodyweight"
+      ],
+      "mechanic": null,
+      "force": "static",
+      "level": "beginner",
+      "tracking": "duration",
+      "unilateral": true,
+      "instructions": [
+        "Stand on one leg, holding a wall for balance if needed.",
+        "Bend the other knee and hold that foot behind you.",
+        "Pull your heel towards your glutes and push your hip slightly forward.",
+        "Hold, then switch legs."
+      ],
+      "tips": [
+        "Keep your knees close together."
+      ],
+      "common_mistakes": [
+        "Arching the lower back."
+      ]
+    },
+    {
+      "id": "wall-calf-stretch",
+      "name": "Wall Calf Stretch",
+      "aliases": [
+        "Calf Stretch"
+      ],
+      "category": "stretching",
+      "primary_muscles": [
+        "calves"
+      ],
+      "secondary_muscles": [],
+      "equipment": [
+        "bodyweight"
+      ],
+      "mechanic": null,
+      "force": "static",
+      "level": "beginner",
+      "tracking": "duration",
+      "unilateral": true,
+      "instructions": [
+        "Stand facing a wall with your hands on it.",
+        "Step one foot back and press that heel into the floor with the leg straight.",
+        "Lean your hips towards the wall until you feel a stretch in the back calf.",
+        "Hold, then switch legs."
+      ],
+      "tips": [
+        "Bend the back knee slightly to move the stretch lower in the calf."
+      ],
+      "common_mistakes": [
+        "Letting the back heel lift.",
+        "Turning the back foot outwards."
+      ]
+    },
+    {
+      "id": "kneeling-hip-flexor-stretch",
+      "name": "Kneeling Hip Flexor Stretch",
+      "aliases": [
+        "Half-Kneeling Hip Flexor Stretch"
+      ],
+      "category": "stretching",
+      "primary_muscles": [
+        "hip-flexors"
+      ],
+      "secondary_muscles": [
+        "quadriceps"
+      ],
+      "equipment": [
+        "bodyweight"
+      ],
+      "mechanic": null,
+      "force": "static",
+      "level": "beginner",
+      "tracking": "duration",
+      "unilateral": true,
+      "instructions": [
+        "Kneel on one knee with the other foot flat on the floor in front of you.",
+        "Tuck your pelvis under by squeezing the glute of the kneeling leg.",
+        "Shift your hips gently forward until you feel a stretch at the front of the hip.",
+        "Hold, then switch sides."
+      ],
+      "tips": [
+        "Reach the arm on the kneeling side overhead for a deeper stretch."
+      ],
+      "common_mistakes": [
+        "Arching the lower back and leaning forward."
+      ]
+    },
+    {
+      "id": "pigeon-pose",
+      "name": "Pigeon Pose",
+      "aliases": [],
+      "category": "stretching",
+      "primary_muscles": [
+        "glutes"
+      ],
+      "secondary_muscles": [
+        "hip-flexors",
+        "abductors"
+      ],
+      "equipment": [
+        "bodyweight",
+        "yoga-mat"
+      ],
+      "mechanic": null,
+      "force": "static",
+      "level": "intermediate",
+      "tracking": "duration",
+      "unilateral": true,
+      "instructions": [
+        "From your hands and knees, bring one knee forward behind the same-side wrist and angle the shin across your body.",
+        "Slide the other leg straight back.",
+        "Square your hips to the floor.",
+        "Fold forward over the front leg as far as is comfortable and hold, then switch sides."
+      ],
+      "tips": [
+        "Put a cushion under the front hip if it does not reach the floor."
+      ],
+      "common_mistakes": [
+        "Rolling onto the outside of the front hip."
+      ]
+    },
+    {
+      "id": "figure-four-stretch",
+      "name": "Figure-Four Stretch",
+      "aliases": [
+        "Supine Piriformis Stretch"
+      ],
+      "category": "stretching",
+      "primary_muscles": [
+        "glutes"
+      ],
+      "secondary_muscles": [
+        "abductors",
+        "lower-back"
+      ],
+      "equipment": [
+        "bodyweight"
+      ],
+      "mechanic": null,
+      "force": "static",
+      "level": "beginner",
+      "tracking": "duration",
+      "unilateral": true,
+      "instructions": [
+        "Lie on your back with both knees bent.",
+        "Cross one ankle over the opposite knee.",
+        "Reach through and pull the bottom leg towards your chest.",
+        "Hold, then switch sides."
+      ],
+      "tips": [
+        "A gentler alternative to pigeon pose."
+      ],
+      "common_mistakes": [
+        "Lifting the head and shoulders off the floor."
+      ]
+    },
+    {
+      "id": "childs-pose",
+      "name": "Child's Pose",
+      "aliases": [],
+      "category": "stretching",
+      "primary_muscles": [
+        "lower-back"
+      ],
+      "secondary_muscles": [
+        "lats",
+        "shoulders",
+        "glutes"
+      ],
+      "equipment": [
+        "bodyweight",
+        "yoga-mat"
+      ],
+      "mechanic": null,
+      "force": "static",
+      "level": "beginner",
+      "tracking": "duration",
+      "unilateral": false,
+      "instructions": [
+        "Kneel on the floor with your big toes together and your knees apart.",
+        "Sit back onto your heels.",
+        "Fold forward and reach your arms out in front, resting your forehead on the floor.",
+        "Breathe slowly and hold."
+      ],
+      "tips": [
+        "Walk your hands to one side to stretch the opposite lat."
+      ],
+      "common_mistakes": [
+        "Holding tension in the shoulders."
+      ]
+    },
+    {
+      "id": "cobra-stretch",
+      "name": "Cobra Stretch",
+      "aliases": [
+        "Cobra Pose"
+      ],
+      "category": "stretching",
+      "primary_muscles": [
+        "abs"
+      ],
+      "secondary_muscles": [
+        "hip-flexors",
+        "chest"
+      ],
+      "equipment": [
+        "bodyweight",
+        "yoga-mat"
+      ],
+      "mechanic": null,
+      "force": "static",
+      "level": "beginner",
+      "tracking": "duration",
+      "unilateral": false,
+      "instructions": [
+        "Lie face down with your hands under your shoulders.",
+        "Press through your hands to lift your chest while your hips stay on the floor.",
+        "Keep your shoulders down away from your ears.",
+        "Hold and breathe."
+      ],
+      "tips": [
+        "Only straighten your arms as far as your lower back is comfortable."
+      ],
+      "common_mistakes": [
+        "Shrugging the shoulders.",
+        "Forcing the arms straight."
+      ]
+    },
+    {
+      "id": "doorway-chest-stretch",
+      "name": "Doorway Chest Stretch",
+      "aliases": [
+        "Chest Stretch"
+      ],
+      "category": "stretching",
+      "primary_muscles": [
+        "chest"
+      ],
+      "secondary_muscles": [
+        "shoulders",
+        "biceps"
+      ],
+      "equipment": [
+        "bodyweight"
+      ],
+      "mechanic": null,
+      "force": "static",
+      "level": "beginner",
+      "tracking": "duration",
+      "unilateral": false,
+      "instructions": [
+        "Stand in a doorway and place your forearms on the frame with your elbows at shoulder height.",
+        "Step one foot through the doorway.",
+        "Lean gently forward until you feel a stretch across your chest.",
+        "Hold and breathe."
+      ],
+      "tips": [
+        "Move your elbows higher or lower to change where you feel it."
+      ],
+      "common_mistakes": [
+        "Pushing the head forward."
+      ]
+    },
+    {
+      "id": "overhead-triceps-stretch",
+      "name": "Overhead Triceps Stretch",
+      "aliases": [
+        "Triceps Stretch"
+      ],
+      "category": "stretching",
+      "primary_muscles": [
+        "triceps"
+      ],
+      "secondary_muscles": [
+        "lats",
+        "shoulders"
+      ],
+      "equipment": [
+        "bodyweight"
+      ],
+      "mechanic": null,
+      "force": "static",
+      "level": "beginner",
+      "tracking": "duration",
+      "unilateral": true,
+      "instructions": [
+        "Raise one arm overhead and bend the elbow so your hand drops behind your neck.",
+        "Use the other hand to gently press the elbow back and down.",
+        "Hold, then switch arms."
+      ],
+      "tips": [
+        "Keep your ribs down and your head upright."
+      ],
+      "common_mistakes": [
+        "Pushing the head forward with the arm."
+      ]
+    },
+    {
+      "id": "neck-side-stretch",
+      "name": "Neck Side Stretch",
+      "aliases": [
+        "Upper Trap Stretch"
+      ],
+      "category": "stretching",
+      "primary_muscles": [
+        "neck"
+      ],
+      "secondary_muscles": [
+        "traps"
+      ],
+      "equipment": [
+        "bodyweight"
+      ],
+      "mechanic": null,
+      "force": "static",
+      "level": "beginner",
+      "tracking": "duration",
+      "unilateral": true,
+      "instructions": [
+        "Sit or stand tall with your shoulders relaxed.",
+        "Tilt one ear towards the same-side shoulder.",
+        "Rest that hand lightly on your head without pulling.",
+        "Hold, then switch sides."
+      ],
+      "tips": [
+        "Reach the opposite hand towards the floor for a little more stretch."
+      ],
+      "common_mistakes": [
+        "Pulling hard on the head.",
+        "Lifting the shoulder to meet the ear."
+      ]
+    }
+  ]
+}
