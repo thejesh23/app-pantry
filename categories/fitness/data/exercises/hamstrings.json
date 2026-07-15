@@ -1,0 +1,245 @@
+{
+  "group": "hamstrings",
+  "name": "Hamstrings",
+  "exercises": [
+    {
+      "id": "romanian-deadlift",
+      "name": "Romanian Deadlift",
+      "aliases": [
+        "RDL"
+      ],
+      "category": "strength",
+      "primary_muscles": [
+        "hamstrings",
+        "glutes"
+      ],
+      "secondary_muscles": [
+        "lower-back",
+        "forearms"
+      ],
+      "equipment": [
+        "barbell"
+      ],
+      "mechanic": "compound",
+      "force": "pull",
+      "level": "intermediate",
+      "tracking": "reps-weight",
+      "unilateral": false,
+      "instructions": [
+        "Stand holding a barbell in front of your thighs with your knees slightly bent.",
+        "Push your hips back and let the bar slide down your legs with a flat back.",
+        "Stop when you feel a strong stretch in your hamstrings, usually just below the knees.",
+        "Drive your hips forward to stand tall."
+      ],
+      "tips": [
+        "It is a hip hinge, not a squat. The knees barely move."
+      ],
+      "common_mistakes": [
+        "Rounding the back to reach lower.",
+        "Letting the bar drift away from the legs."
+      ]
+    },
+    {
+      "id": "single-leg-romanian-deadlift",
+      "name": "Single-Leg Romanian Deadlift",
+      "aliases": [
+        "Single-Leg RDL"
+      ],
+      "category": "strength",
+      "primary_muscles": [
+        "hamstrings",
+        "glutes"
+      ],
+      "secondary_muscles": [
+        "lower-back",
+        "abs"
+      ],
+      "equipment": [
+        "dumbbell"
+      ],
+      "mechanic": "compound",
+      "force": "pull",
+      "level": "intermediate",
+      "tracking": "reps-weight",
+      "unilateral": true,
+      "instructions": [
+        "Stand on one leg holding a dumbbell in the opposite hand.",
+        "Hinge forward at the hip, letting your free leg rise behind you as your torso lowers.",
+        "Keep your back flat and your hips square to the floor.",
+        "Return to standing, finish your reps and switch legs."
+      ],
+      "tips": [
+        "Touch a wall lightly for balance while you learn it."
+      ],
+      "common_mistakes": [
+        "Opening the hip of the raised leg.",
+        "Rounding the back."
+      ]
+    },
+    {
+      "id": "lying-leg-curl",
+      "name": "Lying Leg Curl",
+      "aliases": [],
+      "category": "strength",
+      "primary_muscles": [
+        "hamstrings"
+      ],
+      "secondary_muscles": [
+        "calves"
+      ],
+      "equipment": [
+        "machine"
+      ],
+      "mechanic": "isolation",
+      "force": "pull",
+      "level": "beginner",
+      "tracking": "reps-weight",
+      "unilateral": false,
+      "instructions": [
+        "Lie face down on the machine with the pad just above your heels.",
+        "Curl your heels towards your glutes.",
+        "Pause, then lower slowly."
+      ],
+      "tips": [
+        "Keep your hips pressed into the pad."
+      ],
+      "common_mistakes": [
+        "Lifting the hips to finish the rep."
+      ]
+    },
+    {
+      "id": "seated-leg-curl",
+      "name": "Seated Leg Curl",
+      "aliases": [],
+      "category": "strength",
+      "primary_muscles": [
+        "hamstrings"
+      ],
+      "secondary_muscles": [
+        "calves"
+      ],
+      "equipment": [
+        "machine"
+      ],
+      "mechanic": "isolation",
+      "force": "pull",
+      "level": "beginner",
+      "tracking": "reps-weight",
+      "unilateral": false,
+      "instructions": [
+        "Sit in the machine with the lower pad behind your ankles and the upper pad locked across your thighs.",
+        "Curl your heels down and back under the seat.",
+        "Pause, then return slowly."
+      ],
+      "tips": [
+        "Sit tall rather than slumping back."
+      ],
+      "common_mistakes": [
+        "Letting the weight snap back."
+      ]
+    },
+    {
+      "id": "good-morning",
+      "name": "Good Morning",
+      "aliases": [],
+      "category": "strength",
+      "primary_muscles": [
+        "hamstrings",
+        "lower-back"
+      ],
+      "secondary_muscles": [
+        "glutes"
+      ],
+      "equipment": [
+        "barbell",
+        "squat-rack"
+      ],
+      "mechanic": "compound",
+      "force": "pull",
+      "level": "advanced",
+      "tracking": "reps-weight",
+      "unilateral": false,
+      "instructions": [
+        "Set a barbell on your upper back as you would for a squat.",
+        "With your knees slightly bent, push your hips back and lower your torso with a flat back.",
+        "Stop when your torso is near parallel to the floor or your hamstrings are fully stretched.",
+        "Drive your hips forward to stand."
+      ],
+      "tips": [
+        "Start with an empty bar. This exercise rewards patience."
+      ],
+      "common_mistakes": [
+        "Rounding the back.",
+        "Bending the knees into a squat."
+      ]
+    },
+    {
+      "id": "nordic-curl",
+      "name": "Nordic Curl",
+      "aliases": [
+        "Nordic Hamstring Curl"
+      ],
+      "category": "strength",
+      "primary_muscles": [
+        "hamstrings"
+      ],
+      "secondary_muscles": [
+        "glutes",
+        "calves"
+      ],
+      "equipment": [
+        "bodyweight"
+      ],
+      "mechanic": "isolation",
+      "force": "pull",
+      "level": "advanced",
+      "tracking": "reps",
+      "unilateral": false,
+      "instructions": [
+        "Kneel on a pad with your ankles held down by a partner or under something heavy.",
+        "Keeping your body straight from knees to head, lower yourself towards the floor as slowly as you can.",
+        "Catch yourself with your hands.",
+        "Push lightly off the floor and pull yourself back up with your hamstrings."
+      ],
+      "tips": [
+        "Only doing the lowering part is a fine way to start."
+      ],
+      "common_mistakes": [
+        "Bending at the hips."
+      ]
+    },
+    {
+      "id": "stability-ball-leg-curl",
+      "name": "Stability Ball Leg Curl",
+      "aliases": [],
+      "category": "strength",
+      "primary_muscles": [
+        "hamstrings"
+      ],
+      "secondary_muscles": [
+        "glutes",
+        "abs"
+      ],
+      "equipment": [
+        "stability-ball"
+      ],
+      "mechanic": "compound",
+      "force": "pull",
+      "level": "intermediate",
+      "tracking": "reps",
+      "unilateral": false,
+      "instructions": [
+        "Lie on your back with your heels on a stability ball and your arms on the floor.",
+        "Lift your hips so your body is a straight line.",
+        "Pull the ball towards you by bending your knees.",
+        "Straighten your legs again without dropping your hips."
+      ],
+      "tips": [
+        "Keep your hips high for the whole set."
+      ],
+      "common_mistakes": [
+        "Letting the hips sag as the ball rolls out."
+      ]
+    }
+  ]
+}
