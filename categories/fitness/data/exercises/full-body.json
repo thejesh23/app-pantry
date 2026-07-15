@@ -1,0 +1,345 @@
+{
+  "group": "full-body",
+  "name": "Full Body",
+  "exercises": [
+    {
+      "id": "deadlift",
+      "name": "Deadlift",
+      "aliases": [
+        "Conventional Deadlift"
+      ],
+      "category": "strength",
+      "primary_muscles": [
+        "hamstrings",
+        "glutes",
+        "lower-back"
+      ],
+      "secondary_muscles": [
+        "quadriceps",
+        "traps",
+        "forearms",
+        "lats"
+      ],
+      "equipment": [
+        "barbell"
+      ],
+      "mechanic": "compound",
+      "force": "pull",
+      "level": "intermediate",
+      "tracking": "reps-weight",
+      "unilateral": false,
+      "instructions": [
+        "Stand with your feet hip width apart and the bar over the middle of your feet.",
+        "Hinge down and grip the bar just outside your legs.",
+        "Flatten your back, lift your chest and take the slack out of the bar.",
+        "Push the floor away and stand up, keeping the bar against your legs.",
+        "Lower the bar by pushing your hips back, then bending your knees."
+      ],
+      "tips": [
+        "Reset your position on the floor before every rep."
+      ],
+      "common_mistakes": [
+        "Rounding the lower back.",
+        "Jerking the bar off the floor.",
+        "Leaning back at the top."
+      ]
+    },
+    {
+      "id": "trap-bar-deadlift",
+      "name": "Trap Bar Deadlift",
+      "aliases": [
+        "Hex Bar Deadlift"
+      ],
+      "category": "strength",
+      "primary_muscles": [
+        "quadriceps",
+        "glutes",
+        "hamstrings"
+      ],
+      "secondary_muscles": [
+        "lower-back",
+        "traps",
+        "forearms"
+      ],
+      "equipment": [
+        "trap-bar"
+      ],
+      "mechanic": "compound",
+      "force": "pull",
+      "level": "beginner",
+      "tracking": "reps-weight",
+      "unilateral": false,
+      "instructions": [
+        "Stand inside the trap bar with your feet hip width apart.",
+        "Bend down and grip the handles with a flat back and your chest up.",
+        "Push through the floor to stand tall.",
+        "Lower the bar under control."
+      ],
+      "tips": [
+        "Easier to learn than a barbell deadlift because the weight is in line with your body."
+      ],
+      "common_mistakes": [
+        "Letting the hips shoot up first."
+      ]
+    },
+    {
+      "id": "kettlebell-swing",
+      "name": "Kettlebell Swing",
+      "aliases": [
+        "Russian Swing"
+      ],
+      "category": "strength",
+      "primary_muscles": [
+        "glutes",
+        "hamstrings"
+      ],
+      "secondary_muscles": [
+        "lower-back",
+        "abs",
+        "shoulders",
+        "forearms"
+      ],
+      "equipment": [
+        "kettlebell"
+      ],
+      "mechanic": "compound",
+      "force": "pull",
+      "level": "intermediate",
+      "tracking": "reps",
+      "unilateral": false,
+      "instructions": [
+        "Stand with your feet wider than your shoulders and the kettlebell on the floor in front of you.",
+        "Hinge at the hips, grip the handle and hike it back between your legs.",
+        "Snap your hips forward so the kettlebell floats up to chest height.",
+        "Let it fall and guide it back between your legs into the next rep."
+      ],
+      "tips": [
+        "The power comes from the hips. The arms only steer."
+      ],
+      "common_mistakes": [
+        "Squatting instead of hinging.",
+        "Lifting the kettlebell with the shoulders."
+      ]
+    },
+    {
+      "id": "burpee",
+      "name": "Burpee",
+      "aliases": [],
+      "category": "plyometric",
+      "primary_muscles": [
+        "quadriceps",
+        "chest"
+      ],
+      "secondary_muscles": [
+        "shoulders",
+        "triceps",
+        "abs",
+        "glutes"
+      ],
+      "equipment": [
+        "bodyweight"
+      ],
+      "mechanic": "compound",
+      "force": null,
+      "level": "intermediate",
+      "tracking": "reps",
+      "unilateral": false,
+      "instructions": [
+        "Stand tall, then squat and place your hands on the floor.",
+        "Jump or step your feet back into a push-up position.",
+        "Lower your chest to the floor and push back up.",
+        "Jump your feet forward to your hands.",
+        "Jump straight up with your arms overhead."
+      ],
+      "tips": [
+        "Step back and forward instead of jumping to make it easier."
+      ],
+      "common_mistakes": [
+        "Letting the hips sag in the push-up position."
+      ]
+    },
+    {
+      "id": "thruster",
+      "name": "Thruster",
+      "aliases": [
+        "Squat to Press"
+      ],
+      "category": "strength",
+      "primary_muscles": [
+        "quadriceps",
+        "shoulders",
+        "glutes"
+      ],
+      "secondary_muscles": [
+        "triceps",
+        "abs"
+      ],
+      "equipment": [
+        "dumbbell"
+      ],
+      "mechanic": "compound",
+      "force": "push",
+      "level": "intermediate",
+      "tracking": "reps-weight",
+      "unilateral": false,
+      "instructions": [
+        "Hold a dumbbell in each hand at shoulder height.",
+        "Squat until your thighs are parallel to the floor.",
+        "Stand up fast and use that drive to press the dumbbells overhead.",
+        "Lower the dumbbells to your shoulders as you go into the next squat."
+      ],
+      "tips": [
+        "Treat it as one smooth movement, not a squat followed by a press."
+      ],
+      "common_mistakes": [
+        "Pressing before the legs are straight."
+      ]
+    },
+    {
+      "id": "clean-and-press",
+      "name": "Dumbbell Clean and Press",
+      "aliases": [],
+      "category": "strength",
+      "primary_muscles": [
+        "shoulders",
+        "glutes",
+        "quadriceps"
+      ],
+      "secondary_muscles": [
+        "traps",
+        "hamstrings",
+        "triceps"
+      ],
+      "equipment": [
+        "dumbbell"
+      ],
+      "mechanic": "compound",
+      "force": "push",
+      "level": "advanced",
+      "tracking": "reps-weight",
+      "unilateral": false,
+      "instructions": [
+        "Stand with a dumbbell in each hand at your sides or just above your knees.",
+        "Extend your hips and knees quickly and pull the dumbbells up to your shoulders.",
+        "Dip slightly, then press the dumbbells overhead.",
+        "Lower them to your shoulders, then back to the start."
+      ],
+      "tips": [
+        "Start light and focus on timing."
+      ],
+      "common_mistakes": [
+        "Curling the weights up with the arms."
+      ]
+    },
+    {
+      "id": "turkish-get-up",
+      "name": "Turkish Get-Up",
+      "aliases": [],
+      "category": "strength",
+      "primary_muscles": [
+        "shoulders",
+        "abs"
+      ],
+      "secondary_muscles": [
+        "glutes",
+        "quadriceps",
+        "obliques"
+      ],
+      "equipment": [
+        "kettlebell"
+      ],
+      "mechanic": "compound",
+      "force": null,
+      "level": "advanced",
+      "tracking": "reps",
+      "unilateral": true,
+      "instructions": [
+        "Lie on your back holding a kettlebell straight above one shoulder, with that side's knee bent.",
+        "Roll up onto your opposite elbow, then your hand.",
+        "Lift your hips and sweep your straight leg back to kneel.",
+        "Stand up, keeping the kettlebell overhead and your eyes on it.",
+        "Reverse each step to lie back down."
+      ],
+      "tips": [
+        "Practise with no weight, or a shoe balanced on your fist, first."
+      ],
+      "common_mistakes": [
+        "Rushing through the steps.",
+        "Bending the arm holding the weight."
+      ]
+    },
+    {
+      "id": "bear-crawl",
+      "name": "Bear Crawl",
+      "aliases": [],
+      "category": "strength",
+      "primary_muscles": [
+        "shoulders",
+        "abs"
+      ],
+      "secondary_muscles": [
+        "quadriceps",
+        "triceps",
+        "hip-flexors"
+      ],
+      "equipment": [
+        "bodyweight"
+      ],
+      "mechanic": "compound",
+      "force": null,
+      "level": "beginner",
+      "tracking": "distance-duration",
+      "unilateral": false,
+      "instructions": [
+        "Start on your hands and knees, then lift your knees an inch off the floor.",
+        "Move one hand and the opposite foot forward together.",
+        "Continue with the other hand and foot.",
+        "Keep your back flat and your hips low as you travel."
+      ],
+      "tips": [
+        "Small steps keep the hips steady."
+      ],
+      "common_mistakes": [
+        "Hips swaying side to side.",
+        "Raising the hips high."
+      ]
+    },
+    {
+      "id": "push-up-rotation",
+      "name": "Push-Up with Rotation",
+      "aliases": [
+        "T Push-Up"
+      ],
+      "category": "strength",
+      "primary_muscles": [
+        "chest",
+        "obliques"
+      ],
+      "secondary_muscles": [
+        "shoulders",
+        "triceps",
+        "abs"
+      ],
+      "equipment": [
+        "bodyweight"
+      ],
+      "mechanic": "compound",
+      "force": "push",
+      "level": "intermediate",
+      "tracking": "reps",
+      "unilateral": false,
+      "instructions": [
+        "Do one push-up.",
+        "At the top, shift your weight onto one hand and rotate your body into a side plank.",
+        "Reach the top arm towards the ceiling.",
+        "Return to the push-up position and repeat on the other side."
+      ],
+      "tips": [
+        "Widen your feet for more balance."
+      ],
+      "common_mistakes": [
+        "Letting the hips drop during the rotation."
+      ]
+    }
+  ]
+}
