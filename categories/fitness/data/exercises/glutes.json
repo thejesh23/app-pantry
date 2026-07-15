@@ -1,0 +1,280 @@
+{
+  "group": "glutes",
+  "name": "Glutes",
+  "exercises": [
+    {
+      "id": "hip-thrust",
+      "name": "Hip Thrust",
+      "aliases": [],
+      "category": "strength",
+      "primary_muscles": [
+        "glutes"
+      ],
+      "secondary_muscles": [
+        "hamstrings",
+        "quadriceps"
+      ],
+      "equipment": [
+        "barbell",
+        "bench"
+      ],
+      "mechanic": "compound",
+      "force": "push",
+      "level": "intermediate",
+      "tracking": "reps-weight",
+      "unilateral": false,
+      "instructions": [
+        "Sit on the floor with your upper back against a bench and a barbell across your hips.",
+        "Plant your feet flat, about hip width apart.",
+        "Drive through your heels to lift your hips until your thighs and torso form a straight line.",
+        "Squeeze your glutes at the top, then lower your hips."
+      ],
+      "tips": [
+        "Tuck your chin and keep your ribs down so the glutes do the work.",
+        "Use a pad under the bar."
+      ],
+      "common_mistakes": [
+        "Arching the lower back at the top.",
+        "Feet too far away, so the hamstrings take over."
+      ]
+    },
+    {
+      "id": "glute-bridge",
+      "name": "Glute Bridge",
+      "aliases": [
+        "Hip Bridge"
+      ],
+      "category": "strength",
+      "primary_muscles": [
+        "glutes"
+      ],
+      "secondary_muscles": [
+        "hamstrings",
+        "lower-back"
+      ],
+      "equipment": [
+        "bodyweight"
+      ],
+      "mechanic": "compound",
+      "force": "push",
+      "level": "beginner",
+      "tracking": "reps",
+      "unilateral": false,
+      "instructions": [
+        "Lie on your back with your knees bent and feet flat on the floor.",
+        "Press through your heels and lift your hips until your body is straight from shoulders to knees.",
+        "Squeeze your glutes for a moment.",
+        "Lower your hips back to the floor."
+      ],
+      "tips": [
+        "Hold a weight on your hips to make it harder."
+      ],
+      "common_mistakes": [
+        "Pushing through the toes.",
+        "Lifting so high the lower back arches."
+      ]
+    },
+    {
+      "id": "single-leg-glute-bridge",
+      "name": "Single-Leg Glute Bridge",
+      "aliases": [],
+      "category": "strength",
+      "primary_muscles": [
+        "glutes"
+      ],
+      "secondary_muscles": [
+        "hamstrings",
+        "abs"
+      ],
+      "equipment": [
+        "bodyweight"
+      ],
+      "mechanic": "compound",
+      "force": "push",
+      "level": "intermediate",
+      "tracking": "reps",
+      "unilateral": true,
+      "instructions": [
+        "Lie on your back with one foot flat on the floor and the other leg straight in the air.",
+        "Drive through the planted heel to lift your hips.",
+        "Keep your hips level at the top.",
+        "Lower slowly, finish your reps and switch legs."
+      ],
+      "tips": [
+        "Place your hands on your hips to feel whether they stay level."
+      ],
+      "common_mistakes": [
+        "Letting one hip drop."
+      ]
+    },
+    {
+      "id": "cable-kickback",
+      "name": "Cable Kickback",
+      "aliases": [
+        "Glute Kickback"
+      ],
+      "category": "strength",
+      "primary_muscles": [
+        "glutes"
+      ],
+      "secondary_muscles": [
+        "hamstrings"
+      ],
+      "equipment": [
+        "cable-machine"
+      ],
+      "mechanic": "isolation",
+      "force": "push",
+      "level": "beginner",
+      "tracking": "reps-weight",
+      "unilateral": true,
+      "instructions": [
+        "Attach an ankle strap to the low pulley and face the machine, holding on for balance.",
+        "Lean slightly forward with a soft bend in your standing leg.",
+        "Kick the strapped leg straight back until your glute is fully squeezed.",
+        "Return slowly."
+      ],
+      "tips": [
+        "It is a small movement. Stop when your lower back starts to move."
+      ],
+      "common_mistakes": [
+        "Arching the back to kick higher."
+      ]
+    },
+    {
+      "id": "donkey-kick",
+      "name": "Donkey Kick",
+      "aliases": [],
+      "category": "strength",
+      "primary_muscles": [
+        "glutes"
+      ],
+      "secondary_muscles": [
+        "hamstrings",
+        "abs"
+      ],
+      "equipment": [
+        "bodyweight"
+      ],
+      "mechanic": "isolation",
+      "force": "push",
+      "level": "beginner",
+      "tracking": "reps",
+      "unilateral": true,
+      "instructions": [
+        "Start on your hands and knees.",
+        "Keeping your knee bent at 90 degrees, lift one foot towards the ceiling until your thigh is level with your torso.",
+        "Lower the knee back down without touching the floor.",
+        "Finish your reps and switch legs."
+      ],
+      "tips": [
+        "Loop a band above your knees for more resistance."
+      ],
+      "common_mistakes": [
+        "Arching the lower back.",
+        "Opening the hip out to the side."
+      ]
+    },
+    {
+      "id": "fire-hydrant",
+      "name": "Fire Hydrant",
+      "aliases": [],
+      "category": "strength",
+      "primary_muscles": [
+        "abductors"
+      ],
+      "secondary_muscles": [
+        "glutes"
+      ],
+      "equipment": [
+        "bodyweight"
+      ],
+      "mechanic": "isolation",
+      "force": "push",
+      "level": "beginner",
+      "tracking": "reps",
+      "unilateral": true,
+      "instructions": [
+        "Start on your hands and knees.",
+        "Keeping your knee bent, lift one leg out to the side until your thigh is close to parallel with the floor.",
+        "Lower it slowly.",
+        "Finish your reps and switch sides."
+      ],
+      "tips": [
+        "Keep your weight even on both hands."
+      ],
+      "common_mistakes": [
+        "Leaning away from the working leg."
+      ]
+    },
+    {
+      "id": "clamshell",
+      "name": "Clamshell",
+      "aliases": [],
+      "category": "strength",
+      "primary_muscles": [
+        "abductors"
+      ],
+      "secondary_muscles": [
+        "glutes"
+      ],
+      "equipment": [
+        "bodyweight"
+      ],
+      "mechanic": "isolation",
+      "force": "push",
+      "level": "beginner",
+      "tracking": "reps",
+      "unilateral": true,
+      "instructions": [
+        "Lie on your side with your hips and knees bent and your feet together.",
+        "Keeping your feet touching, lift your top knee as high as you can without rolling your hips back.",
+        "Lower it slowly.",
+        "Finish your reps and switch sides."
+      ],
+      "tips": [
+        "Add a band above the knees once it feels easy."
+      ],
+      "common_mistakes": [
+        "Rolling the top hip backwards."
+      ]
+    },
+    {
+      "id": "banded-lateral-walk",
+      "name": "Banded Lateral Walk",
+      "aliases": [
+        "Band Walk",
+        "Monster Walk"
+      ],
+      "category": "strength",
+      "primary_muscles": [
+        "abductors"
+      ],
+      "secondary_muscles": [
+        "glutes",
+        "quadriceps"
+      ],
+      "equipment": [
+        "resistance-band"
+      ],
+      "mechanic": "isolation",
+      "force": "push",
+      "level": "beginner",
+      "tracking": "reps",
+      "unilateral": false,
+      "instructions": [
+        "Place a loop band around your legs just above your knees or ankles.",
+        "Bend your knees slightly and push your hips back into a quarter squat.",
+        "Step sideways, keeping tension on the band.",
+        "Follow with the other foot without letting your feet touch."
+      ],
+      "tips": [
+        "Keep your toes pointing forward."
+      ],
+      "common_mistakes": [
+        "Dragging the trailing foot.",
+        "Standing up straight between steps."
+      ]
+    }
+  ]
+}
