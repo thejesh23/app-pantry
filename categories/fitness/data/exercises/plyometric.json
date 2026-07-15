@@ -1,0 +1,298 @@
+{
+  "group": "plyometric",
+  "name": "Plyometric",
+  "exercises": [
+    {
+      "id": "box-jump",
+      "name": "Box Jump",
+      "aliases": [],
+      "category": "plyometric",
+      "primary_muscles": [
+        "quadriceps",
+        "glutes"
+      ],
+      "secondary_muscles": [
+        "calves",
+        "hamstrings"
+      ],
+      "equipment": [
+        "plyo-box"
+      ],
+      "mechanic": "compound",
+      "force": null,
+      "level": "intermediate",
+      "tracking": "reps",
+      "unilateral": false,
+      "instructions": [
+        "Stand an arm's length from a sturdy box with your feet shoulder width apart.",
+        "Swing your arms back and dip into a quarter squat.",
+        "Jump onto the box, landing softly with both feet fully on top.",
+        "Stand up straight, then step back down."
+      ],
+      "tips": [
+        "Step down instead of jumping down to protect your joints.",
+        "Pick a box height you can land on quietly."
+      ],
+      "common_mistakes": [
+        "Landing in a deep, collapsed squat.",
+        "Jumping backwards off the box."
+      ]
+    },
+    {
+      "id": "squat-jump",
+      "name": "Squat Jump",
+      "aliases": [
+        "Jump Squat"
+      ],
+      "category": "plyometric",
+      "primary_muscles": [
+        "quadriceps",
+        "glutes"
+      ],
+      "secondary_muscles": [
+        "calves",
+        "hamstrings"
+      ],
+      "equipment": [
+        "bodyweight"
+      ],
+      "mechanic": "compound",
+      "force": null,
+      "level": "beginner",
+      "tracking": "reps",
+      "unilateral": false,
+      "instructions": [
+        "Stand with your feet shoulder width apart.",
+        "Squat until your thighs are about parallel to the floor.",
+        "Jump straight up as high as you can.",
+        "Land softly and sink straight into the next squat."
+      ],
+      "tips": [
+        "Land toes first, then heels, with your knees bent."
+      ],
+      "common_mistakes": [
+        "Knees caving in on landing."
+      ]
+    },
+    {
+      "id": "jump-lunge",
+      "name": "Jump Lunge",
+      "aliases": [
+        "Split Jump"
+      ],
+      "category": "plyometric",
+      "primary_muscles": [
+        "quadriceps",
+        "glutes"
+      ],
+      "secondary_muscles": [
+        "hamstrings",
+        "calves"
+      ],
+      "equipment": [
+        "bodyweight"
+      ],
+      "mechanic": "compound",
+      "force": null,
+      "level": "intermediate",
+      "tracking": "reps",
+      "unilateral": false,
+      "instructions": [
+        "Start in a lunge with both knees bent.",
+        "Jump up and switch your legs in the air.",
+        "Land softly in a lunge on the other side.",
+        "Keep alternating."
+      ],
+      "tips": [
+        "Use your arms for balance and rhythm."
+      ],
+      "common_mistakes": [
+        "Letting the back knee hit the floor.",
+        "Landing with a narrow stance."
+      ]
+    },
+    {
+      "id": "broad-jump",
+      "name": "Broad Jump",
+      "aliases": [
+        "Standing Long Jump"
+      ],
+      "category": "plyometric",
+      "primary_muscles": [
+        "quadriceps",
+        "glutes"
+      ],
+      "secondary_muscles": [
+        "hamstrings",
+        "calves"
+      ],
+      "equipment": [
+        "bodyweight"
+      ],
+      "mechanic": "compound",
+      "force": null,
+      "level": "intermediate",
+      "tracking": "reps",
+      "unilateral": false,
+      "instructions": [
+        "Stand with your feet shoulder width apart.",
+        "Swing your arms back and bend your hips and knees.",
+        "Jump forward as far as you can, swinging your arms through.",
+        "Land on both feet with your knees bent and hold the landing."
+      ],
+      "tips": [
+        "Stick each landing for a second before the next jump."
+      ],
+      "common_mistakes": [
+        "Falling forward on landing."
+      ]
+    },
+    {
+      "id": "tuck-jump",
+      "name": "Tuck Jump",
+      "aliases": [],
+      "category": "plyometric",
+      "primary_muscles": [
+        "quadriceps",
+        "hip-flexors"
+      ],
+      "secondary_muscles": [
+        "glutes",
+        "calves",
+        "abs"
+      ],
+      "equipment": [
+        "bodyweight"
+      ],
+      "mechanic": "compound",
+      "force": null,
+      "level": "advanced",
+      "tracking": "reps",
+      "unilateral": false,
+      "instructions": [
+        "Stand with your feet hip width apart.",
+        "Dip down and jump straight up.",
+        "Pull your knees towards your chest at the top of the jump.",
+        "Extend your legs and land softly."
+      ],
+      "tips": [
+        "Rest between reps at first rather than bouncing straight into the next."
+      ],
+      "common_mistakes": [
+        "Dropping the chest to meet the knees."
+      ]
+    },
+    {
+      "id": "skater-jump",
+      "name": "Skater Jump",
+      "aliases": [
+        "Lateral Bound",
+        "Speed Skater"
+      ],
+      "category": "plyometric",
+      "primary_muscles": [
+        "glutes",
+        "quadriceps"
+      ],
+      "secondary_muscles": [
+        "abductors",
+        "calves",
+        "adductors"
+      ],
+      "equipment": [
+        "bodyweight"
+      ],
+      "mechanic": "compound",
+      "force": null,
+      "level": "beginner",
+      "tracking": "reps",
+      "unilateral": false,
+      "instructions": [
+        "Stand on one leg with your knee slightly bent.",
+        "Jump sideways and land softly on the other leg.",
+        "Let your free leg swing behind you for balance.",
+        "Jump back the other way and keep alternating."
+      ],
+      "tips": [
+        "Start with small hops and widen them as your balance improves."
+      ],
+      "common_mistakes": [
+        "Landing with a stiff leg."
+      ]
+    },
+    {
+      "id": "clap-push-up",
+      "name": "Clap Push-Up",
+      "aliases": [
+        "Plyo Push-Up"
+      ],
+      "category": "plyometric",
+      "primary_muscles": [
+        "chest"
+      ],
+      "secondary_muscles": [
+        "triceps",
+        "shoulders",
+        "abs"
+      ],
+      "equipment": [
+        "bodyweight"
+      ],
+      "mechanic": "compound",
+      "force": "push",
+      "level": "advanced",
+      "tracking": "reps",
+      "unilateral": false,
+      "instructions": [
+        "Start in a push-up position.",
+        "Lower your chest to the floor.",
+        "Push up hard enough for your hands to leave the floor and clap once.",
+        "Land with soft elbows and go straight into the next rep."
+      ],
+      "tips": [
+        "Master explosive push-ups without the clap first."
+      ],
+      "common_mistakes": [
+        "Landing with locked elbows.",
+        "Letting the hips sag."
+      ]
+    },
+    {
+      "id": "medicine-ball-slam",
+      "name": "Medicine Ball Slam",
+      "aliases": [
+        "Ball Slam"
+      ],
+      "category": "plyometric",
+      "primary_muscles": [
+        "abs",
+        "lats"
+      ],
+      "secondary_muscles": [
+        "shoulders",
+        "triceps",
+        "glutes"
+      ],
+      "equipment": [
+        "medicine-ball"
+      ],
+      "mechanic": "compound",
+      "force": null,
+      "level": "beginner",
+      "tracking": "reps",
+      "unilateral": false,
+      "instructions": [
+        "Stand with your feet shoulder width apart holding a medicine ball.",
+        "Reach the ball overhead and rise onto your toes.",
+        "Throw it down hard at the floor just in front of your feet.",
+        "Squat to pick it up and repeat."
+      ],
+      "tips": [
+        "Use a ball that does not bounce."
+      ],
+      "common_mistakes": [
+        "Rounding the back to pick the ball up."
+      ]
+    }
+  ]
+}
