@@ -1,0 +1,395 @@
+{
+  "group": "quads",
+  "name": "Quads",
+  "exercises": [
+    {
+      "id": "back-squat",
+      "name": "Back Squat",
+      "aliases": [
+        "Barbell Squat",
+        "Squat"
+      ],
+      "category": "strength",
+      "primary_muscles": [
+        "quadriceps",
+        "glutes"
+      ],
+      "secondary_muscles": [
+        "hamstrings",
+        "lower-back",
+        "abs"
+      ],
+      "equipment": [
+        "barbell",
+        "squat-rack"
+      ],
+      "mechanic": "compound",
+      "force": "push",
+      "level": "intermediate",
+      "tracking": "reps-weight",
+      "unilateral": false,
+      "instructions": [
+        "Set the bar on your upper back and step back from the rack with your feet about shoulder width apart.",
+        "Take a breath and brace your abs.",
+        "Bend your hips and knees together to sit down until your thighs are at least parallel to the floor.",
+        "Drive up through your whole foot to stand."
+      ],
+      "tips": [
+        "Keep your knees tracking over your toes.",
+        "Set the safety arms just below your lowest position."
+      ],
+      "common_mistakes": [
+        "Heels lifting off the floor.",
+        "Knees caving inward.",
+        "Rounding the lower back at the bottom."
+      ]
+    },
+    {
+      "id": "front-squat",
+      "name": "Front Squat",
+      "aliases": [],
+      "category": "strength",
+      "primary_muscles": [
+        "quadriceps"
+      ],
+      "secondary_muscles": [
+        "glutes",
+        "abs",
+        "middle-back"
+      ],
+      "equipment": [
+        "barbell",
+        "squat-rack"
+      ],
+      "mechanic": "compound",
+      "force": "push",
+      "level": "advanced",
+      "tracking": "reps-weight",
+      "unilateral": false,
+      "instructions": [
+        "Rest the bar on the front of your shoulders with your elbows high.",
+        "Step back with your feet about shoulder width apart.",
+        "Squat straight down, keeping your torso upright and elbows up.",
+        "Stand back up."
+      ],
+      "tips": [
+        "If your wrists are tight, cross your arms over the bar instead."
+      ],
+      "common_mistakes": [
+        "Dropping the elbows so the bar rolls forward."
+      ]
+    },
+    {
+      "id": "goblet-squat",
+      "name": "Goblet Squat",
+      "aliases": [],
+      "category": "strength",
+      "primary_muscles": [
+        "quadriceps",
+        "glutes"
+      ],
+      "secondary_muscles": [
+        "abs",
+        "hamstrings"
+      ],
+      "equipment": [
+        "dumbbell"
+      ],
+      "mechanic": "compound",
+      "force": "push",
+      "level": "beginner",
+      "tracking": "reps-weight",
+      "unilateral": false,
+      "instructions": [
+        "Hold a dumbbell or kettlebell vertically against your chest with both hands.",
+        "Stand with your feet slightly wider than your shoulders.",
+        "Squat down between your knees, keeping your chest up.",
+        "Stand back up."
+      ],
+      "tips": [
+        "The best squat to learn first. The weight in front helps you stay upright."
+      ],
+      "common_mistakes": [
+        "Letting the weight drift away from the chest."
+      ]
+    },
+    {
+      "id": "bodyweight-squat",
+      "name": "Bodyweight Squat",
+      "aliases": [
+        "Air Squat"
+      ],
+      "category": "strength",
+      "primary_muscles": [
+        "quadriceps",
+        "glutes"
+      ],
+      "secondary_muscles": [
+        "hamstrings"
+      ],
+      "equipment": [
+        "bodyweight"
+      ],
+      "mechanic": "compound",
+      "force": "push",
+      "level": "beginner",
+      "tracking": "reps",
+      "unilateral": false,
+      "instructions": [
+        "Stand with your feet about shoulder width apart and toes turned slightly out.",
+        "Reach your arms forward for balance.",
+        "Sit your hips back and down until your thighs are parallel to the floor.",
+        "Stand back up."
+      ],
+      "tips": [
+        "Squat to a chair if you are not confident with the depth yet."
+      ],
+      "common_mistakes": [
+        "Heels lifting.",
+        "Knees collapsing inward."
+      ]
+    },
+    {
+      "id": "leg-press",
+      "name": "Leg Press",
+      "aliases": [],
+      "category": "strength",
+      "primary_muscles": [
+        "quadriceps",
+        "glutes"
+      ],
+      "secondary_muscles": [
+        "hamstrings"
+      ],
+      "equipment": [
+        "machine"
+      ],
+      "mechanic": "compound",
+      "force": "push",
+      "level": "beginner",
+      "tracking": "reps-weight",
+      "unilateral": false,
+      "instructions": [
+        "Sit in the machine with your feet shoulder width apart in the middle of the platform.",
+        "Release the safety handles.",
+        "Lower the platform until your knees are bent to about 90 degrees.",
+        "Press it back up without locking your knees hard."
+      ],
+      "tips": [
+        "Keep your lower back and hips against the pad."
+      ],
+      "common_mistakes": [
+        "Lowering so far the hips roll off the pad.",
+        "Pushing on the knees with the hands."
+      ]
+    },
+    {
+      "id": "leg-extension",
+      "name": "Leg Extension",
+      "aliases": [],
+      "category": "strength",
+      "primary_muscles": [
+        "quadriceps"
+      ],
+      "secondary_muscles": [],
+      "equipment": [
+        "machine"
+      ],
+      "mechanic": "isolation",
+      "force": "push",
+      "level": "beginner",
+      "tracking": "reps-weight",
+      "unilateral": false,
+      "instructions": [
+        "Sit in the machine with the pad on the front of your ankles and your knees lined up with the pivot.",
+        "Straighten your legs until they are fully extended.",
+        "Pause, then lower slowly."
+      ],
+      "tips": [
+        "A slow lowering phase makes a lighter weight feel hard."
+      ],
+      "common_mistakes": [
+        "Kicking the weight up.",
+        "Lifting the hips off the seat."
+      ]
+    },
+    {
+      "id": "forward-lunge",
+      "name": "Forward Lunge",
+      "aliases": [
+        "Lunge"
+      ],
+      "category": "strength",
+      "primary_muscles": [
+        "quadriceps",
+        "glutes"
+      ],
+      "secondary_muscles": [
+        "hamstrings",
+        "calves"
+      ],
+      "equipment": [
+        "bodyweight"
+      ],
+      "mechanic": "compound",
+      "force": "push",
+      "level": "beginner",
+      "tracking": "reps",
+      "unilateral": true,
+      "instructions": [
+        "Stand tall with your feet hip width apart.",
+        "Take a big step forward and lower your back knee towards the floor.",
+        "Stop when both knees are at about 90 degrees.",
+        "Push off the front foot to return to standing, then switch legs."
+      ],
+      "tips": [
+        "Hold dumbbells at your sides to add weight."
+      ],
+      "common_mistakes": [
+        "Front knee caving inward.",
+        "Taking too short a step."
+      ]
+    },
+    {
+      "id": "reverse-lunge",
+      "name": "Reverse Lunge",
+      "aliases": [],
+      "category": "strength",
+      "primary_muscles": [
+        "quadriceps",
+        "glutes"
+      ],
+      "secondary_muscles": [
+        "hamstrings"
+      ],
+      "equipment": [
+        "bodyweight"
+      ],
+      "mechanic": "compound",
+      "force": "push",
+      "level": "beginner",
+      "tracking": "reps",
+      "unilateral": true,
+      "instructions": [
+        "Stand tall with your feet hip width apart.",
+        "Step one foot back and lower your back knee towards the floor.",
+        "Push through the front heel to return to standing.",
+        "Switch legs."
+      ],
+      "tips": [
+        "Easier on the knees than a forward lunge."
+      ],
+      "common_mistakes": [
+        "Leaning far forward.",
+        "Pushing off the back foot."
+      ]
+    },
+    {
+      "id": "bulgarian-split-squat",
+      "name": "Bulgarian Split Squat",
+      "aliases": [
+        "Rear-Foot-Elevated Split Squat"
+      ],
+      "category": "strength",
+      "primary_muscles": [
+        "quadriceps",
+        "glutes"
+      ],
+      "secondary_muscles": [
+        "hamstrings",
+        "adductors"
+      ],
+      "equipment": [
+        "dumbbell",
+        "bench"
+      ],
+      "mechanic": "compound",
+      "force": "push",
+      "level": "intermediate",
+      "tracking": "reps-weight",
+      "unilateral": true,
+      "instructions": [
+        "Stand a long stride in front of a bench and rest the top of one foot on it behind you.",
+        "Hold a dumbbell in each hand.",
+        "Lower your back knee towards the floor, keeping most of your weight on the front leg.",
+        "Drive through the front foot to stand, finish your reps and switch legs."
+      ],
+      "tips": [
+        "Find your foot position without weights first."
+      ],
+      "common_mistakes": [
+        "Standing too close to the bench.",
+        "Pushing with the back leg."
+      ]
+    },
+    {
+      "id": "step-up",
+      "name": "Step-Up",
+      "aliases": [],
+      "category": "strength",
+      "primary_muscles": [
+        "quadriceps",
+        "glutes"
+      ],
+      "secondary_muscles": [
+        "hamstrings",
+        "calves"
+      ],
+      "equipment": [
+        "bodyweight",
+        "plyo-box"
+      ],
+      "mechanic": "compound",
+      "force": "push",
+      "level": "beginner",
+      "tracking": "reps",
+      "unilateral": true,
+      "instructions": [
+        "Stand facing a box, bench or sturdy chair.",
+        "Place one whole foot on top.",
+        "Press through that foot to stand up on the box.",
+        "Step back down under control and repeat, then switch legs."
+      ],
+      "tips": [
+        "The slower you lower, the more the top leg works."
+      ],
+      "common_mistakes": [
+        "Pushing off the bottom foot.",
+        "Letting the knee cave inward."
+      ]
+    },
+    {
+      "id": "wall-sit",
+      "name": "Wall Sit",
+      "aliases": [],
+      "category": "strength",
+      "primary_muscles": [
+        "quadriceps"
+      ],
+      "secondary_muscles": [
+        "glutes",
+        "calves"
+      ],
+      "equipment": [
+        "bodyweight"
+      ],
+      "mechanic": "isolation",
+      "force": "static",
+      "level": "beginner",
+      "tracking": "duration",
+      "unilateral": false,
+      "instructions": [
+        "Stand with your back against a wall and walk your feet forward.",
+        "Slide down until your thighs are parallel to the floor and your knees are over your ankles.",
+        "Hold the position for time."
+      ],
+      "tips": [
+        "Keep your whole back against the wall."
+      ],
+      "common_mistakes": [
+        "Resting the hands on the thighs.",
+        "Sitting too high."
+      ]
+    }
+  ]
+}
