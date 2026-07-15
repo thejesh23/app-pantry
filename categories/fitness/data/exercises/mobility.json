@@ -1,0 +1,326 @@
+{
+  "group": "mobility",
+  "name": "Mobility",
+  "exercises": [
+    {
+      "id": "cat-cow",
+      "name": "Cat-Cow",
+      "aliases": [],
+      "category": "mobility",
+      "primary_muscles": [
+        "lower-back"
+      ],
+      "secondary_muscles": [
+        "abs",
+        "middle-back",
+        "neck"
+      ],
+      "equipment": [
+        "bodyweight"
+      ],
+      "mechanic": null,
+      "force": null,
+      "level": "beginner",
+      "tracking": "reps",
+      "unilateral": false,
+      "instructions": [
+        "Start on your hands and knees with a flat back.",
+        "Round your spine up towards the ceiling and tuck your chin.",
+        "Then let your belly drop, lift your chest and look slightly forward.",
+        "Flow slowly between the two positions with your breath."
+      ],
+      "tips": [
+        "Breathe out as you round and in as you arch."
+      ],
+      "common_mistakes": [
+        "Rushing through the movement."
+      ]
+    },
+    {
+      "id": "worlds-greatest-stretch",
+      "name": "World's Greatest Stretch",
+      "aliases": [
+        "Spiderman Lunge with Rotation"
+      ],
+      "category": "mobility",
+      "primary_muscles": [
+        "hip-flexors",
+        "hamstrings"
+      ],
+      "secondary_muscles": [
+        "glutes",
+        "middle-back",
+        "adductors",
+        "shoulders"
+      ],
+      "equipment": [
+        "bodyweight"
+      ],
+      "mechanic": null,
+      "force": null,
+      "level": "beginner",
+      "tracking": "reps",
+      "unilateral": true,
+      "instructions": [
+        "Step into a long lunge and place both hands on the floor inside your front foot.",
+        "Drop the elbow nearest your front foot towards the floor.",
+        "Rotate that arm up to the ceiling and follow it with your eyes.",
+        "Place the hand down, straighten the front leg for a hamstring stretch, then switch sides."
+      ],
+      "tips": [
+        "Move slowly and pause in each position for a breath."
+      ],
+      "common_mistakes": [
+        "Letting the back knee sag to the floor when it should stay lifted."
+      ]
+    },
+    {
+      "id": "ninety-ninety-hip-switch",
+      "name": "90/90 Hip Switch",
+      "aliases": [
+        "90/90"
+      ],
+      "category": "mobility",
+      "primary_muscles": [
+        "glutes",
+        "abductors"
+      ],
+      "secondary_muscles": [
+        "adductors",
+        "hip-flexors"
+      ],
+      "equipment": [
+        "bodyweight"
+      ],
+      "mechanic": null,
+      "force": null,
+      "level": "beginner",
+      "tracking": "reps",
+      "unilateral": false,
+      "instructions": [
+        "Sit on the floor with one leg bent in front of you and the other bent to the side, both knees at 90 degrees.",
+        "Keeping your heels on the floor, lift both knees and rotate them to the other side.",
+        "Sit tall in the new position for a moment.",
+        "Keep switching from side to side."
+      ],
+      "tips": [
+        "Put your hands on the floor behind you for support at first."
+      ],
+      "common_mistakes": [
+        "Slumping the back."
+      ]
+    },
+    {
+      "id": "open-book",
+      "name": "Open Book",
+      "aliases": [
+        "Thoracic Rotation"
+      ],
+      "category": "mobility",
+      "primary_muscles": [
+        "middle-back"
+      ],
+      "secondary_muscles": [
+        "chest",
+        "shoulders",
+        "obliques"
+      ],
+      "equipment": [
+        "bodyweight"
+      ],
+      "mechanic": null,
+      "force": null,
+      "level": "beginner",
+      "tracking": "reps",
+      "unilateral": true,
+      "instructions": [
+        "Lie on your side with your knees bent to 90 degrees and your arms straight out in front, palms together.",
+        "Lift the top arm and rotate it over your body towards the floor behind you.",
+        "Follow your hand with your eyes and keep your knees together.",
+        "Return to the start, finish your reps and switch sides."
+      ],
+      "tips": [
+        "Breathe out as you open."
+      ],
+      "common_mistakes": [
+        "Letting the knees separate."
+      ]
+    },
+    {
+      "id": "arm-circle",
+      "name": "Arm Circle",
+      "aliases": [],
+      "category": "mobility",
+      "primary_muscles": [
+        "shoulders"
+      ],
+      "secondary_muscles": [
+        "traps",
+        "chest"
+      ],
+      "equipment": [
+        "bodyweight"
+      ],
+      "mechanic": null,
+      "force": null,
+      "level": "beginner",
+      "tracking": "duration",
+      "unilateral": false,
+      "instructions": [
+        "Stand tall with your arms straight out to the sides.",
+        "Make small forward circles and gradually make them bigger.",
+        "Reverse the direction halfway through."
+      ],
+      "tips": [
+        "A simple shoulder warm-up before pressing or pulling."
+      ],
+      "common_mistakes": [
+        "Shrugging the shoulders."
+      ]
+    },
+    {
+      "id": "leg-swing",
+      "name": "Leg Swing",
+      "aliases": [],
+      "category": "mobility",
+      "primary_muscles": [
+        "hip-flexors",
+        "hamstrings"
+      ],
+      "secondary_muscles": [
+        "glutes",
+        "adductors",
+        "abductors"
+      ],
+      "equipment": [
+        "bodyweight"
+      ],
+      "mechanic": null,
+      "force": null,
+      "level": "beginner",
+      "tracking": "reps",
+      "unilateral": true,
+      "instructions": [
+        "Stand side-on to a wall and hold it for balance.",
+        "Swing your outside leg forward and back in a relaxed, controlled arc.",
+        "Let the swing get a little higher with each rep.",
+        "Switch sides, then repeat swinging the leg across the body."
+      ],
+      "tips": [
+        "Keep your torso upright and still."
+      ],
+      "common_mistakes": [
+        "Forcing the leg higher than it wants to go."
+      ]
+    },
+    {
+      "id": "deep-squat-hold",
+      "name": "Deep Squat Hold",
+      "aliases": [
+        "Resting Squat"
+      ],
+      "category": "mobility",
+      "primary_muscles": [
+        "adductors",
+        "glutes"
+      ],
+      "secondary_muscles": [
+        "calves",
+        "quadriceps",
+        "lower-back"
+      ],
+      "equipment": [
+        "bodyweight"
+      ],
+      "mechanic": null,
+      "force": "static",
+      "level": "beginner",
+      "tracking": "duration",
+      "unilateral": false,
+      "instructions": [
+        "Stand with your feet slightly wider than your shoulders and toes turned out.",
+        "Sink into the deepest squat you can with your heels on the floor.",
+        "Press your elbows against the insides of your knees and lift your chest.",
+        "Hold and breathe."
+      ],
+      "tips": [
+        "Hold on to a door frame or place a wedge under your heels if you tip backwards."
+      ],
+      "common_mistakes": [
+        "Letting the heels lift."
+      ]
+    },
+    {
+      "id": "band-pass-through",
+      "name": "Band Pass-Through",
+      "aliases": [
+        "Shoulder Dislocate"
+      ],
+      "category": "mobility",
+      "primary_muscles": [
+        "shoulders"
+      ],
+      "secondary_muscles": [
+        "chest",
+        "traps",
+        "middle-back"
+      ],
+      "equipment": [
+        "resistance-band"
+      ],
+      "mechanic": null,
+      "force": null,
+      "level": "beginner",
+      "tracking": "reps",
+      "unilateral": false,
+      "instructions": [
+        "Hold a band or broomstick in front of your thighs with a very wide grip.",
+        "Keeping your arms straight, raise it overhead and continue behind you until it reaches your lower back.",
+        "Bring it back over to the front."
+      ],
+      "tips": [
+        "Widen your grip if you have to bend your elbows."
+      ],
+      "common_mistakes": [
+        "Arching the lower back to get the band over."
+      ]
+    },
+    {
+      "id": "inchworm",
+      "name": "Inchworm",
+      "aliases": [
+        "Walkout"
+      ],
+      "category": "mobility",
+      "primary_muscles": [
+        "hamstrings",
+        "abs"
+      ],
+      "secondary_muscles": [
+        "shoulders",
+        "calves",
+        "chest"
+      ],
+      "equipment": [
+        "bodyweight"
+      ],
+      "mechanic": null,
+      "force": null,
+      "level": "beginner",
+      "tracking": "reps",
+      "unilateral": false,
+      "instructions": [
+        "Stand tall, then fold forward and place your hands on the floor.",
+        "Walk your hands out until you are in a push-up position.",
+        "Walk your feet up towards your hands with your legs as straight as you can manage.",
+        "Stand up and repeat."
+      ],
+      "tips": [
+        "Bend your knees as much as you need to reach the floor."
+      ],
+      "common_mistakes": [
+        "Letting the hips sag in the plank."
+      ]
+    }
+  ]
+}
