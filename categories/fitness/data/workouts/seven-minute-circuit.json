@@ -1,0 +1,92 @@
+{
+  "id": "seven-minute-circuit",
+  "name": "Seven-Minute Circuit",
+  "description": "Twelve bodyweight moves, 30 seconds each with 10 seconds of rest between them. You need a wall and a chair.",
+  "level": "beginner",
+  "goal": "fat-loss",
+  "duration_minutes": 7,
+  "blocks": [
+    {
+      "name": "Circuit",
+      "kind": "circuit",
+      "rounds": 1,
+      "items": [
+        {
+          "exercise": "jumping-jack",
+          "sets": 1,
+          "duration_seconds": 30,
+          "rest_seconds": 10
+        },
+        {
+          "exercise": "wall-sit",
+          "sets": 1,
+          "duration_seconds": 30,
+          "rest_seconds": 10
+        },
+        {
+          "exercise": "push-up",
+          "sets": 1,
+          "duration_seconds": 30,
+          "rest_seconds": 10
+        },
+        {
+          "exercise": "crunch",
+          "sets": 1,
+          "duration_seconds": 30,
+          "rest_seconds": 10
+        },
+        {
+          "exercise": "step-up",
+          "sets": 1,
+          "duration_seconds": 30,
+          "rest_seconds": 10,
+          "note": "Alternate legs"
+        },
+        {
+          "exercise": "bodyweight-squat",
+          "sets": 1,
+          "duration_seconds": 30,
+          "rest_seconds": 10
+        },
+        {
+          "exercise": "bench-dip",
+          "sets": 1,
+          "duration_seconds": 30,
+          "rest_seconds": 10
+        },
+        {
+          "exercise": "plank",
+          "sets": 1,
+          "duration_seconds": 30,
+          "rest_seconds": 10
+        },
+        {
+          "exercise": "high-knees",
+          "sets": 1,
+          "duration_seconds": 30,
+          "rest_seconds": 10
+        },
+        {
+          "exercise": "forward-lunge",
+          "sets": 1,
+          "duration_seconds": 30,
+          "rest_seconds": 10,
+          "note": "Alternate legs"
+        },
+        {
+          "exercise": "push-up-rotation",
+          "sets": 1,
+          "duration_seconds": 30,
+          "rest_seconds": 10
+        },
+        {
+          "exercise": "side-plank",
+          "sets": 1,
+          "duration_seconds": 30,
+          "rest_seconds": 0,
+          "note": "15 seconds per side"
+        }
+      ]
+    }
+  ]
+}
