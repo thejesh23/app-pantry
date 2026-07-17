@@ -1,0 +1,100 @@
+{
+  "id": "hiit-20",
+  "name": "20-Minute HIIT",
+  "description": "Five hard moves, 30 seconds on and 15 seconds off, for four rounds.",
+  "level": "intermediate",
+  "goal": "fat-loss",
+  "duration_minutes": 20,
+  "blocks": [
+    {
+      "name": "Warm-up",
+      "kind": "warm-up",
+      "rounds": 1,
+      "items": [
+        {
+          "exercise": "jumping-jack",
+          "sets": 1,
+          "duration_seconds": 60,
+          "rest_seconds": 0
+        },
+        {
+          "exercise": "inchworm",
+          "sets": 1,
+          "reps_min": 5,
+          "reps_max": 5,
+          "rest_seconds": 0
+        },
+        {
+          "exercise": "bodyweight-squat",
+          "sets": 1,
+          "reps_min": 10,
+          "reps_max": 10,
+          "rest_seconds": 30
+        }
+      ]
+    },
+    {
+      "name": "Circuit",
+      "kind": "circuit",
+      "rounds": 4,
+      "rest_between_rounds_seconds": 60,
+      "items": [
+        {
+          "exercise": "burpee",
+          "sets": 1,
+          "duration_seconds": 30,
+          "rest_seconds": 15
+        },
+        {
+          "exercise": "mountain-climber",
+          "sets": 1,
+          "duration_seconds": 30,
+          "rest_seconds": 15
+        },
+        {
+          "exercise": "squat-jump",
+          "sets": 1,
+          "duration_seconds": 30,
+          "rest_seconds": 15
+        },
+        {
+          "exercise": "high-knees",
+          "sets": 1,
+          "duration_seconds": 30,
+          "rest_seconds": 15
+        },
+        {
+          "exercise": "skater-jump",
+          "sets": 1,
+          "duration_seconds": 30,
+          "rest_seconds": 15
+        }
+      ]
+    },
+    {
+      "name": "Cool-down",
+      "kind": "cool-down",
+      "rounds": 1,
+      "items": [
+        {
+          "exercise": "standing-quad-stretch",
+          "sets": 1,
+          "duration_seconds": 30,
+          "rest_seconds": 0
+        },
+        {
+          "exercise": "wall-calf-stretch",
+          "sets": 1,
+          "duration_seconds": 30,
+          "rest_seconds": 0
+        },
+        {
+          "exercise": "childs-pose",
+          "sets": 1,
+          "duration_seconds": 45,
+          "rest_seconds": 0
+        }
+      ]
+    }
+  ]
+}
