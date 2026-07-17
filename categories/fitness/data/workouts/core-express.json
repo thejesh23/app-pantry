@@ -1,0 +1,57 @@
+{
+  "id": "core-express",
+  "name": "Core Express",
+  "description": "A short abs and lower-back circuit to add to the end of any workout.",
+  "level": "beginner",
+  "goal": "general",
+  "duration_minutes": 12,
+  "blocks": [
+    {
+      "name": "Circuit",
+      "kind": "circuit",
+      "rounds": 2,
+      "rest_between_rounds_seconds": 60,
+      "items": [
+        {
+          "exercise": "plank",
+          "sets": 1,
+          "duration_seconds": 40,
+          "rest_seconds": 20
+        },
+        {
+          "exercise": "bicycle-crunch",
+          "sets": 1,
+          "duration_seconds": 30,
+          "rest_seconds": 20
+        },
+        {
+          "exercise": "dead-bug",
+          "sets": 1,
+          "reps_min": 8,
+          "reps_max": 10,
+          "rest_seconds": 20
+        },
+        {
+          "exercise": "side-plank",
+          "sets": 1,
+          "duration_seconds": 25,
+          "rest_seconds": 20
+        },
+        {
+          "exercise": "lying-leg-raise",
+          "sets": 1,
+          "reps_min": 10,
+          "reps_max": 12,
+          "rest_seconds": 20
+        },
+        {
+          "exercise": "russian-twist",
+          "sets": 1,
+          "reps_min": 16,
+          "reps_max": 20,
+          "rest_seconds": 20
+        }
+      ]
+    }
+  ]
+}
