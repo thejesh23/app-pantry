@@ -1,0 +1,106 @@
+{
+  "id": "pull-day",
+  "name": "Pull Day",
+  "description": "Back and biceps. Starts with a deadlift, then vertical and horizontal pulls.",
+  "level": "intermediate",
+  "goal": "muscle",
+  "duration_minutes": 55,
+  "blocks": [
+    {
+      "name": "Warm-up",
+      "kind": "warm-up",
+      "rounds": 1,
+      "items": [
+        {
+          "exercise": "cat-cow",
+          "sets": 1,
+          "reps_min": 8,
+          "reps_max": 10,
+          "rest_seconds": 0
+        },
+        {
+          "exercise": "dead-hang",
+          "sets": 1,
+          "duration_seconds": 20,
+          "rest_seconds": 0
+        },
+        {
+          "exercise": "inverted-row",
+          "sets": 1,
+          "reps_min": 8,
+          "reps_max": 8,
+          "rest_seconds": 30,
+          "note": "Easy pace"
+        }
+      ]
+    },
+    {
+      "name": "Main",
+      "kind": "main",
+      "rounds": 1,
+      "items": [
+        {
+          "exercise": "deadlift",
+          "sets": 3,
+          "reps_min": 5,
+          "reps_max": 5,
+          "rest_seconds": 180
+        },
+        {
+          "exercise": "pull-up",
+          "sets": 3,
+          "reps_min": 6,
+          "reps_max": 10,
+          "rest_seconds": 120
+        },
+        {
+          "exercise": "barbell-row",
+          "sets": 3,
+          "reps_min": 8,
+          "reps_max": 10,
+          "rest_seconds": 90
+        },
+        {
+          "exercise": "face-pull",
+          "sets": 3,
+          "reps_min": 12,
+          "reps_max": 15,
+          "rest_seconds": 60
+        },
+        {
+          "exercise": "barbell-curl",
+          "sets": 3,
+          "reps_min": 8,
+          "reps_max": 12,
+          "rest_seconds": 60
+        },
+        {
+          "exercise": "hammer-curl",
+          "sets": 2,
+          "reps_min": 10,
+          "reps_max": 12,
+          "rest_seconds": 60
+        }
+      ]
+    },
+    {
+      "name": "Cool-down",
+      "kind": "cool-down",
+      "rounds": 1,
+      "items": [
+        {
+          "exercise": "childs-pose",
+          "sets": 1,
+          "duration_seconds": 45,
+          "rest_seconds": 0
+        },
+        {
+          "exercise": "standing-hamstring-stretch",
+          "sets": 1,
+          "duration_seconds": 30,
+          "rest_seconds": 0
+        }
+      ]
+    }
+  ]
+}
