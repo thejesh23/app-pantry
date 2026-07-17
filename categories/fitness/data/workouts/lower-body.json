@@ -1,0 +1,106 @@
+{
+  "id": "lower-body",
+  "name": "Lower Body",
+  "description": "Squat, hip thrust and single-leg work, with calves and abs to finish.",
+  "level": "intermediate",
+  "goal": "strength",
+  "duration_minutes": 55,
+  "blocks": [
+    {
+      "name": "Warm-up",
+      "kind": "warm-up",
+      "rounds": 1,
+      "items": [
+        {
+          "exercise": "leg-swing",
+          "sets": 1,
+          "reps_min": 10,
+          "reps_max": 10,
+          "rest_seconds": 0
+        },
+        {
+          "exercise": "bodyweight-squat",
+          "sets": 1,
+          "reps_min": 10,
+          "reps_max": 12,
+          "rest_seconds": 0
+        },
+        {
+          "exercise": "glute-bridge",
+          "sets": 1,
+          "reps_min": 10,
+          "reps_max": 12,
+          "rest_seconds": 30
+        }
+      ]
+    },
+    {
+      "name": "Main",
+      "kind": "main",
+      "rounds": 1,
+      "items": [
+        {
+          "exercise": "back-squat",
+          "sets": 4,
+          "reps_min": 6,
+          "reps_max": 8,
+          "rest_seconds": 180
+        },
+        {
+          "exercise": "hip-thrust",
+          "sets": 3,
+          "reps_min": 8,
+          "reps_max": 10,
+          "rest_seconds": 120
+        },
+        {
+          "exercise": "bulgarian-split-squat",
+          "sets": 3,
+          "reps_min": 8,
+          "reps_max": 10,
+          "rest_seconds": 90
+        },
+        {
+          "exercise": "seated-leg-curl",
+          "sets": 3,
+          "reps_min": 10,
+          "reps_max": 12,
+          "rest_seconds": 60
+        },
+        {
+          "exercise": "seated-calf-raise",
+          "sets": 3,
+          "reps_min": 12,
+          "reps_max": 15,
+          "rest_seconds": 45
+        },
+        {
+          "exercise": "hanging-leg-raise",
+          "sets": 3,
+          "reps_min": 8,
+          "reps_max": 12,
+          "rest_seconds": 60
+        }
+      ]
+    },
+    {
+      "name": "Cool-down",
+      "kind": "cool-down",
+      "rounds": 1,
+      "items": [
+        {
+          "exercise": "kneeling-hip-flexor-stretch",
+          "sets": 1,
+          "duration_seconds": 30,
+          "rest_seconds": 0
+        },
+        {
+          "exercise": "figure-four-stretch",
+          "sets": 1,
+          "duration_seconds": 30,
+          "rest_seconds": 0
+        }
+      ]
+    }
+  ]
+}
