@@ -1,0 +1,112 @@
+{
+  "id": "dumbbell-full-body",
+  "name": "Dumbbell Full Body",
+  "description": "A whole-body session that needs only a pair of dumbbells.",
+  "level": "beginner",
+  "goal": "general",
+  "duration_minutes": 40,
+  "blocks": [
+    {
+      "name": "Warm-up",
+      "kind": "warm-up",
+      "rounds": 1,
+      "items": [
+        {
+          "exercise": "jumping-jack",
+          "sets": 1,
+          "duration_seconds": 45,
+          "rest_seconds": 0
+        },
+        {
+          "exercise": "inchworm",
+          "sets": 1,
+          "reps_min": 5,
+          "reps_max": 5,
+          "rest_seconds": 0
+        },
+        {
+          "exercise": "bodyweight-squat",
+          "sets": 1,
+          "reps_min": 10,
+          "reps_max": 10,
+          "rest_seconds": 30
+        }
+      ]
+    },
+    {
+      "name": "Main",
+      "kind": "main",
+      "rounds": 1,
+      "items": [
+        {
+          "exercise": "goblet-squat",
+          "sets": 3,
+          "reps_min": 10,
+          "reps_max": 12,
+          "rest_seconds": 75
+        },
+        {
+          "exercise": "dumbbell-shoulder-press",
+          "sets": 3,
+          "reps_min": 8,
+          "reps_max": 12,
+          "rest_seconds": 75
+        },
+        {
+          "exercise": "single-leg-romanian-deadlift",
+          "sets": 3,
+          "reps_min": 8,
+          "reps_max": 10,
+          "rest_seconds": 75
+        },
+        {
+          "exercise": "push-up",
+          "sets": 3,
+          "reps_min": 8,
+          "reps_max": 15,
+          "rest_seconds": 60
+        },
+        {
+          "exercise": "hammer-curl",
+          "sets": 2,
+          "reps_min": 10,
+          "reps_max": 12,
+          "rest_seconds": 45
+        },
+        {
+          "exercise": "overhead-triceps-extension",
+          "sets": 2,
+          "reps_min": 10,
+          "reps_max": 12,
+          "rest_seconds": 45
+        },
+        {
+          "exercise": "russian-twist",
+          "sets": 3,
+          "reps_min": 16,
+          "reps_max": 20,
+          "rest_seconds": 45
+        }
+      ]
+    },
+    {
+      "name": "Cool-down",
+      "kind": "cool-down",
+      "rounds": 1,
+      "items": [
+        {
+          "exercise": "standing-hamstring-stretch",
+          "sets": 1,
+          "duration_seconds": 30,
+          "rest_seconds": 0
+        },
+        {
+          "exercise": "overhead-triceps-stretch",
+          "sets": 1,
+          "duration_seconds": 30,
+          "rest_seconds": 0
+        }
+      ]
+    }
+  ]
+}
