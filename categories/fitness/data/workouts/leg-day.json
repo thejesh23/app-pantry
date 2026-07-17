@@ -1,0 +1,111 @@
+{
+  "id": "leg-day",
+  "name": "Leg Day",
+  "description": "Quads, hamstrings, glutes and calves, finishing with a plank.",
+  "level": "intermediate",
+  "goal": "muscle",
+  "duration_minutes": 60,
+  "blocks": [
+    {
+      "name": "Warm-up",
+      "kind": "warm-up",
+      "rounds": 1,
+      "items": [
+        {
+          "exercise": "leg-swing",
+          "sets": 1,
+          "reps_min": 10,
+          "reps_max": 10,
+          "rest_seconds": 0
+        },
+        {
+          "exercise": "bodyweight-squat",
+          "sets": 1,
+          "reps_min": 10,
+          "reps_max": 12,
+          "rest_seconds": 0
+        },
+        {
+          "exercise": "glute-bridge",
+          "sets": 1,
+          "reps_min": 10,
+          "reps_max": 12,
+          "rest_seconds": 30
+        }
+      ]
+    },
+    {
+      "name": "Main",
+      "kind": "main",
+      "rounds": 1,
+      "items": [
+        {
+          "exercise": "back-squat",
+          "sets": 4,
+          "reps_min": 6,
+          "reps_max": 8,
+          "rest_seconds": 180
+        },
+        {
+          "exercise": "romanian-deadlift",
+          "sets": 3,
+          "reps_min": 8,
+          "reps_max": 10,
+          "rest_seconds": 120
+        },
+        {
+          "exercise": "leg-press",
+          "sets": 3,
+          "reps_min": 10,
+          "reps_max": 12,
+          "rest_seconds": 90
+        },
+        {
+          "exercise": "lying-leg-curl",
+          "sets": 3,
+          "reps_min": 10,
+          "reps_max": 12,
+          "rest_seconds": 60
+        },
+        {
+          "exercise": "standing-calf-raise",
+          "sets": 4,
+          "reps_min": 12,
+          "reps_max": 15,
+          "rest_seconds": 45
+        },
+        {
+          "exercise": "plank",
+          "sets": 3,
+          "duration_seconds": 45,
+          "rest_seconds": 45
+        }
+      ]
+    },
+    {
+      "name": "Cool-down",
+      "kind": "cool-down",
+      "rounds": 1,
+      "items": [
+        {
+          "exercise": "standing-quad-stretch",
+          "sets": 1,
+          "duration_seconds": 30,
+          "rest_seconds": 0
+        },
+        {
+          "exercise": "standing-hamstring-stretch",
+          "sets": 1,
+          "duration_seconds": 30,
+          "rest_seconds": 0
+        },
+        {
+          "exercise": "wall-calf-stretch",
+          "sets": 1,
+          "duration_seconds": 30,
+          "rest_seconds": 0
+        }
+      ]
+    }
+  ]
+}
