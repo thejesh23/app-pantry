@@ -1,0 +1,104 @@
+{
+  "id": "full-body-a",
+  "name": "Full Body A",
+  "description": "A first gym workout: squat, press, pull, bridge and plank. Pairs with Full Body B.",
+  "level": "beginner",
+  "goal": "general",
+  "duration_minutes": 40,
+  "blocks": [
+    {
+      "name": "Warm-up",
+      "kind": "warm-up",
+      "rounds": 1,
+      "items": [
+        {
+          "exercise": "jumping-jack",
+          "sets": 1,
+          "duration_seconds": 45,
+          "rest_seconds": 0
+        },
+        {
+          "exercise": "inchworm",
+          "sets": 1,
+          "reps_min": 5,
+          "reps_max": 5,
+          "rest_seconds": 0
+        },
+        {
+          "exercise": "bodyweight-squat",
+          "sets": 1,
+          "reps_min": 10,
+          "reps_max": 10,
+          "rest_seconds": 30
+        }
+      ]
+    },
+    {
+      "name": "Main",
+      "kind": "main",
+      "rounds": 1,
+      "items": [
+        {
+          "exercise": "goblet-squat",
+          "sets": 3,
+          "reps_min": 8,
+          "reps_max": 12,
+          "rest_seconds": 90
+        },
+        {
+          "exercise": "dumbbell-bench-press",
+          "sets": 3,
+          "reps_min": 8,
+          "reps_max": 12,
+          "rest_seconds": 90
+        },
+        {
+          "exercise": "lat-pulldown",
+          "sets": 3,
+          "reps_min": 8,
+          "reps_max": 12,
+          "rest_seconds": 90
+        },
+        {
+          "exercise": "glute-bridge",
+          "sets": 3,
+          "reps_min": 12,
+          "reps_max": 15,
+          "rest_seconds": 60
+        },
+        {
+          "exercise": "dumbbell-shoulder-press",
+          "sets": 2,
+          "reps_min": 10,
+          "reps_max": 12,
+          "rest_seconds": 60
+        },
+        {
+          "exercise": "plank",
+          "sets": 3,
+          "duration_seconds": 30,
+          "rest_seconds": 45
+        }
+      ]
+    },
+    {
+      "name": "Cool-down",
+      "kind": "cool-down",
+      "rounds": 1,
+      "items": [
+        {
+          "exercise": "standing-quad-stretch",
+          "sets": 1,
+          "duration_seconds": 30,
+          "rest_seconds": 0
+        },
+        {
+          "exercise": "doorway-chest-stretch",
+          "sets": 1,
+          "duration_seconds": 30,
+          "rest_seconds": 0
+        }
+      ]
+    }
+  ]
+}
