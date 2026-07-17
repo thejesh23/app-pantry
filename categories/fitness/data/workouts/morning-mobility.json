@@ -1,0 +1,63 @@
+{
+  "id": "morning-mobility",
+  "name": "Morning Mobility",
+  "description": "Ten easy minutes to loosen the spine, hips and shoulders.",
+  "level": "beginner",
+  "goal": "mobility",
+  "duration_minutes": 10,
+  "blocks": [
+    {
+      "name": "Flow",
+      "kind": "main",
+      "rounds": 1,
+      "items": [
+        {
+          "exercise": "cat-cow",
+          "sets": 1,
+          "reps_min": 8,
+          "reps_max": 10,
+          "rest_seconds": 0
+        },
+        {
+          "exercise": "worlds-greatest-stretch",
+          "sets": 1,
+          "reps_min": 5,
+          "reps_max": 5,
+          "rest_seconds": 0
+        },
+        {
+          "exercise": "ninety-ninety-hip-switch",
+          "sets": 1,
+          "reps_min": 10,
+          "reps_max": 10,
+          "rest_seconds": 0
+        },
+        {
+          "exercise": "open-book",
+          "sets": 1,
+          "reps_min": 8,
+          "reps_max": 8,
+          "rest_seconds": 0
+        },
+        {
+          "exercise": "arm-circle",
+          "sets": 1,
+          "duration_seconds": 30,
+          "rest_seconds": 0
+        },
+        {
+          "exercise": "deep-squat-hold",
+          "sets": 1,
+          "duration_seconds": 60,
+          "rest_seconds": 0
+        },
+        {
+          "exercise": "childs-pose",
+          "sets": 1,
+          "duration_seconds": 60,
+          "rest_seconds": 0
+        }
+      ]
+    }
+  ]
+}
