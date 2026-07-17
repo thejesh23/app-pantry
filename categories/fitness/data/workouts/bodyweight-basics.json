@@ -1,0 +1,103 @@
+{
+  "id": "bodyweight-basics",
+  "name": "Bodyweight Basics",
+  "description": "A no-equipment starter workout you can do in a living room. Use a sofa or sturdy chair for the incline push-ups.",
+  "level": "beginner",
+  "goal": "general",
+  "duration_minutes": 25,
+  "blocks": [
+    {
+      "name": "Warm-up",
+      "kind": "warm-up",
+      "rounds": 1,
+      "items": [
+        {
+          "exercise": "jumping-jack",
+          "sets": 1,
+          "duration_seconds": 45,
+          "rest_seconds": 0
+        },
+        {
+          "exercise": "arm-circle",
+          "sets": 1,
+          "duration_seconds": 30,
+          "rest_seconds": 0
+        },
+        {
+          "exercise": "leg-swing",
+          "sets": 1,
+          "reps_min": 10,
+          "reps_max": 10,
+          "rest_seconds": 15
+        }
+      ]
+    },
+    {
+      "name": "Main",
+      "kind": "main",
+      "rounds": 1,
+      "items": [
+        {
+          "exercise": "bodyweight-squat",
+          "sets": 3,
+          "reps_min": 10,
+          "reps_max": 15,
+          "rest_seconds": 60
+        },
+        {
+          "exercise": "incline-push-up",
+          "sets": 3,
+          "reps_min": 8,
+          "reps_max": 12,
+          "rest_seconds": 60
+        },
+        {
+          "exercise": "glute-bridge",
+          "sets": 3,
+          "reps_min": 12,
+          "reps_max": 15,
+          "rest_seconds": 45
+        },
+        {
+          "exercise": "bird-dog",
+          "sets": 3,
+          "reps_min": 8,
+          "reps_max": 10,
+          "rest_seconds": 45
+        },
+        {
+          "exercise": "reverse-lunge",
+          "sets": 2,
+          "reps_min": 8,
+          "reps_max": 10,
+          "rest_seconds": 60
+        },
+        {
+          "exercise": "plank",
+          "sets": 3,
+          "duration_seconds": 20,
+          "rest_seconds": 45
+        }
+      ]
+    },
+    {
+      "name": "Cool-down",
+      "kind": "cool-down",
+      "rounds": 1,
+      "items": [
+        {
+          "exercise": "childs-pose",
+          "sets": 1,
+          "duration_seconds": 45,
+          "rest_seconds": 0
+        },
+        {
+          "exercise": "figure-four-stretch",
+          "sets": 1,
+          "duration_seconds": 30,
+          "rest_seconds": 0
+        }
+      ]
+    }
+  ]
+}
