@@ -1,0 +1,65 @@
+{
+  "id": "post-workout-stretch",
+  "name": "Post-Workout Stretch",
+  "description": "A head-to-toe cool-down. Hold each stretch without bouncing.",
+  "level": "beginner",
+  "goal": "mobility",
+  "duration_minutes": 8,
+  "blocks": [
+    {
+      "name": "Stretch",
+      "kind": "cool-down",
+      "rounds": 1,
+      "items": [
+        {
+          "exercise": "standing-hamstring-stretch",
+          "sets": 1,
+          "duration_seconds": 30,
+          "rest_seconds": 0
+        },
+        {
+          "exercise": "standing-quad-stretch",
+          "sets": 1,
+          "duration_seconds": 30,
+          "rest_seconds": 0
+        },
+        {
+          "exercise": "wall-calf-stretch",
+          "sets": 1,
+          "duration_seconds": 30,
+          "rest_seconds": 0
+        },
+        {
+          "exercise": "kneeling-hip-flexor-stretch",
+          "sets": 1,
+          "duration_seconds": 30,
+          "rest_seconds": 0
+        },
+        {
+          "exercise": "figure-four-stretch",
+          "sets": 1,
+          "duration_seconds": 30,
+          "rest_seconds": 0
+        },
+        {
+          "exercise": "doorway-chest-stretch",
+          "sets": 1,
+          "duration_seconds": 30,
+          "rest_seconds": 0
+        },
+        {
+          "exercise": "overhead-triceps-stretch",
+          "sets": 1,
+          "duration_seconds": 30,
+          "rest_seconds": 0
+        },
+        {
+          "exercise": "childs-pose",
+          "sets": 1,
+          "duration_seconds": 60,
+          "rest_seconds": 0
+        }
+      ]
+    }
+  ]
+}
