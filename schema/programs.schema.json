@@ -1,0 +1,70 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Program",
+  "description": "A multi-week plan, one per file. Each phase covers a list of weeks and says what happens on which day. A day holds either a workout id or an interval session.",
+  "type": "object",
+  "required": ["id", "name", "description", "level", "goal", "weeks", "days_per_week", "phases", "progression"],
+  "additionalProperties": false,
+  "properties": {
+    "id": {"$ref": "#/$defs/id"},
+    "name": {"type": "string", "minLength": 1},
+    "description": {"type": "string", "minLength": 1},
+    "level": {"$ref": "#/$defs/id"},
+    "goal": {"enum": ["strength", "muscle", "endurance", "fat-loss", "mobility", "general"]},
+    "weeks": {"type": "integer", "minimum": 1},
+    "days_per_week": {"type": "integer", "minimum": 1, "maximum": 7},
+    "phases": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["weeks", "days"],
+        "additionalProperties": false,
+        "properties": {
+          "name": {"type": "string", "minLength": 1},
+          "weeks": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"type": "integer", "minimum": 1}},
+          "days": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": ["day"],
+              "additionalProperties": false,
+              "properties": {
+                "day": {"type": "integer", "minimum": 1, "maximum": 7},
+                "workout": {"$ref": "#/$defs/id"},
+                "session": {
+                  "type": "object",
+                  "required": ["warm_up_seconds", "repeat", "intervals", "cool_down_seconds"],
+                  "additionalProperties": false,
+                  "properties": {
+                    "warm_up_seconds": {"type": "integer", "minimum": 0},
+                    "repeat": {"type": "integer", "minimum": 1},
+                    "intervals": {
+                      "type": "array",
+                      "minItems": 1,
+                      "items": {
+                        "type": "object",
+                        "required": ["exercise", "seconds"],
+                        "additionalProperties": false,
+                        "properties": {
+                          "exercise": {"$ref": "#/$defs/id"},
+                          "seconds": {"type": "integer", "minimum": 1}
+                        }
+                      }
+                    },
+                    "cool_down_seconds": {"type": "integer", "minimum": 0}
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "progression": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}}
+  },
+  "$defs": {
+    "id": {"type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"}
+  }
+}
