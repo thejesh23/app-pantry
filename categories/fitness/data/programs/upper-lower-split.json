@@ -1,0 +1,46 @@
+{
+  "id": "upper-lower-split",
+  "name": "Upper/Lower Split",
+  "description": "Four sessions a week: two upper-body days and two lower-body days.",
+  "level": "intermediate",
+  "goal": "strength",
+  "weeks": 8,
+  "days_per_week": 4,
+  "phases": [
+    {
+      "weeks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "days": [
+        {
+          "day": 1,
+          "workout": "upper-body"
+        },
+        {
+          "day": 2,
+          "workout": "lower-body"
+        },
+        {
+          "day": 4,
+          "workout": "upper-body"
+        },
+        {
+          "day": 5,
+          "workout": "lower-body"
+        }
+      ]
+    }
+  ],
+  "progression": [
+    "Add weight when you hit the top of the rep range on all sets of an exercise.",
+    "In week 5, drop one set from every exercise to recover, then build back up.",
+    "Keep one or two reps in reserve on the first sets and push the last set harder."
+  ]
+}
