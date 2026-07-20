@@ -1,0 +1,63 @@
+{
+  "id": "beginner-strength",
+  "name": "Beginner Strength",
+  "description": "Three full-body gym sessions a week, alternating two workouts. Built for a first two months of lifting.",
+  "level": "beginner",
+  "goal": "strength",
+  "weeks": 8,
+  "days_per_week": 3,
+  "phases": [
+    {
+      "name": "Odd weeks",
+      "weeks": [
+        1,
+        3,
+        5,
+        7
+      ],
+      "days": [
+        {
+          "day": 1,
+          "workout": "full-body-a"
+        },
+        {
+          "day": 3,
+          "workout": "full-body-b"
+        },
+        {
+          "day": 5,
+          "workout": "full-body-a"
+        }
+      ]
+    },
+    {
+      "name": "Even weeks",
+      "weeks": [
+        2,
+        4,
+        6,
+        8
+      ],
+      "days": [
+        {
+          "day": 1,
+          "workout": "full-body-b"
+        },
+        {
+          "day": 3,
+          "workout": "full-body-a"
+        },
+        {
+          "day": 5,
+          "workout": "full-body-b"
+        }
+      ]
+    }
+  ],
+  "progression": [
+    "Start with a weight you could lift for two more reps than the target.",
+    "When you reach the top of the rep range on every set, add the smallest weight increase available next time.",
+    "If you miss the bottom of the rep range, keep the weight the same until you reach it.",
+    "Take at least one rest day between sessions."
+  ]
+}
