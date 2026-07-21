@@ -1,0 +1,47 @@
+{
+  "id": "home-bodyweight",
+  "name": "Home Bodyweight Start",
+  "description": "Four weeks of short no-equipment sessions to build the habit: three strength days and two mobility days.",
+  "level": "beginner",
+  "goal": "general",
+  "weeks": 4,
+  "days_per_week": 5,
+  "phases": [
+    {
+      "weeks": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "days": [
+        {
+          "day": 1,
+          "workout": "bodyweight-basics"
+        },
+        {
+          "day": 2,
+          "workout": "morning-mobility"
+        },
+        {
+          "day": 3,
+          "workout": "bodyweight-basics"
+        },
+        {
+          "day": 5,
+          "workout": "bodyweight-basics"
+        },
+        {
+          "day": 6,
+          "workout": "morning-mobility"
+        }
+      ]
+    }
+  ],
+  "progression": [
+    "Week 1: stay at the low end of every rep range.",
+    "Weeks 2 and 3: add one or two reps per set each week.",
+    "Week 4: add the Core Express workout after one of the strength days.",
+    "After week 4, move on to Dumbbell Full Body or Beginner Strength."
+  ]
+}
