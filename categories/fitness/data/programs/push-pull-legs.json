@@ -1,0 +1,53 @@
+{
+  "id": "push-pull-legs",
+  "name": "Push Pull Legs",
+  "description": "A six-day split that trains each muscle group twice a week.",
+  "level": "intermediate",
+  "goal": "muscle",
+  "weeks": 6,
+  "days_per_week": 6,
+  "phases": [
+    {
+      "weeks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "days": [
+        {
+          "day": 1,
+          "workout": "push-day"
+        },
+        {
+          "day": 2,
+          "workout": "pull-day"
+        },
+        {
+          "day": 3,
+          "workout": "leg-day"
+        },
+        {
+          "day": 4,
+          "workout": "push-day"
+        },
+        {
+          "day": 5,
+          "workout": "pull-day"
+        },
+        {
+          "day": 6,
+          "workout": "leg-day"
+        }
+      ]
+    }
+  ],
+  "progression": [
+    "Aim to add one rep to at least one set of each exercise every week.",
+    "When every set reaches the top of the rep range, increase the weight.",
+    "On the second pull day of the week, deadlift at about 80 percent of the first day's weight.",
+    "Day 7 is a full rest day."
+  ]
+}
