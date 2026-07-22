@@ -1,0 +1,551 @@
+{
+  "id": "walk-to-run-5k",
+  "name": "Walk to Run 5K",
+  "description": "Nine weeks of run and walk intervals, three sessions a week, building up to 30 minutes of continuous running.",
+  "level": "beginner",
+  "goal": "endurance",
+  "weeks": 9,
+  "days_per_week": 3,
+  "phases": [
+    {
+      "name": "Week 1",
+      "weeks": [
+        1
+      ],
+      "days": [
+        {
+          "day": 1,
+          "session": {
+            "warm_up_seconds": 300,
+            "repeat": 8,
+            "intervals": [
+              {
+                "exercise": "running",
+                "seconds": 60
+              },
+              {
+                "exercise": "walking",
+                "seconds": 90
+              }
+            ],
+            "cool_down_seconds": 300
+          }
+        },
+        {
+          "day": 3,
+          "session": {
+            "warm_up_seconds": 300,
+            "repeat": 8,
+            "intervals": [
+              {
+                "exercise": "running",
+                "seconds": 60
+              },
+              {
+                "exercise": "walking",
+                "seconds": 90
+              }
+            ],
+            "cool_down_seconds": 300
+          }
+        },
+        {
+          "day": 5,
+          "session": {
+            "warm_up_seconds": 300,
+            "repeat": 8,
+            "intervals": [
+              {
+                "exercise": "running",
+                "seconds": 60
+              },
+              {
+                "exercise": "walking",
+                "seconds": 90
+              }
+            ],
+            "cool_down_seconds": 300
+          }
+        }
+      ]
+    },
+    {
+      "name": "Week 2",
+      "weeks": [
+        2
+      ],
+      "days": [
+        {
+          "day": 1,
+          "session": {
+            "warm_up_seconds": 300,
+            "repeat": 7,
+            "intervals": [
+              {
+                "exercise": "running",
+                "seconds": 90
+              },
+              {
+                "exercise": "walking",
+                "seconds": 90
+              }
+            ],
+            "cool_down_seconds": 300
+          }
+        },
+        {
+          "day": 3,
+          "session": {
+            "warm_up_seconds": 300,
+            "repeat": 7,
+            "intervals": [
+              {
+                "exercise": "running",
+                "seconds": 90
+              },
+              {
+                "exercise": "walking",
+                "seconds": 90
+              }
+            ],
+            "cool_down_seconds": 300
+          }
+        },
+        {
+          "day": 5,
+          "session": {
+            "warm_up_seconds": 300,
+            "repeat": 7,
+            "intervals": [
+              {
+                "exercise": "running",
+                "seconds": 90
+              },
+              {
+                "exercise": "walking",
+                "seconds": 90
+              }
+            ],
+            "cool_down_seconds": 300
+          }
+        }
+      ]
+    },
+    {
+      "name": "Week 3",
+      "weeks": [
+        3
+      ],
+      "days": [
+        {
+          "day": 1,
+          "session": {
+            "warm_up_seconds": 300,
+            "repeat": 6,
+            "intervals": [
+              {
+                "exercise": "running",
+                "seconds": 120
+              },
+              {
+                "exercise": "walking",
+                "seconds": 90
+              }
+            ],
+            "cool_down_seconds": 300
+          }
+        },
+        {
+          "day": 3,
+          "session": {
+            "warm_up_seconds": 300,
+            "repeat": 6,
+            "intervals": [
+              {
+                "exercise": "running",
+                "seconds": 120
+              },
+              {
+                "exercise": "walking",
+                "seconds": 90
+              }
+            ],
+            "cool_down_seconds": 300
+          }
+        },
+        {
+          "day": 5,
+          "session": {
+            "warm_up_seconds": 300,
+            "repeat": 6,
+            "intervals": [
+              {
+                "exercise": "running",
+                "seconds": 120
+              },
+              {
+                "exercise": "walking",
+                "seconds": 90
+              }
+            ],
+            "cool_down_seconds": 300
+          }
+        }
+      ]
+    },
+    {
+      "name": "Week 4",
+      "weeks": [
+        4
+      ],
+      "days": [
+        {
+          "day": 1,
+          "session": {
+            "warm_up_seconds": 300,
+            "repeat": 5,
+            "intervals": [
+              {
+                "exercise": "running",
+                "seconds": 180
+              },
+              {
+                "exercise": "walking",
+                "seconds": 90
+              }
+            ],
+            "cool_down_seconds": 300
+          }
+        },
+        {
+          "day": 3,
+          "session": {
+            "warm_up_seconds": 300,
+            "repeat": 5,
+            "intervals": [
+              {
+                "exercise": "running",
+                "seconds": 180
+              },
+              {
+                "exercise": "walking",
+                "seconds": 90
+              }
+            ],
+            "cool_down_seconds": 300
+          }
+        },
+        {
+          "day": 5,
+          "session": {
+            "warm_up_seconds": 300,
+            "repeat": 5,
+            "intervals": [
+              {
+                "exercise": "running",
+                "seconds": 180
+              },
+              {
+                "exercise": "walking",
+                "seconds": 90
+              }
+            ],
+            "cool_down_seconds": 300
+          }
+        }
+      ]
+    },
+    {
+      "name": "Week 5",
+      "weeks": [
+        5
+      ],
+      "days": [
+        {
+          "day": 1,
+          "session": {
+            "warm_up_seconds": 300,
+            "repeat": 4,
+            "intervals": [
+              {
+                "exercise": "running",
+                "seconds": 300
+              },
+              {
+                "exercise": "walking",
+                "seconds": 120
+              }
+            ],
+            "cool_down_seconds": 300
+          }
+        },
+        {
+          "day": 3,
+          "session": {
+            "warm_up_seconds": 300,
+            "repeat": 4,
+            "intervals": [
+              {
+                "exercise": "running",
+                "seconds": 300
+              },
+              {
+                "exercise": "walking",
+                "seconds": 120
+              }
+            ],
+            "cool_down_seconds": 300
+          }
+        },
+        {
+          "day": 5,
+          "session": {
+            "warm_up_seconds": 300,
+            "repeat": 4,
+            "intervals": [
+              {
+                "exercise": "running",
+                "seconds": 300
+              },
+              {
+                "exercise": "walking",
+                "seconds": 120
+              }
+            ],
+            "cool_down_seconds": 300
+          }
+        }
+      ]
+    },
+    {
+      "name": "Week 6",
+      "weeks": [
+        6
+      ],
+      "days": [
+        {
+          "day": 1,
+          "session": {
+            "warm_up_seconds": 300,
+            "repeat": 3,
+            "intervals": [
+              {
+                "exercise": "running",
+                "seconds": 480
+              },
+              {
+                "exercise": "walking",
+                "seconds": 120
+              }
+            ],
+            "cool_down_seconds": 300
+          }
+        },
+        {
+          "day": 3,
+          "session": {
+            "warm_up_seconds": 300,
+            "repeat": 3,
+            "intervals": [
+              {
+                "exercise": "running",
+                "seconds": 480
+              },
+              {
+                "exercise": "walking",
+                "seconds": 120
+              }
+            ],
+            "cool_down_seconds": 300
+          }
+        },
+        {
+          "day": 5,
+          "session": {
+            "warm_up_seconds": 300,
+            "repeat": 3,
+            "intervals": [
+              {
+                "exercise": "running",
+                "seconds": 480
+              },
+              {
+                "exercise": "walking",
+                "seconds": 120
+              }
+            ],
+            "cool_down_seconds": 300
+          }
+        }
+      ]
+    },
+    {
+      "name": "Week 7",
+      "weeks": [
+        7
+      ],
+      "days": [
+        {
+          "day": 1,
+          "session": {
+            "warm_up_seconds": 300,
+            "repeat": 2,
+            "intervals": [
+              {
+                "exercise": "running",
+                "seconds": 720
+              },
+              {
+                "exercise": "walking",
+                "seconds": 120
+              }
+            ],
+            "cool_down_seconds": 300
+          }
+        },
+        {
+          "day": 3,
+          "session": {
+            "warm_up_seconds": 300,
+            "repeat": 2,
+            "intervals": [
+              {
+                "exercise": "running",
+                "seconds": 720
+              },
+              {
+                "exercise": "walking",
+                "seconds": 120
+              }
+            ],
+            "cool_down_seconds": 300
+          }
+        },
+        {
+          "day": 5,
+          "session": {
+            "warm_up_seconds": 300,
+            "repeat": 2,
+            "intervals": [
+              {
+                "exercise": "running",
+                "seconds": 720
+              },
+              {
+                "exercise": "walking",
+                "seconds": 120
+              }
+            ],
+            "cool_down_seconds": 300
+          }
+        }
+      ]
+    },
+    {
+      "name": "Week 8",
+      "weeks": [
+        8
+      ],
+      "days": [
+        {
+          "day": 1,
+          "session": {
+            "warm_up_seconds": 300,
+            "repeat": 1,
+            "intervals": [
+              {
+                "exercise": "running",
+                "seconds": 1500
+              }
+            ],
+            "cool_down_seconds": 300
+          }
+        },
+        {
+          "day": 3,
+          "session": {
+            "warm_up_seconds": 300,
+            "repeat": 1,
+            "intervals": [
+              {
+                "exercise": "running",
+                "seconds": 1500
+              }
+            ],
+            "cool_down_seconds": 300
+          }
+        },
+        {
+          "day": 5,
+          "session": {
+            "warm_up_seconds": 300,
+            "repeat": 1,
+            "intervals": [
+              {
+                "exercise": "running",
+                "seconds": 1500
+              }
+            ],
+            "cool_down_seconds": 300
+          }
+        }
+      ]
+    },
+    {
+      "name": "Week 9",
+      "weeks": [
+        9
+      ],
+      "days": [
+        {
+          "day": 1,
+          "session": {
+            "warm_up_seconds": 300,
+            "repeat": 1,
+            "intervals": [
+              {
+                "exercise": "running",
+                "seconds": 1800
+              }
+            ],
+            "cool_down_seconds": 300
+          }
+        },
+        {
+          "day": 3,
+          "session": {
+            "warm_up_seconds": 300,
+            "repeat": 1,
+            "intervals": [
+              {
+                "exercise": "running",
+                "seconds": 1800
+              }
+            ],
+            "cool_down_seconds": 300
+          }
+        },
+        {
+          "day": 5,
+          "session": {
+            "warm_up_seconds": 300,
+            "repeat": 1,
+            "intervals": [
+              {
+                "exercise": "running",
+                "seconds": 1800
+              }
+            ],
+            "cool_down_seconds": 300
+          }
+        }
+      ]
+    }
+  ],
+  "progression": [
+    "Every session starts and ends with five minutes of brisk walking.",
+    "Run at a pace where you could still talk. Slower is fine.",
+    "Repeat a week if the last session felt too hard to finish.",
+    "Keep at least one rest day between sessions."
+  ]
+}
