@@ -1,0 +1,30 @@
+{
+  "metrics": [
+    {"id": "body-weight", "name": "Body weight", "kind": "measured", "unit": "weight", "description": "Weigh at the same time of day for comparable readings."},
+    {"id": "height", "name": "Height", "kind": "measured", "unit": "body-length", "description": "Standing height without shoes."},
+    {"id": "body-fat-percentage", "name": "Body fat", "kind": "measured", "unit": "percent", "description": "Share of body weight that is fat, from a smart scale, calipers or a scan."},
+    {"id": "waist", "name": "Waist", "kind": "measured", "unit": "body-length", "description": "Around the narrowest point of the torso, usually just above the navel."},
+    {"id": "hips", "name": "Hips", "kind": "measured", "unit": "body-length", "description": "Around the widest point of the hips and glutes."},
+    {"id": "chest", "name": "Chest", "kind": "measured", "unit": "body-length", "description": "Around the fullest part of the chest, arms relaxed."},
+    {"id": "neck", "name": "Neck", "kind": "measured", "unit": "body-length", "description": "Around the neck just below the larynx."},
+    {"id": "upper-arm", "name": "Upper arm", "kind": "measured", "unit": "body-length", "description": "Around the widest point of the upper arm."},
+    {"id": "thigh", "name": "Thigh", "kind": "measured", "unit": "body-length", "description": "Around the widest point of the thigh."},
+    {"id": "calf", "name": "Calf", "kind": "measured", "unit": "body-length", "description": "Around the widest point of the calf."},
+    {"id": "resting-heart-rate", "name": "Resting heart rate", "kind": "measured", "unit": "bpm", "description": "Beats per minute at rest, best taken just after waking."},
+    {
+      "id": "bmi", "name": "Body mass index", "kind": "derived", "unit": "kg/m2",
+      "description": "A rough screening number based on weight and height. It does not tell muscle from fat.",
+      "formula": "weight_kg / (height_m * height_m)",
+      "ranges": [
+        {"id": "underweight", "name": "Underweight", "min": null, "max": 18.5},
+        {"id": "healthy", "name": "Healthy weight", "min": 18.5, "max": 25},
+        {"id": "overweight", "name": "Overweight", "min": 25, "max": 30},
+        {"id": "obese", "name": "Obese", "min": 30, "max": null}
+      ]
+    },
+    {"id": "waist-to-hip-ratio", "name": "Waist-to-hip ratio", "kind": "derived", "unit": "ratio", "description": "Waist measurement divided by hip measurement.", "formula": "waist / hips"},
+    {"id": "max-heart-rate", "name": "Estimated max heart rate", "kind": "derived", "unit": "bpm", "description": "An age-based estimate. Individual values can differ by 10 beats or more.", "formula": "208 - 0.7 * age_years"},
+    {"id": "one-rep-max", "name": "Estimated one-rep max", "kind": "derived", "unit": "weight", "description": "Epley estimate of the most weight you could lift once, from a set of 2 to 10 reps.", "formula": "weight * (1 + reps / 30)"},
+    {"id": "training-volume", "name": "Training volume", "kind": "derived", "unit": "weight", "description": "Total weight moved in a set, exercise or workout.", "formula": "sum(weight * reps)"}
+  ]
+}
