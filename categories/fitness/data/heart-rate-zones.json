@@ -1,0 +1,10 @@
+{
+  "basis": "Percent of maximum heart rate. See max-heart-rate in body-metrics.json for an estimate.",
+  "zones": [
+    {"id": "zone-1", "name": "Zone 1: Very light", "min_percent": 50, "max_percent": 60, "feel": "Easy breathing, could keep going for hours.", "use": "Warm-ups, cool-downs and recovery days."},
+    {"id": "zone-2", "name": "Zone 2: Light", "min_percent": 60, "max_percent": 70, "feel": "Comfortable, can hold a conversation.", "use": "Building an aerobic base with long, easy sessions."},
+    {"id": "zone-3", "name": "Zone 3: Moderate", "min_percent": 70, "max_percent": 80, "feel": "Breathing harder, can speak in short sentences.", "use": "Steady runs and rides that build endurance."},
+    {"id": "zone-4", "name": "Zone 4: Hard", "min_percent": 80, "max_percent": 90, "feel": "Heavy breathing, only a few words at a time.", "use": "Tempo work and longer intervals."},
+    {"id": "zone-5", "name": "Zone 5: Maximum", "min_percent": 90, "max_percent": 100, "feel": "All-out, sustainable for a minute or two at most.", "use": "Short intervals and sprints."}
+  ]
+}
