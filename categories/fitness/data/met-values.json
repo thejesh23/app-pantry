@@ -1,0 +1,30 @@
+{
+  "formula": "kcal = met * body_weight_kg * duration_hours",
+  "note": "Approximate values in line with the 2011 Compendium of Physical Activities. One MET is the energy used at rest. Real energy use varies with fitness, age and body composition, so present results as estimates.",
+  "activities": [
+    {"id": "walking-moderate", "name": "Walking, about 5 km/h", "intensity": "light", "met": 3.5, "exercise": "walking"},
+    {"id": "walking-brisk", "name": "Walking, about 6.5 km/h", "intensity": "moderate", "met": 5.0, "exercise": "walking"},
+    {"id": "hiking", "name": "Hiking", "intensity": "moderate", "met": 6.0},
+    {"id": "running-8-kmh", "name": "Running, 8 km/h", "intensity": "vigorous", "met": 8.3, "exercise": "running"},
+    {"id": "running-10-kmh", "name": "Running, about 10 km/h", "intensity": "vigorous", "met": 9.8, "exercise": "running"},
+    {"id": "running-11-kmh", "name": "Running, about 11 km/h", "intensity": "vigorous", "met": 11.0, "exercise": "running"},
+    {"id": "running-13-kmh", "name": "Running, about 13 km/h", "intensity": "vigorous", "met": 11.8, "exercise": "running"},
+    {"id": "cycling-stationary-moderate", "name": "Stationary cycling, moderate", "intensity": "moderate", "met": 6.8, "exercise": "stationary-cycling"},
+    {"id": "cycling-stationary-vigorous", "name": "Stationary cycling, vigorous", "intensity": "vigorous", "met": 8.8, "exercise": "stationary-cycling"},
+    {"id": "rowing-moderate", "name": "Rowing machine, moderate", "intensity": "moderate", "met": 7.0, "exercise": "rowing"},
+    {"id": "rowing-vigorous", "name": "Rowing machine, vigorous", "intensity": "vigorous", "met": 8.5, "exercise": "rowing"},
+    {"id": "elliptical-moderate", "name": "Elliptical, moderate", "intensity": "moderate", "met": 5.0, "exercise": "elliptical"},
+    {"id": "jump-rope-moderate", "name": "Jump rope, moderate pace", "intensity": "vigorous", "met": 11.8, "exercise": "jump-rope"},
+    {"id": "stair-climbing", "name": "Stair climbing, fast", "intensity": "vigorous", "met": 8.8},
+    {"id": "swimming-moderate", "name": "Swimming laps, moderate", "intensity": "moderate", "met": 5.8},
+    {"id": "swimming-vigorous", "name": "Swimming laps, vigorous", "intensity": "vigorous", "met": 9.8},
+    {"id": "strength-training-moderate", "name": "Strength training, moderate", "intensity": "moderate", "met": 3.5},
+    {"id": "strength-training-vigorous", "name": "Strength training, vigorous", "intensity": "vigorous", "met": 6.0},
+    {"id": "circuit-training", "name": "Circuit training or HIIT", "intensity": "vigorous", "met": 8.0},
+    {"id": "calisthenics-moderate", "name": "Bodyweight exercises, moderate", "intensity": "moderate", "met": 3.8},
+    {"id": "calisthenics-vigorous", "name": "Bodyweight exercises, vigorous", "intensity": "vigorous", "met": 8.0},
+    {"id": "yoga", "name": "Yoga", "intensity": "light", "met": 2.5},
+    {"id": "pilates", "name": "Pilates", "intensity": "light", "met": 3.0},
+    {"id": "stretching", "name": "Stretching", "intensity": "light", "met": 2.3}
+  ]
+}
