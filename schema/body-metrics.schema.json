@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Body metrics",
+  "description": "Things an app can let a user log about their body, plus derived values with their formulas.",
+  "type": "object",
+  "required": ["metrics"],
+  "additionalProperties": false,
+  "properties": {
+    "metrics": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "kind", "unit", "description"],
+        "additionalProperties": false,
+        "properties": {
+          "id": {"$ref": "#/$defs/id"},
+          "name": {"type": "string", "minLength": 1},
+          "kind": {"enum": ["measured", "derived"]},
+          "unit": {"type": "string", "minLength": 1},
+          "description": {"type": "string", "minLength": 1},
+          "formula": {"type": "string", "minLength": 1},
+          "ranges": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": ["id", "name", "min", "max"],
+              "additionalProperties": false,
+              "properties": {
+                "id": {"$ref": "#/$defs/id"},
+                "name": {"type": "string", "minLength": 1},
+                "min": {"type": ["number", "null"]},
+                "max": {"type": ["number", "null"]}
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "$defs": {"id": {"type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"}}
+}
