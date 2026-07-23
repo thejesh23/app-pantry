@@ -1,0 +1,13 @@
+{
+  "bars": [
+    {"id": "olympic-bar", "name": "Olympic bar", "equipment": "barbell", "weight_kg": 20, "weight_lb": 45},
+    {"id": "womens-olympic-bar", "name": "Women's Olympic bar", "equipment": "barbell", "weight_kg": 15, "weight_lb": 35},
+    {"id": "technique-bar", "name": "Technique bar", "equipment": "barbell", "weight_kg": 7, "weight_lb": 15},
+    {"id": "ez-curl-bar", "name": "EZ curl bar", "equipment": "ez-bar", "weight_kg": 10, "weight_lb": 22},
+    {"id": "hex-bar", "name": "Trap bar", "equipment": "trap-bar", "weight_kg": 25, "weight_lb": 55}
+  ],
+  "plates": {
+    "kg": [25, 20, 15, 10, 5, 2.5, 1.25],
+    "lb": [45, 35, 25, 10, 5, 2.5]
+  }
+}
