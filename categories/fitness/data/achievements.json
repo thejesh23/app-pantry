@@ -1,0 +1,48 @@
+{
+  "tiers": [
+    {"id": "bronze", "name": "Bronze", "color": "#B4733A"},
+    {"id": "silver", "name": "Silver", "color": "#8A94A3"},
+    {"id": "gold", "name": "Gold", "color": "#D4A017"},
+    {"id": "platinum", "name": "Platinum", "color": "#3B82C4"}
+  ],
+  "metrics": [
+    {"id": "workouts-completed", "name": "Workouts completed", "description": "Total number of finished workouts."},
+    {"id": "streak-days", "name": "Streak", "description": "Consecutive days with at least one finished workout."},
+    {"id": "personal-records", "name": "Personal records", "description": "Number of times a best weight, reps, time or distance was beaten."},
+    {"id": "single-distance-km", "name": "Longest session", "description": "Distance covered in one run, walk, ride or row, in kilometres."},
+    {"id": "total-distance-km", "name": "Total distance", "description": "Distance covered across all sessions, in kilometres."},
+    {"id": "total-volume-kg", "name": "Total volume", "description": "Weight times reps summed over every logged set, in kilograms."},
+    {"id": "total-duration-hours", "name": "Time trained", "description": "Total workout time in hours."},
+    {"id": "early-workouts", "name": "Early workouts", "description": "Workouts started before 7 in the morning."},
+    {"id": "late-workouts", "name": "Late workouts", "description": "Workouts started after 9 in the evening."}
+  ],
+  "achievements": [
+    {"id": "first-workout", "name": "First Step", "description": "Finish your first workout.", "tier": "bronze", "metric": "workouts-completed", "threshold": 1, "label": "1"},
+    {"id": "workouts-10", "name": "Getting Going", "description": "Finish 10 workouts.", "tier": "bronze", "metric": "workouts-completed", "threshold": 10, "label": "10"},
+    {"id": "workouts-25", "name": "Regular", "description": "Finish 25 workouts.", "tier": "silver", "metric": "workouts-completed", "threshold": 25, "label": "25"},
+    {"id": "workouts-50", "name": "Committed", "description": "Finish 50 workouts.", "tier": "silver", "metric": "workouts-completed", "threshold": 50, "label": "50"},
+    {"id": "workouts-100", "name": "Centurion", "description": "Finish 100 workouts.", "tier": "gold", "metric": "workouts-completed", "threshold": 100, "label": "100"},
+    {"id": "workouts-250", "name": "Dedicated", "description": "Finish 250 workouts.", "tier": "gold", "metric": "workouts-completed", "threshold": 250, "label": "250"},
+    {"id": "workouts-500", "name": "Lifer", "description": "Finish 500 workouts.", "tier": "platinum", "metric": "workouts-completed", "threshold": 500, "label": "500"},
+    {"id": "streak-3", "name": "Three in a Row", "description": "Work out 3 days in a row.", "tier": "bronze", "metric": "streak-days", "threshold": 3, "label": "3d"},
+    {"id": "streak-7", "name": "Full Week", "description": "Work out 7 days in a row.", "tier": "bronze", "metric": "streak-days", "threshold": 7, "label": "7d"},
+    {"id": "streak-14", "name": "Fortnight", "description": "Work out 14 days in a row.", "tier": "silver", "metric": "streak-days", "threshold": 14, "label": "14d"},
+    {"id": "streak-30", "name": "Unbroken Month", "description": "Work out 30 days in a row.", "tier": "gold", "metric": "streak-days", "threshold": 30, "label": "30d"},
+    {"id": "streak-100", "name": "Hundred Days", "description": "Work out 100 days in a row.", "tier": "platinum", "metric": "streak-days", "threshold": 100, "label": "100d"},
+    {"id": "first-pr", "name": "New Best", "description": "Set your first personal record.", "tier": "bronze", "metric": "personal-records", "threshold": 1, "label": "PR"},
+    {"id": "pr-10", "name": "Record Breaker", "description": "Set 10 personal records.", "tier": "silver", "metric": "personal-records", "threshold": 10, "label": "10 PR"},
+    {"id": "pr-50", "name": "Always Improving", "description": "Set 50 personal records.", "tier": "gold", "metric": "personal-records", "threshold": 50, "label": "50 PR"},
+    {"id": "distance-5k", "name": "5K Finisher", "description": "Cover 5 km in one session.", "tier": "bronze", "metric": "single-distance-km", "threshold": 5, "label": "5K"},
+    {"id": "distance-10k", "name": "10K Finisher", "description": "Cover 10 km in one session.", "tier": "silver", "metric": "single-distance-km", "threshold": 10, "label": "10K"},
+    {"id": "distance-half-marathon", "name": "Half Marathoner", "description": "Cover 21.1 km in one session.", "tier": "gold", "metric": "single-distance-km", "threshold": 21.1, "label": "21K"},
+    {"id": "distance-marathon", "name": "Marathoner", "description": "Cover 42.2 km in one session.", "tier": "platinum", "metric": "single-distance-km", "threshold": 42.2, "label": "42K"},
+    {"id": "total-distance-100k", "name": "Hundred Kilometres", "description": "Cover 100 km in total.", "tier": "silver", "metric": "total-distance-km", "threshold": 100, "label": "100K"},
+    {"id": "volume-10-tonnes", "name": "Ten Tonnes", "description": "Lift 10,000 kg in total.", "tier": "bronze", "metric": "total-volume-kg", "threshold": 10000, "label": "10t"},
+    {"id": "volume-100-tonnes", "name": "Hundred Tonnes", "description": "Lift 100,000 kg in total.", "tier": "silver", "metric": "total-volume-kg", "threshold": 100000, "label": "100t"},
+    {"id": "volume-1000-tonnes", "name": "Thousand Tonnes", "description": "Lift 1,000,000 kg in total.", "tier": "gold", "metric": "total-volume-kg", "threshold": 1000000, "label": "1kt"},
+    {"id": "hours-10", "name": "Ten Hours In", "description": "Train for 10 hours in total.", "tier": "bronze", "metric": "total-duration-hours", "threshold": 10, "label": "10h"},
+    {"id": "hours-100", "name": "Hundred Hours", "description": "Train for 100 hours in total.", "tier": "gold", "metric": "total-duration-hours", "threshold": 100, "label": "100h"},
+    {"id": "early-bird", "name": "Early Bird", "description": "Start 5 workouts before 7 in the morning.", "tier": "bronze", "metric": "early-workouts", "threshold": 5, "label": "AM"},
+    {"id": "night-owl", "name": "Night Owl", "description": "Start 5 workouts after 9 in the evening.", "tier": "bronze", "metric": "late-workouts", "threshold": 5, "label": "PM"}
+  ]
+}
