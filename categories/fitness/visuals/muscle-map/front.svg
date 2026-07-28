@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 420" role="img" aria-label="Muscle map, front view">
+  <style>
+    .base { fill: #E2E5EA; }
+    .limb { fill: none; stroke: #E2E5EA; stroke-linecap: round; }
+    .muscle { fill: #AEB6C2; stroke: #FFFFFF; stroke-width: 1.5; stroke-linejoin: round; }
+    .muscle.active, .muscle:target { fill: #E5484D; }
+  </style>
+  <g id="body">
+    <ellipse class="base" cx="100" cy="30" rx="15" ry="19"/>
+    <path class="base" d="M70 64h60l8 22-10 60 6 52H66l6-52-10-60z"/>
+    <path class="limb" stroke-width="22" d="M60 82L46 200M140 82l14 118"/>
+    <path class="limb" stroke-width="30" d="M84 202l-3 186M116 202l3 186"/>
+    <ellipse class="base" cx="79" cy="402" rx="13" ry="7"/>
+    <ellipse class="base" cx="121" cy="402" rx="13" ry="7"/>
+  </g>
+  <g id="neck" class="muscle">
+    <title>Neck</title>
+    <path d="M92 50h16l3 14H89z"/>
+  </g>
+  <g id="traps" class="muscle">
+    <title>Traps</title>
+    <path d="M88 57L71 68h17z"/>
+    <path d="M88 57L71 68h17z" transform="matrix(-1 0 0 1 200 0)"/>
+  </g>
+  <g id="shoulders" class="muscle">
+    <title>Shoulders</title>
+    <ellipse cx="62" cy="82" rx="12" ry="15"/>
+    <ellipse cx="138" cy="82" rx="12" ry="15"/>
+  </g>
+  <g id="chest" class="muscle">
+    <title>Chest</title>
+    <path d="M98 72H78q-7 14-2 30q12 8 22 2z"/>
+    <path d="M98 72H78q-7 14-2 30q12 8 22 2z" transform="matrix(-1 0 0 1 200 0)"/>
+  </g>
+  <g id="biceps" class="muscle">
+    <title>Biceps</title>
+    <ellipse cx="57" cy="120" rx="9" ry="20" transform="rotate(6 57 120)"/>
+    <ellipse cx="143" cy="120" rx="9" ry="20" transform="rotate(-6 143 120)"/>
+  </g>
+  <g id="forearms" class="muscle">
+    <title>Forearms</title>
+    <ellipse cx="50" cy="168" rx="8" ry="22" transform="rotate(7 50 168)"/>
+    <ellipse cx="150" cy="168" rx="8" ry="22" transform="rotate(-7 150 168)"/>
+  </g>
+  <g id="abs" class="muscle">
+    <title>Abs</title>
+    <path d="M88 108h24q3 32 0 62q-12 8-24 0q-3-30 0-62z"/>
+  </g>
+  <g id="obliques" class="muscle">
+    <title>Obliques</title>
+    <path d="M85 108l-9-3q-3 34 3 64l6 3q-3-32 0-64z"/>
+    <path d="M85 108l-9-3q-3 34 3 64l6 3q-3-32 0-64z" transform="matrix(-1 0 0 1 200 0)"/>
+  </g>
+  <g id="hip-flexors" class="muscle">
+    <title>Hip flexors</title>
+    <path d="M80 176q9 6 18 6v14q-12-2-19-8z"/>
+    <path d="M80 176q9 6 18 6v14q-12-2-19-8z" transform="matrix(-1 0 0 1 200 0)"/>
+  </g>
+  <g id="abductors" class="muscle">
+    <title>Abductors</title>
+    <path d="M76 174l-6 2q-3 14-1 28l8-4q-3-12-1-26z"/>
+    <path d="M76 174l-6 2q-3 14-1 28l8-4q-3-12-1-26z" transform="matrix(-1 0 0 1 200 0)"/>
+  </g>
+  <g id="quadriceps" class="muscle">
+    <title>Quadriceps</title>
+    <path d="M70 208q-4 44 4 86h17q5-44-1-90q-10-6-20 4z"/>
+    <path d="M70 208q-4 44 4 86h17q5-44-1-90q-10-6-20 4z" transform="matrix(-1 0 0 1 200 0)"/>
+  </g>
+  <g id="adductors" class="muscle">
+    <title>Adductors</title>
+    <path d="M93 200l6-4v64q-5-28-6-60z"/>
+    <path d="M93 200l6-4v64q-5-28-6-60z" transform="matrix(-1 0 0 1 200 0)"/>
+  </g>
+  <g id="calves" class="muscle">
+    <title>Calves</title>
+    <path d="M73 314q-5 32 3 66h11q7-34 4-66q-9-5-18 0z"/>
+    <path d="M73 314q-5 32 3 66h11q7-34 4-66q-9-5-18 0z" transform="matrix(-1 0 0 1 200 0)"/>
+  </g>
+</svg>
