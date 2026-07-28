@@ -1,10 +1,12 @@
 """Shared helpers for the validation checks. Standard library only."""
 
+import fnmatch
 import json
+import os
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-SKIP_DIRS = {".git", "node_modules", "__pycache__"}
+SKIP_DIRS = {"node_modules", "__pycache__"}
 
 
 def rel(path):
@@ -13,10 +15,15 @@ def rel(path):
 
 
 def walk(pattern):
-    """Yield repo files matching a glob suffix such as '*.json', sorted."""
-    for path in sorted(ROOT.rglob(pattern)):
-        if not SKIP_DIRS.intersection(path.relative_to(ROOT).parts):
-            yield path
+    """Yield repo files matching a glob such as '*.json', sorted.
+
+    Hidden directories (.git, .scratch) and SKIP_DIRS are never entered.
+    """
+    found = []
+    for folder, dirs, files in os.walk(ROOT):
+        dirs[:] = [d for d in dirs if d not in SKIP_DIRS and not d.startswith(".")]
+        found += [Path(folder) / name for name in files if fnmatch.fnmatch(name, pattern)]
+    return sorted(found)
 
 
 def load_json(path):
