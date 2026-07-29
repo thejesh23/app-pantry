@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" role="img" aria-label="An empty calendar with one day marked">
+  <title>No history yet</title>
+  <ellipse cx="120" cy="96" rx="98" ry="64" fill="#EEF2FF"/>
+  <rect x="68" y="40" width="104" height="104" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <path d="M68 66V52a12 12 0 0 1 12-12h80a12 12 0 0 1 12 12v14z" fill="#2563EB"/>
+  <path d="M92 32v16M148 32v16" fill="none" stroke="#1E293B" stroke-width="5" stroke-linecap="round"/>
+  <g fill="#E2E8F0">
+    <circle cx="90" cy="86" r="6"/><circle cx="110" cy="86" r="6"/><circle cx="130" cy="86" r="6"/><circle cx="150" cy="86" r="6"/>
+    <circle cx="90" cy="106" r="6"/><circle cx="110" cy="106" r="6"/><circle cx="150" cy="106" r="6"/>
+    <circle cx="90" cy="126" r="6"/><circle cx="110" cy="126" r="6"/><circle cx="130" cy="126" r="6"/><circle cx="150" cy="126" r="6"/>
+  </g>
+  <circle cx="130" cy="106" r="8" fill="#F97316"/>
+  <path d="M126 106l3 3 5-6" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
