@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" role="img" aria-label="A dumbbell waiting to be picked up">
+  <title>No workouts yet</title>
+  <ellipse cx="120" cy="96" rx="98" ry="64" fill="#EEF2FF"/>
+  <ellipse cx="120" cy="148" rx="62" ry="6" fill="#C7D2FE"/>
+  <g transform="rotate(-18 120 96)">
+    <rect x="76" y="90" width="88" height="12" rx="6" fill="#94A3B8"/>
+    <rect x="62" y="68" width="18" height="56" rx="7" fill="#2563EB"/>
+    <rect x="47" y="79" width="13" height="34" rx="6" fill="#1D4ED8"/>
+    <rect x="160" y="68" width="18" height="56" rx="7" fill="#2563EB"/>
+    <rect x="180" y="79" width="13" height="34" rx="6" fill="#1D4ED8"/>
+  </g>
+  <path d="M50 40v12M44 46h12M196 44v10M191 49h10" fill="none" stroke="#F97316" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="72" cy="30" r="3" fill="#FDBA74"/>
+  <circle cx="178" cy="30" r="4" fill="#FDBA74"/>
+</svg>
