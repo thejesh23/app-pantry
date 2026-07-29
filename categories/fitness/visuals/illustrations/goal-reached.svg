@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" role="img" aria-label="An arrow in the centre of a target with confetti">
+  <title>Goal reached</title>
+  <ellipse cx="120" cy="96" rx="98" ry="64" fill="#EEF2FF"/>
+  <circle cx="112" cy="98" r="52" fill="#2563EB"/>
+  <circle cx="112" cy="98" r="38" fill="#FFFFFF"/>
+  <circle cx="112" cy="98" r="24" fill="#2563EB"/>
+  <circle cx="112" cy="98" r="10" fill="#FFFFFF"/>
+  <path d="M112 98l56-50" fill="none" stroke="#1E293B" stroke-width="5" stroke-linecap="round"/>
+  <path d="M160 34l6 16 18 2-16 12z" fill="#F97316"/>
+  <g fill="#F97316">
+    <rect x="40" y="38" width="8" height="8" rx="2" transform="rotate(20 44 42)"/>
+    <rect x="196" y="96" width="8" height="8" rx="2" transform="rotate(-15 200 100)"/>
+  </g>
+  <g fill="#FBBF24">
+    <circle cx="58" cy="140" r="4"/><circle cx="190" cy="140" r="4"/><circle cx="70" cy="28" r="3"/>
+  </g>
+</svg>
