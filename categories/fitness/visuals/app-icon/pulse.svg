@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-label="App icon: heart with pulse line">
+  <title>App icon: pulse</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FB7185"/>
+      <stop offset="1" stop-color="#BE123C"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#bg)"/>
+  <path d="M512 820C250 620 180 500 180 384a180 180 0 0 1 332-96 180 180 0 0 1 332 96c0 116-70 236-332 436z" fill="#FFFFFF"/>
+  <path d="M150 520h210l60-120 110 250 70-130h274" fill="none" stroke="#E11D48" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
