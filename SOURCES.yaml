@@ -11,3 +11,11 @@
 #
 # The format is a flat list of "key: value" entries so the validator can read
 # it without a YAML library. Keep it that way.
+
+- path: third_party/free-exercise-db/exercises.json
+  source: https://raw.githubusercontent.com/yuhonas/free-exercise-db/f00c92c7dcf1216a928a52c3706c7ce8e2f71ed5/dist/exercises.json
+  project: https://github.com/yuhonas/free-exercise-db
+  licence: Unlicense
+  licence_file: LICENSES/free-exercise-db-UNLICENSE.txt
+  retrieved: 2026-11-25
+  modified: no
