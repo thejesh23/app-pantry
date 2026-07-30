@@ -1,0 +1,13 @@
+# Every file under third_party/ is listed here, one entry per file.
+#
+# Fields:
+#   path          file in this repo
+#   source        URL it was copied from, pinned to a commit
+#   project       upstream project home page
+#   licence       SPDX identifier
+#   licence_file  the licence text, under LICENSES/
+#   retrieved     date it was copied (YYYY-MM-DD)
+#   modified      "no" if the file is byte-for-byte the upstream copy
+#
+# The format is a flat list of "key: value" entries so the validator can read
+# it without a YAML library. Keep it that way.
