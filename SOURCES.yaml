@@ -123,3 +123,19 @@
   licence_file: LICENSES/lucide-LICENSE.txt
   retrieved: 2026-11-25
   modified: no
+
+- path: third_party/lucide/target.svg
+  source: https://raw.githubusercontent.com/lucide-icons/lucide/9fcde889d8ed0c6f739cff76e086c27e072e83ec/icons/target.svg
+  project: https://lucide.dev
+  licence: MIT
+  licence_file: LICENSES/lucide-LICENSE.txt
+  retrieved: 2026-11-25
+  modified: no
+
+- path: third_party/lucide/moon.svg
+  source: https://raw.githubusercontent.com/lucide-icons/lucide/9fcde889d8ed0c6f739cff76e086c27e072e83ec/icons/moon.svg
+  project: https://lucide.dev
+  licence: MIT
+  licence_file: LICENSES/lucide-LICENSE.txt
+  retrieved: 2026-11-25
+  modified: no
