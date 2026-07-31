@@ -99,3 +99,27 @@
   licence_file: LICENSES/lucide-LICENSE.txt
   retrieved: 2026-11-25
   modified: no
+
+- path: third_party/lucide/heart-pulse.svg
+  source: https://raw.githubusercontent.com/lucide-icons/lucide/9fcde889d8ed0c6f739cff76e086c27e072e83ec/icons/heart-pulse.svg
+  project: https://lucide.dev
+  licence: ISC
+  licence_file: LICENSES/lucide-LICENSE.txt
+  retrieved: 2026-11-25
+  modified: no
+
+- path: third_party/lucide/activity.svg
+  source: https://raw.githubusercontent.com/lucide-icons/lucide/9fcde889d8ed0c6f739cff76e086c27e072e83ec/icons/activity.svg
+  project: https://lucide.dev
+  licence: ISC
+  licence_file: LICENSES/lucide-LICENSE.txt
+  retrieved: 2026-11-25
+  modified: no
+
+- path: third_party/lucide/droplet.svg
+  source: https://raw.githubusercontent.com/lucide-icons/lucide/9fcde889d8ed0c6f739cff76e086c27e072e83ec/icons/droplet.svg
+  project: https://lucide.dev
+  licence: ISC
+  licence_file: LICENSES/lucide-LICENSE.txt
+  retrieved: 2026-11-25
+  modified: no
