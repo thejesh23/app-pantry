@@ -19,3 +19,43 @@
   licence_file: LICENSES/free-exercise-db-UNLICENSE.txt
   retrieved: 2026-11-25
   modified: no
+
+- path: third_party/lucide/dumbbell.svg
+  source: https://raw.githubusercontent.com/lucide-icons/lucide/9fcde889d8ed0c6f739cff76e086c27e072e83ec/icons/dumbbell.svg
+  project: https://lucide.dev
+  licence: ISC
+  licence_file: LICENSES/lucide-LICENSE.txt
+  retrieved: 2026-11-25
+  modified: no
+
+- path: third_party/lucide/weight.svg
+  source: https://raw.githubusercontent.com/lucide-icons/lucide/9fcde889d8ed0c6f739cff76e086c27e072e83ec/icons/weight.svg
+  project: https://lucide.dev
+  licence: ISC
+  licence_file: LICENSES/lucide-LICENSE.txt
+  retrieved: 2026-11-25
+  modified: no
+
+- path: third_party/lucide/scale.svg
+  source: https://raw.githubusercontent.com/lucide-icons/lucide/9fcde889d8ed0c6f739cff76e086c27e072e83ec/icons/scale.svg
+  project: https://lucide.dev
+  licence: ISC
+  licence_file: LICENSES/lucide-LICENSE.txt
+  retrieved: 2026-11-25
+  modified: no
+
+- path: third_party/lucide/medal.svg
+  source: https://raw.githubusercontent.com/lucide-icons/lucide/9fcde889d8ed0c6f739cff76e086c27e072e83ec/icons/medal.svg
+  project: https://lucide.dev
+  licence: ISC
+  licence_file: LICENSES/lucide-LICENSE.txt
+  retrieved: 2026-11-25
+  modified: no
+
+- path: third_party/lucide/trophy.svg
+  source: https://raw.githubusercontent.com/lucide-icons/lucide/9fcde889d8ed0c6f739cff76e086c27e072e83ec/icons/trophy.svg
+  project: https://lucide.dev
+  licence: ISC
+  licence_file: LICENSES/lucide-LICENSE.txt
+  retrieved: 2026-11-25
+  modified: no
