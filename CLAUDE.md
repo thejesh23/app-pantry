@@ -7,9 +7,11 @@ later under `platforms/`.
 ## Rules
 
 - Run `make validate` before every commit. It must pass with no errors.
-- The JSON and SVG files are the source of truth. Generated files
-  (`manifest.json`, `preview.html`, badges) are rebuilt by scripts, never
-  edited by hand.
+- The JSON and SVG files are the source of truth. Generated files are
+  rebuilt by scripts, never edited by hand: `make badges` after changing
+  `achievements.json`, then `make index` after changing any data or visual.
+- A check is one file in `scripts/checks/` with a `run()` that returns error
+  strings. Add a rule by adding a file.
 - Scripts use the Python standard library only (system Python is 3.9).
 - Ids are lowercase kebab-case and never change once added. Apps store them.
 - Every reference must resolve: an exercise's muscles and equipment must exist
