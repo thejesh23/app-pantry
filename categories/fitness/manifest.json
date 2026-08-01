@@ -1,0 +1,2880 @@
+{
+  "category": "fitness",
+  "generated_by": "scripts/build_index.py",
+  "counts": {
+    "exercises": 135,
+    "workouts": 14,
+    "programs": 5,
+    "muscles": 19,
+    "equipment": 28,
+    "achievements": 27,
+    "visuals": {
+      "app-icon": 4,
+      "badges": 27,
+      "icons": 51,
+      "illustrations": 5,
+      "muscle-map": 2
+    }
+  },
+  "data_files": [
+    {
+      "path": "data/achievements.json",
+      "collections": {
+        "tiers": 4,
+        "metrics": 9,
+        "achievements": 27
+      }
+    },
+    {
+      "path": "data/barbell-loading.json",
+      "collections": {
+        "bars": 5
+      }
+    },
+    {
+      "path": "data/body-metrics.json",
+      "collections": {
+        "metrics": 16
+      }
+    },
+    {
+      "path": "data/equipment.json",
+      "collections": {
+        "kinds": 6,
+        "equipment": 28
+      }
+    },
+    {
+      "path": "data/exercise-categories.json",
+      "collections": {
+        "categories": 5,
+        "mechanics": 2,
+        "forces": 3,
+        "levels": 3,
+        "tracking_types": 4
+      }
+    },
+    {
+      "path": "data/exercises/back.json",
+      "collections": {
+        "exercises": 10
+      }
+    },
+    {
+      "path": "data/exercises/biceps.json",
+      "collections": {
+        "exercises": 7
+      }
+    },
+    {
+      "path": "data/exercises/calves.json",
+      "collections": {
+        "exercises": 4
+      }
+    },
+    {
+      "path": "data/exercises/cardio.json",
+      "collections": {
+        "exercises": 10
+      }
+    },
+    {
+      "path": "data/exercises/chest.json",
+      "collections": {
+        "exercises": 9
+      }
+    },
+    {
+      "path": "data/exercises/core.json",
+      "collections": {
+        "exercises": 12
+      }
+    },
+    {
+      "path": "data/exercises/forearms.json",
+      "collections": {
+        "exercises": 5
+      }
+    },
+    {
+      "path": "data/exercises/full-body.json",
+      "collections": {
+        "exercises": 9
+      }
+    },
+    {
+      "path": "data/exercises/glutes.json",
+      "collections": {
+        "exercises": 8
+      }
+    },
+    {
+      "path": "data/exercises/hamstrings.json",
+      "collections": {
+        "exercises": 7
+      }
+    },
+    {
+      "path": "data/exercises/mobility.json",
+      "collections": {
+        "exercises": 9
+      }
+    },
+    {
+      "path": "data/exercises/plyometric.json",
+      "collections": {
+        "exercises": 8
+      }
+    },
+    {
+      "path": "data/exercises/quads.json",
+      "collections": {
+        "exercises": 11
+      }
+    },
+    {
+      "path": "data/exercises/shoulders.json",
+      "collections": {
+        "exercises": 8
+      }
+    },
+    {
+      "path": "data/exercises/stretching.json",
+      "collections": {
+        "exercises": 11
+      }
+    },
+    {
+      "path": "data/exercises/triceps.json",
+      "collections": {
+        "exercises": 7
+      }
+    },
+    {
+      "path": "data/heart-rate-zones.json",
+      "collections": {
+        "zones": 5
+      }
+    },
+    {
+      "path": "data/met-values.json",
+      "collections": {
+        "activities": 24
+      }
+    },
+    {
+      "path": "data/muscles.json",
+      "collections": {
+        "regions": 3,
+        "groups": 7,
+        "muscles": 19
+      }
+    },
+    {
+      "path": "data/programs/beginner-strength.json",
+      "collections": {
+        "phases": 2,
+        "progression": 4
+      }
+    },
+    {
+      "path": "data/programs/home-bodyweight.json",
+      "collections": {
+        "phases": 1,
+        "progression": 4
+      }
+    },
+    {
+      "path": "data/programs/push-pull-legs.json",
+      "collections": {
+        "phases": 1,
+        "progression": 4
+      }
+    },
+    {
+      "path": "data/programs/upper-lower-split.json",
+      "collections": {
+        "phases": 1,
+        "progression": 3
+      }
+    },
+    {
+      "path": "data/programs/walk-to-run-5k.json",
+      "collections": {
+        "phases": 9,
+        "progression": 4
+      }
+    },
+    {
+      "path": "data/units.json",
+      "collections": {
+        "quantities": 5,
+        "systems": 2
+      }
+    },
+    {
+      "path": "data/workouts/bodyweight-basics.json",
+      "collections": {
+        "blocks": 3
+      }
+    },
+    {
+      "path": "data/workouts/core-express.json",
+      "collections": {
+        "blocks": 1
+      }
+    },
+    {
+      "path": "data/workouts/dumbbell-full-body.json",
+      "collections": {
+        "blocks": 3
+      }
+    },
+    {
+      "path": "data/workouts/full-body-a.json",
+      "collections": {
+        "blocks": 3
+      }
+    },
+    {
+      "path": "data/workouts/full-body-b.json",
+      "collections": {
+        "blocks": 3
+      }
+    },
+    {
+      "path": "data/workouts/hiit-20.json",
+      "collections": {
+        "blocks": 3
+      }
+    },
+    {
+      "path": "data/workouts/leg-day.json",
+      "collections": {
+        "blocks": 3
+      }
+    },
+    {
+      "path": "data/workouts/lower-body.json",
+      "collections": {
+        "blocks": 3
+      }
+    },
+    {
+      "path": "data/workouts/morning-mobility.json",
+      "collections": {
+        "blocks": 1
+      }
+    },
+    {
+      "path": "data/workouts/post-workout-stretch.json",
+      "collections": {
+        "blocks": 1
+      }
+    },
+    {
+      "path": "data/workouts/pull-day.json",
+      "collections": {
+        "blocks": 3
+      }
+    },
+    {
+      "path": "data/workouts/push-day.json",
+      "collections": {
+        "blocks": 3
+      }
+    },
+    {
+      "path": "data/workouts/seven-minute-circuit.json",
+      "collections": {
+        "blocks": 1
+      }
+    },
+    {
+      "path": "data/workouts/upper-body.json",
+      "collections": {
+        "blocks": 3
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "pull-up",
+      "name": "Pull-Up",
+      "group": "back",
+      "category": "strength",
+      "level": "intermediate",
+      "equipment": [
+        "pull-up-bar"
+      ],
+      "primary_muscles": [
+        "lats"
+      ]
+    },
+    {
+      "id": "chin-up",
+      "name": "Chin-Up",
+      "group": "back",
+      "category": "strength",
+      "level": "intermediate",
+      "equipment": [
+        "pull-up-bar"
+      ],
+      "primary_muscles": [
+        "lats",
+        "biceps"
+      ]
+    },
+    {
+      "id": "lat-pulldown",
+      "name": "Lat Pulldown",
+      "group": "back",
+      "category": "strength",
+      "level": "beginner",
+      "equipment": [
+        "cable-machine"
+      ],
+      "primary_muscles": [
+        "lats"
+      ]
+    },
+    {
+      "id": "barbell-row",
+      "name": "Barbell Row",
+      "group": "back",
+      "category": "strength",
+      "level": "intermediate",
+      "equipment": [
+        "barbell"
+      ],
+      "primary_muscles": [
+        "middle-back",
+        "lats"
+      ]
+    },
+    {
+      "id": "dumbbell-row",
+      "name": "Dumbbell Row",
+      "group": "back",
+      "category": "strength",
+      "level": "beginner",
+      "equipment": [
+        "dumbbell",
+        "bench"
+      ],
+      "primary_muscles": [
+        "lats",
+        "middle-back"
+      ]
+    },
+    {
+      "id": "seated-cable-row",
+      "name": "Seated Cable Row",
+      "group": "back",
+      "category": "strength",
+      "level": "beginner",
+      "equipment": [
+        "cable-machine"
+      ],
+      "primary_muscles": [
+        "middle-back"
+      ]
+    },
+    {
+      "id": "inverted-row",
+      "name": "Inverted Row",
+      "group": "back",
+      "category": "strength",
+      "level": "beginner",
+      "equipment": [
+        "bodyweight",
+        "smith-machine"
+      ],
+      "primary_muscles": [
+        "middle-back"
+      ]
+    },
+    {
+      "id": "face-pull",
+      "name": "Face Pull",
+      "group": "back",
+      "category": "strength",
+      "level": "beginner",
+      "equipment": [
+        "cable-machine"
+      ],
+      "primary_muscles": [
+        "shoulders",
+        "middle-back"
+      ]
+    },
+    {
+      "id": "barbell-shrug",
+      "name": "Barbell Shrug",
+      "group": "back",
+      "category": "strength",
+      "level": "beginner",
+      "equipment": [
+        "barbell"
+      ],
+      "primary_muscles": [
+        "traps"
+      ]
+    },
+    {
+      "id": "straight-arm-pulldown",
+      "name": "Straight-Arm Pulldown",
+      "group": "back",
+      "category": "strength",
+      "level": "beginner",
+      "equipment": [
+        "cable-machine"
+      ],
+      "primary_muscles": [
+        "lats"
+      ]
+    },
+    {
+      "id": "barbell-curl",
+      "name": "Barbell Curl",
+      "group": "biceps",
+      "category": "strength",
+      "level": "beginner",
+      "equipment": [
+        "barbell"
+      ],
+      "primary_muscles": [
+        "biceps"
+      ]
+    },
+    {
+      "id": "dumbbell-curl",
+      "name": "Dumbbell Curl",
+      "group": "biceps",
+      "category": "strength",
+      "level": "beginner",
+      "equipment": [
+        "dumbbell"
+      ],
+      "primary_muscles": [
+        "biceps"
+      ]
+    },
+    {
+      "id": "hammer-curl",
+      "name": "Hammer Curl",
+      "group": "biceps",
+      "category": "strength",
+      "level": "beginner",
+      "equipment": [
+        "dumbbell"
+      ],
+      "primary_muscles": [
+        "biceps",
+        "forearms"
+      ]
+    },
+    {
+      "id": "incline-dumbbell-curl",
+      "name": "Incline Dumbbell Curl",
+      "group": "biceps",
+      "category": "strength",
+      "level": "intermediate",
+      "equipment": [
+        "dumbbell",
+        "bench"
+      ],
+      "primary_muscles": [
+        "biceps"
+      ]
+    },
+    {
+      "id": "preacher-curl",
+      "name": "Preacher Curl",
+      "group": "biceps",
+      "category": "strength",
+      "level": "beginner",
+      "equipment": [
+        "ez-bar",
+        "bench"
+      ],
+      "primary_muscles": [
+        "biceps"
+      ]
+    },
+    {
+      "id": "concentration-curl",
+      "name": "Concentration Curl",
+      "group": "biceps",
+      "category": "strength",
+      "level": "beginner",
+      "equipment": [
+        "dumbbell",
+        "bench"
+      ],
+      "primary_muscles": [
+        "biceps"
+      ]
+    },
+    {
+      "id": "cable-curl",
+      "name": "Cable Curl",
+      "group": "biceps",
+      "category": "strength",
+      "level": "beginner",
+      "equipment": [
+        "cable-machine"
+      ],
+      "primary_muscles": [
+        "biceps"
+      ]
+    },
+    {
+      "id": "standing-calf-raise",
+      "name": "Standing Calf Raise",
+      "group": "calves",
+      "category": "strength",
+      "level": "beginner",
+      "equipment": [
+        "bodyweight"
+      ],
+      "primary_muscles": [
+        "calves"
+      ]
+    },
+    {
+      "id": "single-leg-calf-raise",
+      "name": "Single-Leg Calf Raise",
+      "group": "calves",
+      "category": "strength",
+      "level": "intermediate",
+      "equipment": [
+        "bodyweight"
+      ],
+      "primary_muscles": [
+        "calves"
+      ]
+    },
+    {
+      "id": "seated-calf-raise",
+      "name": "Seated Calf Raise",
+      "group": "calves",
+      "category": "strength",
+      "level": "beginner",
+      "equipment": [
+        "machine"
+      ],
+      "primary_muscles": [
+        "calves"
+      ]
+    },
+    {
+      "id": "leg-press-calf-raise",
+      "name": "Leg Press Calf Raise",
+      "group": "calves",
+      "category": "strength",
+      "level": "beginner",
+      "equipment": [
+        "machine"
+      ],
+      "primary_muscles": [
+        "calves"
+      ]
+    },
+    {
+      "id": "running",
+      "name": "Running",
+      "group": "cardio",
+      "category": "cardio",
+      "level": "beginner",
+      "equipment": [
+        "bodyweight"
+      ],
+      "primary_muscles": [
+        "quadriceps",
+        "calves"
+      ]
+    },
+    {
+      "id": "treadmill-run",
+      "name": "Treadmill Run",
+      "group": "cardio",
+      "category": "cardio",
+      "level": "beginner",
+      "equipment": [
+        "treadmill"
+      ],
+      "primary_muscles": [
+        "quadriceps",
+        "calves"
+      ]
+    },
+    {
+      "id": "walking",
+      "name": "Walking",
+      "group": "cardio",
+      "category": "cardio",
+      "level": "beginner",
+      "equipment": [
+        "bodyweight"
+      ],
+      "primary_muscles": [
+        "quadriceps",
+        "calves"
+      ]
+    },
+    {
+      "id": "stationary-cycling",
+      "name": "Stationary Cycling",
+      "group": "cardio",
+      "category": "cardio",
+      "level": "beginner",
+      "equipment": [
+        "stationary-bike"
+      ],
+      "primary_muscles": [
+        "quadriceps"
+      ]
+    },
+    {
+      "id": "rowing",
+      "name": "Rowing",
+      "group": "cardio",
+      "category": "cardio",
+      "level": "beginner",
+      "equipment": [
+        "rowing-machine"
+      ],
+      "primary_muscles": [
+        "middle-back",
+        "quadriceps"
+      ]
+    },
+    {
+      "id": "elliptical",
+      "name": "Elliptical",
+      "group": "cardio",
+      "category": "cardio",
+      "level": "beginner",
+      "equipment": [
+        "elliptical"
+      ],
+      "primary_muscles": [
+        "quadriceps",
+        "glutes"
+      ]
+    },
+    {
+      "id": "jump-rope",
+      "name": "Jump Rope",
+      "group": "cardio",
+      "category": "cardio",
+      "level": "beginner",
+      "equipment": [
+        "jump-rope"
+      ],
+      "primary_muscles": [
+        "calves"
+      ]
+    },
+    {
+      "id": "jumping-jack",
+      "name": "Jumping Jack",
+      "group": "cardio",
+      "category": "cardio",
+      "level": "beginner",
+      "equipment": [
+        "bodyweight"
+      ],
+      "primary_muscles": [
+        "calves",
+        "shoulders"
+      ]
+    },
+    {
+      "id": "high-knees",
+      "name": "High Knees",
+      "group": "cardio",
+      "category": "cardio",
+      "level": "beginner",
+      "equipment": [
+        "bodyweight"
+      ],
+      "primary_muscles": [
+        "hip-flexors",
+        "quadriceps"
+      ]
+    },
+    {
+      "id": "butt-kick",
+      "name": "Butt Kick",
+      "group": "cardio",
+      "category": "cardio",
+      "level": "beginner",
+      "equipment": [
+        "bodyweight"
+      ],
+      "primary_muscles": [
+        "hamstrings"
+      ]
+    },
+    {
+      "id": "barbell-bench-press",
+      "name": "Barbell Bench Press",
+      "group": "chest",
+      "category": "strength",
+      "level": "intermediate",
+      "equipment": [
+        "barbell",
+        "bench"
+      ],
+      "primary_muscles": [
+        "chest"
+      ]
+    },
+    {
+      "id": "dumbbell-bench-press",
+      "name": "Dumbbell Bench Press",
+      "group": "chest",
+      "category": "strength",
+      "level": "beginner",
+      "equipment": [
+        "dumbbell",
+        "bench"
+      ],
+      "primary_muscles": [
+        "chest"
+      ]
+    },
+    {
+      "id": "incline-dumbbell-press",
+      "name": "Incline Dumbbell Press",
+      "group": "chest",
+      "category": "strength",
+      "level": "beginner",
+      "equipment": [
+        "dumbbell",
+        "bench"
+      ],
+      "primary_muscles": [
+        "chest"
+      ]
+    },
+    {
+      "id": "push-up",
+      "name": "Push-Up",
+      "group": "chest",
+      "category": "strength",
+      "level": "beginner",
+      "equipment": [
+        "bodyweight"
+      ],
+      "primary_muscles": [
+        "chest"
+      ]
+    },
+    {
+      "id": "incline-push-up",
+      "name": "Incline Push-Up",
+      "group": "chest",
+      "category": "strength",
+      "level": "beginner",
+      "equipment": [
+        "bodyweight",
+        "bench"
+      ],
+      "primary_muscles": [
+        "chest"
+      ]
+    },
+    {
+      "id": "dumbbell-fly",
+      "name": "Dumbbell Fly",
+      "group": "chest",
+      "category": "strength",
+      "level": "beginner",
+      "equipment": [
+        "dumbbell",
+        "bench"
+      ],
+      "primary_muscles": [
+        "chest"
+      ]
+    },
+    {
+      "id": "cable-crossover",
+      "name": "Cable Crossover",
+      "group": "chest",
+      "category": "strength",
+      "level": "intermediate",
+      "equipment": [
+        "cable-machine"
+      ],
+      "primary_muscles": [
+        "chest"
+      ]
+    },
+    {
+      "id": "chest-dip",
+      "name": "Chest Dip",
+      "group": "chest",
+      "category": "strength",
+      "level": "intermediate",
+      "equipment": [
+        "dip-bars"
+      ],
+      "primary_muscles": [
+        "chest"
+      ]
+    },
+    {
+      "id": "machine-chest-press",
+      "name": "Machine Chest Press",
+      "group": "chest",
+      "category": "strength",
+      "level": "beginner",
+      "equipment": [
+        "machine"
+      ],
+      "primary_muscles": [
+        "chest"
+      ]
+    },
+    {
+      "id": "plank",
+      "name": "Plank",
+      "group": "core",
+      "category": "strength",
+      "level": "beginner",
+      "equipment": [
+        "bodyweight"
+      ],
+      "primary_muscles": [
+        "abs"
+      ]
+    },
+    {
+      "id": "side-plank",
+      "name": "Side Plank",
+      "group": "core",
+      "category": "strength",
+      "level": "beginner",
+      "equipment": [
+        "bodyweight"
+      ],
+      "primary_muscles": [
+        "obliques"
+      ]
+    },
+    {
+      "id": "crunch",
+      "name": "Crunch",
+      "group": "core",
+      "category": "strength",
+      "level": "beginner",
+      "equipment": [
+        "bodyweight"
+      ],
+      "primary_muscles": [
+        "abs"
+      ]
+    },
+    {
+      "id": "bicycle-crunch",
+      "name": "Bicycle Crunch",
+      "group": "core",
+      "category": "strength",
+      "level": "beginner",
+      "equipment": [
+        "bodyweight"
+      ],
+      "primary_muscles": [
+        "abs",
+        "obliques"
+      ]
+    },
+    {
+      "id": "lying-leg-raise",
+      "name": "Lying Leg Raise",
+      "group": "core",
+      "category": "strength",
+      "level": "beginner",
+      "equipment": [
+        "bodyweight"
+      ],
+      "primary_muscles": [
+        "abs"
+      ]
+    },
+    {
+      "id": "hanging-leg-raise",
+      "name": "Hanging Leg Raise",
+      "group": "core",
+      "category": "strength",
+      "level": "advanced",
+      "equipment": [
+        "pull-up-bar"
+      ],
+      "primary_muscles": [
+        "abs"
+      ]
+    },
+    {
+      "id": "russian-twist",
+      "name": "Russian Twist",
+      "group": "core",
+      "category": "strength",
+      "level": "beginner",
+      "equipment": [
+        "bodyweight"
+      ],
+      "primary_muscles": [
+        "obliques"
+      ]
+    },
+    {
+      "id": "mountain-climber",
+      "name": "Mountain Climber",
+      "group": "core",
+      "category": "cardio",
+      "level": "beginner",
+      "equipment": [
+        "bodyweight"
+      ],
+      "primary_muscles": [
+        "abs"
+      ]
+    },
+    {
+      "id": "dead-bug",
+      "name": "Dead Bug",
+      "group": "core",
+      "category": "strength",
+      "level": "beginner",
+      "equipment": [
+        "bodyweight"
+      ],
+      "primary_muscles": [
+        "abs"
+      ]
+    },
+    {
+      "id": "bird-dog",
+      "name": "Bird Dog",
+      "group": "core",
+      "category": "strength",
+      "level": "beginner",
+      "equipment": [
+        "bodyweight"
+      ],
+      "primary_muscles": [
+        "lower-back"
+      ]
+    },
+    {
+      "id": "ab-wheel-rollout",
+      "name": "Ab Wheel Rollout",
+      "group": "core",
+      "category": "strength",
+      "level": "advanced",
+      "equipment": [
+        "ab-wheel"
+      ],
+      "primary_muscles": [
+        "abs"
+      ]
+    },
+    {
+      "id": "hollow-hold",
+      "name": "Hollow Hold",
+      "group": "core",
+      "category": "strength",
+      "level": "intermediate",
+      "equipment": [
+        "bodyweight"
+      ],
+      "primary_muscles": [
+        "abs"
+      ]
+    },
+    {
+      "id": "wrist-curl",
+      "name": "Wrist Curl",
+      "group": "forearms",
+      "category": "strength",
+      "level": "beginner",
+      "equipment": [
+        "dumbbell",
+        "bench"
+      ],
+      "primary_muscles": [
+        "forearms"
+      ]
+    },
+    {
+      "id": "reverse-wrist-curl",
+      "name": "Reverse Wrist Curl",
+      "group": "forearms",
+      "category": "strength",
+      "level": "beginner",
+      "equipment": [
+        "dumbbell",
+        "bench"
+      ],
+      "primary_muscles": [
+        "forearms"
+      ]
+    },
+    {
+      "id": "reverse-curl",
+      "name": "Reverse Curl",
+      "group": "forearms",
+      "category": "strength",
+      "level": "beginner",
+      "equipment": [
+        "ez-bar"
+      ],
+      "primary_muscles": [
+        "forearms"
+      ]
+    },
+    {
+      "id": "farmers-carry",
+      "name": "Farmer's Carry",
+      "group": "forearms",
+      "category": "strength",
+      "level": "beginner",
+      "equipment": [
+        "dumbbell"
+      ],
+      "primary_muscles": [
+        "forearms"
+      ]
+    },
+    {
+      "id": "dead-hang",
+      "name": "Dead Hang",
+      "group": "forearms",
+      "category": "strength",
+      "level": "beginner",
+      "equipment": [
+        "pull-up-bar"
+      ],
+      "primary_muscles": [
+        "forearms"
+      ]
+    },
+    {
+      "id": "deadlift",
+      "name": "Deadlift",
+      "group": "full-body",
+      "category": "strength",
+      "level": "intermediate",
+      "equipment": [
+        "barbell"
+      ],
+      "primary_muscles": [
+        "hamstrings",
+        "glutes",
+        "lower-back"
+      ]
+    },
+    {
+      "id": "trap-bar-deadlift",
+      "name": "Trap Bar Deadlift",
+      "group": "full-body",
+      "category": "strength",
+      "level": "beginner",
+      "equipment": [
+        "trap-bar"
+      ],
+      "primary_muscles": [
+        "quadriceps",
+        "glutes",
+        "hamstrings"
+      ]
+    },
+    {
+      "id": "kettlebell-swing",
+      "name": "Kettlebell Swing",
+      "group": "full-body",
+      "category": "strength",
+      "level": "intermediate",
+      "equipment": [
+        "kettlebell"
+      ],
+      "primary_muscles": [
+        "glutes",
+        "hamstrings"
+      ]
+    },
+    {
+      "id": "burpee",
+      "name": "Burpee",
+      "group": "full-body",
+      "category": "plyometric",
+      "level": "intermediate",
+      "equipment": [
+        "bodyweight"
+      ],
+      "primary_muscles": [
+        "quadriceps",
+        "chest"
+      ]
+    },
+    {
+      "id": "thruster",
+      "name": "Thruster",
+      "group": "full-body",
+      "category": "strength",
+      "level": "intermediate",
+      "equipment": [
+        "dumbbell"
+      ],
+      "primary_muscles": [
+        "quadriceps",
+        "shoulders",
+        "glutes"
+      ]
+    },
+    {
+      "id": "clean-and-press",
+      "name": "Dumbbell Clean and Press",
+      "group": "full-body",
+      "category": "strength",
+      "level": "advanced",
+      "equipment": [
+        "dumbbell"
+      ],
+      "primary_muscles": [
+        "shoulders",
+        "glutes",
+        "quadriceps"
+      ]
+    },
+    {
+      "id": "turkish-get-up",
+      "name": "Turkish Get-Up",
+      "group": "full-body",
+      "category": "strength",
+      "level": "advanced",
+      "equipment": [
+        "kettlebell"
+      ],
+      "primary_muscles": [
+        "shoulders",
+        "abs"
+      ]
+    },
+    {
+      "id": "bear-crawl",
+      "name": "Bear Crawl",
+      "group": "full-body",
+      "category": "strength",
+      "level": "beginner",
+      "equipment": [
+        "bodyweight"
+      ],
+      "primary_muscles": [
+        "shoulders",
+        "abs"
+      ]
+    },
+    {
+      "id": "push-up-rotation",
+      "name": "Push-Up with Rotation",
+      "group": "full-body",
+      "category": "strength",
+      "level": "intermediate",
+      "equipment": [
+        "bodyweight"
+      ],
+      "primary_muscles": [
+        "chest",
+        "obliques"
+      ]
+    },
+    {
+      "id": "hip-thrust",
+      "name": "Hip Thrust",
+      "group": "glutes",
+      "category": "strength",
+      "level": "intermediate",
+      "equipment": [
+        "barbell",
+        "bench"
+      ],
+      "primary_muscles": [
+        "glutes"
+      ]
+    },
+    {
+      "id": "glute-bridge",
+      "name": "Glute Bridge",
+      "group": "glutes",
+      "category": "strength",
+      "level": "beginner",
+      "equipment": [
+        "bodyweight"
+      ],
+      "primary_muscles": [
+        "glutes"
+      ]
+    },
+    {
+      "id": "single-leg-glute-bridge",
+      "name": "Single-Leg Glute Bridge",
+      "group": "glutes",
+      "category": "strength",
+      "level": "intermediate",
+      "equipment": [
+        "bodyweight"
+      ],
+      "primary_muscles": [
+        "glutes"
+      ]
+    },
+    {
+      "id": "cable-kickback",
+      "name": "Cable Kickback",
+      "group": "glutes",
+      "category": "strength",
+      "level": "beginner",
+      "equipment": [
+        "cable-machine"
+      ],
+      "primary_muscles": [
+        "glutes"
+      ]
+    },
+    {
+      "id": "donkey-kick",
+      "name": "Donkey Kick",
+      "group": "glutes",
+      "category": "strength",
+      "level": "beginner",
+      "equipment": [
+        "bodyweight"
+      ],
+      "primary_muscles": [
+        "glutes"
+      ]
+    },
+    {
+      "id": "fire-hydrant",
+      "name": "Fire Hydrant",
+      "group": "glutes",
+      "category": "strength",
+      "level": "beginner",
+      "equipment": [
+        "bodyweight"
+      ],
+      "primary_muscles": [
+        "abductors"
+      ]
+    },
+    {
+      "id": "clamshell",
+      "name": "Clamshell",
+      "group": "glutes",
+      "category": "strength",
+      "level": "beginner",
+      "equipment": [
+        "bodyweight"
+      ],
+      "primary_muscles": [
+        "abductors"
+      ]
+    },
+    {
+      "id": "banded-lateral-walk",
+      "name": "Banded Lateral Walk",
+      "group": "glutes",
+      "category": "strength",
+      "level": "beginner",
+      "equipment": [
+        "resistance-band"
+      ],
+      "primary_muscles": [
+        "abductors"
+      ]
+    },
+    {
+      "id": "romanian-deadlift",
+      "name": "Romanian Deadlift",
+      "group": "hamstrings",
+      "category": "strength",
+      "level": "intermediate",
+      "equipment": [
+        "barbell"
+      ],
+      "primary_muscles": [
+        "hamstrings",
+        "glutes"
+      ]
+    },
+    {
+      "id": "single-leg-romanian-deadlift",
+      "name": "Single-Leg Romanian Deadlift",
+      "group": "hamstrings",
+      "category": "strength",
+      "level": "intermediate",
+      "equipment": [
+        "dumbbell"
+      ],
+      "primary_muscles": [
+        "hamstrings",
+        "glutes"
+      ]
+    },
+    {
+      "id": "lying-leg-curl",
+      "name": "Lying Leg Curl",
+      "group": "hamstrings",
+      "category": "strength",
+      "level": "beginner",
+      "equipment": [
+        "machine"
+      ],
+      "primary_muscles": [
+        "hamstrings"
+      ]
+    },
+    {
+      "id": "seated-leg-curl",
+      "name": "Seated Leg Curl",
+      "group": "hamstrings",
+      "category": "strength",
+      "level": "beginner",
+      "equipment": [
+        "machine"
+      ],
+      "primary_muscles": [
+        "hamstrings"
+      ]
+    },
+    {
+      "id": "good-morning",
+      "name": "Good Morning",
+      "group": "hamstrings",
+      "category": "strength",
+      "level": "advanced",
+      "equipment": [
+        "barbell",
+        "squat-rack"
+      ],
+      "primary_muscles": [
+        "hamstrings",
+        "lower-back"
+      ]
+    },
+    {
+      "id": "nordic-curl",
+      "name": "Nordic Curl",
+      "group": "hamstrings",
+      "category": "strength",
+      "level": "advanced",
+      "equipment": [
+        "bodyweight"
+      ],
+      "primary_muscles": [
+        "hamstrings"
+      ]
+    },
+    {
+      "id": "stability-ball-leg-curl",
+      "name": "Stability Ball Leg Curl",
+      "group": "hamstrings",
+      "category": "strength",
+      "level": "intermediate",
+      "equipment": [
+        "stability-ball"
+      ],
+      "primary_muscles": [
+        "hamstrings"
+      ]
+    },
+    {
+      "id": "cat-cow",
+      "name": "Cat-Cow",
+      "group": "mobility",
+      "category": "mobility",
+      "level": "beginner",
+      "equipment": [
+        "bodyweight"
+      ],
+      "primary_muscles": [
+        "lower-back"
+      ]
+    },
+    {
+      "id": "worlds-greatest-stretch",
+      "name": "World's Greatest Stretch",
+      "group": "mobility",
+      "category": "mobility",
+      "level": "beginner",
+      "equipment": [
+        "bodyweight"
+      ],
+      "primary_muscles": [
+        "hip-flexors",
+        "hamstrings"
+      ]
+    },
+    {
+      "id": "ninety-ninety-hip-switch",
+      "name": "90/90 Hip Switch",
+      "group": "mobility",
+      "category": "mobility",
+      "level": "beginner",
+      "equipment": [
+        "bodyweight"
+      ],
+      "primary_muscles": [
+        "glutes",
+        "abductors"
+      ]
+    },
+    {
+      "id": "open-book",
+      "name": "Open Book",
+      "group": "mobility",
+      "category": "mobility",
+      "level": "beginner",
+      "equipment": [
+        "bodyweight"
+      ],
+      "primary_muscles": [
+        "middle-back"
+      ]
+    },
+    {
+      "id": "arm-circle",
+      "name": "Arm Circle",
+      "group": "mobility",
+      "category": "mobility",
+      "level": "beginner",
+      "equipment": [
+        "bodyweight"
+      ],
+      "primary_muscles": [
+        "shoulders"
+      ]
+    },
+    {
+      "id": "leg-swing",
+      "name": "Leg Swing",
+      "group": "mobility",
+      "category": "mobility",
+      "level": "beginner",
+      "equipment": [
+        "bodyweight"
+      ],
+      "primary_muscles": [
+        "hip-flexors",
+        "hamstrings"
+      ]
+    },
+    {
+      "id": "deep-squat-hold",
+      "name": "Deep Squat Hold",
+      "group": "mobility",
+      "category": "mobility",
+      "level": "beginner",
+      "equipment": [
+        "bodyweight"
+      ],
+      "primary_muscles": [
+        "adductors",
+        "glutes"
+      ]
+    },
+    {
+      "id": "band-pass-through",
+      "name": "Band Pass-Through",
+      "group": "mobility",
+      "category": "mobility",
+      "level": "beginner",
+      "equipment": [
+        "resistance-band"
+      ],
+      "primary_muscles": [
+        "shoulders"
+      ]
+    },
+    {
+      "id": "inchworm",
+      "name": "Inchworm",
+      "group": "mobility",
+      "category": "mobility",
+      "level": "beginner",
+      "equipment": [
+        "bodyweight"
+      ],
+      "primary_muscles": [
+        "hamstrings",
+        "abs"
+      ]
+    },
+    {
+      "id": "box-jump",
+      "name": "Box Jump",
+      "group": "plyometric",
+      "category": "plyometric",
+      "level": "intermediate",
+      "equipment": [
+        "plyo-box"
+      ],
+      "primary_muscles": [
+        "quadriceps",
+        "glutes"
+      ]
+    },
+    {
+      "id": "squat-jump",
+      "name": "Squat Jump",
+      "group": "plyometric",
+      "category": "plyometric",
+      "level": "beginner",
+      "equipment": [
+        "bodyweight"
+      ],
+      "primary_muscles": [
+        "quadriceps",
+        "glutes"
+      ]
+    },
+    {
+      "id": "jump-lunge",
+      "name": "Jump Lunge",
+      "group": "plyometric",
+      "category": "plyometric",
+      "level": "intermediate",
+      "equipment": [
+        "bodyweight"
+      ],
+      "primary_muscles": [
+        "quadriceps",
+        "glutes"
+      ]
+    },
+    {
+      "id": "broad-jump",
+      "name": "Broad Jump",
+      "group": "plyometric",
+      "category": "plyometric",
+      "level": "intermediate",
+      "equipment": [
+        "bodyweight"
+      ],
+      "primary_muscles": [
+        "quadriceps",
+        "glutes"
+      ]
+    },
+    {
+      "id": "tuck-jump",
+      "name": "Tuck Jump",
+      "group": "plyometric",
+      "category": "plyometric",
+      "level": "advanced",
+      "equipment": [
+        "bodyweight"
+      ],
+      "primary_muscles": [
+        "quadriceps",
+        "hip-flexors"
+      ]
+    },
+    {
+      "id": "skater-jump",
+      "name": "Skater Jump",
+      "group": "plyometric",
+      "category": "plyometric",
+      "level": "beginner",
+      "equipment": [
+        "bodyweight"
+      ],
+      "primary_muscles": [
+        "glutes",
+        "quadriceps"
+      ]
+    },
+    {
+      "id": "clap-push-up",
+      "name": "Clap Push-Up",
+      "group": "plyometric",
+      "category": "plyometric",
+      "level": "advanced",
+      "equipment": [
+        "bodyweight"
+      ],
+      "primary_muscles": [
+        "chest"
+      ]
+    },
+    {
+      "id": "medicine-ball-slam",
+      "name": "Medicine Ball Slam",
+      "group": "plyometric",
+      "category": "plyometric",
+      "level": "beginner",
+      "equipment": [
+        "medicine-ball"
+      ],
+      "primary_muscles": [
+        "abs",
+        "lats"
+      ]
+    },
+    {
+      "id": "back-squat",
+      "name": "Back Squat",
+      "group": "quads",
+      "category": "strength",
+      "level": "intermediate",
+      "equipment": [
+        "barbell",
+        "squat-rack"
+      ],
+      "primary_muscles": [
+        "quadriceps",
+        "glutes"
+      ]
+    },
+    {
+      "id": "front-squat",
+      "name": "Front Squat",
+      "group": "quads",
+      "category": "strength",
+      "level": "advanced",
+      "equipment": [
+        "barbell",
+        "squat-rack"
+      ],
+      "primary_muscles": [
+        "quadriceps"
+      ]
+    },
+    {
+      "id": "goblet-squat",
+      "name": "Goblet Squat",
+      "group": "quads",
+      "category": "strength",
+      "level": "beginner",
+      "equipment": [
+        "dumbbell"
+      ],
+      "primary_muscles": [
+        "quadriceps",
+        "glutes"
+      ]
+    },
+    {
+      "id": "bodyweight-squat",
+      "name": "Bodyweight Squat",
+      "group": "quads",
+      "category": "strength",
+      "level": "beginner",
+      "equipment": [
+        "bodyweight"
+      ],
+      "primary_muscles": [
+        "quadriceps",
+        "glutes"
+      ]
+    },
+    {
+      "id": "leg-press",
+      "name": "Leg Press",
+      "group": "quads",
+      "category": "strength",
+      "level": "beginner",
+      "equipment": [
+        "machine"
+      ],
+      "primary_muscles": [
+        "quadriceps",
+        "glutes"
+      ]
+    },
+    {
+      "id": "leg-extension",
+      "name": "Leg Extension",
+      "group": "quads",
+      "category": "strength",
+      "level": "beginner",
+      "equipment": [
+        "machine"
+      ],
+      "primary_muscles": [
+        "quadriceps"
+      ]
+    },
+    {
+      "id": "forward-lunge",
+      "name": "Forward Lunge",
+      "group": "quads",
+      "category": "strength",
+      "level": "beginner",
+      "equipment": [
+        "bodyweight"
+      ],
+      "primary_muscles": [
+        "quadriceps",
+        "glutes"
+      ]
+    },
+    {
+      "id": "reverse-lunge",
+      "name": "Reverse Lunge",
+      "group": "quads",
+      "category": "strength",
+      "level": "beginner",
+      "equipment": [
+        "bodyweight"
+      ],
+      "primary_muscles": [
+        "quadriceps",
+        "glutes"
+      ]
+    },
+    {
+      "id": "bulgarian-split-squat",
+      "name": "Bulgarian Split Squat",
+      "group": "quads",
+      "category": "strength",
+      "level": "intermediate",
+      "equipment": [
+        "dumbbell",
+        "bench"
+      ],
+      "primary_muscles": [
+        "quadriceps",
+        "glutes"
+      ]
+    },
+    {
+      "id": "step-up",
+      "name": "Step-Up",
+      "group": "quads",
+      "category": "strength",
+      "level": "beginner",
+      "equipment": [
+        "bodyweight",
+        "plyo-box"
+      ],
+      "primary_muscles": [
+        "quadriceps",
+        "glutes"
+      ]
+    },
+    {
+      "id": "wall-sit",
+      "name": "Wall Sit",
+      "group": "quads",
+      "category": "strength",
+      "level": "beginner",
+      "equipment": [
+        "bodyweight"
+      ],
+      "primary_muscles": [
+        "quadriceps"
+      ]
+    },
+    {
+      "id": "overhead-press",
+      "name": "Overhead Press",
+      "group": "shoulders",
+      "category": "strength",
+      "level": "intermediate",
+      "equipment": [
+        "barbell"
+      ],
+      "primary_muscles": [
+        "shoulders"
+      ]
+    },
+    {
+      "id": "dumbbell-shoulder-press",
+      "name": "Dumbbell Shoulder Press",
+      "group": "shoulders",
+      "category": "strength",
+      "level": "beginner",
+      "equipment": [
+        "dumbbell"
+      ],
+      "primary_muscles": [
+        "shoulders"
+      ]
+    },
+    {
+      "id": "arnold-press",
+      "name": "Arnold Press",
+      "group": "shoulders",
+      "category": "strength",
+      "level": "intermediate",
+      "equipment": [
+        "dumbbell"
+      ],
+      "primary_muscles": [
+        "shoulders"
+      ]
+    },
+    {
+      "id": "lateral-raise",
+      "name": "Lateral Raise",
+      "group": "shoulders",
+      "category": "strength",
+      "level": "beginner",
+      "equipment": [
+        "dumbbell"
+      ],
+      "primary_muscles": [
+        "shoulders"
+      ]
+    },
+    {
+      "id": "front-raise",
+      "name": "Front Raise",
+      "group": "shoulders",
+      "category": "strength",
+      "level": "beginner",
+      "equipment": [
+        "dumbbell"
+      ],
+      "primary_muscles": [
+        "shoulders"
+      ]
+    },
+    {
+      "id": "reverse-fly",
+      "name": "Reverse Fly",
+      "group": "shoulders",
+      "category": "strength",
+      "level": "beginner",
+      "equipment": [
+        "dumbbell"
+      ],
+      "primary_muscles": [
+        "shoulders"
+      ]
+    },
+    {
+      "id": "pike-push-up",
+      "name": "Pike Push-Up",
+      "group": "shoulders",
+      "category": "strength",
+      "level": "intermediate",
+      "equipment": [
+        "bodyweight"
+      ],
+      "primary_muscles": [
+        "shoulders"
+      ]
+    },
+    {
+      "id": "upright-row",
+      "name": "Upright Row",
+      "group": "shoulders",
+      "category": "strength",
+      "level": "intermediate",
+      "equipment": [
+        "barbell"
+      ],
+      "primary_muscles": [
+        "shoulders",
+        "traps"
+      ]
+    },
+    {
+      "id": "standing-hamstring-stretch",
+      "name": "Standing Hamstring Stretch",
+      "group": "stretching",
+      "category": "stretching",
+      "level": "beginner",
+      "equipment": [
+        "bodyweight"
+      ],
+      "primary_muscles": [
+        "hamstrings"
+      ]
+    },
+    {
+      "id": "standing-quad-stretch",
+      "name": "Standing Quad Stretch",
+      "group": "stretching",
+      "category": "stretching",
+      "level": "beginner",
+      "equipment": [
+        "bodyweight"
+      ],
+      "primary_muscles": [
+        "quadriceps"
+      ]
+    },
+    {
+      "id": "wall-calf-stretch",
+      "name": "Wall Calf Stretch",
+      "group": "stretching",
+      "category": "stretching",
+      "level": "beginner",
+      "equipment": [
+        "bodyweight"
+      ],
+      "primary_muscles": [
+        "calves"
+      ]
+    },
+    {
+      "id": "kneeling-hip-flexor-stretch",
+      "name": "Kneeling Hip Flexor Stretch",
+      "group": "stretching",
+      "category": "stretching",
+      "level": "beginner",
+      "equipment": [
+        "bodyweight"
+      ],
+      "primary_muscles": [
+        "hip-flexors"
+      ]
+    },
+    {
+      "id": "pigeon-pose",
+      "name": "Pigeon Pose",
+      "group": "stretching",
+      "category": "stretching",
+      "level": "intermediate",
+      "equipment": [
+        "bodyweight"
+      ],
+      "primary_muscles": [
+        "glutes"
+      ]
+    },
+    {
+      "id": "figure-four-stretch",
+      "name": "Figure-Four Stretch",
+      "group": "stretching",
+      "category": "stretching",
+      "level": "beginner",
+      "equipment": [
+        "bodyweight"
+      ],
+      "primary_muscles": [
+        "glutes"
+      ]
+    },
+    {
+      "id": "childs-pose",
+      "name": "Child's Pose",
+      "group": "stretching",
+      "category": "stretching",
+      "level": "beginner",
+      "equipment": [
+        "bodyweight"
+      ],
+      "primary_muscles": [
+        "lower-back"
+      ]
+    },
+    {
+      "id": "cobra-stretch",
+      "name": "Cobra Stretch",
+      "group": "stretching",
+      "category": "stretching",
+      "level": "beginner",
+      "equipment": [
+        "bodyweight"
+      ],
+      "primary_muscles": [
+        "abs"
+      ]
+    },
+    {
+      "id": "doorway-chest-stretch",
+      "name": "Doorway Chest Stretch",
+      "group": "stretching",
+      "category": "stretching",
+      "level": "beginner",
+      "equipment": [
+        "bodyweight"
+      ],
+      "primary_muscles": [
+        "chest"
+      ]
+    },
+    {
+      "id": "overhead-triceps-stretch",
+      "name": "Overhead Triceps Stretch",
+      "group": "stretching",
+      "category": "stretching",
+      "level": "beginner",
+      "equipment": [
+        "bodyweight"
+      ],
+      "primary_muscles": [
+        "triceps"
+      ]
+    },
+    {
+      "id": "neck-side-stretch",
+      "name": "Neck Side Stretch",
+      "group": "stretching",
+      "category": "stretching",
+      "level": "beginner",
+      "equipment": [
+        "bodyweight"
+      ],
+      "primary_muscles": [
+        "neck"
+      ]
+    },
+    {
+      "id": "close-grip-bench-press",
+      "name": "Close-Grip Bench Press",
+      "group": "triceps",
+      "category": "strength",
+      "level": "intermediate",
+      "equipment": [
+        "barbell",
+        "bench"
+      ],
+      "primary_muscles": [
+        "triceps"
+      ]
+    },
+    {
+      "id": "triceps-pushdown",
+      "name": "Triceps Pushdown",
+      "group": "triceps",
+      "category": "strength",
+      "level": "beginner",
+      "equipment": [
+        "cable-machine"
+      ],
+      "primary_muscles": [
+        "triceps"
+      ]
+    },
+    {
+      "id": "overhead-triceps-extension",
+      "name": "Overhead Triceps Extension",
+      "group": "triceps",
+      "category": "strength",
+      "level": "beginner",
+      "equipment": [
+        "dumbbell"
+      ],
+      "primary_muscles": [
+        "triceps"
+      ]
+    },
+    {
+      "id": "skull-crusher",
+      "name": "Skull Crusher",
+      "group": "triceps",
+      "category": "strength",
+      "level": "intermediate",
+      "equipment": [
+        "ez-bar",
+        "bench"
+      ],
+      "primary_muscles": [
+        "triceps"
+      ]
+    },
+    {
+      "id": "bench-dip",
+      "name": "Bench Dip",
+      "group": "triceps",
+      "category": "strength",
+      "level": "beginner",
+      "equipment": [
+        "bodyweight",
+        "bench"
+      ],
+      "primary_muscles": [
+        "triceps"
+      ]
+    },
+    {
+      "id": "diamond-push-up",
+      "name": "Diamond Push-Up",
+      "group": "triceps",
+      "category": "strength",
+      "level": "intermediate",
+      "equipment": [
+        "bodyweight"
+      ],
+      "primary_muscles": [
+        "triceps"
+      ]
+    },
+    {
+      "id": "triceps-kickback",
+      "name": "Triceps Kickback",
+      "group": "triceps",
+      "category": "strength",
+      "level": "beginner",
+      "equipment": [
+        "dumbbell"
+      ],
+      "primary_muscles": [
+        "triceps"
+      ]
+    }
+  ],
+  "workouts": [
+    {
+      "id": "bodyweight-basics",
+      "name": "Bodyweight Basics",
+      "level": "beginner",
+      "goal": "general",
+      "duration_minutes": 25,
+      "exercises": 11,
+      "equipment": [
+        "bench"
+      ]
+    },
+    {
+      "id": "core-express",
+      "name": "Core Express",
+      "level": "beginner",
+      "goal": "general",
+      "duration_minutes": 12,
+      "exercises": 6,
+      "equipment": []
+    },
+    {
+      "id": "dumbbell-full-body",
+      "name": "Dumbbell Full Body",
+      "level": "beginner",
+      "goal": "general",
+      "duration_minutes": 40,
+      "exercises": 12,
+      "equipment": [
+        "dumbbell"
+      ]
+    },
+    {
+      "id": "full-body-a",
+      "name": "Full Body A",
+      "level": "beginner",
+      "goal": "general",
+      "duration_minutes": 40,
+      "exercises": 11,
+      "equipment": [
+        "bench",
+        "cable-machine",
+        "dumbbell"
+      ]
+    },
+    {
+      "id": "full-body-b",
+      "name": "Full Body B",
+      "level": "beginner",
+      "goal": "general",
+      "duration_minutes": 40,
+      "exercises": 11,
+      "equipment": [
+        "bench",
+        "cable-machine",
+        "dumbbell",
+        "machine"
+      ]
+    },
+    {
+      "id": "hiit-20",
+      "name": "20-Minute HIIT",
+      "level": "intermediate",
+      "goal": "fat-loss",
+      "duration_minutes": 20,
+      "exercises": 11,
+      "equipment": []
+    },
+    {
+      "id": "leg-day",
+      "name": "Leg Day",
+      "level": "intermediate",
+      "goal": "muscle",
+      "duration_minutes": 60,
+      "exercises": 12,
+      "equipment": [
+        "barbell",
+        "machine",
+        "squat-rack"
+      ]
+    },
+    {
+      "id": "lower-body",
+      "name": "Lower Body",
+      "level": "intermediate",
+      "goal": "strength",
+      "duration_minutes": 55,
+      "exercises": 11,
+      "equipment": [
+        "barbell",
+        "bench",
+        "dumbbell",
+        "machine",
+        "pull-up-bar",
+        "squat-rack"
+      ]
+    },
+    {
+      "id": "morning-mobility",
+      "name": "Morning Mobility",
+      "level": "beginner",
+      "goal": "mobility",
+      "duration_minutes": 10,
+      "exercises": 7,
+      "equipment": []
+    },
+    {
+      "id": "post-workout-stretch",
+      "name": "Post-Workout Stretch",
+      "level": "beginner",
+      "goal": "mobility",
+      "duration_minutes": 8,
+      "exercises": 8,
+      "equipment": []
+    },
+    {
+      "id": "pull-day",
+      "name": "Pull Day",
+      "level": "intermediate",
+      "goal": "muscle",
+      "duration_minutes": 55,
+      "exercises": 11,
+      "equipment": [
+        "barbell",
+        "cable-machine",
+        "dumbbell",
+        "pull-up-bar",
+        "smith-machine"
+      ]
+    },
+    {
+      "id": "push-day",
+      "name": "Push Day",
+      "level": "intermediate",
+      "goal": "muscle",
+      "duration_minutes": 55,
+      "exercises": 11,
+      "equipment": [
+        "barbell",
+        "bench",
+        "cable-machine",
+        "dumbbell",
+        "resistance-band"
+      ]
+    },
+    {
+      "id": "seven-minute-circuit",
+      "name": "Seven-Minute Circuit",
+      "level": "beginner",
+      "goal": "fat-loss",
+      "duration_minutes": 7,
+      "exercises": 12,
+      "equipment": [
+        "bench",
+        "plyo-box"
+      ]
+    },
+    {
+      "id": "upper-body",
+      "name": "Upper Body",
+      "level": "intermediate",
+      "goal": "strength",
+      "duration_minutes": 55,
+      "exercises": 11,
+      "equipment": [
+        "barbell",
+        "bench",
+        "cable-machine",
+        "dumbbell",
+        "ez-bar",
+        "resistance-band"
+      ]
+    }
+  ],
+  "programs": [
+    {
+      "id": "beginner-strength",
+      "name": "Beginner Strength",
+      "level": "beginner",
+      "goal": "strength",
+      "weeks": 8,
+      "days_per_week": 3
+    },
+    {
+      "id": "home-bodyweight",
+      "name": "Home Bodyweight Start",
+      "level": "beginner",
+      "goal": "general",
+      "weeks": 4,
+      "days_per_week": 5
+    },
+    {
+      "id": "push-pull-legs",
+      "name": "Push Pull Legs",
+      "level": "intermediate",
+      "goal": "muscle",
+      "weeks": 6,
+      "days_per_week": 6
+    },
+    {
+      "id": "upper-lower-split",
+      "name": "Upper/Lower Split",
+      "level": "intermediate",
+      "goal": "strength",
+      "weeks": 8,
+      "days_per_week": 4
+    },
+    {
+      "id": "walk-to-run-5k",
+      "name": "Walk to Run 5K",
+      "level": "beginner",
+      "goal": "endurance",
+      "weeks": 9,
+      "days_per_week": 3
+    }
+  ],
+  "visuals": [
+    {
+      "path": "visuals/app-icon/dumbbell.svg",
+      "kind": "app-icon",
+      "name": "dumbbell",
+      "view_box": "0 0 1024 1024"
+    },
+    {
+      "path": "visuals/app-icon/flame.svg",
+      "kind": "app-icon",
+      "name": "flame",
+      "view_box": "0 0 1024 1024"
+    },
+    {
+      "path": "visuals/app-icon/pulse.svg",
+      "kind": "app-icon",
+      "name": "pulse",
+      "view_box": "0 0 1024 1024"
+    },
+    {
+      "path": "visuals/app-icon/splash.svg",
+      "kind": "app-icon",
+      "name": "splash",
+      "view_box": "0 0 1290 2796"
+    },
+    {
+      "path": "visuals/badges/distance-10k.svg",
+      "kind": "badges",
+      "name": "distance-10k",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/distance-5k.svg",
+      "kind": "badges",
+      "name": "distance-5k",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/distance-half-marathon.svg",
+      "kind": "badges",
+      "name": "distance-half-marathon",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/distance-marathon.svg",
+      "kind": "badges",
+      "name": "distance-marathon",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/early-bird.svg",
+      "kind": "badges",
+      "name": "early-bird",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/first-pr.svg",
+      "kind": "badges",
+      "name": "first-pr",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/first-workout.svg",
+      "kind": "badges",
+      "name": "first-workout",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/hours-10.svg",
+      "kind": "badges",
+      "name": "hours-10",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/hours-100.svg",
+      "kind": "badges",
+      "name": "hours-100",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/night-owl.svg",
+      "kind": "badges",
+      "name": "night-owl",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/pr-10.svg",
+      "kind": "badges",
+      "name": "pr-10",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/pr-50.svg",
+      "kind": "badges",
+      "name": "pr-50",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/streak-100.svg",
+      "kind": "badges",
+      "name": "streak-100",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/streak-14.svg",
+      "kind": "badges",
+      "name": "streak-14",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/streak-3.svg",
+      "kind": "badges",
+      "name": "streak-3",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/streak-30.svg",
+      "kind": "badges",
+      "name": "streak-30",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/streak-7.svg",
+      "kind": "badges",
+      "name": "streak-7",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/total-distance-100k.svg",
+      "kind": "badges",
+      "name": "total-distance-100k",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/volume-10-tonnes.svg",
+      "kind": "badges",
+      "name": "volume-10-tonnes",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/volume-100-tonnes.svg",
+      "kind": "badges",
+      "name": "volume-100-tonnes",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/volume-1000-tonnes.svg",
+      "kind": "badges",
+      "name": "volume-1000-tonnes",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/workouts-10.svg",
+      "kind": "badges",
+      "name": "workouts-10",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/workouts-100.svg",
+      "kind": "badges",
+      "name": "workouts-100",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/workouts-25.svg",
+      "kind": "badges",
+      "name": "workouts-25",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/workouts-250.svg",
+      "kind": "badges",
+      "name": "workouts-250",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/workouts-50.svg",
+      "kind": "badges",
+      "name": "workouts-50",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/workouts-500.svg",
+      "kind": "badges",
+      "name": "workouts-500",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/icons/activities/cycling.svg",
+      "kind": "icons/activities",
+      "name": "cycling",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/activities/hiit.svg",
+      "kind": "icons/activities",
+      "name": "hiit",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/activities/rowing.svg",
+      "kind": "icons/activities",
+      "name": "rowing",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/activities/running.svg",
+      "kind": "icons/activities",
+      "name": "running",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/activities/strength.svg",
+      "kind": "icons/activities",
+      "name": "strength",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/activities/stretching.svg",
+      "kind": "icons/activities",
+      "name": "stretching",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/activities/swimming.svg",
+      "kind": "icons/activities",
+      "name": "swimming",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/activities/walking.svg",
+      "kind": "icons/activities",
+      "name": "walking",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/activities/yoga.svg",
+      "kind": "icons/activities",
+      "name": "yoga",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/equipment/barbell.svg",
+      "kind": "icons/equipment",
+      "name": "barbell",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/equipment/bench.svg",
+      "kind": "icons/equipment",
+      "name": "bench",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/equipment/dumbbell.svg",
+      "kind": "icons/equipment",
+      "name": "dumbbell",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/equipment/foam-roller.svg",
+      "kind": "icons/equipment",
+      "name": "foam-roller",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/equipment/jump-rope.svg",
+      "kind": "icons/equipment",
+      "name": "jump-rope",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/equipment/kettlebell.svg",
+      "kind": "icons/equipment",
+      "name": "kettlebell",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/equipment/medicine-ball.svg",
+      "kind": "icons/equipment",
+      "name": "medicine-ball",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/equipment/plyo-box.svg",
+      "kind": "icons/equipment",
+      "name": "plyo-box",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/equipment/pull-up-bar.svg",
+      "kind": "icons/equipment",
+      "name": "pull-up-bar",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/equipment/resistance-band.svg",
+      "kind": "icons/equipment",
+      "name": "resistance-band",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/equipment/stationary-bike.svg",
+      "kind": "icons/equipment",
+      "name": "stationary-bike",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/equipment/treadmill.svg",
+      "kind": "icons/equipment",
+      "name": "treadmill",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/equipment/weight-plate.svg",
+      "kind": "icons/equipment",
+      "name": "weight-plate",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/equipment/yoga-mat.svg",
+      "kind": "icons/equipment",
+      "name": "yoga-mat",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/muscle-groups/arms.svg",
+      "kind": "icons/muscle-groups",
+      "name": "arms",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/muscle-groups/back.svg",
+      "kind": "icons/muscle-groups",
+      "name": "back",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/muscle-groups/calves.svg",
+      "kind": "icons/muscle-groups",
+      "name": "calves",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/muscle-groups/chest.svg",
+      "kind": "icons/muscle-groups",
+      "name": "chest",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/muscle-groups/core.svg",
+      "kind": "icons/muscle-groups",
+      "name": "core",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/muscle-groups/full-body.svg",
+      "kind": "icons/muscle-groups",
+      "name": "full-body",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/muscle-groups/glutes.svg",
+      "kind": "icons/muscle-groups",
+      "name": "glutes",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/muscle-groups/legs.svg",
+      "kind": "icons/muscle-groups",
+      "name": "legs",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/muscle-groups/shoulders.svg",
+      "kind": "icons/muscle-groups",
+      "name": "shoulders",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/ui/add-set.svg",
+      "kind": "icons/ui",
+      "name": "add-set",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/ui/body-weight.svg",
+      "kind": "icons/ui",
+      "name": "body-weight",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/ui/calories.svg",
+      "kind": "icons/ui",
+      "name": "calories",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/ui/distance.svg",
+      "kind": "icons/ui",
+      "name": "distance",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/ui/done.svg",
+      "kind": "icons/ui",
+      "name": "done",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/ui/goal.svg",
+      "kind": "icons/ui",
+      "name": "goal",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/ui/heart-rate.svg",
+      "kind": "icons/ui",
+      "name": "heart-rate",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/ui/personal-record.svg",
+      "kind": "icons/ui",
+      "name": "personal-record",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/ui/progress.svg",
+      "kind": "icons/ui",
+      "name": "progress",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/ui/reps.svg",
+      "kind": "icons/ui",
+      "name": "reps",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/ui/rest.svg",
+      "kind": "icons/ui",
+      "name": "rest",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/ui/schedule.svg",
+      "kind": "icons/ui",
+      "name": "schedule",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/ui/sets.svg",
+      "kind": "icons/ui",
+      "name": "sets",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/ui/sleep.svg",
+      "kind": "icons/ui",
+      "name": "sleep",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/ui/steps.svg",
+      "kind": "icons/ui",
+      "name": "steps",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/ui/streak.svg",
+      "kind": "icons/ui",
+      "name": "streak",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/ui/timer.svg",
+      "kind": "icons/ui",
+      "name": "timer",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/ui/water.svg",
+      "kind": "icons/ui",
+      "name": "water",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/ui/workout-log.svg",
+      "kind": "icons/ui",
+      "name": "workout-log",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/illustrations/empty-history.svg",
+      "kind": "illustrations",
+      "name": "empty-history",
+      "view_box": "0 0 240 180"
+    },
+    {
+      "path": "visuals/illustrations/empty-workouts.svg",
+      "kind": "illustrations",
+      "name": "empty-workouts",
+      "view_box": "0 0 240 180"
+    },
+    {
+      "path": "visuals/illustrations/goal-reached.svg",
+      "kind": "illustrations",
+      "name": "goal-reached",
+      "view_box": "0 0 240 180"
+    },
+    {
+      "path": "visuals/illustrations/rest-day.svg",
+      "kind": "illustrations",
+      "name": "rest-day",
+      "view_box": "0 0 240 180"
+    },
+    {
+      "path": "visuals/illustrations/track-progress.svg",
+      "kind": "illustrations",
+      "name": "track-progress",
+      "view_box": "0 0 240 180"
+    },
+    {
+      "path": "visuals/muscle-map/back.svg",
+      "kind": "muscle-map",
+      "name": "back",
+      "view_box": "0 0 200 420"
+    },
+    {
+      "path": "visuals/muscle-map/front.svg",
+      "kind": "muscle-map",
+      "name": "front",
+      "view_box": "0 0 200 420"
+    }
+  ]
+}
