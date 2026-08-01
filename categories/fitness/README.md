@@ -27,3 +27,48 @@ can localise names later.
 | `data/barbell-loading.json` | Bar weights and plate sizes for a plate calculator |
 
 Every file is checked against a schema in [`schema/`](../../schema/).
+
+### An exercise
+
+```json
+{
+  "id": "goblet-squat",
+  "name": "Goblet Squat",
+  "aliases": [],
+  "category": "strength",
+  "primary_muscles": ["quadriceps", "glutes"],
+  "secondary_muscles": ["abs", "hamstrings"],
+  "equipment": ["dumbbell"],
+  "mechanic": "compound",
+  "force": "push",
+  "level": "beginner",
+  "tracking": "reps-weight",
+  "unilateral": false,
+  "instructions": ["..."],
+  "tips": ["..."],
+  "common_mistakes": ["..."],
+  "free_exercise_db_id": "Goblet_Squat"
+}
+```
+
+- `tracking` tells the app which inputs to show when logging a set. Look it up
+  in `exercise-categories.json` to get the fields (`reps`, `weight`,
+  `seconds`, `distance`).
+- `equipment` lists everything needed. `bodyweight` alone means no gear.
+- `unilateral` means reps and times are per side.
+- `free_exercise_db_id`, when present, points at the matching entry in
+  [`third_party/free-exercise-db/exercises.json`](../../third_party/free-exercise-db/exercises.json),
+  which has photos upstream. 69 of the 135 exercises have one.
+
+### A workout
+
+A workout is a list of blocks (`warm-up`, `main`, `circuit`, `cool-down`).
+Each item names an exercise and has either a rep range (`reps_min`,
+`reps_max`) or a `duration_seconds`, plus `sets` and `rest_seconds`. A block
+with `rounds` above 1 is repeated that many times.
+
+### A program
+
+A program has `phases`. Each phase lists the weeks it covers and the days of
+the week that have a session. A day holds either a `workout` id or an interval
+`session` (used by the running plan). Days not listed are rest days.
