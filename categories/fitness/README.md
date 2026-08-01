@@ -72,3 +72,50 @@ with `rounds` above 1 is repeated that many times.
 A program has `phases`. Each phase lists the weeks it covers and the days of
 the week that have a session. A day holds either a `workout` id or an interval
 `session` (used by the running plan). Days not listed are rest days.
+
+## Visuals
+
+| Folder | What it holds |
+|--------|---------------|
+| `visuals/icons/equipment/` | 14 icons, each named after an equipment id |
+| `visuals/icons/muscle-groups/` | 9 icons, one per muscle group plus calves and full body |
+| `visuals/icons/activities/` | 9 icons for kinds of training |
+| `visuals/icons/ui/` | 19 icons for common fitness app actions and stats |
+| `visuals/muscle-map/` | Front and back body maps with one region per muscle |
+| `visuals/illustrations/` | 5 empty-state and onboarding illustrations |
+| `visuals/badges/` | 27 achievement badges, one per achievement id |
+| `visuals/app-icon/` | 3 app icon templates and a splash screen template |
+
+### Icons
+
+Icons are 24x24 and drawn with `currentColor`, so they take the colour of the
+surrounding text. Inline the SVG, or convert it to your platform's vector
+format, and set the tint in code. The line icons use a 2px stroke; the
+muscle-group icons are filled, with the highlighted body part solid and the
+rest at 30% opacity.
+
+### Muscle maps
+
+In `front.svg` and `back.svg` every muscle is a group with `class="muscle"`
+and an `id` from `muscles.json`. To highlight the muscles an exercise works,
+inline the SVG and add the `active` class to the matching groups:
+
+```js
+for (const id of exercise.primary_muscles) {
+  svg.getElementById(id)?.classList.add("active");
+}
+```
+
+The `views` field of a muscle says which map it appears in. Colours are set in
+the `<style>` block at the top of each file. The maps are schematic, not
+anatomical drawings.
+
+### Badges
+
+Badges are generated from `achievements.json` by `make badges`. Change a
+label, tier or tier colour there and regenerate; don't edit the SVGs.
+
+### App icon templates
+
+The app icon templates are 1024x1024 with square corners, since iOS and
+Android apply their own masks. Change the two gradient stops to rebrand them.
