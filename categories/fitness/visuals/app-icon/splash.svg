@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1290 2796" role="img" aria-label="Splash screen: dumbbell mark on a blue background">
   <title>Splash screen</title>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+    <linearGradient id="bg-splash" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#3B82F6"/>
       <stop offset="1" stop-color="#1E3A8A"/>
     </linearGradient>
   </defs>
-  <rect width="1290" height="2796" fill="url(#bg)"/>
+  <rect width="1290" height="2796" fill="url(#bg-splash)"/>
   <g transform="translate(389 1142) scale(0.5) rotate(-35 512 512)" fill="#FFFFFF">
     <rect x="312" y="472" width="400" height="80" rx="40"/>
     <rect x="252" y="342" width="110" height="340" rx="44"/>
