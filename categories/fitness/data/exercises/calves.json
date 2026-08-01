@@ -33,7 +33,8 @@
       "common_mistakes": [
         "Bouncing at the bottom.",
         "Cutting the range short."
-      ]
+      ],
+      "free_exercise_db_id": "Standing_Calf_Raises"
     },
     {
       "id": "single-leg-calf-raise",
@@ -93,7 +94,8 @@
       ],
       "common_mistakes": [
         "Short, fast, bouncing reps."
-      ]
+      ],
+      "free_exercise_db_id": "Seated_Calf_Raise"
     },
     {
       "id": "leg-press-calf-raise",

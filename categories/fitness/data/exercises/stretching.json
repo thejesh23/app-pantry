@@ -132,7 +132,8 @@
       ],
       "common_mistakes": [
         "Arching the lower back and leaning forward."
-      ]
+      ],
+      "free_exercise_db_id": "Kneeling_Hip_Flexor"
     },
     {
       "id": "pigeon-pose",
@@ -236,7 +237,8 @@
       ],
       "common_mistakes": [
         "Holding tension in the shoulders."
-      ]
+      ],
+      "free_exercise_db_id": "Childs_Pose"
     },
     {
       "id": "cobra-stretch",
@@ -342,7 +344,8 @@
       ],
       "common_mistakes": [
         "Pushing the head forward with the arm."
-      ]
+      ],
+      "free_exercise_db_id": "Triceps_Stretch"
     },
     {
       "id": "neck-side-stretch",

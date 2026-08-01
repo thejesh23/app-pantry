@@ -37,7 +37,8 @@
       "common_mistakes": [
         "Hips too high or too low.",
         "Holding your breath."
-      ]
+      ],
+      "free_exercise_db_id": "Plank"
     },
     {
       "id": "side-plank",
@@ -105,7 +106,8 @@
       "common_mistakes": [
         "Pulling on the neck.",
         "Sitting all the way up with the hip flexors."
-      ]
+      ],
+      "free_exercise_db_id": "Crunches"
     },
     {
       "id": "bicycle-crunch",
@@ -203,7 +205,8 @@
       ],
       "common_mistakes": [
         "Swinging to use momentum."
-      ]
+      ],
+      "free_exercise_db_id": "Hanging_Leg_Raise"
     },
     {
       "id": "russian-twist",
@@ -236,7 +239,8 @@
       "common_mistakes": [
         "Rounding the back.",
         "Moving only the arms."
-      ]
+      ],
+      "free_exercise_db_id": "Russian_Twist"
     },
     {
       "id": "mountain-climber",
@@ -271,7 +275,8 @@
       "common_mistakes": [
         "Hips bouncing up and down.",
         "Hands creeping forward."
-      ]
+      ],
+      "free_exercise_db_id": "Mountain_Climbers"
     },
     {
       "id": "dead-bug",
@@ -305,7 +310,8 @@
       "common_mistakes": [
         "Letting the lower back arch.",
         "Moving too fast."
-      ]
+      ],
+      "free_exercise_db_id": "Dead_Bug"
     },
     {
       "id": "bird-dog",

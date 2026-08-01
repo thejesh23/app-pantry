@@ -36,7 +36,8 @@
       "common_mistakes": [
         "Arching the lower back at the top.",
         "Feet too far away, so the hamstrings take over."
-      ]
+      ],
+      "free_exercise_db_id": "Barbell_Hip_Thrust"
     },
     {
       "id": "glute-bridge",
@@ -105,7 +106,8 @@
       ],
       "common_mistakes": [
         "Letting one hip drop."
-      ]
+      ],
+      "free_exercise_db_id": "Single_Leg_Glute_Bridge"
     },
     {
       "id": "cable-kickback",
@@ -274,7 +276,8 @@
       "common_mistakes": [
         "Dragging the trailing foot.",
         "Standing up straight between steps."
-      ]
+      ],
+      "free_exercise_db_id": "Monster_Walk"
     }
   ]
 }

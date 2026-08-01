@@ -33,7 +33,8 @@
       "common_mistakes": [
         "Swinging the hips to start the rep.",
         "Letting the elbows drift forward."
-      ]
+      ],
+      "free_exercise_db_id": "Barbell_Curl"
     },
     {
       "id": "dumbbell-curl",
@@ -66,7 +67,8 @@
       ],
       "common_mistakes": [
         "Dropping the weights quickly on the way down."
-      ]
+      ],
+      "free_exercise_db_id": "Dumbbell_Bicep_Curl"
     },
     {
       "id": "hammer-curl",
@@ -96,7 +98,8 @@
       ],
       "common_mistakes": [
         "Rotating the wrists during the curl."
-      ]
+      ],
+      "free_exercise_db_id": "Hammer_Curls"
     },
     {
       "id": "incline-dumbbell-curl",
@@ -128,7 +131,8 @@
       ],
       "common_mistakes": [
         "Lifting the shoulders off the bench."
-      ]
+      ],
+      "free_exercise_db_id": "Incline_Dumbbell_Curl"
     },
     {
       "id": "preacher-curl",
@@ -162,7 +166,8 @@
       "common_mistakes": [
         "Bouncing out of the bottom.",
         "Lifting the elbows off the pad."
-      ]
+      ],
+      "free_exercise_db_id": "Preacher_Curl"
     },
     {
       "id": "concentration-curl",
@@ -193,7 +198,8 @@
       ],
       "common_mistakes": [
         "Using the leg to push the arm up."
-      ]
+      ],
+      "free_exercise_db_id": "Concentration_Curls"
     },
     {
       "id": "cable-curl",

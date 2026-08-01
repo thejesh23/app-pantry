@@ -72,7 +72,8 @@
       ],
       "common_mistakes": [
         "Letting the back knee sag to the floor when it should stay lifted."
-      ]
+      ],
+      "free_exercise_db_id": "Worlds_Greatest_Stretch"
     },
     {
       "id": "ninety-ninety-hip-switch",
@@ -176,7 +177,8 @@
       ],
       "common_mistakes": [
         "Shrugging the shoulders."
-      ]
+      ],
+      "free_exercise_db_id": "Arm_Circles"
     },
     {
       "id": "leg-swing",
@@ -320,7 +322,8 @@
       ],
       "common_mistakes": [
         "Letting the hips sag in the plank."
-      ]
+      ],
+      "free_exercise_db_id": "Inchworm"
     }
   ]
 }

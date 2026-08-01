@@ -72,7 +72,8 @@
       ],
       "common_mistakes": [
         "Holding on to the handrails while running."
-      ]
+      ],
+      "free_exercise_db_id": "Running_Treadmill"
     },
     {
       "id": "walking",
@@ -222,7 +223,8 @@
       ],
       "common_mistakes": [
         "Leaning on the handles."
-      ]
+      ],
+      "free_exercise_db_id": "Elliptical_Trainer"
     },
     {
       "id": "jump-rope",

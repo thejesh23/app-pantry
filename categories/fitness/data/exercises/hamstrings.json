@@ -37,7 +37,8 @@
       "common_mistakes": [
         "Rounding the back to reach lower.",
         "Letting the bar drift away from the legs."
-      ]
+      ],
+      "free_exercise_db_id": "Romanian_Deadlift"
     },
     {
       "id": "single-leg-romanian-deadlift",
@@ -105,7 +106,8 @@
       ],
       "common_mistakes": [
         "Lifting the hips to finish the rep."
-      ]
+      ],
+      "free_exercise_db_id": "Lying_Leg_Curls"
     },
     {
       "id": "seated-leg-curl",
@@ -136,7 +138,8 @@
       ],
       "common_mistakes": [
         "Letting the weight snap back."
-      ]
+      ],
+      "free_exercise_db_id": "Seated_Leg_Curl"
     },
     {
       "id": "good-morning",
@@ -171,7 +174,8 @@
       "common_mistakes": [
         "Rounding the back.",
         "Bending the knees into a squat."
-      ]
+      ],
+      "free_exercise_db_id": "Good_Morning"
     },
     {
       "id": "nordic-curl",
@@ -239,7 +243,8 @@
       ],
       "common_mistakes": [
         "Letting the hips sag as the ball rolls out."
-      ]
+      ],
+      "free_exercise_db_id": "Ball_Leg_Curl"
     }
   ]
 }

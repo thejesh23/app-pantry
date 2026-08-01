@@ -36,7 +36,8 @@
       "common_mistakes": [
         "Landing in a deep, collapsed squat.",
         "Jumping backwards off the box."
-      ]
+      ],
+      "free_exercise_db_id": "Front_Box_Jump"
     },
     {
       "id": "squat-jump",
@@ -109,7 +110,8 @@
       "common_mistakes": [
         "Letting the back knee hit the floor.",
         "Landing with a narrow stance."
-      ]
+      ],
+      "free_exercise_db_id": "Split_Jump"
     },
     {
       "id": "broad-jump",
@@ -145,7 +147,8 @@
       ],
       "common_mistakes": [
         "Falling forward on landing."
-      ]
+      ],
+      "free_exercise_db_id": "Standing_Long_Jump"
     },
     {
       "id": "tuck-jump",
@@ -180,7 +183,8 @@
       ],
       "common_mistakes": [
         "Dropping the chest to meet the knees."
-      ]
+      ],
+      "free_exercise_db_id": "Knee_Tuck_Jump"
     },
     {
       "id": "skater-jump",
@@ -218,7 +222,8 @@
       ],
       "common_mistakes": [
         "Landing with a stiff leg."
-      ]
+      ],
+      "free_exercise_db_id": "Lateral_Bound"
     },
     {
       "id": "clap-push-up",
@@ -255,7 +260,8 @@
       "common_mistakes": [
         "Landing with locked elbows.",
         "Letting the hips sag."
-      ]
+      ],
+      "free_exercise_db_id": "Plyo_Push-up"
     },
     {
       "id": "medicine-ball-slam",

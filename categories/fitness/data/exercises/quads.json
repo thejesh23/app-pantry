@@ -42,7 +42,8 @@
         "Heels lifting off the floor.",
         "Knees caving inward.",
         "Rounding the lower back at the bottom."
-      ]
+      ],
+      "free_exercise_db_id": "Barbell_Squat"
     },
     {
       "id": "front-squat",
@@ -77,7 +78,8 @@
       ],
       "common_mistakes": [
         "Dropping the elbows so the bar rolls forward."
-      ]
+      ],
+      "free_exercise_db_id": "Front_Barbell_Squat"
     },
     {
       "id": "goblet-squat",
@@ -111,7 +113,8 @@
       ],
       "common_mistakes": [
         "Letting the weight drift away from the chest."
-      ]
+      ],
+      "free_exercise_db_id": "Goblet_Squat"
     },
     {
       "id": "bodyweight-squat",
@@ -147,7 +150,8 @@
       "common_mistakes": [
         "Heels lifting.",
         "Knees collapsing inward."
-      ]
+      ],
+      "free_exercise_db_id": "Bodyweight_Squat"
     },
     {
       "id": "leg-press",
@@ -181,7 +185,8 @@
       "common_mistakes": [
         "Lowering so far the hips roll off the pad.",
         "Pushing on the knees with the hands."
-      ]
+      ],
+      "free_exercise_db_id": "Leg_Press"
     },
     {
       "id": "leg-extension",
@@ -211,7 +216,8 @@
       "common_mistakes": [
         "Kicking the weight up.",
         "Lifting the hips off the seat."
-      ]
+      ],
+      "free_exercise_db_id": "Leg_Extensions"
     },
     {
       "id": "forward-lunge",

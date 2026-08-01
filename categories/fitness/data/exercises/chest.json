@@ -75,7 +75,8 @@
       "common_mistakes": [
         "Letting the dumbbells drift towards the face.",
         "Cutting the range short at the bottom."
-      ]
+      ],
+      "free_exercise_db_id": "Dumbbell_Bench_Press"
     },
     {
       "id": "incline-dumbbell-press",
@@ -112,7 +113,8 @@
       "common_mistakes": [
         "Setting the bench so steep it becomes a shoulder press.",
         "Arching the lower back off the pad."
-      ]
+      ],
+      "free_exercise_db_id": "Incline_Dumbbell_Press"
     },
     {
       "id": "push-up",
@@ -150,7 +152,8 @@
         "Sagging hips.",
         "Dropping the head forward.",
         "Only doing half the range."
-      ]
+      ],
+      "free_exercise_db_id": "Pushups"
     },
     {
       "id": "incline-push-up",
@@ -184,7 +187,8 @@
       ],
       "common_mistakes": [
         "Bending at the hips instead of lowering the whole body."
-      ]
+      ],
+      "free_exercise_db_id": "Incline_Push-Up"
     },
     {
       "id": "dumbbell-fly",
@@ -219,7 +223,8 @@
       "common_mistakes": [
         "Going too heavy and turning the fly into a press.",
         "Lowering the weights far below shoulder level."
-      ]
+      ],
+      "free_exercise_db_id": "Dumbbell_Flyes"
     },
     {
       "id": "cable-crossover",
@@ -254,7 +259,8 @@
       "common_mistakes": [
         "Using body weight to swing the handles together.",
         "Straightening and bending the elbows during the rep."
-      ]
+      ],
+      "free_exercise_db_id": "Cable_Crossover"
     },
     {
       "id": "chest-dip",
@@ -324,7 +330,8 @@
       "common_mistakes": [
         "Seat set too low, so the shoulders do the pushing.",
         "Locking the elbows hard at the end."
-      ]
+      ],
+      "free_exercise_db_id": "Machine_Bench_Press"
     }
   ]
 }

@@ -36,7 +36,8 @@
       "common_mistakes": [
         "Kicking or swinging to get up.",
         "Stopping short of a full hang at the bottom."
-      ]
+      ],
+      "free_exercise_db_id": "Pullups"
     },
     {
       "id": "chin-up",
@@ -70,7 +71,8 @@
       "common_mistakes": [
         "Craning the neck to reach the bar.",
         "Dropping quickly from the top."
-      ]
+      ],
+      "free_exercise_db_id": "Chin-Up"
     },
     {
       "id": "lat-pulldown",
@@ -180,7 +182,8 @@
       "common_mistakes": [
         "Twisting the torso open to lift the weight.",
         "Pulling to the shoulder instead of the hip."
-      ]
+      ],
+      "free_exercise_db_id": "One-Arm_Dumbbell_Row"
     },
     {
       "id": "seated-cable-row",
@@ -214,7 +217,8 @@
       "common_mistakes": [
         "Rocking back and forth.",
         "Rounding the lower back on the reach."
-      ]
+      ],
+      "free_exercise_db_id": "Seated_Cable_Rows"
     },
     {
       "id": "inverted-row",
@@ -253,7 +257,8 @@
       "common_mistakes": [
         "Letting the hips drop.",
         "Pulling with the chin instead of the chest."
-      ]
+      ],
+      "free_exercise_db_id": "Inverted_Row"
     },
     {
       "id": "face-pull",
@@ -287,7 +292,8 @@
       "common_mistakes": [
         "Leaning back to move more weight.",
         "Letting the elbows drop below the shoulders."
-      ]
+      ],
+      "free_exercise_db_id": "Face_Pull"
     },
     {
       "id": "barbell-shrug",
@@ -322,7 +328,8 @@
       "common_mistakes": [
         "Rolling the shoulders in circles.",
         "Bending the elbows to help."
-      ]
+      ],
+      "free_exercise_db_id": "Barbell_Shrug"
     },
     {
       "id": "straight-arm-pulldown",
@@ -355,7 +362,8 @@
       ],
       "common_mistakes": [
         "Bending the elbows and turning it into a pushdown."
-      ]
+      ],
+      "free_exercise_db_id": "Straight-Arm_Pulldown"
     }
   ]
 }
