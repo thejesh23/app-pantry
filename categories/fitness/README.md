@@ -119,3 +119,26 @@ label, tier or tier colour there and regenerate; don't edit the SVGs.
 
 The app icon templates are 1024x1024 with square corners, since iOS and
 Android apply their own masks. Change the two gradient stops to rebrand them.
+
+## Recipes
+
+**Filter exercises by what the user owns.** Keep an exercise if every id in
+its `equipment` list is in the user's equipment set (always include
+`bodyweight`). `manifest.json` already lists the equipment each workout needs.
+
+**Estimate calories.** Pick the closest activity in `met-values.json`, then
+`kcal = met * body_weight_kg * duration_hours`. Show it as an estimate.
+
+**Plate calculator.** Subtract the bar weight from the target, halve it, then
+take plates from `barbell-loading.json` largest first.
+
+**Award achievements.** After each workout, recompute the metrics listed in
+`achievements.json` and unlock every achievement whose `threshold` has been
+reached. The badge is `visuals/badges/<id>.svg`.
+
+## Caveats
+
+- The exercise text is general guidance, not medical advice. Apps should say
+  so and suggest checking with a professional before starting a program.
+- MET values and the heart-rate and one-rep-max formulas are population
+  estimates. Individual results differ.
