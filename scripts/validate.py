@@ -27,7 +27,10 @@ def main():
     count = 0
     for name, module in load_checks():
         count += 1
-        errors = module.run()
+        try:
+            errors = module.run()
+        except Exception as exc:  # a broken file should not hide other checks' errors
+            errors = [f"could not run: {type(exc).__name__}: {exc}"]
         for error in errors:
             print(f"[{name}] {error}")
         failed += len(errors)
