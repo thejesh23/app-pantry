@@ -1,0 +1,29 @@
+{
+  "upstreams": [
+    {
+      "id": "free-exercise-db",
+      "name": "free-exercise-db",
+      "repo": "yuhonas/free-exercise-db",
+      "project": "https://github.com/yuhonas/free-exercise-db",
+      "licence": "Unlicense",
+      "licence_file": "LICENSES/free-exercise-db-UNLICENSE.txt",
+      "mode": "vendored",
+      "commit": "f00c92c7dcf1216a928a52c3706c7ce8e2f71ed5",
+      "reviewed": "2026-11-25",
+      "summary": "870+ exercises as JSON with two public-domain photos each (start and end position).",
+      "usable": [
+        "The exercise JSON: names, muscles, equipment, level and instructions",
+        "The exercise photos, two per exercise"
+      ],
+      "not_usable": [],
+      "vendored": "third_party/free-exercise-db",
+      "fetch": [
+        {
+          "set": "photos",
+          "about": "Start and end photos for every curated exercise that has a free_exercise_db_id (about 8 MB). Pass --all for all 1,746 photos (about 94 MB).",
+          "select": "linked-photos"
+        }
+      ]
+    }
+  ]
+}
