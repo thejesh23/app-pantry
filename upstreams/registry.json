@@ -24,6 +24,23 @@
           "select": "linked-photos"
         }
       ]
+    },
+    {
+      "id": "lucide",
+      "name": "Lucide",
+      "repo": "lucide-icons/lucide",
+      "project": "https://lucide.dev",
+      "licence": "ISC",
+      "licence_file": "LICENSES/lucide-LICENSE.txt",
+      "mode": "vendored",
+      "commit": "9fcde889d8ed0c6f739cff76e086c27e072e83ec",
+      "reviewed": "2026-11-25",
+      "summary": "General-purpose stroke icon set. A handful of fitness-related icons are copied here.",
+      "usable": [
+        "Any icon, with the licence notice kept in the app's acknowledgements"
+      ],
+      "not_usable": [],
+      "vendored": "third_party/lucide"
     }
   ]
 }
