@@ -89,6 +89,23 @@
       "not_usable": [
         "Exercise videos and images shown in the app, which are not part of the MIT grant"
       ]
+    },
+    {
+      "id": "opengym",
+      "name": "openGym",
+      "repo": "DuarteSantos8/openGym",
+      "project": "https://github.com/DuarteSantos8/openGym",
+      "licence": "AGPL-3.0",
+      "mode": "ideas-only",
+      "reviewed": "2026-11-25",
+      "summary": "Self-hosted workout tracker. Well organised, but copyleft: anything copied from it makes the app AGPL too.",
+      "usable": [
+        "Ideas only: how it structures exercises, routines and translations"
+      ],
+      "not_usable": [
+        "All code, data and text, unless your whole app is released under AGPL-3.0",
+        "Exercise media, which belongs to Gym visual and carries a no-reuse notice"
+      ]
     }
   ]
 }
