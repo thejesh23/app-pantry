@@ -41,6 +41,37 @@
       ],
       "not_usable": [],
       "vendored": "third_party/lucide"
+    },
+    {
+      "id": "exercises-dataset",
+      "name": "exercises-dataset",
+      "repo": "hasaneyldrm/exercises-dataset",
+      "project": "https://github.com/hasaneyldrm/exercises-dataset",
+      "licence": "MIT",
+      "licence_file": "LICENSES/exercises-dataset-LICENSE.txt",
+      "mode": "fetched",
+      "commit": "7455efae41b330c265e7cd4b78dfa848e7ce5ebd",
+      "reviewed": "2026-11-25",
+      "summary": "1,324 exercises with instructions in ten languages (en, es, fr, hi, it, ko, pl, ru, tr, zh).",
+      "usable": [
+        "data/exercises.json: names, body part, target and secondary muscles, equipment",
+        "The instruction text and step lists in all ten languages"
+      ],
+      "not_usable": [
+        "Every image and GIF. They belong to Gym visual and the MIT licence does not cover them",
+        "The image, gif_url and media_id fields, which only point at that media"
+      ],
+      "fetch": [
+        {
+          "set": "data",
+          "about": "The exercise JSON with its licence and notice (17 MB).",
+          "files": [
+            "data/exercises.json",
+            "LICENSE",
+            "NOTICE.md"
+          ]
+        }
+      ]
     }
   ]
 }
