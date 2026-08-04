@@ -72,6 +72,23 @@
           ]
         }
       ]
+    },
+    {
+      "id": "workout-cool",
+      "name": "workout.cool",
+      "repo": "Snouzy/workout-cool",
+      "project": "https://github.com/Snouzy/workout-cool",
+      "licence": "MIT",
+      "mode": "reference",
+      "reviewed": "2026-11-25",
+      "summary": "Open-source workout planner built with Next.js. Useful as a complete example of an app's data model and screens.",
+      "usable": [
+        "The source code and database schema, with the licence notice kept",
+        "The small French and English sample exercise CSV"
+      ],
+      "not_usable": [
+        "Exercise videos and images shown in the app, which are not part of the MIT grant"
+      ]
     }
   ]
 }
