@@ -35,7 +35,8 @@
           "instructions": {"type": "array", "minItems": 2, "items": {"type": "string", "minLength": 1}},
           "tips": {"$ref": "#/$defs/strings"},
           "common_mistakes": {"$ref": "#/$defs/strings"},
-          "free_exercise_db_id": {"type": "string", "minLength": 1}
+          "free_exercise_db_id": {"type": "string", "minLength": 1},
+          "exercises_dataset_id": {"type": "string", "pattern": "^[0-9]{4}$"}
         }
       }
     }
