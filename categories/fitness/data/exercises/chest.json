@@ -40,7 +40,8 @@
         "Bouncing the bar off the chest.",
         "Lifting the hips off the bench.",
         "Flaring the elbows straight out to the sides."
-      ]
+      ],
+      "exercises_dataset_id": "0025"
     },
     {
       "id": "dumbbell-bench-press",
@@ -76,7 +77,8 @@
         "Letting the dumbbells drift towards the face.",
         "Cutting the range short at the bottom."
       ],
-      "free_exercise_db_id": "Dumbbell_Bench_Press"
+      "free_exercise_db_id": "Dumbbell_Bench_Press",
+      "exercises_dataset_id": "0289"
     },
     {
       "id": "incline-dumbbell-press",
@@ -114,7 +116,8 @@
         "Setting the bench so steep it becomes a shoulder press.",
         "Arching the lower back off the pad."
       ],
-      "free_exercise_db_id": "Incline_Dumbbell_Press"
+      "free_exercise_db_id": "Incline_Dumbbell_Press",
+      "exercises_dataset_id": "0314"
     },
     {
       "id": "push-up",
@@ -153,7 +156,8 @@
         "Dropping the head forward.",
         "Only doing half the range."
       ],
-      "free_exercise_db_id": "Pushups"
+      "free_exercise_db_id": "Pushups",
+      "exercises_dataset_id": "0662"
     },
     {
       "id": "incline-push-up",
@@ -188,7 +192,8 @@
       "common_mistakes": [
         "Bending at the hips instead of lowering the whole body."
       ],
-      "free_exercise_db_id": "Incline_Push-Up"
+      "free_exercise_db_id": "Incline_Push-Up",
+      "exercises_dataset_id": "0493"
     },
     {
       "id": "dumbbell-fly",
@@ -224,7 +229,8 @@
         "Going too heavy and turning the fly into a press.",
         "Lowering the weights far below shoulder level."
       ],
-      "free_exercise_db_id": "Dumbbell_Flyes"
+      "free_exercise_db_id": "Dumbbell_Flyes",
+      "exercises_dataset_id": "0308"
     },
     {
       "id": "cable-crossover",
@@ -260,7 +266,8 @@
         "Using body weight to swing the handles together.",
         "Straightening and bending the elbows during the rep."
       ],
-      "free_exercise_db_id": "Cable_Crossover"
+      "free_exercise_db_id": "Cable_Crossover",
+      "exercises_dataset_id": "1269"
     },
     {
       "id": "chest-dip",
@@ -296,7 +303,8 @@
       "common_mistakes": [
         "Dropping too deep with loose shoulders.",
         "Shrugging the shoulders up towards the ears."
-      ]
+      ],
+      "exercises_dataset_id": "0251"
     },
     {
       "id": "machine-chest-press",
@@ -331,7 +339,8 @@
         "Seat set too low, so the shoulders do the pushing.",
         "Locking the elbows hard at the end."
       ],
-      "free_exercise_db_id": "Machine_Bench_Press"
+      "free_exercise_db_id": "Machine_Bench_Press",
+      "exercises_dataset_id": "0577"
     }
   ]
 }
