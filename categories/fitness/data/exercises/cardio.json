@@ -38,7 +38,8 @@
       "common_mistakes": [
         "Starting too fast.",
         "Overstriding and landing hard on the heels."
-      ]
+      ],
+      "exercises_dataset_id": "0685"
     },
     {
       "id": "treadmill-run",
@@ -224,7 +225,8 @@
       "common_mistakes": [
         "Leaning on the handles."
       ],
-      "free_exercise_db_id": "Elliptical_Trainer"
+      "free_exercise_db_id": "Elliptical_Trainer",
+      "exercises_dataset_id": "2141"
     },
     {
       "id": "jump-rope",
@@ -261,7 +263,8 @@
       "common_mistakes": [
         "Jumping too high.",
         "Landing flat-footed."
-      ]
+      ],
+      "exercises_dataset_id": "2612"
     },
     {
       "id": "jumping-jack",
@@ -298,7 +301,8 @@
       ],
       "common_mistakes": [
         "Landing with stiff knees."
-      ]
+      ],
+      "exercises_dataset_id": "3224"
     },
     {
       "id": "high-knees",
