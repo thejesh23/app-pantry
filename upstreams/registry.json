@@ -61,6 +61,7 @@
         "Every image and GIF. They belong to Gym visual and the MIT licence does not cover them",
         "The image, gif_url and media_id fields, which only point at that media"
       ],
+      "vendored": "third_party/exercises-dataset",
       "fetch": [
         {
           "set": "data",

@@ -139,3 +139,11 @@
   licence_file: LICENSES/lucide-LICENSE.txt
   retrieved: 2026-11-25
   modified: no
+
+- path: third_party/exercises-dataset/index.json
+  source: https://raw.githubusercontent.com/hasaneyldrm/exercises-dataset/7455efae41b330c265e7cd4b78dfa848e7ce5ebd/data/exercises.json
+  project: https://github.com/hasaneyldrm/exercises-dataset
+  licence: MIT
+  licence_file: LICENSES/exercises-dataset-LICENSE.txt
+  retrieved: 2026-11-25
+  modified: yes, reduced to the id and name of each exercise by scripts/build_dataset_index.py
