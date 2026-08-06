@@ -107,7 +107,8 @@
         "Pulling on the neck.",
         "Sitting all the way up with the hip flexors."
       ],
-      "free_exercise_db_id": "Crunches"
+      "free_exercise_db_id": "Crunches",
+      "exercises_dataset_id": "0274"
     },
     {
       "id": "bicycle-crunch",
@@ -140,7 +141,8 @@
       "common_mistakes": [
         "Racing through the reps.",
         "Yanking the head forward."
-      ]
+      ],
+      "exercises_dataset_id": "0003"
     },
     {
       "id": "lying-leg-raise",
@@ -206,7 +208,8 @@
       "common_mistakes": [
         "Swinging to use momentum."
       ],
-      "free_exercise_db_id": "Hanging_Leg_Raise"
+      "free_exercise_db_id": "Hanging_Leg_Raise",
+      "exercises_dataset_id": "0472"
     },
     {
       "id": "russian-twist",
@@ -240,7 +243,8 @@
         "Rounding the back.",
         "Moving only the arms."
       ],
-      "free_exercise_db_id": "Russian_Twist"
+      "free_exercise_db_id": "Russian_Twist",
+      "exercises_dataset_id": "0687"
     },
     {
       "id": "mountain-climber",
@@ -276,7 +280,8 @@
         "Hips bouncing up and down.",
         "Hands creeping forward."
       ],
-      "free_exercise_db_id": "Mountain_Climbers"
+      "free_exercise_db_id": "Mountain_Climbers",
+      "exercises_dataset_id": "0630"
     },
     {
       "id": "dead-bug",
@@ -311,7 +316,8 @@
         "Letting the lower back arch.",
         "Moving too fast."
       ],
-      "free_exercise_db_id": "Dead_Bug"
+      "free_exercise_db_id": "Dead_Bug",
+      "exercises_dataset_id": "0276"
     },
     {
       "id": "bird-dog",
@@ -381,7 +387,8 @@
       "common_mistakes": [
         "Letting the lower back collapse.",
         "Pulling back with the hips first."
-      ]
+      ],
+      "exercises_dataset_id": "0857"
     },
     {
       "id": "hollow-hold",
