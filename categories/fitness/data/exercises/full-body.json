@@ -42,7 +42,8 @@
         "Rounding the lower back.",
         "Jerking the bar off the floor.",
         "Leaning back at the top."
-      ]
+      ],
+      "exercises_dataset_id": "0032"
     },
     {
       "id": "trap-bar-deadlift",
@@ -81,7 +82,8 @@
       "common_mistakes": [
         "Letting the hips shoot up first."
       ],
-      "free_exercise_db_id": "Trap_Bar_Deadlift"
+      "free_exercise_db_id": "Trap_Bar_Deadlift",
+      "exercises_dataset_id": "0811"
     },
     {
       "id": "kettlebell-swing",
@@ -120,7 +122,8 @@
       "common_mistakes": [
         "Squatting instead of hinging.",
         "Lifting the kettlebell with the shoulders."
-      ]
+      ],
+      "exercises_dataset_id": "0549"
     },
     {
       "id": "burpee",
@@ -157,7 +160,8 @@
       ],
       "common_mistakes": [
         "Letting the hips sag in the push-up position."
-      ]
+      ],
+      "exercises_dataset_id": "1160"
     },
     {
       "id": "thruster",
@@ -267,7 +271,8 @@
       "common_mistakes": [
         "Rushing through the steps.",
         "Bending the arm holding the weight."
-      ]
+      ],
+      "exercises_dataset_id": "0551"
     },
     {
       "id": "bear-crawl",
@@ -303,7 +308,8 @@
       "common_mistakes": [
         "Hips swaying side to side.",
         "Raising the hips high."
-      ]
+      ],
+      "exercises_dataset_id": "3360"
     },
     {
       "id": "push-up-rotation",
@@ -340,7 +346,8 @@
       ],
       "common_mistakes": [
         "Letting the hips drop during the rotation."
-      ]
+      ],
+      "exercises_dataset_id": "0664"
     }
   ]
 }
