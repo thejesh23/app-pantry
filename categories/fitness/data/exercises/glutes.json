@@ -73,7 +73,8 @@
       "common_mistakes": [
         "Pushing through the toes.",
         "Lifting so high the lower back arches."
-      ]
+      ],
+      "exercises_dataset_id": "3013"
     },
     {
       "id": "single-leg-glute-bridge",
@@ -107,7 +108,8 @@
       "common_mistakes": [
         "Letting one hip drop."
       ],
-      "free_exercise_db_id": "Single_Leg_Glute_Bridge"
+      "free_exercise_db_id": "Single_Leg_Glute_Bridge",
+      "exercises_dataset_id": "3645"
     },
     {
       "id": "cable-kickback",
@@ -277,7 +279,8 @@
         "Dragging the trailing foot.",
         "Standing up straight between steps."
       ],
-      "free_exercise_db_id": "Monster_Walk"
+      "free_exercise_db_id": "Monster_Walk",
+      "exercises_dataset_id": "0628"
     }
   ]
 }
