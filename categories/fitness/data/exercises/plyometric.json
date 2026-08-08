@@ -73,7 +73,8 @@
       ],
       "common_mistakes": [
         "Knees caving in on landing."
-      ]
+      ],
+      "exercises_dataset_id": "0514"
     },
     {
       "id": "jump-lunge",
@@ -111,7 +112,8 @@
         "Letting the back knee hit the floor.",
         "Landing with a narrow stance."
       ],
-      "free_exercise_db_id": "Split_Jump"
+      "free_exercise_db_id": "Split_Jump",
+      "exercises_dataset_id": "3582"
     },
     {
       "id": "broad-jump",
@@ -223,7 +225,8 @@
       "common_mistakes": [
         "Landing with a stiff leg."
       ],
-      "free_exercise_db_id": "Lateral_Bound"
+      "free_exercise_db_id": "Lateral_Bound",
+      "exercises_dataset_id": "3361"
     },
     {
       "id": "clap-push-up",
@@ -261,7 +264,8 @@
         "Landing with locked elbows.",
         "Letting the hips sag."
       ],
-      "free_exercise_db_id": "Plyo_Push-up"
+      "free_exercise_db_id": "Plyo_Push-up",
+      "exercises_dataset_id": "1273"
     },
     {
       "id": "medicine-ball-slam",
@@ -298,7 +302,8 @@
       ],
       "common_mistakes": [
         "Rounding the back to pick the ball up."
-      ]
+      ],
+      "exercises_dataset_id": "1354"
     }
   ]
 }
