@@ -187,3 +187,11 @@
   licence_file: LICENSES/musclemap-LICENSE.txt
   retrieved: 2026-11-25
   modified: yes, generated from the vendored path data by scripts/build_anatomy.py
+
+- path: third_party/musclemap/maps/male-back.svg
+  source: https://github.com/melihcolpan/MuscleMap/tree/d53ddf4d480b65979f1008b203e6b6eda0e67e54/Sources/MuscleMap/Data
+  project: https://github.com/melihcolpan/MuscleMap
+  licence: MIT
+  licence_file: LICENSES/musclemap-LICENSE.txt
+  retrieved: 2026-11-25
+  modified: yes, generated from the vendored path data by scripts/build_anatomy.py
