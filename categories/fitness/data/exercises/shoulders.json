@@ -39,7 +39,8 @@
       "common_mistakes": [
         "Leaning back and turning it into an incline press.",
         "Pressing the bar forward instead of straight up."
-      ]
+      ],
+      "exercises_dataset_id": "1457"
     },
     {
       "id": "dumbbell-shoulder-press",
@@ -73,7 +74,8 @@
         "Arching the lower back.",
         "Stopping well above shoulder height on the way down."
       ],
-      "free_exercise_db_id": "Dumbbell_Shoulder_Press"
+      "free_exercise_db_id": "Dumbbell_Shoulder_Press",
+      "exercises_dataset_id": "0426"
     },
     {
       "id": "arnold-press",
@@ -106,7 +108,8 @@
       "common_mistakes": [
         "Rushing the rotation with heavy weights."
       ],
-      "free_exercise_db_id": "Arnold_Dumbbell_Press"
+      "free_exercise_db_id": "Arnold_Dumbbell_Press",
+      "exercises_dataset_id": "2137"
     },
     {
       "id": "lateral-raise",
@@ -143,7 +146,8 @@
         "Shrugging the shoulders.",
         "Raising the hands higher than the elbows."
       ],
-      "free_exercise_db_id": "Side_Lateral_Raise"
+      "free_exercise_db_id": "Side_Lateral_Raise",
+      "exercises_dataset_id": "0334"
     },
     {
       "id": "front-raise",
@@ -174,7 +178,8 @@
       ],
       "common_mistakes": [
         "Leaning back as the weights go up."
-      ]
+      ],
+      "exercises_dataset_id": "0310"
     },
     {
       "id": "reverse-fly",
@@ -211,7 +216,8 @@
         "Standing up during the rep.",
         "Using weights that are too heavy to control."
       ],
-      "free_exercise_db_id": "Reverse_Flyes"
+      "free_exercise_db_id": "Reverse_Flyes",
+      "exercises_dataset_id": "0383"
     },
     {
       "id": "pike-push-up",
@@ -277,7 +283,8 @@
       "common_mistakes": [
         "Pulling the bar up to the chin with a narrow grip."
       ],
-      "free_exercise_db_id": "Upright_Barbell_Row"
+      "free_exercise_db_id": "Upright_Barbell_Row",
+      "exercises_dataset_id": "0120"
     }
   ]
 }
