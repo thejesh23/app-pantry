@@ -35,7 +35,8 @@
         "Flaring the elbows out.",
         "Gripping so narrow the hands touch."
       ],
-      "free_exercise_db_id": "Close-Grip_Barbell_Bench_Press"
+      "free_exercise_db_id": "Close-Grip_Barbell_Bench_Press",
+      "exercises_dataset_id": "0030"
     },
     {
       "id": "triceps-pushdown",
@@ -68,7 +69,8 @@
         "Leaning over the bar and pushing with body weight.",
         "Letting the elbows swing forward."
       ],
-      "free_exercise_db_id": "Triceps_Pushdown"
+      "free_exercise_db_id": "Triceps_Pushdown",
+      "exercises_dataset_id": "0201"
     },
     {
       "id": "overhead-triceps-extension",
@@ -98,7 +100,8 @@
       "common_mistakes": [
         "Letting the elbows flare wide.",
         "Moving the upper arms."
-      ]
+      ],
+      "exercises_dataset_id": "2188"
     },
     {
       "id": "skull-crusher",
@@ -132,7 +135,8 @@
         "Letting the elbows drift out to the sides.",
         "Lowering the bar too fast."
       ],
-      "free_exercise_db_id": "EZ-Bar_Skullcrusher"
+      "free_exercise_db_id": "EZ-Bar_Skullcrusher",
+      "exercises_dataset_id": "0060"
     },
     {
       "id": "bench-dip",
@@ -171,7 +175,8 @@
         "Lowering too far and straining the shoulders.",
         "Letting the hips move away from the bench."
       ],
-      "free_exercise_db_id": "Bench_Dips"
+      "free_exercise_db_id": "Bench_Dips",
+      "exercises_dataset_id": "0814"
     },
     {
       "id": "diamond-push-up",
@@ -206,7 +211,8 @@
       "common_mistakes": [
         "Flaring the elbows.",
         "Letting the hips sag."
-      ]
+      ],
+      "exercises_dataset_id": "0283"
     },
     {
       "id": "triceps-kickback",
@@ -236,7 +242,8 @@
       "common_mistakes": [
         "Swinging the whole arm."
       ],
-      "free_exercise_db_id": "Tricep_Dumbbell_Kickback"
+      "free_exercise_db_id": "Tricep_Dumbbell_Kickback",
+      "exercises_dataset_id": "0333"
     }
   ]
 }
