@@ -155,3 +155,11 @@
   licence_file: LICENSES/musclemap-LICENSE.txt
   retrieved: 2026-11-25
   modified: no
+
+- path: third_party/musclemap/MaleBackPaths.swift
+  source: https://raw.githubusercontent.com/melihcolpan/MuscleMap/d53ddf4d480b65979f1008b203e6b6eda0e67e54/Sources/MuscleMap/Data/MaleBackPaths.swift
+  project: https://github.com/melihcolpan/MuscleMap
+  licence: MIT
+  licence_file: LICENSES/musclemap-LICENSE.txt
+  retrieved: 2026-11-25
+  modified: no
