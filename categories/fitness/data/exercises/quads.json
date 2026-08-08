@@ -43,7 +43,8 @@
         "Knees caving inward.",
         "Rounding the lower back at the bottom."
       ],
-      "free_exercise_db_id": "Barbell_Squat"
+      "free_exercise_db_id": "Barbell_Squat",
+      "exercises_dataset_id": "0043"
     },
     {
       "id": "front-squat",
@@ -79,7 +80,8 @@
       "common_mistakes": [
         "Dropping the elbows so the bar rolls forward."
       ],
-      "free_exercise_db_id": "Front_Barbell_Squat"
+      "free_exercise_db_id": "Front_Barbell_Squat",
+      "exercises_dataset_id": "0042"
     },
     {
       "id": "goblet-squat",
@@ -114,7 +116,8 @@
       "common_mistakes": [
         "Letting the weight drift away from the chest."
       ],
-      "free_exercise_db_id": "Goblet_Squat"
+      "free_exercise_db_id": "Goblet_Squat",
+      "exercises_dataset_id": "1760"
     },
     {
       "id": "bodyweight-squat",
@@ -186,7 +189,8 @@
         "Lowering so far the hips roll off the pad.",
         "Pushing on the knees with the hands."
       ],
-      "free_exercise_db_id": "Leg_Press"
+      "free_exercise_db_id": "Leg_Press",
+      "exercises_dataset_id": "0739"
     },
     {
       "id": "leg-extension",
@@ -217,7 +221,8 @@
         "Kicking the weight up.",
         "Lifting the hips off the seat."
       ],
-      "free_exercise_db_id": "Leg_Extensions"
+      "free_exercise_db_id": "Leg_Extensions",
+      "exercises_dataset_id": "0585"
     },
     {
       "id": "forward-lunge",
@@ -254,7 +259,8 @@
       "common_mistakes": [
         "Front knee caving inward.",
         "Taking too short a step."
-      ]
+      ],
+      "exercises_dataset_id": "3470"
     },
     {
       "id": "reverse-lunge",
@@ -326,7 +332,8 @@
       "common_mistakes": [
         "Standing too close to the bench.",
         "Pushing with the back leg."
-      ]
+      ],
+      "exercises_dataset_id": "0410"
     },
     {
       "id": "step-up",
