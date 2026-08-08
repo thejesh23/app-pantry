@@ -107,6 +107,24 @@
         "All code, data and text, unless your whole app is released under AGPL-3.0",
         "Exercise media, which belongs to Gym visual and carries a no-reuse notice"
       ]
+    },
+    {
+      "id": "musclemap",
+      "name": "MuscleMap",
+      "repo": "melihcolpan/MuscleMap",
+      "project": "https://github.com/melihcolpan/MuscleMap",
+      "licence": "MIT",
+      "licence_file": "LICENSES/musclemap-LICENSE.txt",
+      "mode": "vendored",
+      "commit": "d53ddf4d480b65979f1008b203e6b6eda0e67e54",
+      "reviewed": "2026-11-25",
+      "summary": "SwiftUI package that draws an anatomical body with highlightable muscles. Its path data gives male and female, front and back outlines.",
+      "usable": [
+        "The body outline path data, with the licence notice kept",
+        "The Swift package itself, if you want its ready-made SwiftUI view"
+      ],
+      "not_usable": [],
+      "vendored": "third_party/musclemap"
     }
   ]
 }
