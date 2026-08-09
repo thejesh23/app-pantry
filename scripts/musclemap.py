@@ -2,12 +2,17 @@
 
 Native UI toolkits cannot restyle part of an SVG image, so apps there draw the
 map themselves. This gives them everything as absolute M/L/Q/C/Z commands in
-the SVG's own coordinate space, with mirroring and rotation already applied.
+the SVG's own coordinate space, with mirroring, rotation and offsets already
+applied and arcs turned into curves.
+
+Shape roles: 'muscle' can be highlighted by id, 'region' is a muscle with no
+entry in muscles.json, and 'base', 'limb' and 'hair' are the body itself.
 """
 
 import re
 import xml.etree.ElementTree as ET
 
+from lib import ROOT
 from svgpath import apply, ellipse, parse_path, parse_transform
 
 SVG = "{http://www.w3.org/2000/svg}"
@@ -40,37 +45,52 @@ def view_shapes(path):
     root = ET.parse(path).getroot()
     shapes = []
     for group in root.findall(f"{SVG}g"):
-        if "muscle" in group.get("class", "").split():
+        classes = group.get("class", "").split()
+        role = "muscle" if "muscle" in classes else "region" if "region" in classes else None
+        if role:
             commands = []
             for child in group:
                 if child.tag != f"{SVG}title":
                     commands += element_commands(child)
             title = group.find(f"{SVG}title")
-            shapes.append({"id": group.get("id"), "role": "muscle", "name": title.text if title is not None else None, "commands": commands})
+            shapes.append({"id": group.get("id"), "role": role, "name": title.text if title is not None else None, "commands": commands})
         else:  # the body silhouette
             for child in group:
-                role = child.get("class")
-                shape = {"id": None, "role": role, "commands": element_commands(child)}
+                shape = {"id": None, "role": child.get("class"), "commands": element_commands(child)}
                 if child.get("stroke-width"):
                     shape["stroke_width"] = float(child.get("stroke-width"))
                 shapes.append(shape)
     return {"view_box": [float(n) for n in root.get("viewBox").split()], "shapes": shapes}
 
 
+def map_from_files(views):
+    """A muscle map from {view name: svg path}. Colours come from the first file."""
+    rules = css_rules(ET.parse(next(iter(views.values()))).getroot())
+    colors = {
+        "base": rules[".base"]["fill"],
+        "muscle": rules[".muscle"]["fill"],
+        "outline": rules[".muscle"]["stroke"],
+        "active": rules[".muscle.active"]["fill"],
+    }
+    if ".hair" in rules:
+        colors["hair"] = rules[".hair"]["fill"]
+    return {
+        "colors": colors,
+        "outline_width": float(rules[".muscle"]["stroke-width"]),
+        "views": {name: view_shapes(path) for name, path in views.items()},
+    }
+
+
 def build_muscle_map(category):
-    """All views of a category's muscle map, or None if it has none."""
+    """All views of a category's schematic muscle map, or None if it has none."""
     folder = category / "visuals" / "muscle-map"
     views = sorted(folder.glob("*.svg")) if folder.is_dir() else []
     if not views:
         return None
-    rules = css_rules(ET.parse(views[0]).getroot())
-    return {
-        "colors": {
-            "base": rules[".base"]["fill"],
-            "muscle": rules[".muscle"]["fill"],
-            "outline": rules[".muscle"]["stroke"],
-            "active": rules[".muscle.active"]["fill"],
-        },
-        "outline_width": float(rules[".muscle"]["stroke-width"]),
-        "views": {path.stem: view_shapes(path) for path in views},
-    }
+    return map_from_files({path.stem: path for path in views})
+
+
+def build_anatomical_map(sex):
+    """The anatomical map generated from MuscleMap: sex is 'male' or 'female'."""
+    folder = ROOT / "third_party" / "musclemap" / "maps"
+    return map_from_files({view: folder / f"{sex}-{view}.svg" for view in ("back", "front")})
