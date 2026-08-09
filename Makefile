@@ -1,4 +1,4 @@
-.PHONY: validate badges index fetch
+.PHONY: validate badges index anatomy fetch
 
 validate:
 	python3 scripts/validate.py
@@ -10,6 +10,10 @@ badges:
 # Rebuild manifest.json and preview.html for every category
 index:
 	python3 scripts/build_index.py
+
+# Rebuild the anatomical muscle maps from the vendored MuscleMap paths
+anatomy:
+	python3 scripts/build_anatomy.py
 
 # Download the large third-party files into fetched/ (git-ignored).
 # `make fetch` gets everything; `make fetch ONLY=exercises-dataset` gets one.
