@@ -22,6 +22,7 @@
         "properties": {
           "id": {"$ref": "#/$defs/id"},
           "name": {"type": "string", "minLength": 1},
+          "description": {"type": "string", "minLength": 10, "maxLength": 100},
           "aliases": {"$ref": "#/$defs/strings"},
           "category": {"$ref": "#/$defs/id"},
           "primary_muscles": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"$ref": "#/$defs/id"}},
