@@ -5,6 +5,7 @@
     {
       "id": "pull-up",
       "name": "Pull-Up",
+      "description": "Hang from a bar with an overhand grip and pull your chin over it.",
       "aliases": [],
       "category": "strength",
       "primary_muscles": [
@@ -43,6 +44,7 @@
     {
       "id": "chin-up",
       "name": "Chin-Up",
+      "description": "A pull-up with palms facing you, which brings the biceps in more.",
       "aliases": [],
       "category": "strength",
       "primary_muscles": [
@@ -79,6 +81,7 @@
     {
       "id": "lat-pulldown",
       "name": "Lat Pulldown",
+      "description": "Pull a cable bar down to your upper chest while seated.",
       "aliases": [],
       "category": "strength",
       "primary_muscles": [
@@ -114,6 +117,7 @@
     {
       "id": "barbell-row",
       "name": "Barbell Row",
+      "description": "Hinge forward and pull a barbell to your lower ribs.",
       "aliases": [
         "Bent-Over Row"
       ],
@@ -153,6 +157,7 @@
     {
       "id": "dumbbell-row",
       "name": "Dumbbell Row",
+      "description": "Row one dumbbell to your hip with the other hand braced on a bench.",
       "aliases": [
         "Single-Arm Row"
       ],
@@ -193,6 +198,7 @@
     {
       "id": "seated-cable-row",
       "name": "Seated Cable Row",
+      "description": "Sit upright and pull a cable handle to your stomach.",
       "aliases": [],
       "category": "strength",
       "primary_muscles": [
@@ -229,6 +235,7 @@
     {
       "id": "inverted-row",
       "name": "Inverted Row",
+      "description": "Hang under a fixed bar with heels on the floor and pull your chest to it.",
       "aliases": [
         "Body Row",
         "Australian Pull-Up"
@@ -270,6 +277,7 @@
     {
       "id": "face-pull",
       "name": "Face Pull",
+      "description": "Pull a rope towards your face with elbows high to work the rear shoulders.",
       "aliases": [],
       "category": "strength",
       "primary_muscles": [
@@ -305,6 +313,7 @@
     {
       "id": "barbell-shrug",
       "name": "Barbell Shrug",
+      "description": "Lift your shoulders straight up towards your ears while holding a barbell.",
       "aliases": [
         "Shrug"
       ],
@@ -342,6 +351,7 @@
     {
       "id": "straight-arm-pulldown",
       "name": "Straight-Arm Pulldown",
+      "description": "Sweep a cable bar down to your thighs with straight arms.",
       "aliases": [],
       "category": "strength",
       "primary_muscles": [
