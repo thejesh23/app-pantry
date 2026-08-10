@@ -5,6 +5,7 @@
     {
       "id": "standing-calf-raise",
       "name": "Standing Calf Raise",
+      "description": "Rise onto your toes and lower slowly, standing on both feet.",
       "aliases": [
         "Calf Raise"
       ],
@@ -40,6 +41,7 @@
     {
       "id": "single-leg-calf-raise",
       "name": "Single-Leg Calf Raise",
+      "description": "A calf raise on one foot from the edge of a step.",
       "aliases": [],
       "category": "strength",
       "primary_muscles": [
@@ -71,6 +73,7 @@
     {
       "id": "seated-calf-raise",
       "name": "Seated Calf Raise",
+      "description": "Raise your heels against a pad on your knees while seated.",
       "aliases": [],
       "category": "strength",
       "primary_muscles": [
@@ -103,6 +106,7 @@
     {
       "id": "leg-press-calf-raise",
       "name": "Leg Press Calf Raise",
+      "description": "Push the leg press sled with only your ankles and toes.",
       "aliases": [],
       "category": "strength",
       "primary_muscles": [
