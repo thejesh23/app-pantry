@@ -5,6 +5,7 @@
     {
       "id": "wrist-curl",
       "name": "Wrist Curl",
+      "description": "Curl your wrists up with palms up and forearms resting on a bench.",
       "aliases": [],
       "category": "strength",
       "primary_muscles": [
@@ -37,6 +38,7 @@
     {
       "id": "reverse-wrist-curl",
       "name": "Reverse Wrist Curl",
+      "description": "Lift the backs of your hands with palms down and forearms supported.",
       "aliases": [],
       "category": "strength",
       "primary_muscles": [
@@ -68,6 +70,7 @@
     {
       "id": "reverse-curl",
       "name": "Reverse Curl",
+      "description": "Curl a bar with palms facing down to work the forearms.",
       "aliases": [],
       "category": "strength",
       "primary_muscles": [
@@ -100,6 +103,7 @@
     {
       "id": "farmers-carry",
       "name": "Farmer's Carry",
+      "description": "Walk while holding a heavy weight in each hand.",
       "aliases": [
         "Farmer's Walk"
       ],
@@ -139,6 +143,7 @@
     {
       "id": "dead-hang",
       "name": "Dead Hang",
+      "description": "Hang from a bar with straight arms for as long as your grip lasts.",
       "aliases": [
         "Bar Hang"
       ],
