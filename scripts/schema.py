@@ -1,7 +1,7 @@
 """A small JSON Schema checker covering the keywords this repo uses.
 
-Supported: $ref to local $defs, type, enum, pattern, minLength, minimum,
-maximum, items, minItems, uniqueItems, properties, required,
+Supported: $ref to local $defs, type, enum, pattern, minLength, maxLength,
+minimum, maximum, items, minItems, uniqueItems, properties, required,
 additionalProperties. Anything else in a schema is an error, so a typo in a
 keyword cannot silently disable a rule.
 """
@@ -10,7 +10,7 @@ import re
 
 KNOWN = {
     "$schema", "$defs", "$ref", "title", "description", "type", "enum",
-    "pattern", "minLength", "minimum", "maximum", "items", "minItems",
+    "pattern", "minLength", "maxLength", "minimum", "maximum", "items", "minItems",
     "uniqueItems", "properties", "required", "additionalProperties",
 }
 
@@ -52,6 +52,8 @@ def validate(value, schema, root=None, where="$"):
             errors.append(f"{where}: {value!r} does not match {schema['pattern']}")
         if len(value) < schema.get("minLength", 0):
             errors.append(f"{where}: shorter than {schema['minLength']} characters")
+        if "maxLength" in schema and len(value) > schema["maxLength"]:
+            errors.append(f"{where}: longer than {schema['maxLength']} characters")
 
     if TYPES["number"](value):
         if "minimum" in schema and value < schema["minimum"]:

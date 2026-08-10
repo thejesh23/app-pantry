@@ -5,7 +5,7 @@ name: `data/muscles.json` uses `muscles.schema.json`, and every file in
 `data/exercises/` uses `exercises.schema.json`.
 
 The checker in `scripts/schema.py` supports a small subset of JSON Schema:
-`$ref` to local `$defs`, `type`, `enum`, `pattern`, `minLength`, `minimum`,
+`$ref` to local `$defs`, `type`, `enum`, `pattern`, `minLength`, `maxLength`, `minimum`,
 `maximum`, `items`, `minItems`, `uniqueItems`, `properties`, `required` and
 `additionalProperties`. Using any other keyword is reported as an error, so
 stay inside that list or extend the checker first.
