@@ -5,6 +5,7 @@
     {
       "id": "barbell-bench-press",
       "name": "Barbell Bench Press",
+      "description": "Lower a barbell to your chest and press it up while lying on a bench.",
       "aliases": [
         "Bench Press",
         "Flat Bench"
@@ -46,6 +47,7 @@
     {
       "id": "dumbbell-bench-press",
       "name": "Dumbbell Bench Press",
+      "description": "Press a dumbbell in each hand up from your chest on a flat bench.",
       "aliases": [],
       "category": "strength",
       "primary_muscles": [
@@ -83,6 +85,7 @@
     {
       "id": "incline-dumbbell-press",
       "name": "Incline Dumbbell Press",
+      "description": "A dumbbell press on an incline bench for the upper chest.",
       "aliases": [
         "Incline Press"
       ],
@@ -122,6 +125,7 @@
     {
       "id": "push-up",
       "name": "Push-Up",
+      "description": "Lower your chest to the floor and press back up with a straight body.",
       "aliases": [
         "Press-Up"
       ],
@@ -162,6 +166,7 @@
     {
       "id": "incline-push-up",
       "name": "Incline Push-Up",
+      "description": "An easier push-up with your hands raised on a bench or step.",
       "aliases": [],
       "category": "strength",
       "primary_muscles": [
@@ -198,6 +203,7 @@
     {
       "id": "dumbbell-fly",
       "name": "Dumbbell Fly",
+      "description": "Open your arms wide with dumbbells and squeeze them back together.",
       "aliases": [
         "Chest Fly"
       ],
@@ -235,6 +241,7 @@
     {
       "id": "cable-crossover",
       "name": "Cable Crossover",
+      "description": "Bring two cable handles together in front of your chest in a wide arc.",
       "aliases": [
         "Cable Fly"
       ],
@@ -272,6 +279,7 @@
     {
       "id": "chest-dip",
       "name": "Chest Dip",
+      "description": "Lower yourself between parallel bars leaning forward, then press up.",
       "aliases": [
         "Dip"
       ],
@@ -309,6 +317,7 @@
     {
       "id": "machine-chest-press",
       "name": "Machine Chest Press",
+      "description": "Press the handles of a chest machine forward from a seated position.",
       "aliases": [],
       "category": "strength",
       "primary_muscles": [
