@@ -5,6 +5,7 @@
     {
       "id": "running",
       "name": "Running",
+      "description": "Steady outdoor running at a pace you can hold.",
       "aliases": [
         "Jogging"
       ],
@@ -44,6 +45,7 @@
     {
       "id": "treadmill-run",
       "name": "Treadmill Run",
+      "description": "Running indoors on a treadmill at a set speed and incline.",
       "aliases": [],
       "category": "cardio",
       "primary_muscles": [
@@ -79,6 +81,7 @@
     {
       "id": "walking",
       "name": "Walking",
+      "description": "Brisk walking, the simplest way to build a base of fitness.",
       "aliases": [
         "Brisk Walking"
       ],
@@ -114,6 +117,7 @@
     {
       "id": "stationary-cycling",
       "name": "Stationary Cycling",
+      "description": "Pedalling an indoor bike at a steady or interval effort.",
       "aliases": [
         "Indoor Cycling",
         "Spin"
@@ -152,6 +156,7 @@
     {
       "id": "rowing",
       "name": "Rowing",
+      "description": "Full-body cardio on a rowing machine: legs, then hips, then arms.",
       "aliases": [
         "Indoor Rowing"
       ],
@@ -192,6 +197,7 @@
     {
       "id": "elliptical",
       "name": "Elliptical",
+      "description": "Low-impact cardio that moves arms and legs together.",
       "aliases": [
         "Cross Trainer"
       ],
@@ -231,6 +237,7 @@
     {
       "id": "jump-rope",
       "name": "Jump Rope",
+      "description": "Small quick hops over a rope turned by your wrists.",
       "aliases": [
         "Skipping"
       ],
@@ -269,6 +276,7 @@
     {
       "id": "jumping-jack",
       "name": "Jumping Jack",
+      "description": "Jump your feet apart while raising your arms overhead, then back.",
       "aliases": [
         "Star Jump"
       ],
@@ -307,6 +315,7 @@
     {
       "id": "high-knees",
       "name": "High Knees",
+      "description": "Run on the spot, driving each knee up to hip height.",
       "aliases": [],
       "category": "cardio",
       "primary_muscles": [
@@ -341,6 +350,7 @@
     {
       "id": "butt-kick",
       "name": "Butt Kick",
+      "description": "Run on the spot, flicking each heel up towards your backside.",
       "aliases": [],
       "category": "cardio",
       "primary_muscles": [
