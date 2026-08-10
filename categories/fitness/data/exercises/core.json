@@ -5,6 +5,7 @@
     {
       "id": "plank",
       "name": "Plank",
+      "description": "Hold a straight line from head to heels on your forearms and toes.",
       "aliases": [
         "Forearm Plank"
       ],
@@ -43,6 +44,7 @@
     {
       "id": "side-plank",
       "name": "Side Plank",
+      "description": "Hold your body straight on one forearm with your hips lifted.",
       "aliases": [],
       "category": "strength",
       "primary_muscles": [
@@ -76,6 +78,7 @@
     {
       "id": "crunch",
       "name": "Crunch",
+      "description": "Curl your shoulders off the floor towards your knees.",
       "aliases": [
         "Abdominal Crunch"
       ],
@@ -113,6 +116,7 @@
     {
       "id": "bicycle-crunch",
       "name": "Bicycle Crunch",
+      "description": "Bring opposite elbow to knee in a pedalling motion while lying down.",
       "aliases": [],
       "category": "strength",
       "primary_muscles": [
@@ -147,6 +151,7 @@
     {
       "id": "lying-leg-raise",
       "name": "Lying Leg Raise",
+      "description": "Lie on your back and raise straight legs to vertical.",
       "aliases": [],
       "category": "strength",
       "primary_muscles": [
@@ -180,6 +185,7 @@
     {
       "id": "hanging-leg-raise",
       "name": "Hanging Leg Raise",
+      "description": "Hang from a bar and raise your legs in front of you.",
       "aliases": [],
       "category": "strength",
       "primary_muscles": [
@@ -214,6 +220,7 @@
     {
       "id": "russian-twist",
       "name": "Russian Twist",
+      "description": "Sit leaning back and rotate your torso from side to side.",
       "aliases": [],
       "category": "strength",
       "primary_muscles": [
@@ -249,6 +256,7 @@
     {
       "id": "mountain-climber",
       "name": "Mountain Climber",
+      "description": "From a push-up position, drive your knees to your chest in turn.",
       "aliases": [],
       "category": "cardio",
       "primary_muscles": [
@@ -286,6 +294,7 @@
     {
       "id": "dead-bug",
       "name": "Dead Bug",
+      "description": "Lie on your back and lower opposite arm and leg without arching.",
       "aliases": [],
       "category": "strength",
       "primary_muscles": [
@@ -322,6 +331,7 @@
     {
       "id": "bird-dog",
       "name": "Bird Dog",
+      "description": "On all fours, extend opposite arm and leg and hold steady.",
       "aliases": [],
       "category": "strength",
       "primary_muscles": [
@@ -357,6 +367,7 @@
     {
       "id": "ab-wheel-rollout",
       "name": "Ab Wheel Rollout",
+      "description": "Roll a wheel out in front of you from your knees and pull back.",
       "aliases": [],
       "category": "strength",
       "primary_muscles": [
@@ -393,6 +404,7 @@
     {
       "id": "hollow-hold",
       "name": "Hollow Hold",
+      "description": "Lie on your back and hold your shoulders and legs just off the floor.",
       "aliases": [
         "Hollow Body Hold"
       ],
