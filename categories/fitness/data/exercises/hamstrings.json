@@ -5,6 +5,7 @@
     {
       "id": "romanian-deadlift",
       "name": "Romanian Deadlift",
+      "description": "Lower a barbell down your thighs by pushing your hips back, knees soft.",
       "aliases": [
         "RDL"
       ],
@@ -44,6 +45,7 @@
     {
       "id": "single-leg-romanian-deadlift",
       "name": "Single-Leg Romanian Deadlift",
+      "description": "Hinge forward on one leg while the other reaches behind you.",
       "aliases": [
         "Single-Leg RDL"
       ],
@@ -82,6 +84,7 @@
     {
       "id": "lying-leg-curl",
       "name": "Lying Leg Curl",
+      "description": "Curl a padded lever towards your backside while lying face down.",
       "aliases": [],
       "category": "strength",
       "primary_muscles": [
@@ -115,6 +118,7 @@
     {
       "id": "seated-leg-curl",
       "name": "Seated Leg Curl",
+      "description": "Pull a padded lever under the seat with your heels.",
       "aliases": [],
       "category": "strength",
       "primary_muscles": [
@@ -148,6 +152,7 @@
     {
       "id": "good-morning",
       "name": "Good Morning",
+      "description": "Bow forward with a barbell on your back and a flat spine, then stand.",
       "aliases": [],
       "category": "strength",
       "primary_muscles": [
@@ -185,6 +190,7 @@
     {
       "id": "nordic-curl",
       "name": "Nordic Curl",
+      "description": "Kneel with ankles held and lower your body forward as slowly as you can.",
       "aliases": [
         "Nordic Hamstring Curl"
       ],
@@ -220,6 +226,7 @@
     {
       "id": "stability-ball-leg-curl",
       "name": "Stability Ball Leg Curl",
+      "description": "Bridge with your heels on a ball and roll it towards you.",
       "aliases": [],
       "category": "strength",
       "primary_muscles": [
