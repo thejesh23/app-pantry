@@ -5,6 +5,7 @@
     {
       "id": "box-jump",
       "name": "Box Jump",
+      "description": "Jump onto a box with both feet and stand tall, then step down.",
       "aliases": [],
       "category": "plyometric",
       "primary_muscles": [
@@ -42,6 +43,7 @@
     {
       "id": "squat-jump",
       "name": "Squat Jump",
+      "description": "Squat down and jump straight up as high as you can.",
       "aliases": [
         "Jump Squat"
       ],
@@ -79,6 +81,7 @@
     {
       "id": "jump-lunge",
       "name": "Jump Lunge",
+      "description": "Lunge, jump and switch legs in the air.",
       "aliases": [
         "Split Jump"
       ],
@@ -118,6 +121,7 @@
     {
       "id": "broad-jump",
       "name": "Broad Jump",
+      "description": "Jump forward as far as you can from two feet and stick the landing.",
       "aliases": [
         "Standing Long Jump"
       ],
@@ -155,6 +159,7 @@
     {
       "id": "tuck-jump",
       "name": "Tuck Jump",
+      "description": "Jump and pull both knees up towards your chest.",
       "aliases": [],
       "category": "plyometric",
       "primary_muscles": [
@@ -191,6 +196,7 @@
     {
       "id": "skater-jump",
       "name": "Skater Jump",
+      "description": "Leap sideways from one foot to the other like a speed skater.",
       "aliases": [
         "Lateral Bound",
         "Speed Skater"
@@ -231,6 +237,7 @@
     {
       "id": "clap-push-up",
       "name": "Clap Push-Up",
+      "description": "Push up hard enough for your hands to leave the floor and clap.",
       "aliases": [
         "Plyo Push-Up"
       ],
@@ -270,6 +277,7 @@
     {
       "id": "medicine-ball-slam",
       "name": "Medicine Ball Slam",
+      "description": "Lift a ball overhead and throw it hard into the floor.",
       "aliases": [
         "Ball Slam"
       ],
