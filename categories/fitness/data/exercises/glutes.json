@@ -5,6 +5,7 @@
     {
       "id": "hip-thrust",
       "name": "Hip Thrust",
+      "description": "Drive your hips up with your upper back on a bench and a bar over your hips.",
       "aliases": [],
       "category": "strength",
       "primary_muscles": [
@@ -42,6 +43,7 @@
     {
       "id": "glute-bridge",
       "name": "Glute Bridge",
+      "description": "Lie on your back and lift your hips until your body is straight.",
       "aliases": [
         "Hip Bridge"
       ],
@@ -79,6 +81,7 @@
     {
       "id": "single-leg-glute-bridge",
       "name": "Single-Leg Glute Bridge",
+      "description": "A glute bridge with one foot on the floor and the other leg lifted.",
       "aliases": [],
       "category": "strength",
       "primary_muscles": [
@@ -114,6 +117,7 @@
     {
       "id": "cable-kickback",
       "name": "Cable Kickback",
+      "description": "Kick one leg straight back against a low cable.",
       "aliases": [
         "Glute Kickback"
       ],
@@ -148,6 +152,7 @@
     {
       "id": "donkey-kick",
       "name": "Donkey Kick",
+      "description": "On all fours, lift one bent leg until the sole faces the ceiling.",
       "aliases": [],
       "category": "strength",
       "primary_muscles": [
@@ -182,6 +187,7 @@
     {
       "id": "fire-hydrant",
       "name": "Fire Hydrant",
+      "description": "On all fours, lift one bent knee out to the side.",
       "aliases": [],
       "category": "strength",
       "primary_muscles": [
@@ -214,6 +220,7 @@
     {
       "id": "clamshell",
       "name": "Clamshell",
+      "description": "Lie on your side with knees bent and open the top knee.",
       "aliases": [],
       "category": "strength",
       "primary_muscles": [
@@ -246,6 +253,7 @@
     {
       "id": "banded-lateral-walk",
       "name": "Banded Lateral Walk",
+      "description": "Step sideways in a slight squat against a loop band.",
       "aliases": [
         "Band Walk",
         "Monster Walk"
