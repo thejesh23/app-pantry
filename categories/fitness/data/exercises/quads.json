@@ -5,6 +5,7 @@
     {
       "id": "back-squat",
       "name": "Back Squat",
+      "description": "Squat with a barbell across your upper back.",
       "aliases": [
         "Barbell Squat",
         "Squat"
@@ -49,6 +50,7 @@
     {
       "id": "front-squat",
       "name": "Front Squat",
+      "description": "Squat with a barbell resting on the front of your shoulders.",
       "aliases": [],
       "category": "strength",
       "primary_muscles": [
@@ -86,6 +88,7 @@
     {
       "id": "goblet-squat",
       "name": "Goblet Squat",
+      "description": "Squat while holding one dumbbell against your chest.",
       "aliases": [],
       "category": "strength",
       "primary_muscles": [
@@ -122,6 +125,7 @@
     {
       "id": "bodyweight-squat",
       "name": "Bodyweight Squat",
+      "description": "Sit your hips down and back, then stand, with no added weight.",
       "aliases": [
         "Air Squat"
       ],
@@ -159,6 +163,7 @@
     {
       "id": "leg-press",
       "name": "Leg Press",
+      "description": "Push a weighted sled away with your feet while seated.",
       "aliases": [],
       "category": "strength",
       "primary_muscles": [
@@ -195,6 +200,7 @@
     {
       "id": "leg-extension",
       "name": "Leg Extension",
+      "description": "Straighten your knees against a padded lever while seated.",
       "aliases": [],
       "category": "strength",
       "primary_muscles": [
@@ -227,6 +233,7 @@
     {
       "id": "forward-lunge",
       "name": "Forward Lunge",
+      "description": "Step forward and lower your back knee towards the floor.",
       "aliases": [
         "Lunge"
       ],
@@ -265,6 +272,7 @@
     {
       "id": "reverse-lunge",
       "name": "Reverse Lunge",
+      "description": "Step backward into a lunge, which is kinder on the knees.",
       "aliases": [],
       "category": "strength",
       "primary_muscles": [
@@ -299,6 +307,7 @@
     {
       "id": "bulgarian-split-squat",
       "name": "Bulgarian Split Squat",
+      "description": "A one-leg squat with your back foot raised on a bench.",
       "aliases": [
         "Rear-Foot-Elevated Split Squat"
       ],
@@ -338,6 +347,7 @@
     {
       "id": "step-up",
       "name": "Step-Up",
+      "description": "Step onto a box with one leg and stand tall.",
       "aliases": [],
       "category": "strength",
       "primary_muscles": [
@@ -374,6 +384,7 @@
     {
       "id": "wall-sit",
       "name": "Wall Sit",
+      "description": "Hold a seated position with your back against a wall.",
       "aliases": [],
       "category": "strength",
       "primary_muscles": [
