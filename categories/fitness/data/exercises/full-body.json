@@ -5,6 +5,7 @@
     {
       "id": "deadlift",
       "name": "Deadlift",
+      "description": "Lift a barbell from the floor to standing by driving through your legs and hips.",
       "aliases": [
         "Conventional Deadlift"
       ],
@@ -48,6 +49,7 @@
     {
       "id": "trap-bar-deadlift",
       "name": "Trap Bar Deadlift",
+      "description": "A deadlift standing inside a hexagonal bar, which is easier on the back.",
       "aliases": [
         "Hex Bar Deadlift"
       ],
@@ -88,6 +90,7 @@
     {
       "id": "kettlebell-swing",
       "name": "Kettlebell Swing",
+      "description": "Swing a kettlebell to chest height with a sharp hip snap.",
       "aliases": [
         "Russian Swing"
       ],
@@ -128,6 +131,7 @@
     {
       "id": "burpee",
       "name": "Burpee",
+      "description": "Drop to the floor, do a push-up, jump your feet in and leap up.",
       "aliases": [],
       "category": "plyometric",
       "primary_muscles": [
@@ -166,6 +170,7 @@
     {
       "id": "thruster",
       "name": "Thruster",
+      "description": "A front squat that flows straight into an overhead press.",
       "aliases": [
         "Squat to Press"
       ],
@@ -203,6 +208,7 @@
     {
       "id": "clean-and-press",
       "name": "Dumbbell Clean and Press",
+      "description": "Lift dumbbells from the floor to your shoulders, then press overhead.",
       "aliases": [],
       "category": "strength",
       "primary_muscles": [
@@ -239,6 +245,7 @@
     {
       "id": "turkish-get-up",
       "name": "Turkish Get-Up",
+      "description": "Stand up from lying down while holding a weight overhead.",
       "aliases": [],
       "category": "strength",
       "primary_muscles": [
@@ -277,6 +284,7 @@
     {
       "id": "bear-crawl",
       "name": "Bear Crawl",
+      "description": "Crawl forward on hands and toes with your knees just off the floor.",
       "aliases": [],
       "category": "strength",
       "primary_muscles": [
@@ -314,6 +322,7 @@
     {
       "id": "push-up-rotation",
       "name": "Push-Up with Rotation",
+      "description": "A push-up followed by a turn into a side plank.",
       "aliases": [
         "T Push-Up"
       ],
