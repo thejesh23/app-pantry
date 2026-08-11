@@ -5,6 +5,7 @@
     {
       "id": "overhead-press",
       "name": "Overhead Press",
+      "description": "Press a barbell from your shoulders to overhead while standing.",
       "aliases": [
         "Military Press",
         "Shoulder Press"
@@ -45,6 +46,7 @@
     {
       "id": "dumbbell-shoulder-press",
       "name": "Dumbbell Shoulder Press",
+      "description": "Press a dumbbell in each hand from shoulder height to overhead.",
       "aliases": [],
       "category": "strength",
       "primary_muscles": [
@@ -80,6 +82,7 @@
     {
       "id": "arnold-press",
       "name": "Arnold Press",
+      "description": "A dumbbell press that starts with palms facing you and rotates on the way up.",
       "aliases": [],
       "category": "strength",
       "primary_muscles": [
@@ -114,6 +117,7 @@
     {
       "id": "lateral-raise",
       "name": "Lateral Raise",
+      "description": "Lift dumbbells out to your sides up to shoulder height.",
       "aliases": [
         "Side Raise"
       ],
@@ -152,6 +156,7 @@
     {
       "id": "front-raise",
       "name": "Front Raise",
+      "description": "Lift dumbbells straight in front of you up to shoulder height.",
       "aliases": [],
       "category": "strength",
       "primary_muscles": [
@@ -184,6 +189,7 @@
     {
       "id": "reverse-fly",
       "name": "Reverse Fly",
+      "description": "Bent forward, lift dumbbells out to the sides for the rear shoulders.",
       "aliases": [
         "Rear Delt Fly"
       ],
@@ -222,6 +228,7 @@
     {
       "id": "pike-push-up",
       "name": "Pike Push-Up",
+      "description": "A push-up with hips high so the shoulders take the load.",
       "aliases": [],
       "category": "strength",
       "primary_muscles": [
@@ -254,6 +261,7 @@
     {
       "id": "upright-row",
       "name": "Upright Row",
+      "description": "Pull a barbell up along your body to chest height, elbows leading.",
       "aliases": [],
       "category": "strength",
       "primary_muscles": [
