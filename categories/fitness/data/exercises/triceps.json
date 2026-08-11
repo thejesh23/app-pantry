@@ -5,6 +5,7 @@
     {
       "id": "close-grip-bench-press",
       "name": "Close-Grip Bench Press",
+      "description": "A bench press with hands shoulder-width apart to load the triceps.",
       "aliases": [],
       "category": "strength",
       "primary_muscles": [
@@ -41,6 +42,7 @@
     {
       "id": "triceps-pushdown",
       "name": "Triceps Pushdown",
+      "description": "Push a cable bar down until your arms are straight, elbows pinned.",
       "aliases": [
         "Cable Pushdown"
       ],
@@ -75,6 +77,7 @@
     {
       "id": "overhead-triceps-extension",
       "name": "Overhead Triceps Extension",
+      "description": "Lower a dumbbell behind your head and straighten your arms.",
       "aliases": [],
       "category": "strength",
       "primary_muscles": [
@@ -106,6 +109,7 @@
     {
       "id": "skull-crusher",
       "name": "Skull Crusher",
+      "description": "Lying down, lower a bar towards your forehead and extend your arms.",
       "aliases": [
         "Lying Triceps Extension"
       ],
@@ -141,6 +145,7 @@
     {
       "id": "bench-dip",
       "name": "Bench Dip",
+      "description": "Lower and raise your body with your hands on a bench behind you.",
       "aliases": [
         "Triceps Dip",
         "Chair Dip"
@@ -181,6 +186,7 @@
     {
       "id": "diamond-push-up",
       "name": "Diamond Push-Up",
+      "description": "A push-up with hands together under your chest.",
       "aliases": [
         "Close-Grip Push-Up"
       ],
@@ -217,6 +223,7 @@
     {
       "id": "triceps-kickback",
       "name": "Triceps Kickback",
+      "description": "Hinged forward, straighten your arm behind you with a dumbbell.",
       "aliases": [],
       "category": "strength",
       "primary_muscles": [
