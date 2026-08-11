@@ -5,6 +5,7 @@
     {
       "id": "standing-hamstring-stretch",
       "name": "Standing Hamstring Stretch",
+      "description": "Hinge over one straight leg to stretch the back of the thigh.",
       "aliases": [],
       "category": "stretching",
       "primary_muscles": [
@@ -39,6 +40,7 @@
     {
       "id": "standing-quad-stretch",
       "name": "Standing Quad Stretch",
+      "description": "Stand on one leg and pull the other heel to your backside.",
       "aliases": [],
       "category": "stretching",
       "primary_muscles": [
@@ -71,6 +73,7 @@
     {
       "id": "wall-calf-stretch",
       "name": "Wall Calf Stretch",
+      "description": "Lean into a wall with one leg straight behind you, heel down.",
       "aliases": [
         "Calf Stretch"
       ],
@@ -105,6 +108,7 @@
     {
       "id": "kneeling-hip-flexor-stretch",
       "name": "Kneeling Hip Flexor Stretch",
+      "description": "Kneel on one knee and push your hips forward.",
       "aliases": [
         "Half-Kneeling Hip Flexor Stretch"
       ],
@@ -140,6 +144,7 @@
     {
       "id": "pigeon-pose",
       "name": "Pigeon Pose",
+      "description": "Fold one shin in front of you and sink your hips to stretch the glutes.",
       "aliases": [],
       "category": "stretching",
       "primary_muscles": [
@@ -173,6 +178,7 @@
     {
       "id": "figure-four-stretch",
       "name": "Figure-Four Stretch",
+      "description": "Lie on your back, cross an ankle over the opposite knee and pull in.",
       "aliases": [
         "Supine Piriformis Stretch"
       ],
@@ -208,6 +214,7 @@
     {
       "id": "childs-pose",
       "name": "Child's Pose",
+      "description": "Kneel, sit back on your heels and reach your arms forward on the floor.",
       "aliases": [],
       "category": "stretching",
       "primary_muscles": [
@@ -243,6 +250,7 @@
     {
       "id": "cobra-stretch",
       "name": "Cobra Stretch",
+      "description": "Lie face down and press your chest up to stretch the front of your body.",
       "aliases": [
         "Cobra Pose"
       ],
@@ -279,6 +287,7 @@
     {
       "id": "doorway-chest-stretch",
       "name": "Doorway Chest Stretch",
+      "description": "Rest a forearm on a door frame and turn away to open the chest.",
       "aliases": [
         "Chest Stretch"
       ],
@@ -314,6 +323,7 @@
     {
       "id": "overhead-triceps-stretch",
       "name": "Overhead Triceps Stretch",
+      "description": "Reach one hand down your back and ease the elbow with the other hand.",
       "aliases": [
         "Triceps Stretch"
       ],
@@ -350,6 +360,7 @@
     {
       "id": "neck-side-stretch",
       "name": "Neck Side Stretch",
+      "description": "Tilt your ear towards your shoulder and hold.",
       "aliases": [
         "Upper Trap Stretch"
       ],
