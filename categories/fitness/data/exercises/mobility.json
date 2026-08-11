@@ -5,6 +5,7 @@
     {
       "id": "cat-cow",
       "name": "Cat-Cow",
+      "description": "On all fours, slowly round and arch your spine.",
       "aliases": [],
       "category": "mobility",
       "primary_muscles": [
@@ -39,6 +40,7 @@
     {
       "id": "worlds-greatest-stretch",
       "name": "World's Greatest Stretch",
+      "description": "A deep lunge with an elbow drop and a rotation to open hips and spine.",
       "aliases": [
         "Spiderman Lunge with Rotation"
       ],
@@ -79,6 +81,7 @@
     {
       "id": "ninety-ninety-hip-switch",
       "name": "90/90 Hip Switch",
+      "description": "Sit with both knees bent at right angles and rotate them side to side.",
       "aliases": [
         "90/90"
       ],
@@ -115,6 +118,7 @@
     {
       "id": "open-book",
       "name": "Open Book",
+      "description": "Lie on your side and rotate your top arm open across your body.",
       "aliases": [
         "Thoracic Rotation"
       ],
@@ -151,6 +155,7 @@
     {
       "id": "arm-circle",
       "name": "Arm Circle",
+      "description": "Draw big slow circles with straight arms to warm up the shoulders.",
       "aliases": [],
       "category": "mobility",
       "primary_muscles": [
@@ -184,6 +189,7 @@
     {
       "id": "leg-swing",
       "name": "Leg Swing",
+      "description": "Swing one leg forward and back while holding on for balance.",
       "aliases": [],
       "category": "mobility",
       "primary_muscles": [
@@ -219,6 +225,7 @@
     {
       "id": "deep-squat-hold",
       "name": "Deep Squat Hold",
+      "description": "Sit in the bottom of a squat and stay there to open hips and ankles.",
       "aliases": [
         "Resting Squat"
       ],
@@ -256,6 +263,7 @@
     {
       "id": "band-pass-through",
       "name": "Band Pass-Through",
+      "description": "Lift a band or stick over your head and behind you with straight arms.",
       "aliases": [
         "Shoulder Dislocate"
       ],
@@ -291,6 +299,7 @@
     {
       "id": "inchworm",
       "name": "Inchworm",
+      "description": "Fold forward, walk your hands out to a plank and walk your feet back in.",
       "aliases": [
         "Walkout"
       ],
