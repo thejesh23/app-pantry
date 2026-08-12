@@ -1334,7 +1334,7 @@
       "category": "strength",
       "level": "beginner",
       "equipment": [
-        "machine"
+        "leg-curl-machine"
       ],
       "primary_muscles": [
         "hamstrings"
@@ -1347,7 +1347,7 @@
       "category": "strength",
       "level": "beginner",
       "equipment": [
-        "machine"
+        "leg-curl-machine"
       ],
       "primary_muscles": [
         "hamstrings"
@@ -2181,6 +2181,7 @@
         "bench",
         "cable-machine",
         "dumbbell",
+        "leg-curl-machine",
         "machine"
       ]
     },
@@ -2202,6 +2203,7 @@
       "exercises": 12,
       "equipment": [
         "barbell",
+        "leg-curl-machine",
         "machine",
         "squat-rack"
       ]
@@ -2218,7 +2220,7 @@
         "bench",
         "calf-raise-machine",
         "dumbbell",
-        "machine",
+        "leg-curl-machine",
         "pull-up-bar",
         "squat-rack"
       ]
