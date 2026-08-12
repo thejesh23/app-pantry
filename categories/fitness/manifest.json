@@ -3,7 +3,7 @@
   "generated_by": "scripts/build_index.py",
   "counts": {
     "exercises": 142,
-    "workouts": 15,
+    "workouts": 16,
     "programs": 5,
     "muscles": 19,
     "equipment": 33,
@@ -232,6 +232,12 @@
     },
     {
       "path": "data/workouts/five-by-five-a.json",
+      "collections": {
+        "blocks": 3
+      }
+    },
+    {
+      "path": "data/workouts/five-by-five-b.json",
       "collections": {
         "blocks": 3
       }
@@ -2266,6 +2272,18 @@
       "equipment": [
         "barbell",
         "bench",
+        "squat-rack"
+      ]
+    },
+    {
+      "id": "five-by-five-b",
+      "name": "5x5 Workout B",
+      "level": "beginner",
+      "goal": "strength",
+      "duration_minutes": 45,
+      "exercises": 8,
+      "equipment": [
+        "barbell",
         "squat-rack"
       ]
     },

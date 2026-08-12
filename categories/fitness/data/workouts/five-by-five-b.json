@@ -1,0 +1,85 @@
+{
+  "id": "five-by-five-b",
+  "name": "5x5 Workout B",
+  "description": "Squat and overhead press for five sets of five, then one heavy set of five deadlifts. Alternates with Workout A.",
+  "level": "beginner",
+  "goal": "strength",
+  "duration_minutes": 45,
+  "blocks": [
+    {
+      "name": "Warm-up",
+      "kind": "warm-up",
+      "rounds": 1,
+      "items": [
+        {
+          "exercise": "leg-swing",
+          "sets": 1,
+          "reps_min": 10,
+          "reps_max": 10,
+          "rest_seconds": 0
+        },
+        {
+          "exercise": "arm-circle",
+          "sets": 1,
+          "duration_seconds": 30,
+          "rest_seconds": 0
+        },
+        {
+          "exercise": "bodyweight-squat",
+          "sets": 1,
+          "reps_min": 10,
+          "reps_max": 10,
+          "rest_seconds": 30
+        }
+      ]
+    },
+    {
+      "name": "Main",
+      "kind": "main",
+      "rounds": 1,
+      "items": [
+        {
+          "exercise": "back-squat",
+          "sets": 5,
+          "reps_min": 5,
+          "reps_max": 5,
+          "rest_seconds": 180
+        },
+        {
+          "exercise": "overhead-press",
+          "sets": 5,
+          "reps_min": 5,
+          "reps_max": 5,
+          "rest_seconds": 180
+        },
+        {
+          "exercise": "deadlift",
+          "sets": 1,
+          "reps_min": 5,
+          "reps_max": 5,
+          "rest_seconds": 180,
+          "note": "One heavy set after two or three lighter warm-up sets."
+        }
+      ]
+    },
+    {
+      "name": "Cool-down",
+      "kind": "cool-down",
+      "rounds": 1,
+      "items": [
+        {
+          "exercise": "standing-hamstring-stretch",
+          "sets": 1,
+          "duration_seconds": 30,
+          "rest_seconds": 0
+        },
+        {
+          "exercise": "childs-pose",
+          "sets": 1,
+          "duration_seconds": 45,
+          "rest_seconds": 0
+        }
+      ]
+    }
+  ]
+}
