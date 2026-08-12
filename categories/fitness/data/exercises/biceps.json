@@ -246,6 +246,42 @@
         "Leaning back as the bar comes up."
       ],
       "exercises_dataset_id": "0868"
+    },
+    {
+      "id": "band-biceps-curl",
+      "name": "Band Biceps Curl",
+      "description": "Curl the ends of a band while standing on its middle.",
+      "aliases": [
+        "Resistance Band Curl"
+      ],
+      "category": "strength",
+      "primary_muscles": [
+        "biceps"
+      ],
+      "secondary_muscles": [
+        "forearms"
+      ],
+      "equipment": [
+        "resistance-band"
+      ],
+      "mechanic": "isolation",
+      "force": "pull",
+      "level": "beginner",
+      "tracking": "reps",
+      "unilateral": false,
+      "instructions": [
+        "Stand on the middle of a band and hold an end in each hand, palms facing forward.",
+        "Keep your elbows by your sides.",
+        "Curl your hands up to your shoulders.",
+        "Lower slowly until your arms are straight."
+      ],
+      "tips": [
+        "Stand with feet wider apart to increase the tension."
+      ],
+      "common_mistakes": [
+        "Swinging your body to start the curl.",
+        "Letting your elbows drift forward."
+      ]
     }
   ]
 }

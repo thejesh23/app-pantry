@@ -2,7 +2,7 @@
   "category": "fitness",
   "generated_by": "scripts/build_index.py",
   "counts": {
-    "exercises": 140,
+    "exercises": 141,
     "workouts": 14,
     "programs": 5,
     "muscles": 19,
@@ -63,7 +63,7 @@
     {
       "path": "data/exercises/biceps.json",
       "collections": {
-        "exercises": 7
+        "exercises": 8
       }
     },
     {
@@ -538,6 +538,19 @@
       "level": "beginner",
       "equipment": [
         "cable-machine"
+      ],
+      "primary_muscles": [
+        "biceps"
+      ]
+    },
+    {
+      "id": "band-biceps-curl",
+      "name": "Band Biceps Curl",
+      "group": "biceps",
+      "category": "strength",
+      "level": "beginner",
+      "equipment": [
+        "resistance-band"
       ],
       "primary_muscles": [
         "biceps"
