@@ -1,9 +1,8 @@
 """Just enough SVG geometry to turn simple artwork into drawing commands.
 
 Everything is reduced to absolute M, L, Q, C and Z commands, which every
-platform's path API can draw directly. Arcs are converted to cubic curves.
-The smooth-curve shorthands (S, T) are not supported and raise an error
-rather than being drawn wrongly.
+platform's path API can draw directly. Arcs are converted to cubic curves
+and the smooth-curve shorthands (S, T) are expanded.
 """
 
 import math
@@ -13,21 +12,23 @@ NUMBER = r"[-+]?(?:\d+\.?\d*|\.\d+)(?:[eE][-+]?\d+)?"
 SEPARATOR = r"[\s,]*"
 NUMBER_AT = re.compile(SEPARATOR + "(" + NUMBER + ")")
 FLAG_AT = re.compile(SEPARATOR + "([01])")
-COMMAND_AT = re.compile(SEPARATOR + "([MmLlHhVvQqCcAaZz])")
+COMMAND_AT = re.compile(SEPARATOR + "([MmLlHhVvQqTtCcSsAaZz])")
 # n = number, f = single-digit arc flag (flags may be written with no separator)
-ARGS = {"M": "nn", "L": "nn", "H": "n", "V": "n", "Q": "nnnn", "C": "nnnnnn", "A": "nnnffnn"}
+ARGS = {"M": "nn", "L": "nn", "H": "n", "V": "n", "Q": "nnnn", "T": "nn", "C": "nnnnnn", "S": "nnnn", "A": "nnnffnn"}
 KAPPA = 0.5522847498  # control-point distance for a quarter circle
 
 
 def parse_path(d):
     """Parse a path 'd' string into absolute M, L, Q, C and Z commands.
 
-    H and V become L, and arcs become cubic curves.
+    H and V become L, the smooth shorthands S and T become C and Q, and arcs
+    become cubic curves.
     """
     out = []
     pos = 0
     x = y = start_x = start_y = 0.0
     cmd = None
+    control = None  # ("C" or "Q", x, y): last control point, for S and T
     while True:
         found = COMMAND_AT.match(d, pos)
         if found:
@@ -35,6 +36,7 @@ def parse_path(d):
             if cmd in "Zz":
                 out.append(["Z"])
                 x, y = start_x, start_y
+                control = None
                 continue
         elif not d[pos:].strip(" ,\t\r\n"):
             return out
@@ -48,23 +50,38 @@ def parse_path(d):
             values.append(float(found.group(1)))
             pos = found.end()
         relative, kind = cmd.islower(), cmd.upper()
+        if kind in "ST":  # mirror the previous control point through the current point
+            curve = "C" if kind == "S" else "Q"
+            mirrored = [2 * x - control[1], 2 * y - control[2]] if control and control[0] == curve else [x, y]
+            points = [v + (x if relative else 0) if k % 2 == 0 else v + (y if relative else 0) for k, v in enumerate(values)]
+            out.append([curve] + mirrored + points)
+            control = (curve, mirrored[0], mirrored[1]) if kind == "T" else (curve, points[0], points[1])
+            x, y = points[-2], points[-1]
+            continue
         if kind == "H":
             x = x + values[0] if relative else values[0]
             out.append(["L", x, y])
+            control = None
         elif kind == "V":
             y = y + values[0] if relative else values[0]
             out.append(["L", x, y])
+            control = None
         elif kind == "A":
             end_x = values[5] + (x if relative else 0)
             end_y = values[6] + (y if relative else 0)
             out += arc(x, y, values[0], values[1], values[2], values[3], values[4], end_x, end_y)
             x, y = end_x, end_y
+            control = None
         else:
             points = []
             for k in range(0, len(values), 2):
                 points += [values[k] + (x if relative else 0), values[k + 1] + (y if relative else 0)]
             x, y = points[-2], points[-1]
             out.append([kind] + points)
+            if kind in "CQ":
+                control = (kind, points[-4], points[-3])
+                continue
+            control = None
             if kind == "M":
                 start_x, start_y = x, y
                 cmd = "l" if relative else "L"  # further pairs are implicit line-tos
