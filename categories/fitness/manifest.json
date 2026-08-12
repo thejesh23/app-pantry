@@ -3,7 +3,7 @@
   "generated_by": "scripts/build_index.py",
   "counts": {
     "exercises": 142,
-    "workouts": 16,
+    "workouts": 17,
     "programs": 5,
     "muscles": 19,
     "equipment": 33,
@@ -210,6 +210,12 @@
       "collections": {
         "quantities": 5,
         "systems": 2
+      }
+    },
+    {
+      "path": "data/workouts/band-full-body.json",
+      "collections": {
+        "blocks": 3
       }
     },
     {
@@ -2231,6 +2237,17 @@
     }
   ],
   "workouts": [
+    {
+      "id": "band-full-body",
+      "name": "Resistance Band Full Body",
+      "level": "beginner",
+      "goal": "general",
+      "duration_minutes": 35,
+      "exercises": 12,
+      "equipment": [
+        "resistance-band"
+      ]
+    },
     {
       "id": "bodyweight-basics",
       "name": "Bodyweight Basics",

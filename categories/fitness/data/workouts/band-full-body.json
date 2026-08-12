@@ -1,0 +1,112 @@
+{
+  "id": "band-full-body",
+  "name": "Resistance Band Full Body",
+  "description": "A whole-body session with nothing but a resistance band. Works at home, in a park or in a hotel room.",
+  "level": "beginner",
+  "goal": "general",
+  "duration_minutes": 35,
+  "blocks": [
+    {
+      "name": "Warm-up",
+      "kind": "warm-up",
+      "rounds": 1,
+      "items": [
+        {
+          "exercise": "arm-circle",
+          "sets": 1,
+          "duration_seconds": 30,
+          "rest_seconds": 0
+        },
+        {
+          "exercise": "band-pull-apart",
+          "sets": 1,
+          "reps_min": 15,
+          "reps_max": 15,
+          "rest_seconds": 0
+        },
+        {
+          "exercise": "bodyweight-squat",
+          "sets": 1,
+          "reps_min": 10,
+          "reps_max": 10,
+          "rest_seconds": 30
+        }
+      ]
+    },
+    {
+      "name": "Main",
+      "kind": "main",
+      "rounds": 1,
+      "items": [
+        {
+          "exercise": "band-squat",
+          "sets": 3,
+          "reps_min": 12,
+          "reps_max": 15,
+          "rest_seconds": 60
+        },
+        {
+          "exercise": "band-row",
+          "sets": 3,
+          "reps_min": 12,
+          "reps_max": 15,
+          "rest_seconds": 60
+        },
+        {
+          "exercise": "band-chest-press",
+          "sets": 3,
+          "reps_min": 12,
+          "reps_max": 15,
+          "rest_seconds": 60
+        },
+        {
+          "exercise": "band-overhead-press",
+          "sets": 3,
+          "reps_min": 10,
+          "reps_max": 12,
+          "rest_seconds": 60
+        },
+        {
+          "exercise": "banded-lateral-walk",
+          "sets": 3,
+          "reps_min": 10,
+          "reps_max": 12,
+          "rest_seconds": 45
+        },
+        {
+          "exercise": "band-biceps-curl",
+          "sets": 2,
+          "reps_min": 12,
+          "reps_max": 15,
+          "rest_seconds": 45
+        },
+        {
+          "exercise": "band-triceps-extension",
+          "sets": 2,
+          "reps_min": 12,
+          "reps_max": 15,
+          "rest_seconds": 45
+        }
+      ]
+    },
+    {
+      "name": "Cool-down",
+      "kind": "cool-down",
+      "rounds": 1,
+      "items": [
+        {
+          "exercise": "childs-pose",
+          "sets": 1,
+          "duration_seconds": 45,
+          "rest_seconds": 0
+        },
+        {
+          "exercise": "doorway-chest-stretch",
+          "sets": 1,
+          "duration_seconds": 30,
+          "rest_seconds": 0
+        }
+      ]
+    }
+  ]
+}
