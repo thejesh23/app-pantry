@@ -2,7 +2,7 @@
   "category": "fitness",
   "generated_by": "scripts/build_index.py",
   "counts": {
-    "exercises": 138,
+    "exercises": 139,
     "workouts": 14,
     "programs": 5,
     "muscles": 19,
@@ -135,7 +135,7 @@
     {
       "path": "data/exercises/shoulders.json",
       "collections": {
-        "exercises": 8
+        "exercises": 9
       }
     },
     {
@@ -1926,6 +1926,19 @@
       "primary_muscles": [
         "shoulders",
         "traps"
+      ]
+    },
+    {
+      "id": "band-overhead-press",
+      "name": "Band Overhead Press",
+      "group": "shoulders",
+      "category": "strength",
+      "level": "beginner",
+      "equipment": [
+        "resistance-band"
+      ],
+      "primary_muscles": [
+        "shoulders"
       ]
     },
     {
