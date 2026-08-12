@@ -1,9 +1,10 @@
 """Reduce an icon SVG to a list of painted paths.
 
-Icons use <path>, <circle>, <ellipse> and <rect> with fill, stroke and opacity
-set on the element or inherited from the <svg> root. Each shape comes back as
-absolute path data plus how to paint it, which is all a native vector format
-(Android VectorDrawable, react-native-svg, Compose, Flutter) needs.
+Icons use <path>, <circle>, <ellipse>, <rect>, <line> and polygons, with fill,
+stroke and opacity set on the element or inherited from the <svg> root. Each
+shape comes back as absolute path data plus how to paint it, which is all a
+native vector format (Android VectorDrawable, react-native-svg, Compose,
+Flutter) needs.
 """
 
 import xml.etree.ElementTree as ET
@@ -36,6 +37,10 @@ def commands(element):
         out = ellipse(number("cx"), number("cy"), number("rx"), number("ry"))
     elif tag == "rect":
         out = rect(number("x"), number("y"), number("width"), number("height"), number("rx"), number("ry"))
+    elif tag == "line":
+        out = parse_path(f"M{number('x1')} {number('y1')}L{number('x2')} {number('y2')}")
+    elif tag in ("polyline", "polygon"):
+        out = parse_path("M" + element.get("points") + ("z" if tag == "polygon" else ""))
     else:
         raise ValueError(f"unsupported element <{tag}> in an icon")
     return apply(out, parse_transform(element.get("transform")))
