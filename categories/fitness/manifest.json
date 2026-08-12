@@ -2,7 +2,7 @@
   "category": "fitness",
   "generated_by": "scripts/build_index.py",
   "counts": {
-    "exercises": 135,
+    "exercises": 136,
     "workouts": 14,
     "programs": 5,
     "muscles": 19,
@@ -57,7 +57,7 @@
     {
       "path": "data/exercises/back.json",
       "collections": {
-        "exercises": 10
+        "exercises": 11
       }
     },
     {
@@ -432,6 +432,20 @@
       ],
       "primary_muscles": [
         "lats"
+      ]
+    },
+    {
+      "id": "band-row",
+      "name": "Band Row",
+      "group": "back",
+      "category": "strength",
+      "level": "beginner",
+      "equipment": [
+        "resistance-band"
+      ],
+      "primary_muscles": [
+        "lats",
+        "middle-back"
       ]
     },
     {

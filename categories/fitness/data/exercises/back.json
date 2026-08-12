@@ -383,6 +383,46 @@
       ],
       "free_exercise_db_id": "Straight-Arm_Pulldown",
       "exercises_dataset_id": "0238"
+    },
+    {
+      "id": "band-row",
+      "name": "Band Row",
+      "description": "Pull a band to your ribs, anchored to a post or around your feet.",
+      "aliases": [
+        "Resistance Band Row",
+        "Seated Band Row"
+      ],
+      "category": "strength",
+      "primary_muscles": [
+        "lats",
+        "middle-back"
+      ],
+      "secondary_muscles": [
+        "biceps",
+        "shoulders"
+      ],
+      "equipment": [
+        "resistance-band"
+      ],
+      "mechanic": "compound",
+      "force": "pull",
+      "level": "beginner",
+      "tracking": "reps",
+      "unilateral": false,
+      "instructions": [
+        "Loop a band around a sturdy post at stomach height, or around your feet while seated.",
+        "Hold an end in each hand with your arms straight and the band lightly stretched.",
+        "Pull your hands to your lower ribs, drawing your shoulder blades together.",
+        "Return slowly until your arms are straight."
+      ],
+      "tips": [
+        "Step further back to make it harder.",
+        "Pause for a second with your hands at your ribs."
+      ],
+      "common_mistakes": [
+        "Leaning back to move the band.",
+        "Shrugging your shoulders up."
+      ]
     }
   ]
 }
