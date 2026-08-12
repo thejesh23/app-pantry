@@ -330,6 +330,44 @@
         "Leaning back as you press.",
         "Stopping short of straight arms."
       ]
+    },
+    {
+      "id": "band-pull-apart",
+      "name": "Band Pull-Apart",
+      "description": "Stretch a band across your chest by pulling your straight arms apart.",
+      "aliases": [
+        "Pull-Apart"
+      ],
+      "category": "strength",
+      "primary_muscles": [
+        "shoulders"
+      ],
+      "secondary_muscles": [
+        "middle-back",
+        "traps"
+      ],
+      "equipment": [
+        "resistance-band"
+      ],
+      "mechanic": "isolation",
+      "force": "pull",
+      "level": "beginner",
+      "tracking": "reps",
+      "unilateral": false,
+      "instructions": [
+        "Hold a band in front of you at chest height with straight arms, hands shoulder-width apart.",
+        "Pull your hands apart until the band touches your chest.",
+        "Squeeze your shoulder blades together for a moment.",
+        "Return slowly to the start."
+      ],
+      "tips": [
+        "Use a light band and aim for high reps.",
+        "Keep your shoulders down, away from your ears."
+      ],
+      "common_mistakes": [
+        "Bending your elbows to make it easier.",
+        "Arching your lower back."
+      ]
     }
   ]
 }
