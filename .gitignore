@@ -10,3 +10,6 @@ fetched/
 
 # Output of `make export`
 build/
+
+# Export output used by the runnable examples
+platforms/*/example/assets/
