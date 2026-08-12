@@ -174,7 +174,7 @@
         "hamstrings"
       ],
       "equipment": [
-        "machine"
+        "leg-press-machine"
       ],
       "mechanic": "compound",
       "force": "push",
@@ -208,7 +208,7 @@
       ],
       "secondary_muscles": [],
       "equipment": [
-        "machine"
+        "leg-extension-machine"
       ],
       "mechanic": "isolation",
       "force": "push",

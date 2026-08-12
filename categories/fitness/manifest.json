@@ -1691,7 +1691,7 @@
       "category": "strength",
       "level": "beginner",
       "equipment": [
-        "machine"
+        "leg-press-machine"
       ],
       "primary_muscles": [
         "quadriceps",
@@ -1705,7 +1705,7 @@
       "category": "strength",
       "level": "beginner",
       "equipment": [
-        "machine"
+        "leg-extension-machine"
       ],
       "primary_muscles": [
         "quadriceps"
@@ -2182,7 +2182,7 @@
         "cable-machine",
         "dumbbell",
         "leg-curl-machine",
-        "machine"
+        "leg-press-machine"
       ]
     },
     {
@@ -2204,7 +2204,7 @@
       "equipment": [
         "barbell",
         "leg-curl-machine",
-        "machine",
+        "leg-press-machine",
         "squat-rack"
       ]
     },
