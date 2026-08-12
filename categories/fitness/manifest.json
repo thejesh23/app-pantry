@@ -6,7 +6,7 @@
     "workouts": 14,
     "programs": 5,
     "muscles": 19,
-    "equipment": 28,
+    "equipment": 33,
     "achievements": 27,
     "visuals": {
       "app-icon": 4,
@@ -41,7 +41,7 @@
       "path": "data/equipment.json",
       "collections": {
         "kinds": 6,
-        "equipment": 28
+        "equipment": 33
       }
     },
     {
