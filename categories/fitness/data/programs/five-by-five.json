@@ -1,0 +1,68 @@
+{
+  "id": "five-by-five",
+  "name": "5x5 Strength",
+  "description": "The classic barbell plan: three sessions a week alternating two workouts of five sets of five, adding a little weight every session.",
+  "level": "beginner",
+  "goal": "strength",
+  "weeks": 12,
+  "days_per_week": 3,
+  "phases": [
+    {
+      "name": "Odd weeks",
+      "weeks": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11
+      ],
+      "days": [
+        {
+          "day": 1,
+          "workout": "five-by-five-a"
+        },
+        {
+          "day": 3,
+          "workout": "five-by-five-b"
+        },
+        {
+          "day": 5,
+          "workout": "five-by-five-a"
+        }
+      ]
+    },
+    {
+      "name": "Even weeks",
+      "weeks": [
+        2,
+        4,
+        6,
+        8,
+        10,
+        12
+      ],
+      "days": [
+        {
+          "day": 1,
+          "workout": "five-by-five-b"
+        },
+        {
+          "day": 3,
+          "workout": "five-by-five-a"
+        },
+        {
+          "day": 5,
+          "workout": "five-by-five-b"
+        }
+      ]
+    }
+  ],
+  "progression": [
+    "Start light: about half of what you could lift for five reps, or the empty bar if you are new to a lift.",
+    "Each time you complete every set of five, add 2.5 kg (5 lb) to that lift next session. Add 5 kg (10 lb) to the deadlift.",
+    "If you miss reps, repeat the same weight next session.",
+    "If you miss reps three sessions in a row, take 10% off that lift and build back up.",
+    "Rest at least one day between sessions."
+  ]
+}

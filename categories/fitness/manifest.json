@@ -4,7 +4,7 @@
   "counts": {
     "exercises": 142,
     "workouts": 18,
-    "programs": 5,
+    "programs": 6,
     "muscles": 19,
     "equipment": 33,
     "achievements": 27,
@@ -175,6 +175,13 @@
       "collections": {
         "phases": 2,
         "progression": 4
+      }
+    },
+    {
+      "path": "data/programs/five-by-five.json",
+      "collections": {
+        "phases": 2,
+        "progression": 5
       }
     },
     {
@@ -2471,6 +2478,14 @@
       "level": "beginner",
       "goal": "strength",
       "weeks": 8,
+      "days_per_week": 3
+    },
+    {
+      "id": "five-by-five",
+      "name": "5x5 Strength",
+      "level": "beginner",
+      "goal": "strength",
+      "weeks": 12,
       "days_per_week": 3
     },
     {
