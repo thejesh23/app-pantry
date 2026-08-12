@@ -251,6 +251,42 @@
       ],
       "free_exercise_db_id": "Tricep_Dumbbell_Kickback",
       "exercises_dataset_id": "0333"
+    },
+    {
+      "id": "band-triceps-extension",
+      "name": "Band Triceps Extension",
+      "description": "Straighten your arms overhead against a band anchored under your foot.",
+      "aliases": [
+        "Band Overhead Triceps Extension"
+      ],
+      "category": "strength",
+      "primary_muscles": [
+        "triceps"
+      ],
+      "secondary_muscles": [
+        "shoulders"
+      ],
+      "equipment": [
+        "resistance-band"
+      ],
+      "mechanic": "isolation",
+      "force": "push",
+      "level": "beginner",
+      "tracking": "reps",
+      "unilateral": false,
+      "instructions": [
+        "Stand on one end of a band and hold the other end behind your head with both hands, elbows pointing up.",
+        "Keep your upper arms close to your ears.",
+        "Straighten your arms to press your hands overhead.",
+        "Lower slowly until your hands are behind your head again."
+      ],
+      "tips": [
+        "Stagger your feet and stand on the band with the back foot."
+      ],
+      "common_mistakes": [
+        "Letting your elbows flare out wide.",
+        "Arching your lower back."
+      ]
     }
   ]
 }
