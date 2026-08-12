@@ -2,7 +2,7 @@
   "category": "fitness",
   "generated_by": "scripts/build_index.py",
   "counts": {
-    "exercises": 137,
+    "exercises": 138,
     "workouts": 14,
     "programs": 5,
     "muscles": 19,
@@ -129,7 +129,7 @@
     {
       "path": "data/exercises/quads.json",
       "collections": {
-        "exercises": 11
+        "exercises": 12
       }
     },
     {
@@ -1807,6 +1807,20 @@
       ],
       "primary_muscles": [
         "quadriceps"
+      ]
+    },
+    {
+      "id": "band-squat",
+      "name": "Band Squat",
+      "group": "quads",
+      "category": "strength",
+      "level": "beginner",
+      "equipment": [
+        "resistance-band"
+      ],
+      "primary_muscles": [
+        "quadriceps",
+        "glutes"
       ]
     },
     {

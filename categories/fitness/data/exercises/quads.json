@@ -414,6 +414,45 @@
         "Resting the hands on the thighs.",
         "Sitting too high."
       ]
+    },
+    {
+      "id": "band-squat",
+      "name": "Band Squat",
+      "description": "Squat while standing on a band held at your shoulders.",
+      "aliases": [
+        "Resistance Band Squat"
+      ],
+      "category": "strength",
+      "primary_muscles": [
+        "quadriceps",
+        "glutes"
+      ],
+      "secondary_muscles": [
+        "hamstrings",
+        "abs"
+      ],
+      "equipment": [
+        "resistance-band"
+      ],
+      "mechanic": "compound",
+      "force": "push",
+      "level": "beginner",
+      "tracking": "reps",
+      "unilateral": false,
+      "instructions": [
+        "Stand on the middle of a band with feet shoulder-width apart.",
+        "Hold the ends at your shoulders with elbows bent.",
+        "Sit your hips down and back until your thighs are about parallel to the floor.",
+        "Stand up against the band, pushing through your whole foot."
+      ],
+      "tips": [
+        "Shorten the band by standing wider on it.",
+        "Keep your chest up and knees in line with your toes."
+      ],
+      "common_mistakes": [
+        "Letting your knees cave inwards.",
+        "Rising onto your toes."
+      ]
     }
   ]
 }
