@@ -14,7 +14,7 @@
       "items": {
         "type": "object",
         "required": [
-          "id", "name", "aliases", "category", "primary_muscles", "secondary_muscles",
+          "id", "name", "description", "aliases", "category", "primary_muscles", "secondary_muscles",
           "equipment", "mechanic", "force", "level", "tracking", "unilateral",
           "instructions", "tips", "common_mistakes"
         ],
