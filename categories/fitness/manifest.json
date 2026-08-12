@@ -562,7 +562,7 @@
       "category": "strength",
       "level": "beginner",
       "equipment": [
-        "machine"
+        "calf-raise-machine"
       ],
       "primary_muscles": [
         "calves"
@@ -575,7 +575,7 @@
       "category": "strength",
       "level": "beginner",
       "equipment": [
-        "machine"
+        "leg-press-machine"
       ],
       "primary_muscles": [
         "calves"
@@ -2216,6 +2216,7 @@
       "equipment": [
         "barbell",
         "bench",
+        "calf-raise-machine",
         "dumbbell",
         "machine",
         "pull-up-bar",
