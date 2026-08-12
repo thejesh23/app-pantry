@@ -4,7 +4,7 @@
   "counts": {
     "exercises": 142,
     "workouts": 18,
-    "programs": 7,
+    "programs": 8,
     "muscles": 19,
     "equipment": 33,
     "achievements": 27,
@@ -203,6 +203,13 @@
       "collections": {
         "phases": 1,
         "progression": 4
+      }
+    },
+    {
+      "path": "data/programs/travel-fortnight.json",
+      "collections": {
+        "phases": 1,
+        "progression": 3
       }
     },
     {
@@ -2518,6 +2525,14 @@
       "goal": "muscle",
       "weeks": 6,
       "days_per_week": 6
+    },
+    {
+      "id": "travel-fortnight",
+      "name": "Travel Fortnight",
+      "level": "beginner",
+      "goal": "general",
+      "weeks": 2,
+      "days_per_week": 4
     },
     {
       "id": "upper-lower-split",

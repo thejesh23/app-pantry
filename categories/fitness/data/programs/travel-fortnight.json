@@ -1,0 +1,40 @@
+{
+  "id": "travel-fortnight",
+  "name": "Travel Fortnight",
+  "description": "Two weeks of short hotel-room sessions to keep you moving on a trip, with no equipment and no noise.",
+  "level": "beginner",
+  "goal": "general",
+  "weeks": 2,
+  "days_per_week": 4,
+  "phases": [
+    {
+      "weeks": [
+        1,
+        2
+      ],
+      "days": [
+        {
+          "day": 1,
+          "workout": "hotel-room"
+        },
+        {
+          "day": 2,
+          "workout": "morning-mobility"
+        },
+        {
+          "day": 4,
+          "workout": "hotel-room"
+        },
+        {
+          "day": 6,
+          "workout": "hotel-room"
+        }
+      ]
+    }
+  ],
+  "progression": [
+    "Week 1: do two rounds of the circuit if three feels like too much after travelling.",
+    "Week 2: do all three rounds and aim for the top of each rep range.",
+    "Swap any session for a long walk on days when you are on your feet anyway."
+  ]
+}
