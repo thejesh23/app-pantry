@@ -350,6 +350,43 @@
       ],
       "free_exercise_db_id": "Machine_Bench_Press",
       "exercises_dataset_id": "0577"
+    },
+    {
+      "id": "band-chest-press",
+      "name": "Band Chest Press",
+      "description": "Press a band forward from your chest, wrapped around your back.",
+      "aliases": [
+        "Resistance Band Press"
+      ],
+      "category": "strength",
+      "primary_muscles": [
+        "chest"
+      ],
+      "secondary_muscles": [
+        "triceps",
+        "shoulders"
+      ],
+      "equipment": [
+        "resistance-band"
+      ],
+      "mechanic": "compound",
+      "force": "push",
+      "level": "beginner",
+      "tracking": "reps",
+      "unilateral": false,
+      "instructions": [
+        "Wrap a band around your upper back, or anchor it behind you at chest height.",
+        "Hold an end in each hand beside your chest with elbows bent.",
+        "Press both hands forward until your arms are straight.",
+        "Bring your hands back slowly to your chest."
+      ],
+      "tips": [
+        "Stagger your feet for balance when the band is anchored behind you."
+      ],
+      "common_mistakes": [
+        "Letting the band snap your hands back.",
+        "Flaring your elbows straight out to the sides."
+      ]
     }
   ]
 }

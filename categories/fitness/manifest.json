@@ -2,7 +2,7 @@
   "category": "fitness",
   "generated_by": "scripts/build_index.py",
   "counts": {
-    "exercises": 136,
+    "exercises": 137,
     "workouts": 14,
     "programs": 5,
     "muscles": 19,
@@ -81,7 +81,7 @@
     {
       "path": "data/exercises/chest.json",
       "collections": {
-        "exercises": 9
+        "exercises": 10
       }
     },
     {
@@ -849,6 +849,19 @@
       "level": "beginner",
       "equipment": [
         "chest-press-machine"
+      ],
+      "primary_muscles": [
+        "chest"
+      ]
+    },
+    {
+      "id": "band-chest-press",
+      "name": "Band Chest Press",
+      "group": "chest",
+      "category": "strength",
+      "level": "beginner",
+      "equipment": [
+        "resistance-band"
       ],
       "primary_muscles": [
         "chest"
