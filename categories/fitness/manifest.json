@@ -4,7 +4,7 @@
   "counts": {
     "exercises": 142,
     "workouts": 18,
-    "programs": 6,
+    "programs": 7,
     "muscles": 19,
     "equipment": 33,
     "achievements": 27,
@@ -168,6 +168,13 @@
         "regions": 3,
         "groups": 7,
         "muscles": 19
+      }
+    },
+    {
+      "path": "data/programs/band-anywhere.json",
+      "collections": {
+        "phases": 1,
+        "progression": 4
       }
     },
     {
@@ -2472,6 +2479,14 @@
     }
   ],
   "programs": [
+    {
+      "id": "band-anywhere",
+      "name": "Band Anywhere",
+      "level": "beginner",
+      "goal": "general",
+      "weeks": 6,
+      "days_per_week": 5
+    },
     {
       "id": "beginner-strength",
       "name": "Beginner Strength",

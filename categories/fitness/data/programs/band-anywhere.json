@@ -1,0 +1,49 @@
+{
+  "id": "band-anywhere",
+  "name": "Band Anywhere",
+  "description": "Six weeks of full-body training with one resistance band: three band sessions and two short mobility sessions a week.",
+  "level": "beginner",
+  "goal": "general",
+  "weeks": 6,
+  "days_per_week": 5,
+  "phases": [
+    {
+      "weeks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "days": [
+        {
+          "day": 1,
+          "workout": "band-full-body"
+        },
+        {
+          "day": 2,
+          "workout": "morning-mobility"
+        },
+        {
+          "day": 3,
+          "workout": "band-full-body"
+        },
+        {
+          "day": 5,
+          "workout": "band-full-body"
+        },
+        {
+          "day": 6,
+          "workout": "morning-mobility"
+        }
+      ]
+    }
+  ],
+  "progression": [
+    "Weeks 1 and 2: stay at the low end of every rep range and learn the movements.",
+    "Weeks 3 and 4: work up to the top of each rep range.",
+    "Weeks 5 and 6: shorten the band or use a heavier one and return to the low end of the range.",
+    "Slow the lowering part of each rep to three seconds when a band feels too light."
+  ]
+}
