@@ -7,9 +7,10 @@ validate:
 badges:
 	python3 scripts/build_badges.py
 
-# Rebuild manifest.json and preview.html for every category
+# Rebuild manifest.json, preview.html and the catalogue pages for every category
 index:
 	python3 scripts/build_index.py
+	python3 scripts/build_catalog.py
 
 # Rebuild the anatomical muscle maps from the vendored MuscleMap paths
 anatomy:
