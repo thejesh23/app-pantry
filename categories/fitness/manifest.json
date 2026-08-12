@@ -3,7 +3,7 @@
   "generated_by": "scripts/build_index.py",
   "counts": {
     "exercises": 142,
-    "workouts": 17,
+    "workouts": 18,
     "programs": 5,
     "muscles": 19,
     "equipment": 33,
@@ -262,6 +262,12 @@
     },
     {
       "path": "data/workouts/hiit-20.json",
+      "collections": {
+        "blocks": 3
+      }
+    },
+    {
+      "path": "data/workouts/hotel-room.json",
       "collections": {
         "blocks": 3
       }
@@ -2339,6 +2345,15 @@
       "goal": "fat-loss",
       "duration_minutes": 20,
       "exercises": 11,
+      "equipment": []
+    },
+    {
+      "id": "hotel-room",
+      "name": "Hotel Room Circuit",
+      "level": "beginner",
+      "goal": "general",
+      "duration_minutes": 25,
+      "exercises": 12,
       "equipment": []
     },
     {

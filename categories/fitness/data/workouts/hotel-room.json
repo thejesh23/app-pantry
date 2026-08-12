@@ -1,0 +1,112 @@
+{
+  "id": "hotel-room",
+  "name": "Hotel Room Circuit",
+  "description": "A quiet no-equipment circuit that fits in the space beside a bed. No jumping, so nobody below you hears it.",
+  "level": "beginner",
+  "goal": "general",
+  "duration_minutes": 25,
+  "blocks": [
+    {
+      "name": "Warm-up",
+      "kind": "warm-up",
+      "rounds": 1,
+      "items": [
+        {
+          "exercise": "arm-circle",
+          "sets": 1,
+          "duration_seconds": 30,
+          "rest_seconds": 0
+        },
+        {
+          "exercise": "inchworm",
+          "sets": 1,
+          "reps_min": 6,
+          "reps_max": 6,
+          "rest_seconds": 0
+        },
+        {
+          "exercise": "worlds-greatest-stretch",
+          "sets": 1,
+          "reps_min": 6,
+          "reps_max": 6,
+          "rest_seconds": 30
+        }
+      ]
+    },
+    {
+      "name": "Circuit",
+      "kind": "circuit",
+      "rounds": 3,
+      "rest_between_rounds_seconds": 90,
+      "items": [
+        {
+          "exercise": "bodyweight-squat",
+          "sets": 1,
+          "reps_min": 15,
+          "reps_max": 15,
+          "rest_seconds": 15
+        },
+        {
+          "exercise": "push-up",
+          "sets": 1,
+          "reps_min": 8,
+          "reps_max": 12,
+          "rest_seconds": 15
+        },
+        {
+          "exercise": "reverse-lunge",
+          "sets": 1,
+          "reps_min": 10,
+          "reps_max": 10,
+          "rest_seconds": 15
+        },
+        {
+          "exercise": "pike-push-up",
+          "sets": 1,
+          "reps_min": 6,
+          "reps_max": 10,
+          "rest_seconds": 15
+        },
+        {
+          "exercise": "glute-bridge",
+          "sets": 1,
+          "reps_min": 15,
+          "reps_max": 15,
+          "rest_seconds": 15
+        },
+        {
+          "exercise": "dead-bug",
+          "sets": 1,
+          "reps_min": 10,
+          "reps_max": 10,
+          "rest_seconds": 15
+        },
+        {
+          "exercise": "plank",
+          "sets": 1,
+          "duration_seconds": 30,
+          "rest_seconds": 0
+        }
+      ]
+    },
+    {
+      "name": "Cool-down",
+      "kind": "cool-down",
+      "rounds": 1,
+      "items": [
+        {
+          "exercise": "standing-hamstring-stretch",
+          "sets": 1,
+          "duration_seconds": 30,
+          "rest_seconds": 0
+        },
+        {
+          "exercise": "kneeling-hip-flexor-stretch",
+          "sets": 1,
+          "duration_seconds": 30,
+          "rest_seconds": 0
+        }
+      ]
+    }
+  ]
+}
