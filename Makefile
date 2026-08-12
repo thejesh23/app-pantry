@@ -1,4 +1,4 @@
-.PHONY: validate badges index anatomy fetch
+.PHONY: validate badges index anatomy fetch export
 
 validate:
 	python3 scripts/validate.py
@@ -20,3 +20,10 @@ anatomy:
 # `make fetch` gets everything; `make fetch ONLY=exercises-dataset` gets one.
 fetch:
 	python3 scripts/fetch.py $(if $(ONLY),$(ONLY),--everything)
+
+# Package the assets for one platform into build/<platform>/ (git-ignored).
+#   make export PLATFORM=ios
+#   make export PLATFORM=web ARGS="--body male --photos --languages hi,es"
+export:
+	@test -n "$(PLATFORM)" || { echo "usage: make export PLATFORM=web|ios|android|flutter|react-native [ARGS=...]"; exit 1; }
+	python3 scripts/export.py --platform $(PLATFORM) --out build/$(PLATFORM) $(ARGS)
