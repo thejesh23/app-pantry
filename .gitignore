@@ -7,3 +7,6 @@ node_modules/
 
 # Large third-party files downloaded by `make fetch`
 fetched/
+
+# Output of `make export`
+build/

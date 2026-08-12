@@ -6,7 +6,7 @@ import os
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-SKIP_DIRS = {"node_modules", "__pycache__", "fetched"}
+SKIP_DIRS = {"node_modules", "__pycache__", "fetched", "build"}
 
 
 def rel(path):
@@ -18,7 +18,7 @@ def walk(pattern):
     """Yield repo files matching a glob such as '*.json', sorted.
 
     Hidden directories (.git, .scratch) and SKIP_DIRS are never entered, so
-    downloads under fetched/ are not checked.
+    downloads under fetched/ and exports under build/ are not checked.
     """
     found = []
     for folder, dirs, files in os.walk(ROOT):
