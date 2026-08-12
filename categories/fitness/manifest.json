@@ -3,7 +3,7 @@
   "generated_by": "scripts/build_index.py",
   "counts": {
     "exercises": 142,
-    "workouts": 14,
+    "workouts": 15,
     "programs": 5,
     "muscles": 19,
     "equipment": 33,
@@ -226,6 +226,12 @@
     },
     {
       "path": "data/workouts/dumbbell-full-body.json",
+      "collections": {
+        "blocks": 3
+      }
+    },
+    {
+      "path": "data/workouts/five-by-five-a.json",
       "collections": {
         "blocks": 3
       }
@@ -2248,6 +2254,19 @@
       "exercises": 12,
       "equipment": [
         "dumbbell"
+      ]
+    },
+    {
+      "id": "five-by-five-a",
+      "name": "5x5 Workout A",
+      "level": "beginner",
+      "goal": "strength",
+      "duration_minutes": 50,
+      "exercises": 8,
+      "equipment": [
+        "barbell",
+        "bench",
+        "squat-rack"
       ]
     },
     {
