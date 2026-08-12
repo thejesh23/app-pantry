@@ -1,9 +1,11 @@
 """Flatten the muscle map SVGs into plain drawing commands.
 
 Native UI toolkits cannot restyle part of an SVG image, so apps there draw the
-map themselves. This gives them everything as absolute M/L/Q/C/Z commands in
-the SVG's own coordinate space, with mirroring, rotation and offsets already
-applied and arcs turned into curves.
+map themselves. This gives them every shape as path data that uses only
+absolute M, L, Q, C and Z commands in the SVG's own coordinate space, with
+mirroring, rotation and offsets already applied and arcs turned into curves.
+Every platform's own path parser reads that, and a hand-written one is a few
+lines.
 
 Shape roles: 'muscle' can be highlighted by id, 'region' is a muscle with no
 entry in muscles.json, and 'base', 'limb' and 'hair' are the body itself.
@@ -13,7 +15,7 @@ import re
 import xml.etree.ElementTree as ET
 
 from lib import ROOT
-from svgpath import apply, ellipse, parse_path, parse_transform
+from svgpath import apply, ellipse, parse_path, parse_transform, to_d
 
 SVG = "{http://www.w3.org/2000/svg}"
 
@@ -53,10 +55,10 @@ def view_shapes(path):
                 if child.tag != f"{SVG}title":
                     commands += element_commands(child)
             title = group.find(f"{SVG}title")
-            shapes.append({"id": group.get("id"), "role": role, "name": title.text if title is not None else None, "commands": commands})
+            shapes.append({"id": group.get("id"), "role": role, "name": title.text if title is not None else None, "d": to_d(commands)})
         else:  # the body silhouette
             for child in group:
-                shape = {"id": None, "role": child.get("class"), "commands": element_commands(child)}
+                shape = {"id": None, "role": child.get("class"), "d": to_d(element_commands(child))}
                 if child.get("stroke-width"):
                     shape["stroke_width"] = float(child.get("stroke-width"))
                 shapes.append(shape)
