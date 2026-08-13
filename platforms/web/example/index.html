@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Exercise library</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Exercise library</h1>
+    <nav id="tabs" aria-label="Sections">
+      <button type="button" data-tab="exercises" aria-pressed="true">Exercises</button>
+      <button type="button" data-tab="workouts" aria-pressed="false">Workouts</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="exercises">
+      <div class="filters">
+        <input id="search" type="search" placeholder="Search exercises" aria-label="Search exercises">
+        <label><input id="home-only" type="checkbox"> Home-friendly equipment only</label>
+        <div id="groups" class="chips" role="group" aria-label="Muscle group"></div>
+      </div>
+      <div class="columns">
+        <ul id="exercise-list" class="list"></ul>
+        <article id="exercise-detail" class="detail" aria-live="polite"></article>
+      </div>
+    </section>
+
+    <section id="workouts" hidden>
+      <div class="columns">
+        <ul id="workout-list" class="list"></ul>
+        <article id="workout-detail" class="detail" aria-live="polite"></article>
+      </div>
+    </section>
+  </main>
+
+  <p id="error" hidden></p>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
