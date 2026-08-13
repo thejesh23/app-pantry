@@ -46,8 +46,8 @@ const exercises = data.exercises;                // 142 items
 const muscles = new Map(data.muscles.muscles.map((m) => [m.id, m]));
 ```
 
-The file is about 330 KB before compression, so loading it once at start-up
-is fine. With a bundler you can `import data from "./assets/data/fitness.json"`.
+The file is about 170 KB (33 KB gzipped), so loading it once at start-up is
+fine. With a bundler you can `import data from "./assets/data/fitness.json"`.
 
 ## 4. Icons
 
