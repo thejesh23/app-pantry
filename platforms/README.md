@@ -1,16 +1,75 @@
 # Platforms
 
-Not written yet. This is where phase 2 goes: instructions for turning a
-category's assets into a working app on each platform.
+How to turn a category's assets into a working app on each platform.
 
-Planned guides:
+Every guide starts the same way: run the export for your platform, copy the
+output into your project, then use the reference code in this folder to load
+the data and draw the artwork.
 
-| Guide | Covers |
-|-------|--------|
-| `ios.md` | SwiftUI project setup, loading the JSON, SVGs to asset catalog symbols |
-| `android.md` | Jetpack Compose setup, JSON in assets, SVGs to vector drawables |
-| `web.md` | A static or framework site that reads the JSON and inlines the SVGs |
-| `hybrid.md` | React Native and Flutter, sharing one copy of the assets |
+```
+make export PLATFORM=web            # or ios, android, flutter, react-native
+```
 
-Each guide will start from the same inputs: a category's `manifest.json`,
-its `data/` files and its `visuals/`.
+The output lands in `build/<platform>/`, which git ignores.
+
+| Guide | Export gives you | Reference code | Checked how |
+|-------|------------------|----------------|-------------|
+| [web.md](web.md) | `data/`, `svg/`, an `icons.svg` sprite | [web/example/](web/example/), a runnable exercise browser | Run in a browser |
+| [ios.md](ios.md) | `Fitness.xcassets`, `Data/` | [ios/](ios/), Swift models and a SwiftUI muscle map | Catalogue compiled with `actool`; Swift compiled and run against a real export |
+| [android.md](android.md) | `res/drawable/` vector drawables, `assets/` | [android/](android/), Kotlin models and a Compose muscle map | Drawables checked as XML and compared with the source icons. **Kotlin not compiled** |
+| [hybrid.md](hybrid.md) | Flutter: `assets/` and a pubspec snippet. React Native: `data/`, `svg/`, `icons.json` | [flutter/](flutter/), [react-native/](react-native/) | Export output checked. **Dart and TypeScript not compiled** |
+
+Before writing screens, read the category's blueprint, which says what a
+complete app needs beyond these assets:
+[fitness blueprint](../categories/fitness/BLUEPRINT.md).
+
+## What every export contains
+
+| File | What it is |
+|------|------------|
+| `fitness.json` | The whole category in one file: `exercises`, `workouts`, `programs`, `muscles`, `equipment`, `achievements` and the lookup tables. One key per file in `data/`, hyphens turned into underscores. |
+| `muscle-map.json` | The front and back body maps as path data, for platforms that have to draw them. |
+| `NOTICES.md` | The licence notices your app must carry for what this export includes. With the default options there are none. |
+
+## Options
+
+| Option | Adds | Licence | Needs first |
+|--------|------|---------|-------------|
+| `--body male` or `--body female` | An anatomical muscle map in place of the schematic one | MIT, notice required | Nothing |
+| `--photos` | Two photos for each exercise that has a `free_exercise_db_id` (69 of 142), listed in the exercise's `photos` | Public domain | `make fetch ONLY=free-exercise-db` |
+| `--languages hi,es` | Instruction steps in those languages for each exercise that has an `exercises_dataset_id` (91 of 142), under `translations` | MIT, notice required | `make fetch ONLY=exercises-dataset` |
+
+Pass them through `ARGS`:
+
+```
+make export PLATFORM=ios ARGS="--body male --photos --languages hi,es"
+```
+
+Languages available: en, es, fr, hi, it, ko, pl, ru, tr, zh. The translated
+steps describe the upstream dataset's version of the exercise, so they can
+differ in detail from the curated English text. Exercise names are not
+translated.
+
+## Three ideas shared by every platform
+
+**Ids, not names.** Everything refers to everything else by id: a workout item
+names an exercise id, an exercise names muscle and equipment ids, a badge file
+is named after its achievement id. Store ids in your database. Look names up
+when you draw.
+
+**Icons are tinted, never recoloured.** Every icon is one colour with some
+parts at 30% opacity. Each platform's export sets them up to take the
+surrounding text or icon colour, so they follow light and dark mode for free.
+
+**The muscle map is drawn, not shown as an image.** Highlighting one muscle
+means changing the colour of one shape, which an image view cannot do. On the
+web you add a class to a group inside the inline SVG. Everywhere else you draw
+`muscle-map.json`: each shape has a `role` (`muscle`, `region`, `base`, `limb`
+or `hair`), an `id` for muscles, and path data `d` that uses only absolute
+`M`, `L`, `Q`, `C` and `Z` commands in the coordinate space of `view_box`.
+
+## Adding a platform
+
+Add a function to `scripts/export.py`, register it in `EXPORTERS`, and
+`scripts/checks/export_runs.py` will start running it. Write the guide last,
+from a real export.
