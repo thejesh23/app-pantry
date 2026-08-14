@@ -36,8 +36,7 @@ let chest = data.exercises.filter { $0.group == "chest" }
 
 `FitnessData.swift` models exercises, workouts, muscles and equipment. The
 JSON has more (programs, achievements, unit and MET tables); add properties
-for what you use. Decode once at launch and keep it in your app's model: it
-takes a few milliseconds.
+for what you use. Decode once at launch and keep it in your app's model.
 
 ## 4. Icons
 
