@@ -1,0 +1,139 @@
+# Hybrid: Flutter and React Native
+
+One export per framework, each shaped for how that framework loads assets.
+The export output is checked; the Dart and TypeScript in
+[flutter/](flutter/) and [react-native/](react-native/) are **not compiled**
+(neither toolchain was on the machine that wrote them), so expect to fix
+small things when you paste them.
+
+If your hybrid app is a web view (Capacitor, Ionic, Tauri), follow
+[web.md](web.md) instead: it is a web page.
+
+## Flutter
+
+### Export
+
+```
+make export PLATFORM=flutter
+```
+
+```
+build/flutter/
+  assets/fitness/data/fitness.json
+  assets/fitness/data/muscle-map.json
+  assets/fitness/svg/icons/<group>/<name>.svg
+  assets/fitness/svg/muscle-map/  illustrations/  badges/  app-icon/
+  pubspec-assets.yaml
+  NOTICES.md
+```
+
+Copy `assets/` into the project root and paste the contents of
+`pubspec-assets.yaml` under `flutter:` in `pubspec.yaml`. Flutter does not
+include sub-folders automatically, which is why every folder is listed.
+
+### Dependencies
+
+```
+flutter pub add flutter_svg path_drawing
+```
+
+Copy [flutter/fitness_assets.dart](flutter/fitness_assets.dart) into `lib/`.
+
+### Use
+
+```dart
+final data = await loadFitnessData();
+final exercises = (data['exercises'] as List).cast<Map<String, dynamic>>();
+
+// An icon in the current icon colour
+const FitnessIcon('equipment', 'dumbbell');
+
+// A badge or illustration, in its own colours
+SvgPicture.asset('assets/fitness/svg/badges/first-workout.svg');
+
+// The muscle map with highlights
+final map = await loadMuscleMap();
+final box = (map['views']['front']['view_box'] as List).cast<num>();
+AspectRatio(
+  aspectRatio: box[2] / box[3],
+  child: CustomPaint(painter: MuscleMapPainter(map, 'front', {'chest', 'triceps'})),
+);
+```
+
+The loader returns plain maps to keep the file short. For a real app, generate
+typed models with `json_serializable` or `freezed` using the field names in
+[the fitness README](../categories/fitness/README.md).
+
+`flutter_svg` cannot recolour one part of a picture, which is why the muscle
+map is painted from `muscle-map.json` with a `CustomPainter`.
+
+## React Native
+
+### Export
+
+```
+make export PLATFORM=react-native
+```
+
+```
+build/react-native/
+  data/fitness.json
+  data/muscle-map.json
+  icons.json               every icon as path data
+  svg/                     the same artwork as SVG files
+  NOTICES.md
+```
+
+Copy the folder into your project as `fitness/`.
+
+### Dependencies
+
+```
+npm install react-native-svg
+```
+
+With Expo, use `npx expo install react-native-svg`. Copy
+[react-native/FitnessAssets.tsx](react-native/FitnessAssets.tsx) next to the
+`fitness/` folder, and make sure `resolveJsonModule` is on in `tsconfig.json`.
+
+### Use
+
+```tsx
+import { fitness, FitnessIcon, MuscleMap } from './FitnessAssets';
+
+const chest = fitness.exercises.filter((e) => e.group === 'chest');
+
+<FitnessIcon name="equipment/dumbbell" color={colors.text} />
+<MuscleMap view="front" active={exercise.primary_muscles} height={260} />
+```
+
+Icons and the muscle map are drawn from path data with `react-native-svg`, so
+there is no Metro configuration and no SVG transformer to set up.
+
+Badges and illustrations use gradients and text. The simplest route is
+`react-native-svg-transformer`, which lets you import the files in `svg/` as
+components. If you would rather not add it, convert those few files to PNG.
+
+## Photos and languages (both frameworks)
+
+`--photos` and `--languages` work as on the other platforms. Photo paths in
+`exercise.photos` are relative to the export folder. In Flutter they sit under
+`assets/fitness/photos/` and the pubspec snippet lists that folder. React
+Native needs a static `require` per image, so generate a small map file from
+`exercise.photos`, or host the photos and load them by URL.
+
+## Checklist
+
+- Tint icons from your theme so they follow dark mode.
+- List highlighted muscles in text beside the map and give it a semantic
+  label (`Semantics` in Flutter, `accessibilityLabel` in React Native).
+- Show `NOTICES.md` in your licences screen if you used `--body` or
+  `--languages`.
+- For user data, see the [blueprint](../categories/fitness/BLUEPRINT.md).
+
+## How this was checked
+
+Both exports are produced and inspected on every `make validate`: JSON parses,
+SVGs are well formed, all 142 exercises are present. The icon path data was
+drawn in a browser beside the source icons and matches. The Dart and
+TypeScript were not analysed, compiled or run.
