@@ -10,10 +10,25 @@ The first category is **fitness** (workout and exercise apps).
 
 | Category | Data | Visuals |
 |----------|------|---------|
-| [fitness](categories/fitness/) | 135 exercises, 14 workouts, 5 programs, 27 achievements, plus muscles, equipment, units, MET values, heart-rate zones and barbell loading tables | 51 icons, front and back muscle maps, 5 illustrations, 27 badges, 3 app icon templates and a splash template |
+| [fitness](categories/fitness/) | 142 exercises, 18 workouts, 8 programs, 27 achievements, plus muscles, equipment, units, MET values, heart-rate zones and barbell loading tables | 51 icons, front and back muscle maps, 5 illustrations, 27 badges, 3 app icon templates and a splash template |
 
-Also included, from other open projects (see [third_party/](third_party/)):
-the free-exercise-db dataset of 870+ exercises and 15 Lucide icons.
+Browse it without opening any JSON in the
+[fitness catalogue](categories/fitness/catalog/).
+
+## Built on other open projects
+
+The curated assets above are original and public domain. Around them:
+
+- **Copied in** ([third_party/](third_party/)): the free-exercise-db exercise
+  JSON, anatomical muscle maps generated from MuscleMap, and 15 Lucide icons.
+- **Fetched on demand** (`make fetch`): exercise photos from free-exercise-db
+  and exercises-dataset's instructions in ten languages. They are pinned to a
+  commit and checksummed, and stay out of git.
+- **Linked**: curated exercises carry ids into both datasets, so an export can
+  attach photos and translations to them.
+
+[upstreams/](upstreams/) lists every project, its licence, and what may and
+may not be reused from it.
 
 ## Layout
 
@@ -22,34 +37,56 @@ categories/<category>/data/           JSON datasets
 categories/<category>/visuals/        SVG icons, illustrations, badges
 categories/<category>/manifest.json   generated index of the category
 categories/<category>/preview.html    generated contact sheet of the visuals
+categories/<category>/catalog/        generated Markdown pages of the data
+categories/<category>/BLUEPRINT.md    what an app of this kind needs
 schema/                               JSON Schemas for the data files
-scripts/                              validation and generators
-third_party/                          assets from other open projects
-platforms/                            build guides per platform (phase 2)
+scripts/                              validation, generators, fetch and export
+third_party/                          files copied from other open projects
+upstreams/                            registry of those projects and checksums
+platforms/                            a guide and reference code per platform
 ```
 
 ## Using it
 
-Copy the files you need into your app. Nothing here has to be built or
-installed. Each category's README explains its files and has short recipes.
+Export the assets in the layout your platform expects, then follow its guide:
+
+```
+make export PLATFORM=web      # or ios, android, flutter, react-native
+```
+
+| Platform | Guide |
+|----------|-------|
+| Web | [platforms/web.md](platforms/web.md), with a runnable example |
+| iOS | [platforms/ios.md](platforms/ios.md) |
+| Android | [platforms/android.md](platforms/android.md) |
+| Flutter, React Native | [platforms/hybrid.md](platforms/hybrid.md) |
+
+Or just copy files: nothing here has to be built or installed. Each
+category's README explains its files and has short recipes, and its blueprint
+describes the app around them.
 
 ## Working on it
 
 ```
 make validate   # run every check; must pass before each commit
 make badges     # rebuild badges from achievements.json
-make index      # rebuild manifest.json and preview.html
+make index      # rebuild manifest.json, preview.html and the catalogue
+make anatomy    # rebuild the anatomical muscle maps
+make fetch      # download the large third-party files into fetched/
+make export PLATFORM=...   # package the assets for one platform
 ```
 
 The checks need only Python 3.9 or newer, with no packages to install. They
 cover JSON syntax, schemas, unique ids, every cross-reference between files,
-SVG safety and icon rules, and that generated files are up to date.
+SVG safety and icon rules, third-party licences and pins, that generated files
+are up to date, and that every platform export runs.
 
 ## Status
 
-Phase 1 (this repo today) collects data and visuals for fitness. Next: design
-tokens, copy and audio, more categories, and the per-platform guides in
-[platforms/](platforms/).
+Fitness has data, visuals, an app blueprint and platform guides. The web and
+iOS reference code is compiled and run; the Android, Flutter and React Native
+code is written but not compiled. Next: design tokens, copy and audio, and
+more categories.
 
 ## Licence
 
