@@ -74,8 +74,13 @@ def muscle_map_files(category, body):
 
 # --- optional third-party content -------------------------------------------
 
-def add_photos(bundle, out, folder):
-    """Copy the photos of linked exercises and list them on each exercise."""
+def add_photos(bundle, out, folder, listed_under=None):
+    """Copy the photos of linked exercises and list them on each exercise.
+
+    Files go to out/<folder>/. Each exercise lists them under `listed_under`,
+    the path the platform loads them by, which defaults to the same folder.
+    """
+    listed_under = listed_under or folder
     source = FETCHED / "free-exercise-db" / "exercises"
     if not source.is_dir():
         sys.exit("Photos are not downloaded yet. Run: make fetch ONLY=free-exercise-db")
@@ -91,7 +96,7 @@ def add_photos(bundle, out, folder):
                 sys.exit(f"Missing photo {image}. Run: make fetch ONLY=free-exercise-db")
             name = f"{exercise['id']}-{number}.jpg"
             copy(source / image, out / folder / name)
-            exercise["photos"].append(f"{folder}/{name}")
+            exercise["photos"].append(f"{listed_under}/{name}")
             count += 1
     return count
 
@@ -259,7 +264,9 @@ def export(platform, category, out, body="schematic", photos=False, languages=()
     bundle = build_bundle(category)
     summary = {"platform": platform, "exercises": len(bundle["exercises"])}
     if photos:
-        summary["photos"] = add_photos(bundle, out, {"ios": "Photos", "android": f"assets/{category.name}/photos", "flutter": f"assets/{category.name}/photos"}.get(platform, "photos"))
+        folder = {"ios": "Photos", "android": f"assets/{category.name}/photos", "flutter": f"assets/{category.name}/photos"}.get(platform, "photos")
+        # Android addresses asset files relative to the assets/ root.
+        summary["photos"] = add_photos(bundle, out, folder, f"{category.name}/photos" if platform == "android" else None)
     if languages:
         summary["translated_exercises"] = add_languages(bundle, languages)
     write_json(out / data_folder / f"{category.name}.json", bundle)
