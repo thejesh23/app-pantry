@@ -11,7 +11,7 @@
 import 'dart:convert';
 import 'dart:math' as math;
 
-import 'package:flutter/material.dart';
+import 'package:flutter/widgets.dart';
 import 'package:flutter/services.dart' show rootBundle;
 import 'package:flutter_svg/flutter_svg.dart';
 import 'package:path_drawing/path_drawing.dart';
@@ -38,7 +38,7 @@ class FitnessIcon extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final tint = color ?? IconTheme.of(context).color ?? Colors.black;
+    final tint = color ?? IconTheme.of(context).color ?? const Color(0xFF000000);
     return SvgPicture.asset(
       '$_base/svg/icons/$group/$name.svg',
       width: size,
