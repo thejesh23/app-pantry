@@ -3,8 +3,14 @@
 Assets for workout and fitness apps: an exercise library, workout templates,
 training programs, the reference tables they depend on, and matching artwork.
 
-Open [preview.html](preview.html) in a browser to see every visual. For a
-machine-readable index of everything here, read [manifest.json](manifest.json).
+- [catalog/](catalog/) is a readable view of every exercise, workout and
+  program.
+- [preview.html](preview.html) shows every visual; open it in a browser.
+- [manifest.json](manifest.json) is a machine-readable index of everything.
+- [BLUEPRINT.md](BLUEPRINT.md) describes the app around the assets: screens,
+  the data your app stores, and the rules that connect them.
+- [platforms/](../../platforms/) has a guide and an export for web, iOS,
+  Android, Flutter and React Native.
 
 Ids are stable kebab-case strings. Store ids in your app, not names, so you
 can localise names later.
@@ -14,11 +20,11 @@ can localise names later.
 | File | What it holds |
 |------|---------------|
 | `data/muscles.json` | 19 muscles, each in a body region and a muscle group, with the map views it appears in |
-| `data/equipment.json` | 28 equipment types, grouped by kind, flagged as home friendly or not |
+| `data/equipment.json` | 33 equipment types, grouped by kind, flagged as home friendly or not |
 | `data/exercise-categories.json` | The vocabularies exercises use: category, mechanic, force, level, tracking type |
-| `data/exercises/*.json` | 135 exercises in 16 files, one per group |
-| `data/workouts/*.json` | 14 workout templates, one per file |
-| `data/programs/*.json` | 5 multi-week programs, one per file |
+| `data/exercises/*.json` | 142 exercises in 16 files, one per group |
+| `data/workouts/*.json` | 18 workout templates, one per file |
+| `data/programs/*.json` | 8 multi-week programs, one per file |
 | `data/achievements.json` | 27 achievements with tiers and the metric that unlocks each |
 | `data/units.json` | Weight, distance, body length, energy and duration units with conversion factors |
 | `data/body-metrics.json` | Measurements a user can log, plus formulas for BMI, max heart rate, one-rep max and volume |
@@ -34,6 +40,7 @@ Every file is checked against a schema in [`schema/`](../../schema/).
 {
   "id": "goblet-squat",
   "name": "Goblet Squat",
+  "description": "Squat while holding one dumbbell against your chest.",
   "aliases": [],
   "category": "strength",
   "primary_muscles": ["quadriceps", "glutes"],
@@ -47,10 +54,12 @@ Every file is checked against a schema in [`schema/`](../../schema/).
   "instructions": ["..."],
   "tips": ["..."],
   "common_mistakes": ["..."],
-  "free_exercise_db_id": "Goblet_Squat"
+  "free_exercise_db_id": "Goblet_Squat",
+  "exercises_dataset_id": "1760"
 }
 ```
 
+- `description` is one line, at most 100 characters, for lists and cards.
 - `tracking` tells the app which inputs to show when logging a set. Look it up
   in `exercise-categories.json` to get the fields (`reps`, `weight`,
   `seconds`, `distance`).
@@ -58,7 +67,16 @@ Every file is checked against a schema in [`schema/`](../../schema/).
 - `unilateral` means reps and times are per side.
 - `free_exercise_db_id`, when present, points at the matching entry in
   [`third_party/free-exercise-db/exercises.json`](../../third_party/free-exercise-db/exercises.json),
-  which has photos upstream. 69 of the 135 exercises have one.
+  which has two public-domain photos upstream. 69 of the 142 exercises have
+  one.
+- `exercises_dataset_id`, when present, points at the matching entry in
+  exercises-dataset, which has instructions in ten languages. 91 of the 142
+  exercises have one.
+
+The larger datasets these two ids point into are not copied here. `make fetch`
+downloads them, and the platform exports can fold their photos and
+translations into your app: see [upstreams/](../../upstreams/) and
+[platforms/](../../platforms/).
 
 ### A workout
 
@@ -109,6 +127,12 @@ for (const id of exercise.primary_muscles) {
 The `views` field of a muscle says which map it appears in. Colours are set in
 the `<style>` block at the top of each file. The maps are schematic, not
 anatomical drawings.
+
+Anatomical maps, male and female, are in
+[`third_party/musclemap/maps/`](../../third_party/musclemap/maps/). They use
+the same ids and the same `active` class, so the code above works unchanged.
+They derive from MIT-licensed work, so they need a licence notice in your app
+where the schematic maps need none.
 
 ### Badges
 
