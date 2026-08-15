@@ -190,7 +190,7 @@ def vector_drawable(shapes):
         '    android:height="24dp"',
         '    android:viewportWidth="24"',
         '    android:viewportHeight="24"',
-        '    android:tint="?attr/colorControlNormal">',
+        '    android:tint="?android:attr/colorControlNormal">',
     ]
     for shape in shapes:
         attrs = [f'android:pathData="{shape["d"]}"']
