@@ -14,22 +14,22 @@ sys.path.insert(0, str(HERE))
 sys.path.insert(0, str(HERE / "checks"))
 
 
-def load_checks():
-    for path in sorted((HERE / "checks").glob("*.py")):
-        spec = importlib.util.spec_from_file_location(path.stem, path)
-        module = importlib.util.module_from_spec(spec)
-        spec.loader.exec_module(module)
-        yield path.stem, module
+def load_check(path):
+    spec = importlib.util.spec_from_file_location(path.stem, path)
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
 
 
 def main():
     failed = 0
     count = 0
-    for name, module in load_checks():
+    for path in sorted((HERE / "checks").glob("*.py")):
+        name = path.stem
         count += 1
-        try:
-            errors = module.run()
-        except Exception as exc:  # a broken file should not hide other checks' errors
+        try:  # a check that cannot load or crashes should not hide other checks' errors
+            errors = load_check(path).run()
+        except Exception as exc:
             errors = [f"could not run: {type(exc).__name__}: {exc}"]
         for error in errors:
             print(f"[{name}] {error}")
