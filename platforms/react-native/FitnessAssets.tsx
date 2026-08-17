@@ -3,9 +3,9 @@
 //
 // Copy the folder from `make export PLATFORM=react-native` to ./fitness.
 //
-// NOT COMPILED: written without a React Native project to hand. The JSON
-// field names are checked against the real export; the TypeScript itself has
-// not been type-checked. Treat it as a starting point.
+// Type-checked in strict mode by `make check-platforms ONLY=react-native`
+// against a real export and the react-native and react-native-svg types.
+// Type-checked only: it has not been rendered in a running app.
 
 import React from 'react';
 import Svg, { Path } from 'react-native-svg';
