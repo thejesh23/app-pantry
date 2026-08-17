@@ -1,8 +1,7 @@
 # Android
 
-For Jetpack Compose apps. The export is checked; the Kotlin in
-[android/](android/) is **not compiled** (there was no Android toolchain on
-the machine that wrote it), so expect to fix small things when you paste it.
+For Jetpack Compose apps. The export and the Kotlin in [android/](android/)
+are built and tested together by `make check-platforms ONLY=android`.
 
 ## 1. Export
 
@@ -25,18 +24,24 @@ Merge `res/` and `assets/` into `app/src/main/`.
 
 ```kotlin
 plugins {
-    kotlin("plugin.serialization")
+    id("com.android.application")
+    id("org.jetbrains.kotlin.plugin.compose")
+    id("org.jetbrains.kotlin.plugin.serialization")
 }
 
 dependencies {
+    implementation(platform("androidx.compose:compose-bom:<version>"))
+    implementation("androidx.compose.ui:ui")
+    implementation("androidx.compose.foundation:foundation")
     implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:<version>")
-    implementation("io.coil-kt.coil3:coil-compose:<version>")   // only for badges and illustrations
+    implementation("io.coil-kt.coil3:coil-compose:<version>")   // only for badges, illustrations and photos
     implementation("io.coil-kt.coil3:coil-svg:<version>")
 }
 ```
 
 Copy `FitnessData.kt` and `MuscleMap.kt` from [android/](android/) and change
-the package name.
+the package name. A complete working set of build files, with the versions
+that were tested, is in [checks/android/](checks/android/).
 
 ## 3. Load the data
 
@@ -58,8 +63,9 @@ turned into underscores:
 Icon(painterResource(R.drawable.ic_equipment_dumbbell), contentDescription = null)
 ```
 
-They are tinted with `?attr/colorControlNormal` in XML and take
-`LocalContentColor` in Compose's `Icon`, so they follow the theme.
+They are tinted with `?android:attr/colorControlNormal` in XML and take
+`LocalContentColor` in Compose's `Icon`, so they follow the theme. The
+attribute is the framework's own, so the icons work with or without AppCompat.
 
 Android resources cannot be looked up by a runtime string without
 `Resources.getIdentifier`, which is slow and defeats resource shrinking. Map
@@ -139,7 +145,19 @@ val steps = exercise.translations[code]?.instructions ?: exercise.instructions
 
 ## How this was checked
 
-The 51 drawables parse as XML and were compared shape for shape with the
-source icons by drawing both from the converted path data. The JSON field
-names in the Kotlin match a real export. Nothing was built with Gradle or run
-on a device or emulator.
+`make check-platforms ONLY=android` copies an export and the two Kotlin files
+into the small app in [checks/android/](checks/android/), then:
+
+- builds a debug APK with Gradle, which compiles the Kotlin and links all 51
+  drawables;
+- runs a unit test that decodes `fitness.json` and `muscle-map.json` with the
+  models;
+- runs a Robolectric test that draws three icons and both muscle maps with
+  Compose and saves the image to `build/checks/android/app/build/render.png`.
+
+Tested with Android Gradle Plugin 9.5.3, Kotlin 2.4.21, Compose BOM
+2026.11.01, compile SDK 37.2 and JDK 17. That Compose release needs compile
+SDK 37.1 or later.
+
+Not covered: nothing ran on a device or emulator, and the Coil image loading
+(`AsyncImage` for badges and photos) is compiled but not exercised by a test.
