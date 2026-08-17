@@ -4,9 +4,9 @@
 // muscle map). Copy `assets/` from `make export PLATFORM=flutter` into your
 // project and paste pubspec-assets.yaml under `flutter:` in pubspec.yaml.
 //
-// NOT COMPILED: written without a Flutter toolchain to hand. The JSON field
-// names are checked against the real export; the Dart itself has not been
-// through the analyzer. Treat it as a starting point.
+// Analysed and tested by `make check-platforms ONLY=flutter`: no analyzer
+// issues, and a widget test loads a real export and paints the icons and both
+// muscle maps. Not run on a device.
 
 import 'dart:convert';
 import 'dart:math' as math;
