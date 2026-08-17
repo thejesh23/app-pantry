@@ -1,10 +1,9 @@
 # Hybrid: Flutter and React Native
 
 One export per framework, each shaped for how that framework loads assets.
-The export output is checked; the Dart and TypeScript in
-[flutter/](flutter/) and [react-native/](react-native/) are **not compiled**
-(neither toolchain was on the machine that wrote them), so expect to fix
-small things when you paste them.
+The Dart in [flutter/](flutter/) is analysed and run in a widget test. The
+TypeScript in [react-native/](react-native/) is type-checked, but not run in
+an app.
 
 If your hybrid app is a web view (Capacitor, Ionic, Tauri), follow
 [web.md](web.md) instead: it is a web page.
@@ -134,6 +133,18 @@ Native needs a static `require` per image, so generate a small map file from
 ## How this was checked
 
 Both exports are produced and inspected on every `make validate`: JSON parses,
-SVGs are well formed, all 142 exercises are present. The icon path data was
-drawn in a browser beside the source icons and matches. The Dart and
-TypeScript were not analysed, compiled or run.
+SVGs are well formed, every exercise is present.
+
+**Flutter** (`make check-platforms ONLY=flutter`, Flutter 3.50.1): the export
+and `fitness_assets.dart` go into a fresh project with the pubspec snippet
+pasted in. `flutter analyze` reports no issues, and a widget test loads the
+data from the asset bundle, builds three tinted icons, a badge and both muscle
+maps, and saves the frame to `build/checks/flutter/render.png`. Text inside
+badges cannot be judged there, because Flutter tests draw all text as boxes.
+Nothing ran on a device.
+
+**React Native** (`make check-platforms ONLY=react-native`, TypeScript 7.0.2,
+react-native 0.88.1, react-native-svg 15.16.1): `FitnessAssets.tsx` and the
+usage shown above pass a strict type-check against a real export. This is a
+type-check only. The components have not been rendered in a running app, so
+treat their output as unconfirmed until you see it on screen.
