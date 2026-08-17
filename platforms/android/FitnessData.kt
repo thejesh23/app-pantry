@@ -3,9 +3,9 @@
 // Needs the kotlinx.serialization plugin and
 // org.jetbrains.kotlinx:kotlinx-serialization-json.
 //
-// NOT COMPILED: this file was written without an Android toolchain to hand.
-// The JSON field names are checked against the real export; the Kotlin itself
-// has not been through a compiler. Treat it as a starting point.
+// Built and tested by `make check-platforms ONLY=android`: it compiles into a
+// debug APK and a unit test decodes a real export with these models. Not run
+// on a device or emulator.
 
 package com.example.fitness
 
