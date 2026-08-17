@@ -4,8 +4,9 @@
 //     val map = remember { MuscleMap.load(context) }
 //     MuscleMapView(map, view = "front", active = exercise.primaryMuscles.toSet())
 //
-// NOT COMPILED: written without an Android toolchain to hand. See the note in
-// FitnessData.kt.
+// Built and tested by `make check-platforms ONLY=android`, which also renders
+// this view to an image off-device with Robolectric. Not run on a device or
+// emulator.
 
 package com.example.fitness
 
