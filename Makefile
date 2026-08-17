@@ -1,4 +1,4 @@
-.PHONY: validate badges index anatomy fetch export
+.PHONY: validate badges index anatomy fetch export check-platforms
 
 validate:
 	python3 scripts/validate.py
@@ -27,3 +27,10 @@ fetch:
 export:
 	@test -n "$(PLATFORM)" || { echo "usage: make export PLATFORM=web|ios|android|flutter|react-native [ARGS=...]"; exit 1; }
 	python3 scripts/export.py --platform $(PLATFORM) --out build/$(PLATFORM) $(ARGS)
+
+# Compile and run the reference code in platforms/ against a real export.
+# Needs the platform toolchains; skips the ones that are missing.
+#   make check-platforms            # all
+#   make check-platforms ONLY=android
+check-platforms:
+	scripts/check_platforms.sh $(ONLY)
