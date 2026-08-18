@@ -16,12 +16,17 @@ The output lands in `build/<platform>/`, which git ignores.
 |-------|------------------|----------------|-------------|
 | [web.md](web.md) | `data/`, `svg/`, an `icons.svg` sprite | [web/example/](web/example/), a runnable exercise browser | Run in a browser |
 | [ios.md](ios.md) | `Fitness.xcassets`, `Data/` | [ios/](ios/), Swift models and a SwiftUI muscle map | Catalogue compiled with `actool`; Swift compiled and run against a real export |
-| [android.md](android.md) | `res/drawable/` vector drawables, `assets/` | [android/](android/), Kotlin models and a Compose muscle map | Drawables checked as XML and compared with the source icons. **Kotlin not compiled** |
-| [hybrid.md](hybrid.md) | Flutter: `assets/` and a pubspec snippet. React Native: `data/`, `svg/`, `icons.json` | [flutter/](flutter/), [react-native/](react-native/) | Export output checked. **Dart and TypeScript not compiled** |
+| [android.md](android.md) | `res/drawable/` vector drawables, `assets/` | [android/](android/), Kotlin models and a Compose muscle map | Built into an APK with Gradle; models and drawing tested off-device |
+| [hybrid.md](hybrid.md) | Flutter: `assets/` and a pubspec snippet. React Native: `data/`, `svg/`, `icons.json` | [flutter/](flutter/), [react-native/](react-native/) | Flutter: analysed and run in a widget test. React Native: **type-checked only**, not run |
 
 Before writing screens, read the category's blueprint, which says what a
 complete app needs beyond these assets:
 [fitness blueprint](../categories/fitness/BLUEPRINT.md).
+
+`make check-platforms` repeats all of those checks: it exports the assets,
+drops the reference code into the small harness projects in
+[checks/](checks/), and builds and tests each one. Platforms whose tools are
+not installed are skipped. Nothing has been run on a phone or emulator.
 
 ## What every export contains
 
