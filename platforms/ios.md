@@ -128,9 +128,9 @@ let steps = exercise.translations?[code]?.instructions ?? exercise.instructions
 
 ## How this was checked
 
-`Fitness.xcassets` was compiled with `actool` for iOS 17: 85 named images, no
-warnings, icons in template mode with vector data preserved. The two Swift
-files were compiled with Swift 6 and run against real exports: the models
-decoded all 142 exercises and 18 workouts, and `MuscleMapView` was rendered to
-an image for both the schematic and the anatomical map. They were not run
-inside an iOS app on a device.
+`make check-platforms ONLY=ios` compiles `Fitness.xcassets` with `actool` for
+iOS 17 (85 named images, no warnings, icons in template mode with vector data
+preserved), then compiles the two Swift files with Swift 6 and runs them
+against a real export: the models decode every exercise and workout, and
+`MuscleMapView` is rendered to `build/checks/ios/render.png`. The code runs as
+a macOS command-line program there, not inside an iOS app on a device.
