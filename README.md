@@ -74,6 +74,7 @@ make index      # rebuild manifest.json, preview.html and the catalogue
 make anatomy    # rebuild the anatomical muscle maps
 make fetch      # download the large third-party files into fetched/
 make export PLATFORM=...   # package the assets for one platform
+make check-platforms       # build and test the reference code (needs the toolchains)
 ```
 
 The checks need only Python 3.9 or newer, with no packages to install. They
@@ -83,10 +84,10 @@ are up to date, and that every platform export runs.
 
 ## Status
 
-Fitness has data, visuals, an app blueprint and platform guides. The web and
-iOS reference code is compiled and run; the Android, Flutter and React Native
-code is written but not compiled. Next: design tokens, copy and audio, and
-more categories.
+Fitness has data, visuals, an app blueprint and platform guides. The
+reference code is built and tested for web, iOS, Android and Flutter, and
+type-checked for React Native (`make check-platforms`). None of it has run on
+a phone or emulator. Next: design tokens, copy and audio, and more categories.
 
 ## Licence
 
