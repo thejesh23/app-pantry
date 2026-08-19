@@ -125,6 +125,22 @@
       ],
       "not_usable": [],
       "vendored": "third_party/musclemap"
+    },
+    {
+      "id": "open-exercise-figures",
+      "name": "Open Exercise Figures",
+      "repo": "AbanoubAmir/open-exercise-figures",
+      "project": "https://github.com/AbanoubAmir/open-exercise-figures",
+      "licence": "CC0-1.0",
+      "mode": "reference",
+      "commit": "e70493854afa3a8ceb6d049e975b81f0c9d08f8c",
+      "reviewed": "2026-11-25",
+      "summary": "1,405 looping animated WebP figures (480x480, about 120 KB each) of a simple mannequin with the worked muscle in red. Drawn by the project's own renderer from pose files that are in the repo, so the origin can be checked. It uses the same exercise ids as exercises-dataset, so every exercises_dataset_id here maps straight to an animation. A new, single-author project (first commit 2026-10-09).",
+      "usable": [
+        "The animations, pose files and exercise text, with no attribution needed",
+        "The renderer (MIT No Attribution), to redraw or restyle figures"
+      ],
+      "not_usable": []
     }
   ]
 }
