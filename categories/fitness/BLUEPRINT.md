@@ -118,5 +118,8 @@ Things this repo does not provide and a shipped app needs:
 - **Localisation.** Names and text here are English. Translated instruction
   steps for 91 exercises are available through the export's `--languages`
   option; everything else you translate, keyed by id.
-- **Media.** Photos exist for 69 exercises through `--photos`. There is no
-  video or animation here.
+- **Media.** Photos exist for 69 exercises through `--photos`: two each, the
+  start and end of the movement, which an app can cross-fade into a simple
+  loop. There are no GIFs or videos here, because no openly licensed set was
+  found among the projects reviewed. The other 73 exercises have text and the
+  muscle map only.
