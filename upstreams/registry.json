@@ -141,6 +141,23 @@
         "The renderer (MIT No Attribution), to redraw or restyle figures"
       ],
       "not_usable": []
+    },
+    {
+      "id": "open-exercises-dataset",
+      "name": "Open Exercises Dataset",
+      "repo": "laurentwu/open-exercises-dataset",
+      "project": "https://github.com/laurentwu/open-exercises-dataset",
+      "licence": "CC-BY-4.0",
+      "mode": "reference",
+      "commit": "91225feb2c1e0fef40898d655f200029196ee780",
+      "reviewed": "2026-11-25",
+      "summary": "1,157 exercises in English and Simplified Chinese with 1,130 illustrated GIFs (512x384, about 450 KB each). The licence file is CC BY 4.0, which requires credit. The repo does not say how the GIFs were made: they are not copies of the Gym visual set, but with no stated origin, and a repo published the day before this review, nothing has been taken from it.",
+      "usable": [
+        "The exercise data and text, with the credit line the README gives"
+      ],
+      "not_usable": [
+        "The GIFs, until the project documents how they were produced"
+      ]
     }
   ]
 }
