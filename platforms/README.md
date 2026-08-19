@@ -50,6 +50,10 @@ Pass them through `ARGS`:
 make export PLATFORM=ios ARGS="--body male --photos --languages hi,es"
 ```
 
+There are no exercise GIFs or videos: the ones other projects show are not
+licensed for reuse. The two photos are the start and end of each movement, and
+fading between them gives a simple loop. [web.md](web.md) shows how.
+
 Languages available: en, es, fr, hi, it, ko, pl, ru, tr, zh. The translated
 steps describe the upstream dataset's version of the exercise, so they can
 differ in detail from the curated English text. Exercise names are not
