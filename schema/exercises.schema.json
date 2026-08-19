@@ -37,7 +37,8 @@
           "tips": {"$ref": "#/$defs/strings"},
           "common_mistakes": {"$ref": "#/$defs/strings"},
           "free_exercise_db_id": {"type": "string", "minLength": 1},
-          "exercises_dataset_id": {"type": "string", "pattern": "^[0-9]{4}$"}
+          "exercises_dataset_id": {"type": "string", "pattern": "^[0-9]{4}$"},
+          "open_exercise_figures_id": {"type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"}
         }
       }
     }
