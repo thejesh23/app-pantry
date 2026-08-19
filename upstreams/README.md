@@ -42,6 +42,25 @@ schemas, three sets of ids, no shared muscle or equipment names, and exercise
 media that mostly cannot be reused. The curated core gives one stable shape
 and the cross-reference ids connect it to the larger datasets.
 
+## Exercise animations: what was looked at
+
+There are no GIFs or videos in this repo yet. A search on 2026-11-25 for
+openly licensed exercise animations found:
+
+| Source | Licence | Verdict |
+|--------|---------|---------|
+| [Open Exercise Figures](https://github.com/AbanoubAmir/open-exercise-figures) | CC0 | Usable. Simple code-drawn mannequin loops as animated WebP, with the pose files and renderer in the repo. Covers 94 of the 142 curated exercises. |
+| [Open Exercises Dataset](https://github.com/laurentwu/open-exercises-dataset) | CC BY 4.0 | Better-looking illustrated GIFs covering up to 112 exercises, but their origin is not documented. Not used until it is. |
+| [Exercise GIFs Backup](https://github.com/omercotkd/exercises-gifs), ExerciseDB, Kaggle fitness GIF sets | MIT badge or none | Not usable. These are the stock-media GIFs most apps show; the uploaders do not own them. |
+| [opengym3d](https://github.com/AssiamahS/opengym3d) | MIT code, mixed motion data | A 3D pipeline, not a ready set. Some of its motion clips cannot be redistributed. |
+| Wikimedia Commons, "Fitness animations" | Per file, mostly CC BY-SA | 57 GIFs. Share-alike is outside this repo's allowed licences. |
+| wger and Everkinetic | CC BY-SA | Still illustrations, no animations. Share-alike. |
+| LottieFiles | Lottie Simple License | A few decorative workout loops, not an exercise catalogue. |
+| Research video datasets | Research-only | Not for apps. |
+
+The first three have entries in `registry.json`. The verdicts are a snapshot:
+re-read the licence and the README before relying on any of them.
+
 ## Adding an upstream
 
 Add an entry to `registry.json` with the commit you reviewed. Read the licence
