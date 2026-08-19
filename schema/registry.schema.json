@@ -38,7 +38,7 @@
                 "set": {"$ref": "#/$defs/id"},
                 "about": {"type": "string", "minLength": 1},
                 "files": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
-                "select": {"enum": ["linked-photos"]}
+                "select": {"enum": ["linked-photos", "linked-animations"]}
               }
             }
           }
