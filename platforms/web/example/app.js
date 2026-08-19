@@ -102,6 +102,47 @@ function muscleMap(view, activeIds) {
   return svg;
 }
 
+// There are no exercise GIFs here: the ones other projects show are not
+// licensed for reuse. Each linked exercise has two public-domain photos, the
+// start and the end of the movement, and fading between them reads as motion.
+// The loop can be paused, and does not start at all for people who have asked
+// their system for reduced motion: they get both photos side by side.
+let loopTimer;
+
+function photoLoop(exercise) {
+  const frames = exercise.photos.map((path, n) => el("img", undefined, {
+    src: `${ASSETS}/${path}`,
+    alt: `${exercise.name}, ${n === 0 ? "start" : "end"} position`,
+  }));
+  const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (frames.length < 2 || reducedMotion) {
+    const stills = el("div", undefined, { class: "photos" });
+    stills.append(...frames);
+    return stills;
+  }
+
+  const loop = el("div", undefined, { class: "loop" });
+  const stage = el("div", undefined, { class: "loop-stage" });
+  stage.append(...frames);
+  let index = 0;
+  let playing = true;
+  const show = () => frames.forEach((frame, n) => frame.classList.toggle("shown", n === index));
+  show();
+  loopTimer = setInterval(() => {
+    if (!playing) return;
+    index = (index + 1) % frames.length;
+    show();
+  }, 1100);
+
+  const toggle = el("button", "Pause", { type: "button" });
+  toggle.addEventListener("click", () => {
+    playing = !playing;
+    toggle.textContent = playing ? "Pause" : "Play";
+  });
+  loop.append(stage, toggle);
+  return loop;
+}
+
 function renderExercise() {
   const detail = $("exercise-detail");
   const exercise = lookup.exercise.get(state.exercise);
@@ -123,11 +164,10 @@ function renderExercise() {
   detail.append(figures);
 
   // Photos are only present when the export was made with --photos.
+  clearInterval(loopTimer);
   if (exercise.photos?.length) {
-    detail.append(el("h3", "Photos"));
-    const photos = el("div", undefined, { class: "photos" });
-    exercise.photos.forEach((path, n) => photos.append(el("img", undefined, { src: `${ASSETS}/${path}`, alt: `${exercise.name}, position ${n + 1}`, loading: "lazy" })));
-    detail.append(photos);
+    detail.append(el("h3", "Movement"));
+    detail.append(photoLoop(exercise));
   }
 
   detail.append(el("h3", "How to do it"));
