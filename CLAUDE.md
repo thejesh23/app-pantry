@@ -31,8 +31,14 @@ an export and a guide per platform under `platforms/`. The first category is
 - Original assets are CC0. Don't trace or copy artwork or text from other
   projects into `categories/`. Anything derived from third-party work stays
   under `third_party/`.
-- Platform code that was not compiled says so at the top of the file and in
-  its guide. Don't remove that note without compiling it.
+- After changing anything in `platforms/` or `scripts/export.py`, run
+  `make check-platforms`. It builds and tests the reference code for iOS,
+  Android, Flutter and React Native against a real export (toolchains on this
+  Mac: Xcode, Node, Flutter and JDK 17 via Homebrew, Android SDK at
+  `/opt/homebrew/share/android-commandlinetools`).
+- Say exactly how far each platform's code was checked, in the file header and
+  in its guide: built, tested, type-checked only, or not run on a device.
+  Don't upgrade a claim without running the check that backs it.
 - Icons are 24x24, drawn with `currentColor`, no hard-coded colours.
 - Keep commits small: one data file, one icon batch or one rule per commit.
 
