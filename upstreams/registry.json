@@ -158,6 +158,20 @@
       "not_usable": [
         "The GIFs, until the project documents how they were produced"
       ]
+    },
+    {
+      "id": "exercises-gifs",
+      "name": "Exercise GIFs Backup",
+      "repo": "omercotkd/exercises-gifs",
+      "project": "https://github.com/omercotkd/exercises-gifs",
+      "licence": "MIT",
+      "mode": "ideas-only",
+      "reviewed": "2026-11-25",
+      "summary": "A mirror of the GIFs from a Kaggle fitness dataset. GitHub shows an MIT licence, but the README says the uploader does not own any of the content. An example of why the licence badge is not enough.",
+      "usable": [],
+      "not_usable": [
+        "Everything: the GIFs belong to their original creators and no licence for them is given"
+      ]
     }
   ]
 }
