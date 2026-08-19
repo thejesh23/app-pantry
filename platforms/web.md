@@ -96,6 +96,24 @@ These are finished images, so `<img src="assets/svg/badges/first-workout.svg">`
 is enough. A badge file is named after its achievement id. Photos, when
 exported, are listed on each exercise as paths relative to the export folder.
 
+## 7. Movement without GIFs
+
+There are no exercise GIFs or videos in this kit. The animated GIFs that
+other open projects show belong to a stock-media company and are not licensed
+for reuse. What `--photos` gives you is two public-domain photos per linked
+exercise: the start and the end of the movement. Fading between them every
+second or so reads as motion and costs nothing extra to download.
+
+The example does this in `photoLoop()` in
+[web/example/app.js](web/example/app.js): two stacked `<img>` elements, a
+timer that swaps which one is visible, a CSS opacity transition, and a Pause
+button. For people who have asked their system for reduced motion it shows
+both photos side by side and starts no timer. Keep both of those: a loop that
+cannot be stopped is an accessibility failure.
+
+The same idea carries to every platform: show `photos[0]`, cross-fade to
+`photos[1]`, repeat, and offer a way to pause.
+
 ## Checklist
 
 - Insert exercise text with `textContent`, not `innerHTML`.
