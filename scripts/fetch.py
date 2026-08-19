@@ -5,6 +5,7 @@
     python3 scripts/fetch.py exercises-dataset   fetch one upstream
     python3 scripts/fetch.py --everything        fetch every default set
     python3 scripts/fetch.py free-exercise-db --all   every photo, not only linked ones
+    python3 scripts/fetch.py open-exercise-figures --all   every animation (164 MB)
 
 Files land in fetched/<upstream>/<path as in the upstream repo>, which git
 ignores. Each one comes from the commit pinned in upstreams/registry.json and
@@ -50,7 +51,23 @@ def linked_photos(everything=False):
     return sorted(paths)
 
 
-SELECTORS = {"linked-photos": linked_photos}
+def linked_animations(everything=False):
+    """Animation paths in open-exercise-figures for the curated exercises that link to it."""
+    if everything:
+        listing = DEST / "open-exercise-figures" / "exercises.json"
+        if not listing.is_file():
+            sys.exit("Fetch open-exercise-figures once without --all first: its exercise list names every animation.")
+        return sorted(f"animations/{entry['id']}.webp" for entry in load_json(listing))
+    wanted = set()
+    for category in category_dirs():
+        for path in sorted((category / "data" / "exercises").glob("*.json")):
+            for exercise in load_json(path).get("exercises", []):
+                if exercise.get("open_exercise_figures_id"):
+                    wanted.add(exercise["open_exercise_figures_id"])
+    return sorted(f"animations/{figure}.webp" for figure in wanted)
+
+
+SELECTORS = {"linked-photos": linked_photos, "linked-animations": linked_animations}
 
 
 def set_files(fetch_set, everything=False):
