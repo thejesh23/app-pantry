@@ -39,7 +39,8 @@
         "Stopping short of a full hang at the bottom."
       ],
       "free_exercise_db_id": "Pullups",
-      "exercises_dataset_id": "0652"
+      "exercises_dataset_id": "0652",
+      "open_exercise_figures_id": "0652"
     },
     {
       "id": "chin-up",
@@ -76,7 +77,8 @@
         "Dropping quickly from the top."
       ],
       "free_exercise_db_id": "Chin-Up",
-      "exercises_dataset_id": "1326"
+      "exercises_dataset_id": "1326",
+      "open_exercise_figures_id": "1326"
     },
     {
       "id": "lat-pulldown",
@@ -112,7 +114,8 @@
         "Leaning far back and rowing the bar.",
         "Pulling the bar behind the neck."
       ],
-      "exercises_dataset_id": "0198"
+      "exercises_dataset_id": "0198",
+      "open_exercise_figures_id": "0198"
     },
     {
       "id": "barbell-row",
@@ -152,7 +155,8 @@
         "Standing up more with every rep.",
         "Jerking the bar with the hips."
       ],
-      "exercises_dataset_id": "0027"
+      "exercises_dataset_id": "0027",
+      "open_exercise_figures_id": "0027"
     },
     {
       "id": "dumbbell-row",
@@ -193,7 +197,8 @@
         "Pulling to the shoulder instead of the hip."
       ],
       "free_exercise_db_id": "One-Arm_Dumbbell_Row",
-      "exercises_dataset_id": "0292"
+      "exercises_dataset_id": "0292",
+      "open_exercise_figures_id": "0292"
     },
     {
       "id": "seated-cable-row",
@@ -230,7 +235,8 @@
         "Rounding the lower back on the reach."
       ],
       "free_exercise_db_id": "Seated_Cable_Rows",
-      "exercises_dataset_id": "0861"
+      "exercises_dataset_id": "0861",
+      "open_exercise_figures_id": "0861"
     },
     {
       "id": "inverted-row",
@@ -272,7 +278,8 @@
         "Pulling with the chin instead of the chest."
       ],
       "free_exercise_db_id": "Inverted_Row",
-      "exercises_dataset_id": "0499"
+      "exercises_dataset_id": "0499",
+      "open_exercise_figures_id": "0499"
     },
     {
       "id": "face-pull",
@@ -346,7 +353,8 @@
         "Bending the elbows to help."
       ],
       "free_exercise_db_id": "Barbell_Shrug",
-      "exercises_dataset_id": "0095"
+      "exercises_dataset_id": "0095",
+      "open_exercise_figures_id": "0095"
     },
     {
       "id": "straight-arm-pulldown",
@@ -382,7 +390,8 @@
         "Bending the elbows and turning it into a pushdown."
       ],
       "free_exercise_db_id": "Straight-Arm_Pulldown",
-      "exercises_dataset_id": "0238"
+      "exercises_dataset_id": "0238",
+      "open_exercise_figures_id": "0238"
     },
     {
       "id": "band-row",

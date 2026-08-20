@@ -44,7 +44,7 @@ Hang from a bar with an overhand grip and pull your chin over it.
 - Kicking or swinging to get up.
 - Stopping short of a full hang at the bottom.
 
-Linked upstream: free-exercise-db `Pullups` (photos), exercises-dataset `0652` (ten languages)
+Linked upstream: free-exercise-db `Pullups` (photos), exercises-dataset `0652` (ten languages), open-exercise-figures `0652` (animation)
 
 <a id="chin-up"></a>
 ## Chin-Up
@@ -70,7 +70,7 @@ A pull-up with palms facing you, which brings the biceps in more.
 - Craning the neck to reach the bar.
 - Dropping quickly from the top.
 
-Linked upstream: free-exercise-db `Chin-Up` (photos), exercises-dataset `1326` (ten languages)
+Linked upstream: free-exercise-db `Chin-Up` (photos), exercises-dataset `1326` (ten languages), open-exercise-figures `1326` (animation)
 
 <a id="lat-pulldown"></a>
 ## Lat Pulldown
@@ -97,7 +97,7 @@ Pull a cable bar down to your upper chest while seated.
 - Leaning far back and rowing the bar.
 - Pulling the bar behind the neck.
 
-Linked upstream: exercises-dataset `0198` (ten languages)
+Linked upstream: exercises-dataset `0198` (ten languages), open-exercise-figures `0198` (animation)
 
 <a id="barbell-row"></a>
 ## Barbell Row
@@ -126,7 +126,7 @@ Also called: Bent-Over Row
 - Standing up more with every rep.
 - Jerking the bar with the hips.
 
-Linked upstream: exercises-dataset `0027` (ten languages)
+Linked upstream: exercises-dataset `0027` (ten languages), open-exercise-figures `0027` (animation)
 
 <a id="dumbbell-row"></a>
 ## Dumbbell Row
@@ -155,7 +155,7 @@ Also called: Single-Arm Row
 - Twisting the torso open to lift the weight.
 - Pulling to the shoulder instead of the hip.
 
-Linked upstream: free-exercise-db `One-Arm_Dumbbell_Row` (photos), exercises-dataset `0292` (ten languages)
+Linked upstream: free-exercise-db `One-Arm_Dumbbell_Row` (photos), exercises-dataset `0292` (ten languages), open-exercise-figures `0292` (animation)
 
 <a id="seated-cable-row"></a>
 ## Seated Cable Row
@@ -182,7 +182,7 @@ Sit upright and pull a cable handle to your stomach.
 - Rocking back and forth.
 - Rounding the lower back on the reach.
 
-Linked upstream: free-exercise-db `Seated_Cable_Rows` (photos), exercises-dataset `0861` (ten languages)
+Linked upstream: free-exercise-db `Seated_Cable_Rows` (photos), exercises-dataset `0861` (ten languages), open-exercise-figures `0861` (animation)
 
 <a id="inverted-row"></a>
 ## Inverted Row
@@ -211,7 +211,7 @@ Also called: Body Row, Australian Pull-Up
 - Letting the hips drop.
 - Pulling with the chin instead of the chest.
 
-Linked upstream: free-exercise-db `Inverted_Row` (photos), exercises-dataset `0499` (ten languages)
+Linked upstream: free-exercise-db `Inverted_Row` (photos), exercises-dataset `0499` (ten languages), open-exercise-figures `0499` (animation)
 
 <a id="face-pull"></a>
 ## Face Pull
@@ -267,7 +267,7 @@ Also called: Shrug
 - Rolling the shoulders in circles.
 - Bending the elbows to help.
 
-Linked upstream: free-exercise-db `Barbell_Shrug` (photos), exercises-dataset `0095` (ten languages)
+Linked upstream: free-exercise-db `Barbell_Shrug` (photos), exercises-dataset `0095` (ten languages), open-exercise-figures `0095` (animation)
 
 <a id="straight-arm-pulldown"></a>
 ## Straight-Arm Pulldown
@@ -293,7 +293,7 @@ Sweep a cable bar down to your thighs with straight arms.
 
 - Bending the elbows and turning it into a pushdown.
 
-Linked upstream: free-exercise-db `Straight-Arm_Pulldown` (photos), exercises-dataset `0238` (ten languages)
+Linked upstream: free-exercise-db `Straight-Arm_Pulldown` (photos), exercises-dataset `0238` (ten languages), open-exercise-figures `0238` (animation)
 
 <a id="band-row"></a>
 ## Band Row
