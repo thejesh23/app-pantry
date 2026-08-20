@@ -63,6 +63,8 @@ def exercise_page(group, muscles, equipment):
             links.append(f"free-exercise-db `{ex['free_exercise_db_id']}` (photos)")
         if ex.get("exercises_dataset_id"):
             links.append(f"exercises-dataset `{ex['exercises_dataset_id']}` (ten languages)")
+        if ex.get("open_exercise_figures_id"):
+            links.append(f"open-exercise-figures `{ex['open_exercise_figures_id']}` (animation)")
         if links:
             lines += ["", "Linked upstream: " + ", ".join(links)]
     return "\n".join(lines) + "\n"
