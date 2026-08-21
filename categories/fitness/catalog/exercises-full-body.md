@@ -45,7 +45,7 @@ Also called: Conventional Deadlift
 - Jerking the bar off the floor.
 - Leaning back at the top.
 
-Linked upstream: exercises-dataset `0032` (ten languages)
+Linked upstream: exercises-dataset `0032` (ten languages), open-exercise-figures `0032` (animation)
 
 <a id="trap-bar-deadlift"></a>
 ## Trap Bar Deadlift
@@ -73,7 +73,7 @@ Also called: Hex Bar Deadlift
 
 - Letting the hips shoot up first.
 
-Linked upstream: free-exercise-db `Trap_Bar_Deadlift` (photos), exercises-dataset `0811` (ten languages)
+Linked upstream: free-exercise-db `Trap_Bar_Deadlift` (photos), exercises-dataset `0811` (ten languages), open-exercise-figures `0811` (animation)
 
 <a id="kettlebell-swing"></a>
 ## Kettlebell Swing
@@ -102,7 +102,7 @@ Also called: Russian Swing
 - Squatting instead of hinging.
 - Lifting the kettlebell with the shoulders.
 
-Linked upstream: exercises-dataset `0549` (ten languages)
+Linked upstream: exercises-dataset `0549` (ten languages), open-exercise-figures `0549` (animation)
 
 <a id="burpee"></a>
 ## Burpee
@@ -129,7 +129,7 @@ Drop to the floor, do a push-up, jump your feet in and leap up.
 
 - Letting the hips sag in the push-up position.
 
-Linked upstream: exercises-dataset `1160` (ten languages)
+Linked upstream: exercises-dataset `1160` (ten languages), open-exercise-figures `1160` (animation)
 
 <a id="thruster"></a>
 ## Thruster
@@ -207,7 +207,7 @@ Stand up from lying down while holding a weight overhead.
 - Rushing through the steps.
 - Bending the arm holding the weight.
 
-Linked upstream: exercises-dataset `0551` (ten languages)
+Linked upstream: exercises-dataset `0551` (ten languages), open-exercise-figures `0551` (animation)
 
 <a id="bear-crawl"></a>
 ## Bear Crawl
@@ -234,7 +234,7 @@ Crawl forward on hands and toes with your knees just off the floor.
 - Hips swaying side to side.
 - Raising the hips high.
 
-Linked upstream: exercises-dataset `3360` (ten languages)
+Linked upstream: exercises-dataset `3360` (ten languages), open-exercise-figures `3360` (animation)
 
 <a id="push-up-rotation"></a>
 ## Push-Up with Rotation
@@ -262,4 +262,4 @@ Also called: T Push-Up
 
 - Letting the hips drop during the rotation.
 
-Linked upstream: exercises-dataset `0664` (ten languages)
+Linked upstream: exercises-dataset `0664` (ten languages), open-exercise-figures `0664` (animation)
