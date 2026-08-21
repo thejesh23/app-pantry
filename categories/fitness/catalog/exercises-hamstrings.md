@@ -41,7 +41,7 @@ Also called: RDL
 - Rounding the back to reach lower.
 - Letting the bar drift away from the legs.
 
-Linked upstream: free-exercise-db `Romanian_Deadlift` (photos), exercises-dataset `0085` (ten languages)
+Linked upstream: free-exercise-db `Romanian_Deadlift` (photos), exercises-dataset `0085` (ten languages), open-exercise-figures `0085` (animation)
 
 <a id="single-leg-romanian-deadlift"></a>
 ## Single-Leg Romanian Deadlift
@@ -70,7 +70,7 @@ Also called: Single-Leg RDL
 - Opening the hip of the raised leg.
 - Rounding the back.
 
-Linked upstream: exercises-dataset `1757` (ten languages)
+Linked upstream: exercises-dataset `1757` (ten languages), open-exercise-figures `1757` (animation)
 
 <a id="lying-leg-curl"></a>
 ## Lying Leg Curl
@@ -95,7 +95,7 @@ Curl a padded lever towards your backside while lying face down.
 
 - Lifting the hips to finish the rep.
 
-Linked upstream: free-exercise-db `Lying_Leg_Curls` (photos), exercises-dataset `0586` (ten languages)
+Linked upstream: free-exercise-db `Lying_Leg_Curls` (photos), exercises-dataset `0586` (ten languages), open-exercise-figures `0586` (animation)
 
 <a id="seated-leg-curl"></a>
 ## Seated Leg Curl
@@ -120,7 +120,7 @@ Pull a padded lever under the seat with your heels.
 
 - Letting the weight snap back.
 
-Linked upstream: free-exercise-db `Seated_Leg_Curl` (photos), exercises-dataset `0599` (ten languages)
+Linked upstream: free-exercise-db `Seated_Leg_Curl` (photos), exercises-dataset `0599` (ten languages), open-exercise-figures `0599` (animation)
 
 <a id="good-morning"></a>
 ## Good Morning
@@ -147,7 +147,7 @@ Bow forward with a barbell on your back and a flat spine, then stand.
 - Rounding the back.
 - Bending the knees into a squat.
 
-Linked upstream: free-exercise-db `Good_Morning` (photos), exercises-dataset `0044` (ten languages)
+Linked upstream: free-exercise-db `Good_Morning` (photos), exercises-dataset `0044` (ten languages), open-exercise-figures `0044` (animation)
 
 <a id="nordic-curl"></a>
 ## Nordic Curl

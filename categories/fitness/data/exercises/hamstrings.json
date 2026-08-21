@@ -40,7 +40,8 @@
         "Letting the bar drift away from the legs."
       ],
       "free_exercise_db_id": "Romanian_Deadlift",
-      "exercises_dataset_id": "0085"
+      "exercises_dataset_id": "0085",
+      "open_exercise_figures_id": "0085"
     },
     {
       "id": "single-leg-romanian-deadlift",
@@ -79,7 +80,8 @@
         "Opening the hip of the raised leg.",
         "Rounding the back."
       ],
-      "exercises_dataset_id": "1757"
+      "exercises_dataset_id": "1757",
+      "open_exercise_figures_id": "1757"
     },
     {
       "id": "lying-leg-curl",
@@ -113,7 +115,8 @@
         "Lifting the hips to finish the rep."
       ],
       "free_exercise_db_id": "Lying_Leg_Curls",
-      "exercises_dataset_id": "0586"
+      "exercises_dataset_id": "0586",
+      "open_exercise_figures_id": "0586"
     },
     {
       "id": "seated-leg-curl",
@@ -147,7 +150,8 @@
         "Letting the weight snap back."
       ],
       "free_exercise_db_id": "Seated_Leg_Curl",
-      "exercises_dataset_id": "0599"
+      "exercises_dataset_id": "0599",
+      "open_exercise_figures_id": "0599"
     },
     {
       "id": "good-morning",
@@ -185,7 +189,8 @@
         "Bending the knees into a squat."
       ],
       "free_exercise_db_id": "Good_Morning",
-      "exercises_dataset_id": "0044"
+      "exercises_dataset_id": "0044",
+      "open_exercise_figures_id": "0044"
     },
     {
       "id": "nordic-curl",
