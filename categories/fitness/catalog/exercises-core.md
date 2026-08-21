@@ -46,7 +46,7 @@ Also called: Forearm Plank
 - Hips too high or too low.
 - Holding your breath.
 
-Linked upstream: free-exercise-db `Plank` (photos)
+Linked upstream: free-exercise-db `Plank` (photos), open-exercise-figures `pulse-0003` (animation)
 
 <a id="side-plank"></a>
 ## Side Plank
@@ -98,7 +98,7 @@ Also called: Abdominal Crunch
 - Pulling on the neck.
 - Sitting all the way up with the hip flexors.
 
-Linked upstream: free-exercise-db `Crunches` (photos), exercises-dataset `0274` (ten languages)
+Linked upstream: free-exercise-db `Crunches` (photos), exercises-dataset `0274` (ten languages), open-exercise-figures `0274` (animation)
 
 <a id="bicycle-crunch"></a>
 ## Bicycle Crunch
@@ -124,7 +124,7 @@ Bring opposite elbow to knee in a pedalling motion while lying down.
 - Racing through the reps.
 - Yanking the head forward.
 
-Linked upstream: exercises-dataset `0003` (ten languages)
+Linked upstream: exercises-dataset `0003` (ten languages), open-exercise-figures `0003` (animation)
 
 <a id="lying-leg-raise"></a>
 ## Lying Leg Raise
@@ -174,7 +174,7 @@ Hang from a bar and raise your legs in front of you.
 
 - Swinging to use momentum.
 
-Linked upstream: free-exercise-db `Hanging_Leg_Raise` (photos), exercises-dataset `0472` (ten languages)
+Linked upstream: free-exercise-db `Hanging_Leg_Raise` (photos), exercises-dataset `0472` (ten languages), open-exercise-figures `0472` (animation)
 
 <a id="russian-twist"></a>
 ## Russian Twist
@@ -200,7 +200,7 @@ Sit leaning back and rotate your torso from side to side.
 - Rounding the back.
 - Moving only the arms.
 
-Linked upstream: free-exercise-db `Russian_Twist` (photos), exercises-dataset `0687` (ten languages)
+Linked upstream: free-exercise-db `Russian_Twist` (photos), exercises-dataset `0687` (ten languages), open-exercise-figures `0687` (animation)
 
 <a id="mountain-climber"></a>
 ## Mountain Climber
@@ -227,7 +227,7 @@ From a push-up position, drive your knees to your chest in turn.
 - Hips bouncing up and down.
 - Hands creeping forward.
 
-Linked upstream: free-exercise-db `Mountain_Climbers` (photos), exercises-dataset `0630` (ten languages)
+Linked upstream: free-exercise-db `Mountain_Climbers` (photos), exercises-dataset `0630` (ten languages), open-exercise-figures `0630` (animation)
 
 <a id="dead-bug"></a>
 ## Dead Bug
@@ -254,7 +254,7 @@ Lie on your back and lower opposite arm and leg without arching.
 - Letting the lower back arch.
 - Moving too fast.
 
-Linked upstream: free-exercise-db `Dead_Bug` (photos), exercises-dataset `0276` (ten languages)
+Linked upstream: free-exercise-db `Dead_Bug` (photos), exercises-dataset `0276` (ten languages), open-exercise-figures `0276` (animation)
 
 <a id="bird-dog"></a>
 ## Bird Dog
@@ -306,7 +306,7 @@ Roll a wheel out in front of you from your knees and pull back.
 - Letting the lower back collapse.
 - Pulling back with the hips first.
 
-Linked upstream: exercises-dataset `0857` (ten languages)
+Linked upstream: exercises-dataset `0857` (ten languages), open-exercise-figures `0857` (animation)
 
 <a id="hollow-hold"></a>
 ## Hollow Hold

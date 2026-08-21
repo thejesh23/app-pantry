@@ -39,7 +39,8 @@
         "Hips too high or too low.",
         "Holding your breath."
       ],
-      "free_exercise_db_id": "Plank"
+      "free_exercise_db_id": "Plank",
+      "open_exercise_figures_id": "pulse-0003"
     },
     {
       "id": "side-plank",
@@ -111,7 +112,8 @@
         "Sitting all the way up with the hip flexors."
       ],
       "free_exercise_db_id": "Crunches",
-      "exercises_dataset_id": "0274"
+      "exercises_dataset_id": "0274",
+      "open_exercise_figures_id": "0274"
     },
     {
       "id": "bicycle-crunch",
@@ -146,7 +148,8 @@
         "Racing through the reps.",
         "Yanking the head forward."
       ],
-      "exercises_dataset_id": "0003"
+      "exercises_dataset_id": "0003",
+      "open_exercise_figures_id": "0003"
     },
     {
       "id": "lying-leg-raise",
@@ -215,7 +218,8 @@
         "Swinging to use momentum."
       ],
       "free_exercise_db_id": "Hanging_Leg_Raise",
-      "exercises_dataset_id": "0472"
+      "exercises_dataset_id": "0472",
+      "open_exercise_figures_id": "0472"
     },
     {
       "id": "russian-twist",
@@ -251,7 +255,8 @@
         "Moving only the arms."
       ],
       "free_exercise_db_id": "Russian_Twist",
-      "exercises_dataset_id": "0687"
+      "exercises_dataset_id": "0687",
+      "open_exercise_figures_id": "0687"
     },
     {
       "id": "mountain-climber",
@@ -289,7 +294,8 @@
         "Hands creeping forward."
       ],
       "free_exercise_db_id": "Mountain_Climbers",
-      "exercises_dataset_id": "0630"
+      "exercises_dataset_id": "0630",
+      "open_exercise_figures_id": "0630"
     },
     {
       "id": "dead-bug",
@@ -326,7 +332,8 @@
         "Moving too fast."
       ],
       "free_exercise_db_id": "Dead_Bug",
-      "exercises_dataset_id": "0276"
+      "exercises_dataset_id": "0276",
+      "open_exercise_figures_id": "0276"
     },
     {
       "id": "bird-dog",
@@ -399,7 +406,8 @@
         "Letting the lower back collapse.",
         "Pulling back with the hips first."
       ],
-      "exercises_dataset_id": "0857"
+      "exercises_dataset_id": "0857",
+      "open_exercise_figures_id": "0857"
     },
     {
       "id": "hollow-hold",
