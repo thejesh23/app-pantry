@@ -45,7 +45,8 @@
         "Rounding the lower back at the bottom."
       ],
       "free_exercise_db_id": "Barbell_Squat",
-      "exercises_dataset_id": "0043"
+      "exercises_dataset_id": "0043",
+      "open_exercise_figures_id": "0043"
     },
     {
       "id": "front-squat",
@@ -83,7 +84,8 @@
         "Dropping the elbows so the bar rolls forward."
       ],
       "free_exercise_db_id": "Front_Barbell_Squat",
-      "exercises_dataset_id": "0042"
+      "exercises_dataset_id": "0042",
+      "open_exercise_figures_id": "0042"
     },
     {
       "id": "goblet-squat",
@@ -120,7 +122,8 @@
         "Letting the weight drift away from the chest."
       ],
       "free_exercise_db_id": "Goblet_Squat",
-      "exercises_dataset_id": "1760"
+      "exercises_dataset_id": "1760",
+      "open_exercise_figures_id": "1760"
     },
     {
       "id": "bodyweight-squat",
@@ -158,7 +161,8 @@
         "Heels lifting.",
         "Knees collapsing inward."
       ],
-      "free_exercise_db_id": "Bodyweight_Squat"
+      "free_exercise_db_id": "Bodyweight_Squat",
+      "open_exercise_figures_id": "3533"
     },
     {
       "id": "leg-press",
@@ -195,7 +199,8 @@
         "Pushing on the knees with the hands."
       ],
       "free_exercise_db_id": "Leg_Press",
-      "exercises_dataset_id": "0739"
+      "exercises_dataset_id": "0739",
+      "open_exercise_figures_id": "0739"
     },
     {
       "id": "leg-extension",
@@ -228,7 +233,8 @@
         "Lifting the hips off the seat."
       ],
       "free_exercise_db_id": "Leg_Extensions",
-      "exercises_dataset_id": "0585"
+      "exercises_dataset_id": "0585",
+      "open_exercise_figures_id": "0585"
     },
     {
       "id": "forward-lunge",
@@ -267,7 +273,8 @@
         "Front knee caving inward.",
         "Taking too short a step."
       ],
-      "exercises_dataset_id": "3470"
+      "exercises_dataset_id": "3470",
+      "open_exercise_figures_id": "3470"
     },
     {
       "id": "reverse-lunge",
@@ -342,7 +349,8 @@
         "Standing too close to the bench.",
         "Pushing with the back leg."
       ],
-      "exercises_dataset_id": "0410"
+      "exercises_dataset_id": "0410",
+      "open_exercise_figures_id": "0410"
     },
     {
       "id": "step-up",
@@ -452,7 +460,8 @@
       "common_mistakes": [
         "Letting your knees cave inwards.",
         "Rising onto your toes."
-      ]
+      ],
+      "open_exercise_figures_id": "1004"
     }
   ]
 }

@@ -48,7 +48,7 @@ Also called: Barbell Squat, Squat
 - Knees caving inward.
 - Rounding the lower back at the bottom.
 
-Linked upstream: free-exercise-db `Barbell_Squat` (photos), exercises-dataset `0043` (ten languages)
+Linked upstream: free-exercise-db `Barbell_Squat` (photos), exercises-dataset `0043` (ten languages), open-exercise-figures `0043` (animation)
 
 <a id="front-squat"></a>
 ## Front Squat
@@ -74,7 +74,7 @@ Squat with a barbell resting on the front of your shoulders.
 
 - Dropping the elbows so the bar rolls forward.
 
-Linked upstream: free-exercise-db `Front_Barbell_Squat` (photos), exercises-dataset `0042` (ten languages)
+Linked upstream: free-exercise-db `Front_Barbell_Squat` (photos), exercises-dataset `0042` (ten languages), open-exercise-figures `0042` (animation)
 
 <a id="goblet-squat"></a>
 ## Goblet Squat
@@ -100,7 +100,7 @@ Squat while holding one dumbbell against your chest.
 
 - Letting the weight drift away from the chest.
 
-Linked upstream: free-exercise-db `Goblet_Squat` (photos), exercises-dataset `1760` (ten languages)
+Linked upstream: free-exercise-db `Goblet_Squat` (photos), exercises-dataset `1760` (ten languages), open-exercise-figures `1760` (animation)
 
 <a id="bodyweight-squat"></a>
 ## Bodyweight Squat
@@ -129,7 +129,7 @@ Also called: Air Squat
 - Heels lifting.
 - Knees collapsing inward.
 
-Linked upstream: free-exercise-db `Bodyweight_Squat` (photos)
+Linked upstream: free-exercise-db `Bodyweight_Squat` (photos), open-exercise-figures `3533` (animation)
 
 <a id="leg-press"></a>
 ## Leg Press
@@ -156,7 +156,7 @@ Push a weighted sled away with your feet while seated.
 - Lowering so far the hips roll off the pad.
 - Pushing on the knees with the hands.
 
-Linked upstream: free-exercise-db `Leg_Press` (photos), exercises-dataset `0739` (ten languages)
+Linked upstream: free-exercise-db `Leg_Press` (photos), exercises-dataset `0739` (ten languages), open-exercise-figures `0739` (animation)
 
 <a id="leg-extension"></a>
 ## Leg Extension
@@ -182,7 +182,7 @@ Straighten your knees against a padded lever while seated.
 - Kicking the weight up.
 - Lifting the hips off the seat.
 
-Linked upstream: free-exercise-db `Leg_Extensions` (photos), exercises-dataset `0585` (ten languages)
+Linked upstream: free-exercise-db `Leg_Extensions` (photos), exercises-dataset `0585` (ten languages), open-exercise-figures `0585` (animation)
 
 <a id="forward-lunge"></a>
 ## Forward Lunge
@@ -211,7 +211,7 @@ Also called: Lunge
 - Front knee caving inward.
 - Taking too short a step.
 
-Linked upstream: exercises-dataset `3470` (ten languages)
+Linked upstream: exercises-dataset `3470` (ten languages), open-exercise-figures `3470` (animation)
 
 <a id="reverse-lunge"></a>
 ## Reverse Lunge
@@ -265,7 +265,7 @@ Also called: Rear-Foot-Elevated Split Squat
 - Standing too close to the bench.
 - Pushing with the back leg.
 
-Linked upstream: exercises-dataset `0410` (ten languages)
+Linked upstream: exercises-dataset `0410` (ten languages), open-exercise-figures `0410` (animation)
 
 <a id="step-up"></a>
 ## Step-Up
@@ -343,3 +343,5 @@ Also called: Resistance Band Squat
 
 - Letting your knees cave inwards.
 - Rising onto your toes.
+
+Linked upstream: open-exercise-figures `1004` (animation)
