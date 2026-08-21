@@ -584,6 +584,10 @@
       "bytes": 99294,
       "sha256": "1b27e9eed08917e03327e741ba041fea26ea764d3f515f1f9c31b53db41ccfd2"
     },
+    "animations/0030.webp": {
+      "bytes": 103710,
+      "sha256": "d124fe14e4fff4cc97efdbd094c748620c1dae20973a303408fae8170cd4cf0b"
+    },
     "animations/0031.webp": {
       "bytes": 86476,
       "sha256": "efe86a9e4e0791c3cabed20068f06306ab30739562055994e2402ca02a0c6f0c"
@@ -603,6 +607,10 @@
     "animations/0044.webp": {
       "bytes": 108276,
       "sha256": "942a08c056c2e5441cf6efe8ad1d9b8a317e79a216a4502686afc4a4c0e4b1ce"
+    },
+    "animations/0060.webp": {
+      "bytes": 82124,
+      "sha256": "ff3a761d795c36a6c6067b4e27df6b5aff0951c53bb96bd4f055e7c82f23cbc6"
     },
     "animations/0070.webp": {
       "bytes": 107206,
@@ -628,6 +636,10 @@
       "bytes": 80396,
       "sha256": "2a7f6176ca0708df8f8ad1cba1d4f0d63afb20409cc95b8f334b730d914ed56d"
     },
+    "animations/0201.webp": {
+      "bytes": 62424,
+      "sha256": "88cc34aa51842002f784937c9bb23899358f0b6658c36bf826c335d2e50fc716"
+    },
     "animations/0238.webp": {
       "bytes": 67914,
       "sha256": "001651ccdcbefc3011023c6365a84518a900ab811b49918b9ebf3d08b0a06002"
@@ -643,6 +655,10 @@
     "animations/0276.webp": {
       "bytes": 158476,
       "sha256": "51232febb6ff1bee90f81666ca0187524994afb7e7ade6e03e7eb8ad9775c5c7"
+    },
+    "animations/0283.webp": {
+      "bytes": 120308,
+      "sha256": "8235ce87e55e322e943baf9c36f4222455be27efcd0f7c00af97f90555a379df"
     },
     "animations/0289.webp": {
       "bytes": 74812,
@@ -679,6 +695,10 @@
     "animations/0318.webp": {
       "bytes": 89240,
       "sha256": "a4186b0913c8977f9d2d8e2affb99b9cd13f71d969baa57a59286fbb581e540f"
+    },
+    "animations/0333.webp": {
+      "bytes": 92582,
+      "sha256": "5f845d065580afcbebbe2ee873f96f5f4ad6a2925c970c7dd26792aa3b277ee4"
     },
     "animations/0334.webp": {
       "bytes": 109172,
@@ -788,6 +808,10 @@
       "bytes": 119370,
       "sha256": "9c5d2d576c665121909402e562d08f76ec05d178388550f492507b57469914fd"
     },
+    "animations/0814.webp": {
+      "bytes": 148936,
+      "sha256": "2771bb900c86387aa6a69f0b415b91d943995da3b3b3a14d9edfb9dfcfae36e6"
+    },
     "animations/0857.webp": {
       "bytes": 93060,
       "sha256": "92110356f0f0076d9e7d83f525148fd8c3f3cd60491cbdcc19e1415e0973bc82"
@@ -879,6 +903,10 @@
     "animations/2141.webp": {
       "bytes": 292678,
       "sha256": "7630b7673484fc8d732b01a10f7a8c4a205b25d6755e19c5cb651ba92f76de40"
+    },
+    "animations/2188.webp": {
+      "bytes": 60776,
+      "sha256": "84b72c810016eff24402ea8a1aecb17de9d680b0d14b1847b80119195360c31d"
     },
     "animations/2612.webp": {
       "bytes": 157624,

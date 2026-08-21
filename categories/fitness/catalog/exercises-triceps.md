@@ -39,7 +39,7 @@ A bench press with hands shoulder-width apart to load the triceps.
 - Flaring the elbows out.
 - Gripping so narrow the hands touch.
 
-Linked upstream: free-exercise-db `Close-Grip_Barbell_Bench_Press` (photos), exercises-dataset `0030` (ten languages)
+Linked upstream: free-exercise-db `Close-Grip_Barbell_Bench_Press` (photos), exercises-dataset `0030` (ten languages), open-exercise-figures `0030` (animation)
 
 <a id="triceps-pushdown"></a>
 ## Triceps Pushdown
@@ -67,7 +67,7 @@ Also called: Cable Pushdown
 - Leaning over the bar and pushing with body weight.
 - Letting the elbows swing forward.
 
-Linked upstream: free-exercise-db `Triceps_Pushdown` (photos), exercises-dataset `0201` (ten languages)
+Linked upstream: free-exercise-db `Triceps_Pushdown` (photos), exercises-dataset `0201` (ten languages), open-exercise-figures `0201` (animation)
 
 <a id="overhead-triceps-extension"></a>
 ## Overhead Triceps Extension
@@ -93,7 +93,7 @@ Lower a dumbbell behind your head and straighten your arms.
 - Letting the elbows flare wide.
 - Moving the upper arms.
 
-Linked upstream: exercises-dataset `2188` (ten languages)
+Linked upstream: exercises-dataset `2188` (ten languages), open-exercise-figures `2188` (animation)
 
 <a id="skull-crusher"></a>
 ## Skull Crusher
@@ -121,7 +121,7 @@ Also called: Lying Triceps Extension
 - Letting the elbows drift out to the sides.
 - Lowering the bar too fast.
 
-Linked upstream: free-exercise-db `EZ-Bar_Skullcrusher` (photos), exercises-dataset `0060` (ten languages)
+Linked upstream: free-exercise-db `EZ-Bar_Skullcrusher` (photos), exercises-dataset `0060` (ten languages), open-exercise-figures `0060` (animation)
 
 <a id="bench-dip"></a>
 ## Bench Dip
@@ -150,7 +150,7 @@ Also called: Triceps Dip, Chair Dip
 - Lowering too far and straining the shoulders.
 - Letting the hips move away from the bench.
 
-Linked upstream: free-exercise-db `Bench_Dips` (photos), exercises-dataset `0814` (ten languages)
+Linked upstream: free-exercise-db `Bench_Dips` (photos), exercises-dataset `0814` (ten languages), open-exercise-figures `0814` (animation)
 
 <a id="diamond-push-up"></a>
 ## Diamond Push-Up
@@ -178,7 +178,7 @@ Also called: Close-Grip Push-Up
 - Flaring the elbows.
 - Letting the hips sag.
 
-Linked upstream: exercises-dataset `0283` (ten languages)
+Linked upstream: exercises-dataset `0283` (ten languages), open-exercise-figures `0283` (animation)
 
 <a id="triceps-kickback"></a>
 ## Triceps Kickback
@@ -203,7 +203,7 @@ Hinged forward, straighten your arm behind you with a dumbbell.
 
 - Swinging the whole arm.
 
-Linked upstream: free-exercise-db `Tricep_Dumbbell_Kickback` (photos), exercises-dataset `0333` (ten languages)
+Linked upstream: free-exercise-db `Tricep_Dumbbell_Kickback` (photos), exercises-dataset `0333` (ten languages), open-exercise-figures `0333` (animation)
 
 <a id="band-triceps-extension"></a>
 ## Band Triceps Extension
