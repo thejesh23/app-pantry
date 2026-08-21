@@ -40,7 +40,7 @@ Curl a barbell from your thighs to your shoulders without swinging.
 - Swinging the hips to start the rep.
 - Letting the elbows drift forward.
 
-Linked upstream: free-exercise-db `Barbell_Curl` (photos), exercises-dataset `0031` (ten languages)
+Linked upstream: free-exercise-db `Barbell_Curl` (photos), exercises-dataset `0031` (ten languages), open-exercise-figures `0031` (animation)
 
 <a id="dumbbell-curl"></a>
 ## Dumbbell Curl
@@ -67,7 +67,7 @@ Also called: Biceps Curl
 
 - Dropping the weights quickly on the way down.
 
-Linked upstream: free-exercise-db `Dumbbell_Bicep_Curl` (photos), exercises-dataset `0294` (ten languages)
+Linked upstream: free-exercise-db `Dumbbell_Bicep_Curl` (photos), exercises-dataset `0294` (ten languages), open-exercise-figures `0294` (animation)
 
 <a id="hammer-curl"></a>
 ## Hammer Curl
@@ -92,7 +92,7 @@ A dumbbell curl with palms facing each other throughout.
 
 - Rotating the wrists during the curl.
 
-Linked upstream: free-exercise-db `Hammer_Curls` (photos), exercises-dataset `0313` (ten languages)
+Linked upstream: free-exercise-db `Hammer_Curls` (photos), exercises-dataset `0313` (ten languages), open-exercise-figures `0313` (animation)
 
 <a id="incline-dumbbell-curl"></a>
 ## Incline Dumbbell Curl
@@ -117,7 +117,7 @@ Curl dumbbells while lying back on an incline bench for a longer stretch.
 
 - Lifting the shoulders off the bench.
 
-Linked upstream: free-exercise-db `Incline_Dumbbell_Curl` (photos), exercises-dataset `0318` (ten languages)
+Linked upstream: free-exercise-db `Incline_Dumbbell_Curl` (photos), exercises-dataset `0318` (ten languages), open-exercise-figures `0318` (animation)
 
 <a id="preacher-curl"></a>
 ## Preacher Curl
@@ -144,7 +144,7 @@ Curl a bar with your upper arms resting on a sloped pad.
 - Bouncing out of the bottom.
 - Lifting the elbows off the pad.
 
-Linked upstream: free-exercise-db `Preacher_Curl` (photos), exercises-dataset `0070` (ten languages)
+Linked upstream: free-exercise-db `Preacher_Curl` (photos), exercises-dataset `0070` (ten languages), open-exercise-figures `0070` (animation)
 
 <a id="concentration-curl"></a>
 ## Concentration Curl
@@ -170,7 +170,7 @@ A seated one-arm curl with the elbow braced against your inner thigh.
 
 - Using the leg to push the arm up.
 
-Linked upstream: free-exercise-db `Concentration_Curls` (photos), exercises-dataset `0297` (ten languages)
+Linked upstream: free-exercise-db `Concentration_Curls` (photos), exercises-dataset `0297` (ten languages), open-exercise-figures `0297` (animation)
 
 <a id="cable-curl"></a>
 ## Cable Curl
@@ -196,7 +196,7 @@ Curl a low cable bar for steady tension through the whole lift.
 
 - Leaning back as the bar comes up.
 
-Linked upstream: exercises-dataset `0868` (ten languages)
+Linked upstream: exercises-dataset `0868` (ten languages), open-exercise-figures `0868` (animation)
 
 <a id="band-biceps-curl"></a>
 ## Band Biceps Curl

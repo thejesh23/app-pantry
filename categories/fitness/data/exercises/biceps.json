@@ -36,7 +36,8 @@
         "Letting the elbows drift forward."
       ],
       "free_exercise_db_id": "Barbell_Curl",
-      "exercises_dataset_id": "0031"
+      "exercises_dataset_id": "0031",
+      "open_exercise_figures_id": "0031"
     },
     {
       "id": "dumbbell-curl",
@@ -72,7 +73,8 @@
         "Dropping the weights quickly on the way down."
       ],
       "free_exercise_db_id": "Dumbbell_Bicep_Curl",
-      "exercises_dataset_id": "0294"
+      "exercises_dataset_id": "0294",
+      "open_exercise_figures_id": "0294"
     },
     {
       "id": "hammer-curl",
@@ -105,7 +107,8 @@
         "Rotating the wrists during the curl."
       ],
       "free_exercise_db_id": "Hammer_Curls",
-      "exercises_dataset_id": "0313"
+      "exercises_dataset_id": "0313",
+      "open_exercise_figures_id": "0313"
     },
     {
       "id": "incline-dumbbell-curl",
@@ -140,7 +143,8 @@
         "Lifting the shoulders off the bench."
       ],
       "free_exercise_db_id": "Incline_Dumbbell_Curl",
-      "exercises_dataset_id": "0318"
+      "exercises_dataset_id": "0318",
+      "open_exercise_figures_id": "0318"
     },
     {
       "id": "preacher-curl",
@@ -177,7 +181,8 @@
         "Lifting the elbows off the pad."
       ],
       "free_exercise_db_id": "Preacher_Curl",
-      "exercises_dataset_id": "0070"
+      "exercises_dataset_id": "0070",
+      "open_exercise_figures_id": "0070"
     },
     {
       "id": "concentration-curl",
@@ -211,7 +216,8 @@
         "Using the leg to push the arm up."
       ],
       "free_exercise_db_id": "Concentration_Curls",
-      "exercises_dataset_id": "0297"
+      "exercises_dataset_id": "0297",
+      "open_exercise_figures_id": "0297"
     },
     {
       "id": "cable-curl",
@@ -245,7 +251,8 @@
       "common_mistakes": [
         "Leaning back as the bar comes up."
       ],
-      "exercises_dataset_id": "0868"
+      "exercises_dataset_id": "0868",
+      "open_exercise_figures_id": "0868"
     },
     {
       "id": "band-biceps-curl",
