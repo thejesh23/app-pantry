@@ -70,7 +70,7 @@ Also called: Hip Bridge
 - Pushing through the toes.
 - Lifting so high the lower back arches.
 
-Linked upstream: exercises-dataset `3013` (ten languages)
+Linked upstream: exercises-dataset `3013` (ten languages), open-exercise-figures `3013` (animation)
 
 <a id="single-leg-glute-bridge"></a>
 ## Single-Leg Glute Bridge
@@ -96,7 +96,7 @@ A glute bridge with one foot on the floor and the other leg lifted.
 
 - Letting one hip drop.
 
-Linked upstream: free-exercise-db `Single_Leg_Glute_Bridge` (photos), exercises-dataset `3645` (ten languages)
+Linked upstream: free-exercise-db `Single_Leg_Glute_Bridge` (photos), exercises-dataset `3645` (ten languages), open-exercise-figures `3645` (animation)
 
 <a id="cable-kickback"></a>
 ## Cable Kickback
@@ -224,4 +224,4 @@ Also called: Band Walk, Monster Walk
 - Dragging the trailing foot.
 - Standing up straight between steps.
 
-Linked upstream: free-exercise-db `Monster_Walk` (photos), exercises-dataset `0628` (ten languages)
+Linked upstream: free-exercise-db `Monster_Walk` (photos), exercises-dataset `0628` (ten languages), open-exercise-figures `0628` (animation)

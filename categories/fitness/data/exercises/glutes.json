@@ -76,7 +76,8 @@
         "Pushing through the toes.",
         "Lifting so high the lower back arches."
       ],
-      "exercises_dataset_id": "3013"
+      "exercises_dataset_id": "3013",
+      "open_exercise_figures_id": "3013"
     },
     {
       "id": "single-leg-glute-bridge",
@@ -112,7 +113,8 @@
         "Letting one hip drop."
       ],
       "free_exercise_db_id": "Single_Leg_Glute_Bridge",
-      "exercises_dataset_id": "3645"
+      "exercises_dataset_id": "3645",
+      "open_exercise_figures_id": "3645"
     },
     {
       "id": "cable-kickback",
@@ -288,7 +290,8 @@
         "Standing up straight between steps."
       ],
       "free_exercise_db_id": "Monster_Walk",
-      "exercises_dataset_id": "0628"
+      "exercises_dataset_id": "0628",
+      "open_exercise_figures_id": "0628"
     }
   ]
 }
