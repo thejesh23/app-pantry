@@ -42,7 +42,8 @@
         "Lifting the hips off the bench.",
         "Flaring the elbows straight out to the sides."
       ],
-      "exercises_dataset_id": "0025"
+      "exercises_dataset_id": "0025",
+      "open_exercise_figures_id": "0025"
     },
     {
       "id": "dumbbell-bench-press",
@@ -80,7 +81,8 @@
         "Cutting the range short at the bottom."
       ],
       "free_exercise_db_id": "Dumbbell_Bench_Press",
-      "exercises_dataset_id": "0289"
+      "exercises_dataset_id": "0289",
+      "open_exercise_figures_id": "0289"
     },
     {
       "id": "incline-dumbbell-press",
@@ -120,7 +122,8 @@
         "Arching the lower back off the pad."
       ],
       "free_exercise_db_id": "Incline_Dumbbell_Press",
-      "exercises_dataset_id": "0314"
+      "exercises_dataset_id": "0314",
+      "open_exercise_figures_id": "0314"
     },
     {
       "id": "push-up",
@@ -161,7 +164,8 @@
         "Only doing half the range."
       ],
       "free_exercise_db_id": "Pushups",
-      "exercises_dataset_id": "0662"
+      "exercises_dataset_id": "0662",
+      "open_exercise_figures_id": "0662"
     },
     {
       "id": "incline-push-up",
@@ -198,7 +202,8 @@
         "Bending at the hips instead of lowering the whole body."
       ],
       "free_exercise_db_id": "Incline_Push-Up",
-      "exercises_dataset_id": "0493"
+      "exercises_dataset_id": "0493",
+      "open_exercise_figures_id": "0493"
     },
     {
       "id": "dumbbell-fly",
@@ -236,7 +241,8 @@
         "Lowering the weights far below shoulder level."
       ],
       "free_exercise_db_id": "Dumbbell_Flyes",
-      "exercises_dataset_id": "0308"
+      "exercises_dataset_id": "0308",
+      "open_exercise_figures_id": "0308"
     },
     {
       "id": "cable-crossover",
@@ -274,7 +280,8 @@
         "Straightening and bending the elbows during the rep."
       ],
       "free_exercise_db_id": "Cable_Crossover",
-      "exercises_dataset_id": "1269"
+      "exercises_dataset_id": "1269",
+      "open_exercise_figures_id": "1269"
     },
     {
       "id": "chest-dip",
@@ -312,7 +319,8 @@
         "Dropping too deep with loose shoulders.",
         "Shrugging the shoulders up towards the ears."
       ],
-      "exercises_dataset_id": "0251"
+      "exercises_dataset_id": "0251",
+      "open_exercise_figures_id": "0251"
     },
     {
       "id": "machine-chest-press",
@@ -349,7 +357,8 @@
         "Locking the elbows hard at the end."
       ],
       "free_exercise_db_id": "Machine_Bench_Press",
-      "exercises_dataset_id": "0577"
+      "exercises_dataset_id": "0577",
+      "open_exercise_figures_id": "0577"
     },
     {
       "id": "band-chest-press",

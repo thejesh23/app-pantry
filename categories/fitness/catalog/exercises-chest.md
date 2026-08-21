@@ -46,7 +46,7 @@ Also called: Bench Press, Flat Bench
 - Lifting the hips off the bench.
 - Flaring the elbows straight out to the sides.
 
-Linked upstream: exercises-dataset `0025` (ten languages)
+Linked upstream: exercises-dataset `0025` (ten languages), open-exercise-figures `0025` (animation)
 
 <a id="dumbbell-bench-press"></a>
 ## Dumbbell Bench Press
@@ -73,7 +73,7 @@ Press a dumbbell in each hand up from your chest on a flat bench.
 - Letting the dumbbells drift towards the face.
 - Cutting the range short at the bottom.
 
-Linked upstream: free-exercise-db `Dumbbell_Bench_Press` (photos), exercises-dataset `0289` (ten languages)
+Linked upstream: free-exercise-db `Dumbbell_Bench_Press` (photos), exercises-dataset `0289` (ten languages), open-exercise-figures `0289` (animation)
 
 <a id="incline-dumbbell-press"></a>
 ## Incline Dumbbell Press
@@ -102,7 +102,7 @@ Also called: Incline Press
 - Setting the bench so steep it becomes a shoulder press.
 - Arching the lower back off the pad.
 
-Linked upstream: free-exercise-db `Incline_Dumbbell_Press` (photos), exercises-dataset `0314` (ten languages)
+Linked upstream: free-exercise-db `Incline_Dumbbell_Press` (photos), exercises-dataset `0314` (ten languages), open-exercise-figures `0314` (animation)
 
 <a id="push-up"></a>
 ## Push-Up
@@ -132,7 +132,7 @@ Also called: Press-Up
 - Dropping the head forward.
 - Only doing half the range.
 
-Linked upstream: free-exercise-db `Pushups` (photos), exercises-dataset `0662` (ten languages)
+Linked upstream: free-exercise-db `Pushups` (photos), exercises-dataset `0662` (ten languages), open-exercise-figures `0662` (animation)
 
 <a id="incline-push-up"></a>
 ## Incline Push-Up
@@ -158,7 +158,7 @@ An easier push-up with your hands raised on a bench or step.
 
 - Bending at the hips instead of lowering the whole body.
 
-Linked upstream: free-exercise-db `Incline_Push-Up` (photos), exercises-dataset `0493` (ten languages)
+Linked upstream: free-exercise-db `Incline_Push-Up` (photos), exercises-dataset `0493` (ten languages), open-exercise-figures `0493` (animation)
 
 <a id="dumbbell-fly"></a>
 ## Dumbbell Fly
@@ -186,7 +186,7 @@ Also called: Chest Fly
 - Going too heavy and turning the fly into a press.
 - Lowering the weights far below shoulder level.
 
-Linked upstream: free-exercise-db `Dumbbell_Flyes` (photos), exercises-dataset `0308` (ten languages)
+Linked upstream: free-exercise-db `Dumbbell_Flyes` (photos), exercises-dataset `0308` (ten languages), open-exercise-figures `0308` (animation)
 
 <a id="cable-crossover"></a>
 ## Cable Crossover
@@ -215,7 +215,7 @@ Also called: Cable Fly
 - Using body weight to swing the handles together.
 - Straightening and bending the elbows during the rep.
 
-Linked upstream: free-exercise-db `Cable_Crossover` (photos), exercises-dataset `1269` (ten languages)
+Linked upstream: free-exercise-db `Cable_Crossover` (photos), exercises-dataset `1269` (ten languages), open-exercise-figures `1269` (animation)
 
 <a id="chest-dip"></a>
 ## Chest Dip
@@ -244,7 +244,7 @@ Also called: Dip
 - Dropping too deep with loose shoulders.
 - Shrugging the shoulders up towards the ears.
 
-Linked upstream: exercises-dataset `0251` (ten languages)
+Linked upstream: exercises-dataset `0251` (ten languages), open-exercise-figures `0251` (animation)
 
 <a id="machine-chest-press"></a>
 ## Machine Chest Press
@@ -271,7 +271,7 @@ Press the handles of a chest machine forward from a seated position.
 - Seat set too low, so the shoulders do the pushing.
 - Locking the elbows hard at the end.
 
-Linked upstream: free-exercise-db `Machine_Bench_Press` (photos), exercises-dataset `0577` (ten languages)
+Linked upstream: free-exercise-db `Machine_Bench_Press` (photos), exercises-dataset `0577` (ten languages), open-exercise-figures `0577` (animation)
 
 <a id="band-chest-press"></a>
 ## Band Chest Press
