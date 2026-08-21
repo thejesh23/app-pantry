@@ -66,7 +66,7 @@ Also called: Spiderman Lunge with Rotation
 
 - Letting the back knee sag to the floor when it should stay lifted.
 
-Linked upstream: free-exercise-db `Worlds_Greatest_Stretch` (photos), exercises-dataset `1604` (ten languages)
+Linked upstream: free-exercise-db `Worlds_Greatest_Stretch` (photos), exercises-dataset `1604` (ten languages), open-exercise-figures `1604` (animation)
 
 <a id="ninety-ninety-hip-switch"></a>
 ## 90/90 Hip Switch
@@ -246,4 +246,4 @@ Also called: Walkout
 
 - Letting the hips sag in the plank.
 
-Linked upstream: free-exercise-db `Inchworm` (photos), exercises-dataset `1471` (ten languages)
+Linked upstream: free-exercise-db `Inchworm` (photos), exercises-dataset `1471` (ten languages), open-exercise-figures `1471` (animation)

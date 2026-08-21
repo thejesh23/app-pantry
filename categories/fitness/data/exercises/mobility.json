@@ -76,7 +76,8 @@
         "Letting the back knee sag to the floor when it should stay lifted."
       ],
       "free_exercise_db_id": "Worlds_Greatest_Stretch",
-      "exercises_dataset_id": "1604"
+      "exercises_dataset_id": "1604",
+      "open_exercise_figures_id": "1604"
     },
     {
       "id": "ninety-ninety-hip-switch",
@@ -334,7 +335,8 @@
         "Letting the hips sag in the plank."
       ],
       "free_exercise_db_id": "Inchworm",
-      "exercises_dataset_id": "1471"
+      "exercises_dataset_id": "1471",
+      "open_exercise_figures_id": "1471"
     }
   ]
 }
