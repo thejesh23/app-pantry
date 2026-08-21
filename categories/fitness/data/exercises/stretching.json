@@ -35,7 +35,8 @@
       "common_mistakes": [
         "Rounding the back to reach the toes."
       ],
-      "exercises_dataset_id": "1511"
+      "exercises_dataset_id": "1511",
+      "open_exercise_figures_id": "1511"
     },
     {
       "id": "standing-quad-stretch",
@@ -103,7 +104,8 @@
         "Letting the back heel lift.",
         "Turning the back foot outwards."
       ],
-      "exercises_dataset_id": "1377"
+      "exercises_dataset_id": "1377",
+      "open_exercise_figures_id": "1377"
     },
     {
       "id": "kneeling-hip-flexor-stretch",
@@ -355,7 +357,8 @@
         "Pushing the head forward with the arm."
       ],
       "free_exercise_db_id": "Triceps_Stretch",
-      "exercises_dataset_id": "0643"
+      "exercises_dataset_id": "0643",
+      "open_exercise_figures_id": "0643"
     },
     {
       "id": "neck-side-stretch",
@@ -392,7 +395,8 @@
         "Pulling hard on the head.",
         "Lifting the shoulder to meet the ear."
       ],
-      "exercises_dataset_id": "1403"
+      "exercises_dataset_id": "1403",
+      "open_exercise_figures_id": "1403"
     }
   ]
 }

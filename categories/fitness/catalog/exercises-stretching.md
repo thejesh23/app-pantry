@@ -42,7 +42,7 @@ Hinge over one straight leg to stretch the back of the thigh.
 
 - Rounding the back to reach the toes.
 
-Linked upstream: exercises-dataset `1511` (ten languages)
+Linked upstream: exercises-dataset `1511` (ten languages), open-exercise-figures `1511` (animation)
 
 <a id="standing-quad-stretch"></a>
 ## Standing Quad Stretch
@@ -95,7 +95,7 @@ Also called: Calf Stretch
 - Letting the back heel lift.
 - Turning the back foot outwards.
 
-Linked upstream: exercises-dataset `1377` (ten languages)
+Linked upstream: exercises-dataset `1377` (ten languages), open-exercise-figures `1377` (animation)
 
 <a id="kneeling-hip-flexor-stretch"></a>
 ## Kneeling Hip Flexor Stretch
@@ -279,7 +279,7 @@ Also called: Triceps Stretch
 
 - Pushing the head forward with the arm.
 
-Linked upstream: free-exercise-db `Triceps_Stretch` (photos), exercises-dataset `0643` (ten languages)
+Linked upstream: free-exercise-db `Triceps_Stretch` (photos), exercises-dataset `0643` (ten languages), open-exercise-figures `0643` (animation)
 
 <a id="neck-side-stretch"></a>
 ## Neck Side Stretch
@@ -308,4 +308,4 @@ Also called: Upper Trap Stretch
 - Pulling hard on the head.
 - Lifting the shoulder to meet the ear.
 
-Linked upstream: exercises-dataset `1403` (ten languages)
+Linked upstream: exercises-dataset `1403` (ten languages), open-exercise-figures `1403` (animation)
