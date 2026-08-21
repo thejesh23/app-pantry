@@ -620,6 +620,10 @@
       "bytes": 124346,
       "sha256": "49d116ae2c344adf1ceaae03f224ccde41681700e1ade62db7962be8c8d83326"
     },
+    "animations/0594.webp": {
+      "bytes": 149378,
+      "sha256": "f8423e046fa8193c2c5d3af43f38e0cf632e793a028e7886def04ff5ef1c5a69"
+    },
     "animations/0652.webp": {
       "bytes": 123118,
       "sha256": "fdcb54fa73303c21fbf4c6482a086b78e237b52f97edb03e0708ff105c705ec1"
@@ -635,6 +639,18 @@
     "animations/1326.webp": {
       "bytes": 85684,
       "sha256": "9e99d0d1c6ee4d0965e9da01fd6713e38eec1fa3e346dc636520a704f08a1ca2"
+    },
+    "animations/1373.webp": {
+      "bytes": 102298,
+      "sha256": "7b4eb94579bb9c5b0a2829ab8a6f4a8dccc1d666c00368828f6a50c75384ba2a"
+    },
+    "animations/1387.webp": {
+      "bytes": 126384,
+      "sha256": "8f5ca6e0a804666fa47e2d730f8855bc3e0ab7a31677402b0c72665c7246356d"
+    },
+    "animations/1391.webp": {
+      "bytes": 64260,
+      "sha256": "079c587ea26accfde66c28c82e7f7e5a801b20b9290dfd615194186a57e189a0"
     },
     "exercises.json": {
       "bytes": 2969759,

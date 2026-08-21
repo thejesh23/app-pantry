@@ -38,7 +38,7 @@ Also called: Calf Raise
 - Bouncing at the bottom.
 - Cutting the range short.
 
-Linked upstream: free-exercise-db `Standing_Calf_Raises` (photos), exercises-dataset `1373` (ten languages)
+Linked upstream: free-exercise-db `Standing_Calf_Raises` (photos), exercises-dataset `1373` (ten languages), open-exercise-figures `1373` (animation)
 
 <a id="single-leg-calf-raise"></a>
 ## Single-Leg Calf Raise
@@ -64,7 +64,7 @@ A calf raise on one foot from the edge of a step.
 
 - Bending the knee to help.
 
-Linked upstream: exercises-dataset `1387` (ten languages)
+Linked upstream: exercises-dataset `1387` (ten languages), open-exercise-figures `1387` (animation)
 
 <a id="seated-calf-raise"></a>
 ## Seated Calf Raise
@@ -90,7 +90,7 @@ Raise your heels against a pad on your knees while seated.
 
 - Short, fast, bouncing reps.
 
-Linked upstream: free-exercise-db `Seated_Calf_Raise` (photos), exercises-dataset `0594` (ten languages)
+Linked upstream: free-exercise-db `Seated_Calf_Raise` (photos), exercises-dataset `0594` (ten languages), open-exercise-figures `0594` (animation)
 
 <a id="leg-press-calf-raise"></a>
 ## Leg Press Calf Raise
@@ -116,4 +116,4 @@ Push the leg press sled with only your ankles and toes.
 
 - Bending and straightening the knees.
 
-Linked upstream: exercises-dataset `1391` (ten languages)
+Linked upstream: exercises-dataset `1391` (ten languages), open-exercise-figures `1391` (animation)
