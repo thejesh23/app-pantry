@@ -45,7 +45,7 @@ Also called: Military Press, Shoulder Press
 - Leaning back and turning it into an incline press.
 - Pressing the bar forward instead of straight up.
 
-Linked upstream: exercises-dataset `1457` (ten languages)
+Linked upstream: exercises-dataset `1457` (ten languages), open-exercise-figures `pulse-0002` (animation)
 
 <a id="dumbbell-shoulder-press"></a>
 ## Dumbbell Shoulder Press
@@ -71,7 +71,7 @@ Press a dumbbell in each hand from shoulder height to overhead.
 - Arching the lower back.
 - Stopping well above shoulder height on the way down.
 
-Linked upstream: free-exercise-db `Dumbbell_Shoulder_Press` (photos), exercises-dataset `0426` (ten languages)
+Linked upstream: free-exercise-db `Dumbbell_Shoulder_Press` (photos), exercises-dataset `0426` (ten languages), open-exercise-figures `0426` (animation)
 
 <a id="arnold-press"></a>
 ## Arnold Press
@@ -97,7 +97,7 @@ A dumbbell press that starts with palms facing you and rotates on the way up.
 
 - Rushing the rotation with heavy weights.
 
-Linked upstream: free-exercise-db `Arnold_Dumbbell_Press` (photos), exercises-dataset `2137` (ten languages)
+Linked upstream: free-exercise-db `Arnold_Dumbbell_Press` (photos), exercises-dataset `2137` (ten languages), open-exercise-figures `2137` (animation)
 
 <a id="lateral-raise"></a>
 ## Lateral Raise
@@ -127,7 +127,7 @@ Also called: Side Raise
 - Shrugging the shoulders.
 - Raising the hands higher than the elbows.
 
-Linked upstream: free-exercise-db `Side_Lateral_Raise` (photos), exercises-dataset `0334` (ten languages)
+Linked upstream: free-exercise-db `Side_Lateral_Raise` (photos), exercises-dataset `0334` (ten languages), open-exercise-figures `0334` (animation)
 
 <a id="front-raise"></a>
 ## Front Raise
@@ -152,7 +152,7 @@ Lift dumbbells straight in front of you up to shoulder height.
 
 - Leaning back as the weights go up.
 
-Linked upstream: exercises-dataset `0310` (ten languages)
+Linked upstream: exercises-dataset `0310` (ten languages), open-exercise-figures `0310` (animation)
 
 <a id="reverse-fly"></a>
 ## Reverse Fly
@@ -181,7 +181,7 @@ Also called: Rear Delt Fly
 - Standing up during the rep.
 - Using weights that are too heavy to control.
 
-Linked upstream: free-exercise-db `Reverse_Flyes` (photos), exercises-dataset `0383` (ten languages)
+Linked upstream: free-exercise-db `Reverse_Flyes` (photos), exercises-dataset `0383` (ten languages), open-exercise-figures `0383` (animation)
 
 <a id="pike-push-up"></a>
 ## Pike Push-Up
@@ -230,7 +230,7 @@ Pull a barbell up along your body to chest height, elbows leading.
 
 - Pulling the bar up to the chin with a narrow grip.
 
-Linked upstream: free-exercise-db `Upright_Barbell_Row` (photos), exercises-dataset `0120` (ten languages)
+Linked upstream: free-exercise-db `Upright_Barbell_Row` (photos), exercises-dataset `0120` (ten languages), open-exercise-figures `0120` (animation)
 
 <a id="band-overhead-press"></a>
 ## Band Overhead Press
@@ -258,6 +258,8 @@ Also called: Resistance Band Shoulder Press
 
 - Leaning back as you press.
 - Stopping short of straight arms.
+
+Linked upstream: open-exercise-figures `0997` (animation)
 
 <a id="band-pull-apart"></a>
 ## Band Pull-Apart
