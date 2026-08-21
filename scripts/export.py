@@ -22,6 +22,8 @@ Options that pull in other projects' work:
     --body male|female   anatomical muscle map built from MuscleMap (MIT)
     --photos             exercise photos from free-exercise-db (public domain);
                          needs `make fetch ONLY=free-exercise-db`
+    --animations         looping exercise animations from Open Exercise Figures
+                         (public domain); needs `make fetch ONLY=open-exercise-figures`
     --languages a,b      instruction text from exercises-dataset (MIT);
                          needs `make fetch ONLY=exercises-dataset`
 
@@ -101,6 +103,29 @@ def add_photos(bundle, out, folder, listed_under=None):
     return count
 
 
+def add_animations(bundle, out, folder, listed_under=None):
+    """Copy the animation of each linked exercise and name it on the exercise.
+
+    Works like add_photos. Files are renamed after the curated exercise id.
+    """
+    listed_under = listed_under or folder
+    source = FETCHED / "open-exercise-figures" / "animations"
+    if not source.is_dir():
+        sys.exit("Animations are not downloaded yet. Run: make fetch ONLY=open-exercise-figures")
+    count = 0
+    for exercise in bundle["exercises"]:
+        linked = exercise.get("open_exercise_figures_id")
+        if not linked:
+            continue
+        if not (source / f"{linked}.webp").is_file():
+            sys.exit(f"Missing animation {linked}.webp. Run: make fetch ONLY=open-exercise-figures")
+        name = f"{exercise['id']}.webp"
+        copy(source / f"{linked}.webp", out / folder / name)
+        exercise["animation"] = f"{listed_under}/{name}"
+        count += 1
+    return count
+
+
 def add_languages(bundle, languages):
     """Attach translated instruction steps from exercises-dataset to linked exercises."""
     source = FETCHED / "exercises-dataset" / "data" / "exercises.json"
@@ -120,7 +145,7 @@ def add_languages(bundle, languages):
     return count
 
 
-def notices(body, photos, languages):
+def notices(body, photos, languages, animations=False):
     lines = [
         "# Notices",
         "",
@@ -130,6 +155,8 @@ def notices(body, photos, languages):
     ]
     if photos:
         lines += ["", "## Exercise photos", "", "From free-exercise-db (https://github.com/yuhonas/free-exercise-db),", "released into the public domain (Unlicense). No attribution is required."]
+    if animations:
+        lines += ["", "## Exercise animations", "", "From Open Exercise Figures (https://github.com/AbanoubAmir/open-exercise-figures),", "dedicated to the public domain (CC0 1.0). No attribution is required."]
     for used, title, about, licence in (
         (body != "schematic", "Muscle map", "The muscle map outlines come from MuscleMap (https://github.com/melihcolpan/MuscleMap).", "musclemap-LICENSE.txt"),
         (languages, "Translated instructions", "The translated exercise instructions come from exercises-dataset (https://github.com/hasaneyldrm/exercises-dataset).", "exercises-dataset-LICENSE.txt"),
@@ -257,22 +284,33 @@ def export_ios(category, out, body):
 EXPORTERS = {"web": export_web, "ios": export_ios, "android": export_android, "flutter": export_flutter, "react-native": export_react_native}
 
 
-def export(platform, category, out, body="schematic", photos=False, languages=()):
+def media_folders(platform, category, kind):
+    """(folder to copy into, path prefix listed in the data) for photos or animations."""
+    if platform == "ios":
+        return kind.capitalize(), None
+    if platform == "android":  # Android addresses asset files relative to the assets/ root
+        return f"assets/{category.name}/{kind}", f"{category.name}/{kind}"
+    if platform == "flutter":
+        return f"assets/{category.name}/{kind}", None
+    return kind, None
+
+
+def export(platform, category, out, body="schematic", photos=False, languages=(), animations=False):
     """Write one platform's layout into `out`. Returns a summary dict."""
     out.mkdir(parents=True, exist_ok=True)
     data_folder = EXPORTERS[platform](category, out, body)
     bundle = build_bundle(category)
     summary = {"platform": platform, "exercises": len(bundle["exercises"])}
     if photos:
-        folder = {"ios": "Photos", "android": f"assets/{category.name}/photos", "flutter": f"assets/{category.name}/photos"}.get(platform, "photos")
-        # Android addresses asset files relative to the assets/ root.
-        summary["photos"] = add_photos(bundle, out, folder, f"{category.name}/photos" if platform == "android" else None)
+        summary["photos"] = add_photos(bundle, out, *media_folders(platform, category, "photos"))
+    if animations:
+        summary["animations"] = add_animations(bundle, out, *media_folders(platform, category, "animations"))
     if languages:
         summary["translated_exercises"] = add_languages(bundle, languages)
     write_json(out / data_folder / f"{category.name}.json", bundle)
     muscle_map = build_muscle_map(category) if body == "schematic" else build_anatomical_map(body)
     write_json(out / data_folder / "muscle-map.json", muscle_map)
-    (out / "NOTICES.md").write_text(notices(body, photos, languages), encoding="utf-8")
+    (out / "NOTICES.md").write_text(notices(body, photos, languages, animations), encoding="utf-8")
     if platform == "flutter":
         folders = sorted({str(p.parent.relative_to(out)) for p in out.rglob("*") if p.is_file() and p.parts[len(out.parts)] == "assets"})
         snippet = "# Paste under `flutter:` in pubspec.yaml. Flutter needs every folder listed.\nassets:\n" + "".join(f"  - {folder}/\n" for folder in folders)
@@ -289,6 +327,7 @@ def main():
     parser.add_argument("--category", default="fitness")
     parser.add_argument("--body", default="schematic", choices=("schematic", "male", "female"), help="which muscle map to ship")
     parser.add_argument("--photos", action="store_true", help="include exercise photos from free-exercise-db")
+    parser.add_argument("--animations", action="store_true", help="include looping exercise animations from Open Exercise Figures")
     parser.add_argument("--languages", default="", help="comma-separated language codes for translated instructions")
     args = parser.parse_args()
 
@@ -296,9 +335,9 @@ def main():
     if not category.is_dir():
         sys.exit(f"No such category: {args.category}")
     languages = [code.strip() for code in args.languages.split(",") if code.strip()]
-    summary = export(args.platform, category, Path(args.out).resolve(), args.body, args.photos, languages)
+    summary = export(args.platform, category, Path(args.out).resolve(), args.body, args.photos, languages, args.animations)
     print(f"Exported {args.category} for {args.platform}: {summary['files']} files, {summary['bytes'] / 1e6:.1f} MB in {args.out}")
-    for key in ("photos", "translated_exercises"):
+    for key in ("photos", "animations", "translated_exercises"):
         if key in summary:
             print(f"  {key.replace('_', ' ')}: {summary[key]}")
     print("  licence notices: NOTICES.md")
