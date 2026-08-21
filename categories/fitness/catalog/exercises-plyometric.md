@@ -69,7 +69,7 @@ Also called: Jump Squat
 
 - Knees caving in on landing.
 
-Linked upstream: exercises-dataset `0514` (ten languages)
+Linked upstream: exercises-dataset `0514` (ten languages), open-exercise-figures `0514` (animation)
 
 <a id="jump-lunge"></a>
 ## Jump Lunge
@@ -98,7 +98,7 @@ Also called: Split Jump
 - Letting the back knee hit the floor.
 - Landing with a narrow stance.
 
-Linked upstream: free-exercise-db `Split_Jump` (photos), exercises-dataset `3582` (ten languages)
+Linked upstream: free-exercise-db `Split_Jump` (photos), exercises-dataset `3582` (ten languages), open-exercise-figures `3582` (animation)
 
 <a id="broad-jump"></a>
 ## Broad Jump
@@ -180,7 +180,7 @@ Also called: Lateral Bound, Speed Skater
 
 - Landing with a stiff leg.
 
-Linked upstream: free-exercise-db `Lateral_Bound` (photos), exercises-dataset `3361` (ten languages)
+Linked upstream: free-exercise-db `Lateral_Bound` (photos), exercises-dataset `3361` (ten languages), open-exercise-figures `3361` (animation)
 
 <a id="clap-push-up"></a>
 ## Clap Push-Up
@@ -209,7 +209,7 @@ Also called: Plyo Push-Up
 - Landing with locked elbows.
 - Letting the hips sag.
 
-Linked upstream: free-exercise-db `Plyo_Push-up` (photos), exercises-dataset `1273` (ten languages)
+Linked upstream: free-exercise-db `Plyo_Push-up` (photos), exercises-dataset `1273` (ten languages), open-exercise-figures `1273` (animation)
 
 <a id="medicine-ball-slam"></a>
 ## Medicine Ball Slam
@@ -237,4 +237,4 @@ Also called: Ball Slam
 
 - Rounding the back to pick the ball up.
 
-Linked upstream: exercises-dataset `1354` (ten languages)
+Linked upstream: exercises-dataset `1354` (ten languages), open-exercise-figures `1354` (animation)
