@@ -44,7 +44,7 @@ Also called: Jogging
 - Starting too fast.
 - Overstriding and landing hard on the heels.
 
-Linked upstream: exercises-dataset `0685` (ten languages)
+Linked upstream: exercises-dataset `0685` (ten languages), open-exercise-figures `0685` (animation)
 
 <a id="treadmill-run"></a>
 ## Treadmill Run
@@ -70,7 +70,7 @@ Running indoors on a treadmill at a set speed and incline.
 
 - Holding on to the handrails while running.
 
-Linked upstream: free-exercise-db `Running_Treadmill` (photos)
+Linked upstream: free-exercise-db `Running_Treadmill` (photos), open-exercise-figures `pulse-0004` (animation)
 
 <a id="walking"></a>
 ## Walking
@@ -96,6 +96,8 @@ Also called: Brisk Walking
 **Common mistakes**
 
 - Looking down at a phone.
+
+Linked upstream: open-exercise-figures `pulse-0001` (animation)
 
 <a id="stationary-cycling"></a>
 ## Stationary Cycling
@@ -151,6 +153,8 @@ Also called: Indoor Rowing
 - Pulling with the arms before the legs have pushed.
 - Rounding the back.
 
+Linked upstream: open-exercise-figures `pulse-0011` (animation)
+
 <a id="elliptical"></a>
 ## Elliptical
 
@@ -177,7 +181,7 @@ Also called: Cross Trainer
 
 - Leaning on the handles.
 
-Linked upstream: free-exercise-db `Elliptical_Trainer` (photos), exercises-dataset `2141` (ten languages)
+Linked upstream: free-exercise-db `Elliptical_Trainer` (photos), exercises-dataset `2141` (ten languages), open-exercise-figures `2141` (animation)
 
 <a id="jump-rope"></a>
 ## Jump Rope
@@ -206,7 +210,7 @@ Also called: Skipping
 - Jumping too high.
 - Landing flat-footed.
 
-Linked upstream: exercises-dataset `2612` (ten languages)
+Linked upstream: exercises-dataset `2612` (ten languages), open-exercise-figures `2612` (animation)
 
 <a id="jumping-jack"></a>
 ## Jumping Jack
@@ -234,7 +238,7 @@ Also called: Star Jump
 
 - Landing with stiff knees.
 
-Linked upstream: exercises-dataset `3224` (ten languages)
+Linked upstream: exercises-dataset `3224` (ten languages), open-exercise-figures `3224` (animation)
 
 <a id="high-knees"></a>
 ## High Knees

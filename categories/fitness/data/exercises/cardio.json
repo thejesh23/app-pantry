@@ -40,7 +40,8 @@
         "Starting too fast.",
         "Overstriding and landing hard on the heels."
       ],
-      "exercises_dataset_id": "0685"
+      "exercises_dataset_id": "0685",
+      "open_exercise_figures_id": "0685"
     },
     {
       "id": "treadmill-run",
@@ -76,7 +77,8 @@
       "common_mistakes": [
         "Holding on to the handrails while running."
       ],
-      "free_exercise_db_id": "Running_Treadmill"
+      "free_exercise_db_id": "Running_Treadmill",
+      "open_exercise_figures_id": "pulse-0004"
     },
     {
       "id": "walking",
@@ -112,7 +114,8 @@
       ],
       "common_mistakes": [
         "Looking down at a phone."
-      ]
+      ],
+      "open_exercise_figures_id": "pulse-0001"
     },
     {
       "id": "stationary-cycling",
@@ -192,7 +195,8 @@
       "common_mistakes": [
         "Pulling with the arms before the legs have pushed.",
         "Rounding the back."
-      ]
+      ],
+      "open_exercise_figures_id": "pulse-0011"
     },
     {
       "id": "elliptical",
@@ -232,7 +236,8 @@
         "Leaning on the handles."
       ],
       "free_exercise_db_id": "Elliptical_Trainer",
-      "exercises_dataset_id": "2141"
+      "exercises_dataset_id": "2141",
+      "open_exercise_figures_id": "2141"
     },
     {
       "id": "jump-rope",
@@ -271,7 +276,8 @@
         "Jumping too high.",
         "Landing flat-footed."
       ],
-      "exercises_dataset_id": "2612"
+      "exercises_dataset_id": "2612",
+      "open_exercise_figures_id": "2612"
     },
     {
       "id": "jumping-jack",
@@ -310,7 +316,8 @@
       "common_mistakes": [
         "Landing with stiff knees."
       ],
-      "exercises_dataset_id": "3224"
+      "exercises_dataset_id": "3224",
+      "open_exercise_figures_id": "3224"
     },
     {
       "id": "high-knees",
