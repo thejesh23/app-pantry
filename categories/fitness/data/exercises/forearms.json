@@ -33,7 +33,8 @@
       "common_mistakes": [
         "Lifting the forearms off the support."
       ],
-      "exercises_dataset_id": "0369"
+      "exercises_dataset_id": "0369",
+      "open_exercise_figures_id": "0369"
     },
     {
       "id": "reverse-wrist-curl",
@@ -65,7 +66,8 @@
       "common_mistakes": [
         "Using momentum to flick the weights up."
       ],
-      "exercises_dataset_id": "0368"
+      "exercises_dataset_id": "0368",
+      "open_exercise_figures_id": "0368"
     },
     {
       "id": "reverse-curl",
@@ -98,7 +100,8 @@
       "common_mistakes": [
         "Letting the wrists bend back."
       ],
-      "exercises_dataset_id": "0080"
+      "exercises_dataset_id": "0080",
+      "open_exercise_figures_id": "0080"
     },
     {
       "id": "farmers-carry",
@@ -138,7 +141,8 @@
         "Rounding the shoulders forward."
       ],
       "free_exercise_db_id": "Farmers_Walk",
-      "exercises_dataset_id": "2133"
+      "exercises_dataset_id": "2133",
+      "open_exercise_figures_id": "2133"
     },
     {
       "id": "dead-hang",

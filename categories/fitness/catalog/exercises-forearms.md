@@ -36,7 +36,7 @@ Curl your wrists up with palms up and forearms resting on a bench.
 
 - Lifting the forearms off the support.
 
-Linked upstream: exercises-dataset `0369` (ten languages)
+Linked upstream: exercises-dataset `0369` (ten languages), open-exercise-figures `0369` (animation)
 
 <a id="reverse-wrist-curl"></a>
 ## Reverse Wrist Curl
@@ -61,7 +61,7 @@ Lift the backs of your hands with palms down and forearms supported.
 
 - Using momentum to flick the weights up.
 
-Linked upstream: exercises-dataset `0368` (ten languages)
+Linked upstream: exercises-dataset `0368` (ten languages), open-exercise-figures `0368` (animation)
 
 <a id="reverse-curl"></a>
 ## Reverse Curl
@@ -86,7 +86,7 @@ Curl a bar with palms facing down to work the forearms.
 
 - Letting the wrists bend back.
 
-Linked upstream: exercises-dataset `0080` (ten languages)
+Linked upstream: exercises-dataset `0080` (ten languages), open-exercise-figures `0080` (animation)
 
 <a id="farmers-carry"></a>
 ## Farmer's Carry
@@ -115,7 +115,7 @@ Also called: Farmer's Walk
 - Leaning to one side.
 - Rounding the shoulders forward.
 
-Linked upstream: free-exercise-db `Farmers_Walk` (photos), exercises-dataset `2133` (ten languages)
+Linked upstream: free-exercise-db `Farmers_Walk` (photos), exercises-dataset `2133` (ten languages), open-exercise-figures `2133` (animation)
 
 <a id="dead-hang"></a>
 ## Dead Hang
