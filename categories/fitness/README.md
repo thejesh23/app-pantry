@@ -55,7 +55,8 @@ Every file is checked against a schema in [`schema/`](../../schema/).
   "tips": ["..."],
   "common_mistakes": ["..."],
   "free_exercise_db_id": "Goblet_Squat",
-  "exercises_dataset_id": "1760"
+  "exercises_dataset_id": "1760",
+  "open_exercise_figures_id": "1760"
 }
 ```
 
@@ -73,9 +74,13 @@ Every file is checked against a schema in [`schema/`](../../schema/).
   exercises-dataset, which has instructions in ten languages. 91 of the 142
   exercises have one.
 
-The larger datasets these two ids point into are not copied here. `make fetch`
-downloads them, and the platform exports can fold their photos and
-translations into your app: see [upstreams/](../../upstreams/) and
+- `open_exercise_figures_id`, when present, points at a looping animation of
+  the movement in Open Exercise Figures (public domain). 98 of the 142
+  exercises have one.
+
+The larger datasets these ids point into are not copied here. `make fetch`
+downloads them, and the platform exports can fold their photos, animations
+and translations into your app: see [upstreams/](../../upstreams/) and
 [platforms/](../../platforms/).
 
 ### A workout
