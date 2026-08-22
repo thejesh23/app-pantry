@@ -102,8 +102,7 @@ function muscleMap(view, activeIds) {
   return svg;
 }
 
-// There are no exercise GIFs here: the ones other projects show are not
-// licensed for reuse. Each linked exercise has two public-domain photos, the
+// Exercises without an animation may still have two public-domain photos, the
 // start and the end of the movement, and fading between them reads as motion.
 // The loop can be paused, and does not start at all for people who have asked
 // their system for reduced motion: they get both photos side by side.
@@ -143,6 +142,32 @@ function photoLoop(exercise) {
   return loop;
 }
 
+// A looping animated WebP. An <img> cannot be paused, so Stop swaps it for a
+// still: the first photo when there is one, otherwise nothing. People who
+// have asked their system for reduced motion start on the still.
+function animation(exercise) {
+  const box = el("div", undefined, { class: "loop" });
+  const stage = el("div", undefined, { class: "animation-stage" });
+  const toggle = el("button", undefined, { type: "button" });
+  let playing = !matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const show = () => {
+    const path = playing ? exercise.animation : exercise.photos?.[0];
+    stage.replaceChildren();
+    if (path) {
+      stage.append(el("img", undefined, {
+        src: `${ASSETS}/${path}`,
+        alt: playing ? `${exercise.name}, animated demonstration` : `${exercise.name}, start position`,
+      }));
+    }
+    stage.hidden = !path;
+    toggle.textContent = playing ? "Stop animation" : "Play animation";
+  };
+  toggle.addEventListener("click", () => { playing = !playing; show(); });
+  show();
+  box.append(stage, toggle);
+  return box;
+}
+
 function renderExercise() {
   const detail = $("exercise-detail");
   const exercise = lookup.exercise.get(state.exercise);
@@ -163,9 +188,13 @@ function renderExercise() {
   figures.append(muscleMap("front", exercise.primary_muscles), muscleMap("back", exercise.primary_muscles));
   detail.append(figures);
 
-  // Photos are only present when the export was made with --photos.
+  // An animation is present when the export was made with --animations, and
+  // photos with --photos. Prefer the animation; fall back to the photo loop.
   clearInterval(loopTimer);
-  if (exercise.photos?.length) {
+  if (exercise.animation) {
+    detail.append(el("h3", "Movement"));
+    detail.append(animation(exercise));
+  } else if (exercise.photos?.length) {
     detail.append(el("h3", "Movement"));
     detail.append(photoLoop(exercise));
   }
