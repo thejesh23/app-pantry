@@ -4,6 +4,7 @@ import 'dart:ui' as ui;
 import 'package:fitness_check/fitness_assets.dart';
 import 'package:flutter/material.dart'; // ignore: deprecated_member_use
 import 'package:flutter/rendering.dart';
+import 'package:flutter/services.dart' show rootBundle;
 import 'package:flutter_svg/flutter_svg.dart';
 import 'package:flutter_test/flutter_test.dart';
 
@@ -16,6 +17,9 @@ void main() {
     final pushUp = exercises.firstWhere((e) => e['id'] == 'push-up');
     expect(pushUp['photos'], ['assets/fitness/photos/push-up-0.jpg', 'assets/fitness/photos/push-up-1.jpg']);
     expect((pushUp['translations']['hi']['instructions'] as List).isNotEmpty, true);
+    expect(pushUp['animation'], 'assets/fitness/animations/push-up.webp');
+    final animation = (await tester.runAsync(() => rootBundle.load(pushUp['animation'] as String)))!;
+    expect(animation.lengthInBytes, greaterThan(10000));
 
     Widget body(String view, Set<String> active) {
       final box = (map['views'][view]['view_box'] as List).cast<num>();
