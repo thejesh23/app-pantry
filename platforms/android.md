@@ -125,6 +125,14 @@ With `--photos`, files land in `assets/fitness/photos/` and each exercise's
 AsyncImage(model = "file:///android_asset/${exercise.photos.first()}", contentDescription = exercise.name)
 ```
 
+With `--animations`, files land in `assets/fitness/animations/` and
+`exercise.animation` is the path of a looping animated WebP, relative to
+`assets/`. Coil plays animated WebP once its animated-image decoder is
+registered (the `coil-gif` artifact), with the same
+`file:///android_asset/...` model as a photo. The check here confirms the
+path decodes and the file is packaged; playback on Android has not been
+tested.
+
 With `--languages`:
 
 ```kotlin
