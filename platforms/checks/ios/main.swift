@@ -9,6 +9,8 @@ let data = try FitnessData.load(contentsOf: folder.appendingPathComponent("Data/
 precondition(data.exercises.count > 100)
 print("exercises", data.exercises.count, "workouts", data.workouts.count, "muscles", data.muscles.muscles.count, "equipment", data.equipment.equipment.count)
 let pushUp = data.exercises.first { $0.id == "push-up" }!
+precondition(pushUp.animation == "Animations/push-up.webp")
+precondition(FileManager.default.fileExists(atPath: folder.appendingPathComponent(pushUp.animation!).path))
 print(pushUp.name, pushUp.primaryMuscles, pushUp.commonMistakes.count, pushUp.photos ?? [], pushUp.translations?["hi"]?.instructions.first ?? "-")
 let w = data.workouts.first { $0.id == "hotel-room" }!
 print(w.name, w.durationMinutes, w.blocks.map { "\($0.kind) x\($0.rounds) rest \($0.restBetweenRoundsSeconds ?? 0)" })
