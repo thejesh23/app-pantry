@@ -50,6 +50,8 @@ struct Exercise: Decodable, Identifiable, Hashable {
     let commonMistakes: [String]
     /// Paths relative to the export folder. Present only with `--photos`.
     let photos: [String]?
+    /// A looping animated WebP, relative to the export folder. Present only with `--animations`.
+    let animation: String?
     /// Keyed by language code. Present only with `--languages`.
     let translations: [String: Translation]?
 
