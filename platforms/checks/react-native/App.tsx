@@ -5,6 +5,8 @@ import { fitness, FitnessIcon, MuscleMap } from './FitnessAssets';
 
 const chest = fitness.exercises.filter((e) => e.group === 'chest');
 const exercise = chest[0];
+// Present only when the export was made with --animations.
+export const animation: string | undefined = exercise.animation;
 
 export default function App() {
   return (
