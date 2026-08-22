@@ -5,7 +5,7 @@
 #   scripts/check_platforms.sh ios android     only these
 #
 # Platforms: ios, react-native, flutter, android. Each one exports the assets
-# with every option on (--body male --photos --languages hi), copies the
+# with every option on (--body male --photos --animations --languages hi), copies the
 # reference code next to the harness in platforms/checks/<platform>/, and
 # builds and tests the result in build/checks/<platform>/ (git-ignored).
 # A platform whose toolchain is missing is skipped, not failed.
@@ -16,7 +16,7 @@
 set -u
 ROOT=$(cd "$(dirname "$0")/.." && pwd)
 WORK="$ROOT/build/checks"
-OPTIONS="--body male --photos --languages hi"
+OPTIONS="--body male --photos --animations --languages hi"
 passed="" failed="" skipped=""
 
 have() { command -v "$1" >/dev/null 2>&1; }
