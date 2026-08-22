@@ -96,23 +96,31 @@ These are finished images, so `<img src="assets/svg/badges/first-workout.svg">`
 is enough. A badge file is named after its achievement id. Photos, when
 exported, are listed on each exercise as paths relative to the export folder.
 
-## 7. Movement without GIFs
+## 7. Animations
 
-There are no exercise GIFs or videos in this kit. The animated GIFs that
-other open projects show belong to a stock-media company and are not licensed
-for reuse. What `--photos` gives you is two public-domain photos per linked
-exercise: the start and the end of the movement. Fading between them every
-second or so reads as motion and costs nothing extra to download.
+With `--animations`, 98 of the 142 exercises get an `animation`: the path of a
+looping animated WebP (480x480, about 120 KB) showing a simple mannequin doing
+the movement, with the worked muscle in red. They are public domain, from
+Open Exercise Figures. An `<img>` plays them:
 
-The example does this in `photoLoop()` in
-[web/example/app.js](web/example/app.js): two stacked `<img>` elements, a
-timer that swaps which one is visible, a CSS opacity transition, and a Pause
-button. For people who have asked their system for reduced motion it shows
-both photos side by side and starts no timer. Keep both of those: a loop that
-cannot be stopped is an accessibility failure.
+```html
+<img src="assets/animations/push-up.webp" alt="Push-Up, animated demonstration">
+```
 
-The same idea carries to every platform: show `photos[0]`, cross-fade to
-`photos[1]`, repeat, and offer a way to pause.
+An `<img>` cannot be paused, and a loop nobody can stop is an accessibility
+failure. The example's `animation()` in
+[web/example/app.js](web/example/app.js) handles both cases: a Stop button
+swaps the animation for a still, and people who have asked their system for
+reduced motion start on the still.
+
+For exercises with no animation, fall back to the photos. `--photos` gives two
+public-domain photos per linked exercise, the start and end of the movement,
+and `photoLoop()` in the example fades between them. With both options on,
+107 exercises have something that moves; the other 35 have text and the
+muscle map only.
+
+There are no GIF files as such. The animated GIFs most fitness apps show
+belong to a stock-media company and are not licensed for reuse.
 
 ## Checklist
 
