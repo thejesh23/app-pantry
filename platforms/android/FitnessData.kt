@@ -54,6 +54,8 @@ data class Exercise(
     @SerialName("common_mistakes") val commonMistakes: List<String>,
     /** Paths relative to assets/. Present only with --photos. */
     val photos: List<String> = emptyList(),
+    /** A looping animated WebP, relative to assets/. Present only with --animations. */
+    val animation: String? = null,
     /** Keyed by language code. Present only with --languages. */
     val translations: Map<String, Translation> = emptyMap(),
 )
