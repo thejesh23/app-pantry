@@ -42,17 +42,22 @@ not installed are skipped. Nothing has been run on a phone or emulator.
 |--------|------|---------|-------------|
 | `--body male` or `--body female` | An anatomical muscle map in place of the schematic one | MIT, notice required | Nothing |
 | `--photos` | Two photos for each exercise that has a `free_exercise_db_id` (69 of 142), listed in the exercise's `photos` | Public domain | `make fetch ONLY=free-exercise-db` |
+| `--animations` | A looping animated WebP for each exercise that has an `open_exercise_figures_id` (98 of 142), named in the exercise's `animation` | Public domain | `make fetch ONLY=open-exercise-figures` |
 | `--languages hi,es` | Instruction steps in those languages for each exercise that has an `exercises_dataset_id` (91 of 142), under `translations` | MIT, notice required | `make fetch ONLY=exercises-dataset` |
 
 Pass them through `ARGS`:
 
 ```
-make export PLATFORM=ios ARGS="--body male --photos --languages hi,es"
+make export PLATFORM=ios ARGS="--body male --photos --animations --languages hi,es"
 ```
 
-There are no exercise GIFs or videos: the ones other projects show are not
-licensed for reuse. The two photos are the start and end of each movement, and
-fading between them gives a simple loop. [web.md](web.md) shows how.
+The animations are simple code-drawn mannequin loops, not the stock GIFs most
+fitness apps show: those are not licensed for reuse. Where an exercise has no
+animation, the two photos are the start and end of the movement, and fading
+between them gives a simple loop. [web.md](web.md) shows both. Playing an
+animated WebP takes one line on the web; on the native platforms it needs an
+image view that animates, and each guide says which. Only the web playback
+has been tested.
 
 Languages available: en, es, fr, hi, it, ko, pl, ru, tr, zh. The translated
 steps describe the upstream dataset's version of the exercise, so they can
