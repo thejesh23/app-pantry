@@ -108,6 +108,13 @@ as a folder reference (blue folder) so the paths in `exercise.photos` resolve:
 let url = Bundle.main.bundleURL.appending(path: path)   // "Photos/push-up-0.jpg"
 ```
 
+With `--animations`, an `Animations` folder appears too. Add it the same way.
+`exercise.animation` is the path of a looping animated WebP. SwiftUI's `Image`
+shows only its first frame, so playing it needs an animated image view: an
+image library such as SDWebImageSwiftUI, or a small `UIImageView` wrapper
+around ImageIO's animation support. The check here confirms the path decodes
+and the file is in the export; playback on iOS has not been tested.
+
 With `--languages`, pick steps by the user's language and fall back to
 English:
 
