@@ -113,9 +113,16 @@ Badges and illustrations use gradients and text. The simplest route is
 `react-native-svg-transformer`, which lets you import the files in `svg/` as
 components. If you would rather not add it, convert those few files to PNG.
 
-## Photos and languages (both frameworks)
+## Photos, animations and languages (both frameworks)
 
-`--photos` and `--languages` work as on the other platforms. Photo paths in
+`--photos`, `--animations` and `--languages` work as on the other platforms.
+`exercise.animation` is the path of a looping animated WebP. In Flutter,
+`Image.asset(path)` plays animated WebP and the pubspec snippet lists the
+folder. In React Native, use an image component that animates WebP, such as
+`expo-image`. The checks confirm the field and the file; playback has not
+been tested on either framework.
+
+ Photo paths in
 `exercise.photos` are relative to the export folder. In Flutter they sit under
 `assets/fitness/photos/` and the pubspec snippet lists that folder. React
 Native needs a static `require` per image, so generate a small map file from
