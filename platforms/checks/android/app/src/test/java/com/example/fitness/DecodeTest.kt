@@ -20,6 +20,8 @@ class DecodeTest {
         assertEquals(listOf("chest"), pushUp.primaryMuscles)
         assertEquals(listOf("fitness/photos/push-up-0.jpg", "fitness/photos/push-up-1.jpg"), pushUp.photos)
         assertTrue(pushUp.translations.getValue("hi").instructions.isNotEmpty())
+        assertEquals("fitness/animations/push-up.webp", pushUp.animation)
+        assertTrue(File("src/main/assets/${pushUp.animation}").isFile)
         val circuit = data.workouts.first { it.id == "hotel-room" }.blocks.first { it.kind == "circuit" }
         assertEquals(3, circuit.rounds)
         assertEquals(90, circuit.restBetweenRoundsSeconds)
