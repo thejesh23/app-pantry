@@ -17,6 +17,12 @@
       "to": [
         "muscles.json:groups[].id"
       ]
+    },
+    {
+      "from": "equipment.json:equipment[].kind",
+      "to": [
+        "equipment.json:kinds[].id"
+      ]
     }
   ]
 }
