@@ -2,5 +2,21 @@
   "id": "fitness",
   "name": "Fitness",
   "summary": "Workout trackers, exercise libraries, training plans",
-  "features": ["badges"]
+  "features": [
+    "badges"
+  ],
+  "references": [
+    {
+      "from": "muscles.json:muscles[].region",
+      "to": [
+        "muscles.json:regions[].id"
+      ]
+    },
+    {
+      "from": "muscles.json:muscles[].group",
+      "to": [
+        "muscles.json:groups[].id"
+      ]
+    }
+  ]
 }
