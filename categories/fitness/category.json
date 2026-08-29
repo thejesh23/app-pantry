@@ -23,6 +23,18 @@
       "to": [
         "equipment.json:kinds[].id"
       ]
+    },
+    {
+      "from": "achievements.json:achievements[].tier",
+      "to": [
+        "achievements.json:tiers[].id"
+      ]
+    },
+    {
+      "from": "achievements.json:achievements[].metric",
+      "to": [
+        "achievements.json:metrics[].id"
+      ]
     }
   ]
 }
