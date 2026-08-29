@@ -25,8 +25,8 @@ SHA-256 in [lock.json](lock.json), so everyone gets identical bytes. Running
 it again only downloads what is missing or damaged.
 
 `fetched/` is ignored by git. The curated data links to these files by id
-(`free_exercise_db_id`, `exercises_dataset_id`), so an app can join them
-without this repo carrying a copy.
+(`free_exercise_db_id`, `exercises_dataset_id`, `open_exercise_figures_id`),
+so an app can join them without this repo carrying a copy.
 
 ## Why not copy everything in
 
@@ -44,12 +44,11 @@ and the cross-reference ids connect it to the larger datasets.
 
 ## Exercise animations: what was looked at
 
-There are no GIFs or videos in this repo yet. A search on 2026-11-25 for
-openly licensed exercise animations found:
+A search on 2026-11-25 for openly licensed exercise animations found:
 
 | Source | Licence | Verdict |
 |--------|---------|---------|
-| [Open Exercise Figures](https://github.com/AbanoubAmir/open-exercise-figures) | CC0 | Usable. Simple code-drawn mannequin loops as animated WebP, with the pose files and renderer in the repo. Covers 94 of the 142 curated exercises. |
+| [Open Exercise Figures](https://github.com/AbanoubAmir/open-exercise-figures) | CC0 | **Used, fetched on demand.** Simple code-drawn mannequin loops as animated WebP, with the pose files and renderer in the repo. 98 of the 142 curated exercises link to one, each checked against the exercise by eye. |
 | [Open Exercises Dataset](https://github.com/laurentwu/open-exercises-dataset) | CC BY 4.0 | Better-looking illustrated GIFs covering up to 112 exercises, but their origin is not documented. Not used until it is. |
 | [Exercise GIFs Backup](https://github.com/omercotkd/exercises-gifs), ExerciseDB, Kaggle fitness GIF sets | MIT badge or none | Not usable. These are the stock-media GIFs most apps show; the uploaders do not own them. |
 | [opengym3d](https://github.com/AssiamahS/opengym3d) | MIT code, mixed motion data | A 3D pipeline, not a ready set. Some of its motion clips cannot be redistributed. |
