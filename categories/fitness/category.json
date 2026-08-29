@@ -1,0 +1,6 @@
+{
+  "id": "fitness",
+  "name": "Fitness",
+  "summary": "Workout trackers, exercise libraries, training plans",
+  "features": ["badges"]
+}
