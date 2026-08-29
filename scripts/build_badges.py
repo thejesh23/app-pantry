@@ -3,7 +3,9 @@
 
 Usage: python3 scripts/build_badges.py [--check]
 
-Each badge is a medal in its tier colour with the achievement's short label.
+Runs for every category that lists "badges" under features in its
+category.json. Each badge is a medal in its tier colour with the achievement's
+short label.
 With --check nothing is written; the exit code is 1 if any badge is missing
 or out of date.
 """
@@ -13,7 +15,7 @@ from pathlib import Path
 from xml.sax.saxutils import escape
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from lib import category_dirs, load_json, rel  # noqa: E402
+from lib import category_dirs, has_feature, load_json, rel  # noqa: E402
 
 TEMPLATE = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-label="{name}">
   <title>{name}</title>
@@ -43,7 +45,7 @@ def expected():
     out = {}
     for category in category_dirs():
         source = category / "data" / "achievements.json"
-        if not source.is_file():
+        if not has_feature(category, "badges") or not source.is_file():
             continue
         data = load_json(source)
         colors = {tier["id"]: tier["color"] for tier in data["tiers"]}
