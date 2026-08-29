@@ -9,7 +9,7 @@ make check-platforms ONLY=flutter
 ```
 
 Each run exports the assets with every option on (anatomical map, photos,
-Hindi translations), so `make fetch` must have been run once. Work happens in
+animations, Hindi translations), so `make fetch` must have been run once. Work happens in
 `build/checks/<platform>/`, which git ignores.
 
 | Folder | What it adds around the reference code | What the run does |
