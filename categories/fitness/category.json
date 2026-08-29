@@ -36,5 +36,37 @@
         "achievements.json:metrics[].id"
       ]
     }
+  ],
+  "named_after": [
+    {
+      "files": "visuals/icons/equipment/*.svg",
+      "ids": [
+        "equipment.json:equipment[].id"
+      ]
+    },
+    {
+      "files": "visuals/icons/muscle-groups/*.svg",
+      "ids": [
+        "muscles.json:groups[].id",
+        "muscles.json:muscles[].id"
+      ],
+      "also": [
+        "full-body"
+      ]
+    },
+    {
+      "files": "visuals/badges/*.svg",
+      "ids": [
+        "achievements.json:achievements[].id"
+      ]
+    }
+  ],
+  "one_each": [
+    {
+      "ids": [
+        "muscles.json:groups[].id"
+      ],
+      "file": "visuals/icons/muscle-groups/{id}.svg"
+    }
   ]
 }
