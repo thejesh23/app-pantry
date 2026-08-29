@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Category",
+  "description": "What a category is and how its files relate. One category.json per folder under categories/.",
+  "type": "object",
+  "required": ["id", "name", "summary"],
+  "additionalProperties": false,
+  "properties": {
+    "id": {"$ref": "#/$defs/id"},
+    "name": {"type": "string", "minLength": 1},
+    "summary": {"type": "string", "minLength": 10, "maxLength": 120},
+    "features": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {"enum": ["badges"]}
+    },
+    "references": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["from", "to"],
+        "additionalProperties": false,
+        "properties": {
+          "from": {"$ref": "#/$defs/values"},
+          "to": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/values"}},
+          "also": {"type": "array", "items": {"type": "string", "minLength": 1}}
+        }
+      }
+    },
+    "named_after": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["files", "ids"],
+        "additionalProperties": false,
+        "properties": {
+          "files": {"type": "string", "minLength": 1},
+          "ids": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/values"}},
+          "also": {"type": "array", "items": {"type": "string", "minLength": 1}}
+        }
+      }
+    },
+    "one_each": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["ids", "file"],
+        "additionalProperties": false,
+        "properties": {
+          "ids": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/values"}},
+          "file": {"type": "string", "pattern": "\\{id\\}"}
+        }
+      }
+    }
+  },
+  "$defs": {
+    "id": {"type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"},
+    "values": {"type": "string", "pattern": "^[^:]+\\.json:.+$"}
+  }
+}
