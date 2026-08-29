@@ -21,11 +21,12 @@ The curated assets above are original and public domain. Around them:
 
 - **Copied in** ([third_party/](third_party/)): the free-exercise-db exercise
   JSON, anatomical muscle maps generated from MuscleMap, and 15 Lucide icons.
-- **Fetched on demand** (`make fetch`): exercise photos from free-exercise-db
-  and exercises-dataset's instructions in ten languages. They are pinned to a
+- **Fetched on demand** (`make fetch`): exercise photos from free-exercise-db,
+  looping exercise animations from Open Exercise Figures, and
+  exercises-dataset's instructions in ten languages. They are pinned to a
   commit and checksummed, and stay out of git.
-- **Linked**: curated exercises carry ids into both datasets, so an export can
-  attach photos and translations to them.
+- **Linked**: curated exercises carry ids into all three, so an export can
+  attach photos, animations and translations to them.
 
 [upstreams/](upstreams/) lists every project, its licence, and what may and
 may not be reused from it.
