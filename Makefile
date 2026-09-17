@@ -14,7 +14,7 @@ index:
 
 # Rebuild the anatomical muscle maps from the vendored MuscleMap paths
 anatomy:
-	python3 scripts/build_anatomy.py
+	python3 categories/fitness/tools/build_anatomy.py
 
 # Download the large third-party files into fetched/ (git-ignored).
 # `make fetch` gets everything; `make fetch ONLY=exercises-dataset` gets one.
