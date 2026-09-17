@@ -1,7 +1,8 @@
 // Icons and the muscle map for React Native, drawn with react-native-svg from
 // the path data in the export. No SVG transformer or Metro config is needed.
 //
-// Copy the folder from `make export PLATFORM=react-native` to ./fitness.
+// Copy the folder from `make export PLATFORM=react-native` to ./fitness, and
+// AssetIcon.tsx from platforms/react-native/ next to this file.
 //
 // Type-checked in strict mode by `make check-platforms ONLY=react-native`
 // against a real export and the react-native and react-native-svg types.
@@ -10,41 +11,17 @@
 import React from 'react';
 import Svg, { Path } from 'react-native-svg';
 
+import { AssetIcon, type IconShape } from './AssetIcon';
+
 import fitness from './fitness/data/fitness.json';
 import icons from './fitness/icons.json';
 import muscleMap from './fitness/data/muscle-map.json';
 
 export { fitness };
 
-type IconShape = {
-  d: string;
-  fill: boolean;
-  stroke: boolean;
-  stroke_width: number;
-  linecap: 'butt' | 'round' | 'square';
-  linejoin: 'miter' | 'round' | 'bevel';
-  opacity: number;
-};
-
 /** `<FitnessIcon name="equipment/dumbbell" color="#222" />` */
-export function FitnessIcon({ name, size = 24, color = '#000' }: { name: string; size?: number; color?: string }) {
-  const shapes = (icons as Record<string, IconShape[]>)[name] ?? [];
-  return (
-    <Svg width={size} height={size} viewBox="0 0 24 24">
-      {shapes.map((shape, index) => (
-        <Path
-          key={index}
-          d={shape.d}
-          opacity={shape.opacity}
-          fill={shape.fill ? color : 'none'}
-          stroke={shape.stroke ? color : 'none'}
-          strokeWidth={shape.stroke_width}
-          strokeLinecap={shape.linecap}
-          strokeLinejoin={shape.linejoin}
-        />
-      ))}
-    </Svg>
-  );
+export function FitnessIcon({ name, size, color }: { name: string; size?: number; color?: string }) {
+  return <AssetIcon shapes={(icons as Record<string, IconShape[]>)[name] ?? []} size={size} color={color} />;
 }
 
 type MapShape = { id: string | null; role: string; name?: string | null; d: string; stroke_width?: number };
