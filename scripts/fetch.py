@@ -25,7 +25,7 @@ import urllib.parse
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 
-from lib import ROOT, category_dirs, load_json
+from lib import ROOT, category_dirs, load_json, walk_values
 
 REGISTRY = ROOT / "upstreams" / "registry.json"
 LOCK = ROOT / "upstreams" / "lock.json"
@@ -33,17 +33,19 @@ DEST = ROOT / "fetched"
 RAW = "https://raw.githubusercontent.com/{repo}/{commit}/{path}"
 
 
+def linked_ids(field):
+    """Every value of a link field, such as free_exercise_db_id, anywhere in any category's data."""
+    found = set()
+    for category in category_dirs():
+        for path in sorted((category / "data").rglob("*.json")):
+            found |= {value for value in walk_values(load_json(path), field) if value}
+    return found
+
+
 def linked_photos(everything=False):
     """Photo paths in free-exercise-db for the curated exercises that link to it."""
     entries = load_json(ROOT / "third_party" / "free-exercise-db" / "exercises.json")
-    wanted = None
-    if not everything:
-        wanted = set()
-        for category in category_dirs():
-            for path in sorted((category / "data" / "exercises").glob("*.json")):
-                for exercise in load_json(path).get("exercises", []):
-                    if exercise.get("free_exercise_db_id"):
-                        wanted.add(exercise["free_exercise_db_id"])
+    wanted = None if everything else linked_ids("free_exercise_db_id")
     paths = []
     for entry in entries:
         if wanted is None or entry["id"] in wanted:
@@ -58,13 +60,7 @@ def linked_animations(everything=False):
         if not listing.is_file():
             sys.exit("Fetch open-exercise-figures once without --all first: its exercise list names every animation.")
         return sorted(f"animations/{entry['id']}.webp" for entry in load_json(listing))
-    wanted = set()
-    for category in category_dirs():
-        for path in sorted((category / "data" / "exercises").glob("*.json")):
-            for exercise in load_json(path).get("exercises", []):
-                if exercise.get("open_exercise_figures_id"):
-                    wanted.add(exercise["open_exercise_figures_id"])
-    return sorted(f"animations/{figure}.webp" for figure in wanted)
+    return sorted(f"animations/{figure}.webp" for figure in linked_ids("open_exercise_figures_id"))
 
 
 SELECTORS = {"linked-photos": linked_photos, "linked-animations": linked_animations}
