@@ -13,8 +13,14 @@ XLINK = "{http://www.w3.org/1999/xlink}"
 BANNED = {"script", "image", "foreignObject", "iframe"}
 
 
-def svg_files(base="categories"):
-    return [p for p in walk("*.svg") if p.relative_to(ROOT).parts[0] == base]
+def svg_files():
+    """Every SVG under a category's visuals/ folder."""
+    found = []
+    for path in walk("*.svg"):
+        parts = path.relative_to(ROOT).parts
+        if len(parts) > 3 and parts[0] == "categories" and parts[2] == "visuals":
+            found.append(path)
+    return found
 
 
 def run():
