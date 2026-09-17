@@ -1,8 +1,9 @@
 // Loads the exported fitness data and draws icons and the muscle map.
 //
-// Needs flutter_svg (icons, illustrations, badges) and path_drawing (the
-// muscle map). Copy `assets/` from `make export PLATFORM=flutter` into your
-// project and paste pubspec-assets.yaml under `flutter:` in pubspec.yaml.
+// Needs flutter_svg (icons, illustrations, badges), path_drawing (the muscle
+// map) and asset_icon.dart from platforms/flutter/. Copy `assets/` from
+// `make export PLATFORM=flutter` into your project and paste
+// pubspec-assets.yaml under `flutter:` in pubspec.yaml.
 //
 // Analysed and tested by `make check-platforms ONLY=flutter`: no analyzer
 // issues, and a widget test loads a real export and paints the icons and both
@@ -13,8 +14,9 @@ import 'dart:math' as math;
 
 import 'package:flutter/widgets.dart';
 import 'package:flutter/services.dart' show rootBundle;
-import 'package:flutter_svg/flutter_svg.dart';
 import 'package:path_drawing/path_drawing.dart';
+
+import 'asset_icon.dart';
 
 const _base = 'assets/fitness';
 
@@ -26,26 +28,10 @@ Future<Map<String, dynamic>> loadFitnessData() async =>
 Future<Map<String, dynamic>> loadMuscleMap() async =>
     jsonDecode(await rootBundle.loadString('$_base/data/muscle-map.json')) as Map<String, dynamic>;
 
-/// An icon tinted with the surrounding icon colour.
+/// A fitness icon tinted with the surrounding icon colour.
 /// `FitnessIcon('equipment', 'dumbbell')`
-class FitnessIcon extends StatelessWidget {
-  const FitnessIcon(this.group, this.name, {super.key, this.size = 24, this.color});
-
-  final String group;
-  final String name;
-  final double size;
-  final Color? color;
-
-  @override
-  Widget build(BuildContext context) {
-    final tint = color ?? IconTheme.of(context).color ?? const Color(0xFF000000);
-    return SvgPicture.asset(
-      '$_base/svg/icons/$group/$name.svg',
-      width: size,
-      height: size,
-      colorFilter: ColorFilter.mode(tint, BlendMode.srcIn),
-    );
-  }
+class FitnessIcon extends AssetIcon {
+  const FitnessIcon(String group, String name, {super.key, super.size, super.color}) : super('fitness', group, name);
 }
 
 /// `CustomPaint(painter: MuscleMapPainter(map, 'front', {'chest', 'abs'}))`
