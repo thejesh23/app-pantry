@@ -29,9 +29,9 @@ export:
 	@test -n "$(PLATFORM)" || { echo "usage: make export PLATFORM=web|ios|android|flutter|react-native [CATEGORY=...] [ARGS=...]"; exit 1; }
 	python3 scripts/export.py --platform $(PLATFORM) --out build/$(PLATFORM) $(if $(CATEGORY),--category $(CATEGORY)) $(ARGS)
 
-# Compile and run the reference code in platforms/ against a real export.
+# Compile and run each category's platform code against a real export.
 # Needs the platform toolchains; skips the ones that are missing.
-#   make check-platforms            # all
-#   make check-platforms ONLY=android
+#   make check-platforms                              # every platform, every category
+#   make check-platforms ONLY=android CATEGORY=fitness
 check-platforms:
-	scripts/check_platforms.sh $(ONLY)
+	CATEGORY=$(CATEGORY) scripts/check_platforms.sh $(ONLY)
