@@ -3,11 +3,11 @@
   "generated_by": "scripts/build_index.py",
   "counts": {
     "exercises": 142,
-    "workouts": 18,
     "programs": 8,
-    "muscles": 19,
-    "equipment": 33,
+    "workouts": 18,
     "achievements": 27,
+    "equipment": 33,
+    "muscles": 19,
     "visuals": {
       "app-icon": 4,
       "badges": 27,

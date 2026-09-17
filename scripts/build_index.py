@@ -3,9 +3,10 @@
 
 Usage: python3 scripts/build_index.py [--check]
 
-manifest.json is a machine-readable index of a category: counts, a compact
-list of exercises, workouts (with the equipment they need) and programs, and
-every visual with its size. preview.html is a contact sheet of the visuals.
+manifest.json is a machine-readable index of a category: how many items each
+collection holds, every data file, and every visual with its size. A category
+can add sections of its own from tools/manifest.py. preview.html is a contact
+sheet of the visuals.
 Both are derived from the data and SVG files, so never edit them by hand.
 With --check nothing is written; the exit code is 1 if either is out of date.
 """
@@ -17,49 +18,39 @@ import xml.etree.ElementTree as ET
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from lib import category_dirs, load_json, rel  # noqa: E402
+from lib import category_dirs, load_json, load_tool, rel  # noqa: E402
 
 
 def title(slug):
     return slug.replace("-", " ").capitalize()
 
 
+def collection_counts(category):
+    """How many items each collection of a category holds.
+
+    A folder under data/ is one collection: its files either each hold a list
+    named after the folder (exercise files) or are one item each (workouts).
+    A file directly under data/ counts if its main list is named after the
+    file, as in muscles.json -> "muscles".
+    """
+    data = category / "data"
+    counts = {}
+    for folder in sorted(p for p in data.iterdir() if p.is_dir()):
+        total = 0
+        for path in sorted(folder.glob("*.json")):
+            inner = load_json(path).get(folder.name)
+            total += len(inner) if isinstance(inner, list) else 1
+        counts[folder.name.replace("-", "_")] = total
+    for path in sorted(data.glob("*.json")):
+        content = load_json(path)
+        key = path.stem.replace("-", "_")
+        if isinstance(content, dict) and isinstance(content.get(key), list):
+            counts[key] = len(content[key])
+    return counts
+
+
 def build_manifest(category):
     data = category / "data"
-    exercises, by_id = [], {}
-    for path in sorted((data / "exercises").glob("*.json")):
-        for ex in load_json(path)["exercises"]:
-            by_id[ex["id"]] = ex
-            exercises.append({
-                "id": ex["id"],
-                "name": ex["name"],
-                "group": path.stem,
-                "category": ex["category"],
-                "level": ex["level"],
-                "equipment": ex["equipment"],
-                "primary_muscles": ex["primary_muscles"],
-            })
-
-    workouts = []
-    for path in sorted((data / "workouts").glob("*.json")):
-        workout = load_json(path)
-        used = [item["exercise"] for block in workout["blocks"] for item in block["items"]]
-        gear = sorted({e for ex in used for e in by_id[ex]["equipment"]} - {"bodyweight"})
-        workouts.append({
-            "id": workout["id"],
-            "name": workout["name"],
-            "level": workout["level"],
-            "goal": workout["goal"],
-            "duration_minutes": workout["duration_minutes"],
-            "exercises": len(used),
-            "equipment": gear,
-        })
-
-    programs = []
-    for path in sorted((data / "programs").glob("*.json")):
-        program = load_json(path)
-        programs.append({key: program[key] for key in ("id", "name", "level", "goal", "weeks", "days_per_week")})
-
     files = []
     for path in sorted(data.rglob("*.json")):
         content = load_json(path)
@@ -67,42 +58,32 @@ def build_manifest(category):
         files.append({"path": str(path.relative_to(category)), "collections": sizes})
 
     visuals = []
-    for path in sorted((category / "visuals").rglob("*.svg")):
+    base = category / "visuals"
+    for path in sorted(base.rglob("*.svg")) if base.is_dir() else []:
         root = ET.parse(path).getroot()
         visuals.append({
             "path": str(path.relative_to(category)),
-            "kind": str(path.parent.relative_to(category / "visuals")),
+            "kind": str(path.parent.relative_to(base)),
             "name": path.stem,
             "view_box": root.get("viewBox"),
         })
-
-    def count(name, key):
-        path = data / f"{name}.json"
-        return len(load_json(path)[key]) if path.is_file() else 0
 
     kinds = {}
     for visual in visuals:
         top = visual["kind"].split("/")[0]
         kinds[top] = kinds.get(top, 0) + 1
 
-    return {
+    manifest = {
         "category": category.name,
         "generated_by": "scripts/build_index.py",
-        "counts": {
-            "exercises": len(exercises),
-            "workouts": len(workouts),
-            "programs": len(programs),
-            "muscles": count("muscles", "muscles"),
-            "equipment": count("equipment", "equipment"),
-            "achievements": count("achievements", "achievements"),
-            "visuals": kinds,
-        },
+        "counts": dict(collection_counts(category), visuals=kinds),
         "data_files": files,
-        "exercises": exercises,
-        "workouts": workouts,
-        "programs": programs,
-        "visuals": visuals,
     }
+    hook = load_tool(category, "manifest")  # a category may add sections of its own
+    if hook is not None:
+        manifest.update(hook.extra(category))
+    manifest["visuals"] = visuals
+    return manifest
 
 
 CSS = """
@@ -142,12 +123,8 @@ SECTIONS = [
 
 
 def build_preview(category, manifest):
-    counts = manifest["counts"]
-    stats = ", ".join([
-        f"{counts['exercises']} exercises", f"{counts['workouts']} workouts", f"{counts['programs']} programs",
-        f"{counts['muscles']} muscles", f"{counts['equipment']} equipment types", f"{counts['achievements']} achievements",
-        f"{len(manifest['visuals'])} visuals",
-    ])
+    counts = {key: value for key, value in manifest["counts"].items() if key != "visuals"}
+    stats = ", ".join([f"{value} {key.replace('_', ' ')}" for key, value in counts.items()] + [f"{len(manifest['visuals'])} visuals"])
     out = [
         "<!doctype html>", '<html lang="en">', "<head>", '<meta charset="utf-8">',
         '<meta name="viewport" content="width=device-width, initial-scale=1">',
@@ -160,7 +137,9 @@ def build_preview(category, manifest):
         '<label><input type="radio" name="theme" id="dark"> Dark</label></div>',
         "</header>", f'<p class="stats">{html.escape(stats)}</p>',
     ]
-    for heading, folder, css, inline in SECTIONS:
+    known = {folder for _, folder, _, _ in SECTIONS}
+    others = sorted({v["kind"].split("/")[0] for v in manifest["visuals"]} - known)
+    for heading, folder, css, inline in SECTIONS + [(title(folder), folder, "grid art", False) for folder in others]:
         items = [v for v in manifest["visuals"] if v["kind"].split("/")[0] == folder]
         if not items:
             continue
