@@ -21,12 +21,13 @@ anatomy:
 fetch:
 	python3 scripts/fetch.py $(if $(ONLY),$(ONLY),--everything)
 
-# Package the assets for one platform into build/<platform>/ (git-ignored).
+# Package a category's assets for one platform into build/<platform>/ (git-ignored).
 #   make export PLATFORM=ios
-#   make export PLATFORM=web ARGS="--body male --photos --languages hi,es"
+#   make export PLATFORM=web CATEGORY=fitness ARGS="--body male --photos --languages hi,es"
+# CATEGORY can be left out while there is only one.
 export:
-	@test -n "$(PLATFORM)" || { echo "usage: make export PLATFORM=web|ios|android|flutter|react-native [ARGS=...]"; exit 1; }
-	python3 scripts/export.py --platform $(PLATFORM) --out build/$(PLATFORM) $(ARGS)
+	@test -n "$(PLATFORM)" || { echo "usage: make export PLATFORM=web|ios|android|flutter|react-native [CATEGORY=...] [ARGS=...]"; exit 1; }
+	python3 scripts/export.py --platform $(PLATFORM) --out build/$(PLATFORM) $(if $(CATEGORY),--category $(CATEGORY)) $(ARGS)
 
 # Compile and run the reference code in platforms/ against a real export.
 # Needs the platform toolchains; skips the ones that are missing.
