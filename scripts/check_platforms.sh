@@ -1,13 +1,16 @@
 #!/bin/sh
-# Compile and run the reference code in platforms/ against a real export.
+# Compile and run each category's platform reference code against a real export.
 #
-#   scripts/check_platforms.sh                 every platform whose tools are installed
-#   scripts/check_platforms.sh ios android     only these
+#   scripts/check_platforms.sh                  every platform, every category
+#   scripts/check_platforms.sh ios android      only these platforms
+#   CATEGORY=fitness scripts/check_platforms.sh only this category
 #
-# Platforms: ios, react-native, flutter, android. Each one exports the assets
-# with every option on (--body male --photos --animations --languages hi), copies the
-# reference code next to the harness in platforms/checks/<platform>/, and
-# builds and tests the result in build/checks/<platform>/ (git-ignored).
+# Platforms: ios, react-native, flutter, android. A category takes part by
+# having categories/<category>/platforms/checks/<platform>/ (see
+# platforms/checks/README.md). For each one this exports the assets with the
+# options in checks/export-options.txt, puts the category's reference code and
+# the shared code from platforms/<platform>/ next to the harness, and builds
+# and tests the result in build/checks/<category>/<platform>/ (git-ignored).
 # A platform whose toolchain is missing is skipped, not failed.
 #
 # This is not part of `make validate`: it needs Xcode, Node, Flutter, a JDK and
@@ -15,48 +18,52 @@
 
 set -u
 ROOT=$(cd "$(dirname "$0")/.." && pwd)
-WORK="$ROOT/build/checks"
-OPTIONS="--body male --photos --animations --languages hi"
 passed="" failed="" skipped=""
 
 have() { command -v "$1" >/dev/null 2>&1; }
+copy_all() { # pattern..., destination (last argument); missing patterns are fine
+    for last; do :; done
+    for file; do [ "$file" != "$last" ] && [ -e "$file" ] && cp "$file" "$last/"; done
+    return 0
+}
 
 fresh_export() { # platform, folder
-    rm -rf "$2" && python3 "$ROOT/scripts/export.py" --platform "$1" --out "$2" $OPTIONS >/dev/null
+    rm -rf "$2" && python3 "$ROOT/scripts/export.py" --platform "$1" --category "$CAT" --out "$2" $OPTIONS >/dev/null
 }
 
 check_ios() {
     have swiftc || return 2
-    dir="$WORK/ios"; mkdir -p "$dir"
-    fresh_export ios "$dir/export" || return 1
-    swiftc -O -o "$dir/check" "$ROOT/platforms/checks/ios/main.swift" "$ROOT/platforms/ios/FitnessData.swift" "$ROOT/platforms/ios/MuscleMapView.swift" || return 1
-    "$dir/check" "$dir/export" "$dir/render.png" || return 1
+    fresh_export ios "$WORK/export" || return 1
+    rm -rf "$WORK/src" && mkdir -p "$WORK/src"
+    copy_all "$CODE"/checks/ios/*.swift "$CODE"/ios/*.swift "$ROOT"/platforms/ios/*.swift "$WORK/src"
+    swiftc -O -o "$WORK/check" "$WORK"/src/*.swift || return 1
+    "$WORK/check" "$WORK/export" "$WORK/render.png" || return 1
     if have xcrun; then
-        mkdir -p "$dir/car" && xcrun actool --compile "$dir/car" --platform iphoneos --minimum-deployment-target 17.0 "$dir/export/Fitness.xcassets" >/dev/null || return 1
+        mkdir -p "$WORK/car" && xcrun actool --compile "$WORK/car" --platform iphoneos --minimum-deployment-target 17.0 "$WORK"/export/*.xcassets >/dev/null || return 1
     fi
 }
 
 check_react_native() {
     have npm || return 2
-    dir="$WORK/react-native"; mkdir -p "$dir/src"
-    fresh_export react-native "$dir/src/fitness" || return 1
-    cp "$ROOT/platforms/react-native/FitnessAssets.tsx" "$ROOT/platforms/checks/react-native/App.tsx" "$dir/src/" || return 1
-    cp "$ROOT/platforms/checks/react-native/tsconfig.json" "$dir/" || return 1
-    [ -f "$dir/package.json" ] || printf '{"name":"fitness-check","private":true,"version":"0.0.0"}\n' > "$dir/package.json"
-    (cd "$dir" && npm install --no-audit --no-fund --ignore-scripts --silent typescript react react-native react-native-svg @types/react && npx tsc -p .) || return 1
+    mkdir -p "$WORK/src"
+    fresh_export react-native "$WORK/src/$CAT" || return 1
+    copy_all "$CODE"/react-native/*.tsx "$ROOT"/platforms/react-native/*.tsx "$CODE"/checks/react-native/*.tsx "$WORK/src"
+    cp "$CODE/checks/react-native/tsconfig.json" "$WORK/" || return 1
+    [ -f "$WORK/package.json" ] || printf '{"name":"platform-check","private":true,"version":"0.0.0"}\n' > "$WORK/package.json"
+    (cd "$WORK" && npm install --no-audit --no-fund --ignore-scripts --silent typescript react react-native react-native-svg @types/react && npx tsc -p .) || return 1
 }
 
 check_flutter() {
     have flutter || return 2
-    dir="$WORK/flutter"
-    if [ ! -f "$dir/pubspec.yaml" ]; then
-        mkdir -p "$WORK" && (cd "$WORK" && flutter create --platforms=macos --project-name fitness_check flutter >/dev/null && cd flutter && flutter pub add flutter_svg path_drawing >/dev/null) || return 1
-        cp "$dir/pubspec.yaml" "$dir/pubspec.base.yaml"
+    project="$(printf '%s' "$CAT" | tr '-' '_')_check"
+    if [ ! -f "$WORK/pubspec.yaml" ]; then
+        (flutter create --platforms=macos --project-name "$project" "$WORK" >/dev/null && cd "$WORK" && flutter pub add flutter_svg path_drawing >/dev/null) || return 1
+        cp "$WORK/pubspec.yaml" "$WORK/pubspec.base.yaml"
     fi
-    fresh_export flutter "$dir/export" || return 1
-    rm -rf "$dir/assets" && mv "$dir/export/assets" "$dir/assets" || return 1
+    fresh_export flutter "$WORK/export" || return 1
+    rm -rf "$WORK/assets" && mv "$WORK/export/assets" "$WORK/assets" || return 1
     # Paste the generated asset list under `flutter:`, as the guide tells people to.
-    python3 - "$dir" <<'PY' || return 1
+    python3 - "$WORK" <<'PY' || return 1
 import sys
 folder = sys.argv[1]
 snippet = [line for line in open(f"{folder}/export/pubspec-assets.yaml").read().splitlines() if not line.startswith("#")]
@@ -65,9 +72,9 @@ anchor = "  uses-material-design: true\n"
 assert anchor in base, "pubspec.yaml no longer has the expected flutter: section"
 open(f"{folder}/pubspec.yaml", "w").write(base.replace(anchor, anchor + "".join(f"  {line}\n" for line in snippet)))
 PY
-    cp "$ROOT/platforms/flutter/fitness_assets.dart" "$ROOT/platforms/checks/flutter/main.dart" "$dir/lib/" || return 1
-    cp "$ROOT/platforms/checks/flutter/widget_test.dart" "$dir/test/widget_test.dart" || return 1
-    (cd "$dir" && flutter analyze && flutter test) || return 1
+    copy_all "$CODE"/flutter/*.dart "$ROOT"/platforms/flutter/*.dart "$CODE/checks/flutter/main.dart" "$WORK/lib"
+    cp "$CODE"/checks/flutter/*_test.dart "$WORK/test/" || return 1
+    (cd "$WORK" && flutter analyze && flutter test) || return 1
 }
 
 check_android() {
@@ -81,36 +88,46 @@ check_android() {
         [ -d /opt/homebrew/opt/openjdk@17 ] || return 2
         JAVA_HOME=/opt/homebrew/opt/openjdk@17; export JAVA_HOME
     fi
-    dir="$WORK/android"; mkdir -p "$dir"
-    cp -R "$ROOT/platforms/checks/android/." "$dir/" || return 1
-    fresh_export android "$dir/export" || return 1
-    main="$dir/app/src/main"
-    rm -rf "$main/res" "$main/assets" && cp -R "$dir/export/res" "$main/res" && cp -R "$dir/export/assets" "$main/assets" || return 1
-    cp "$ROOT/platforms/android/FitnessData.kt" "$ROOT/platforms/android/MuscleMap.kt" "$main/java/com/example/fitness/" || return 1
-    printf 'sdk.dir=%s\n' "$sdk" > "$dir/local.properties"
-    (cd "$dir" && gradle --console=plain -q :app:testDebugUnitTest :app:assembleDebug) || return 1
+    cp -R "$CODE/checks/android/." "$WORK/" || return 1
+    fresh_export android "$WORK/export" || return 1
+    main="$WORK/app/src/main"
+    rm -rf "$main/res" "$main/assets" && cp -R "$WORK/export/res" "$main/res" && cp -R "$WORK/export/assets" "$main/assets" || return 1
+    # The reference code goes beside the harness's own Kotlin, in its package folder.
+    package=$(dirname "$(find "$main/java" -name '*.kt' | head -1)")
+    copy_all "$CODE"/android/*.kt "$ROOT"/platforms/android/*.kt "$package"
+    printf 'sdk.dir=%s\n' "$sdk" > "$WORK/local.properties"
+    (cd "$WORK" && gradle --console=plain -q :app:testDebugUnitTest :app:assembleDebug) || return 1
 }
 
 [ $# -gt 0 ] || set -- ios react-native flutter android
-for platform in "$@"; do
-    echo "== $platform"
-    case "$platform" in
-        ios) check_ios ;;
-        react-native) check_react_native ;;
-        flutter) check_flutter ;;
-        android) check_android ;;
-        *) echo "unknown platform: $platform"; exit 2 ;;
-    esac
-    case $? in
-        0) passed="$passed $platform"; echo "ok: $platform" ;;
-        2) skipped="$skipped $platform"; echo "skipped: $platform (toolchain not installed)" ;;
-        *) failed="$failed $platform"; echo "FAILED: $platform" ;;
-    esac
+for dir in "$ROOT"/categories/*/; do
+    CAT=$(basename "$dir")
+    [ -z "${CATEGORY:-}" ] || [ "$CATEGORY" = "$CAT" ] || continue
+    CODE="$ROOT/categories/$CAT/platforms"
+    [ -d "$CODE/checks" ] || continue
+    OPTIONS=$(cat "$CODE/checks/export-options.txt" 2>/dev/null || true)
+    for platform in "$@"; do
+        case "$platform" in ios|react-native|flutter|android) ;; *) echo "unknown platform: $platform"; exit 2 ;; esac
+        [ -d "$CODE/checks/$platform" ] || continue
+        echo "== $CAT / $platform"
+        WORK="$ROOT/build/checks/$CAT/$platform"; mkdir -p "$WORK"
+        case "$platform" in
+            ios) check_ios ;;
+            react-native) check_react_native ;;
+            flutter) check_flutter ;;
+            android) check_android ;;
+        esac
+        case $? in
+            0) passed="$passed $CAT/$platform"; echo "ok: $CAT / $platform" ;;
+            2) skipped="$skipped $CAT/$platform"; echo "skipped: $CAT / $platform (toolchain not installed)" ;;
+            *) failed="$failed $CAT/$platform"; echo "FAILED: $CAT / $platform" ;;
+        esac
+    done
 done
 
 echo
 echo "passed:${passed:- none}"
 echo "skipped:${skipped:- none}"
 echo "failed:${failed:- none}"
-echo "Renders, where a platform produces one, are under build/checks/<platform>/."
+echo "Renders, where a platform produces one, are under build/checks/<category>/<platform>/."
 [ -z "$failed" ]
