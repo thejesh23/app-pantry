@@ -64,3 +64,16 @@ def load_tool(category, name):
     module = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(module)
     return module
+
+
+def walk_values(node, key):
+    """Yield the value of every `key` found anywhere inside a JSON structure."""
+    if isinstance(node, dict):
+        for name, value in node.items():
+            if name == key:
+                yield value
+            else:
+                yield from walk_values(value, key)
+    elif isinstance(node, list):
+        for item in node:
+            yield from walk_values(item, key)
