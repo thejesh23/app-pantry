@@ -19,11 +19,13 @@ def walk(pattern):
     """Yield repo files matching a glob such as '*.json', sorted.
 
     Hidden directories (.git, .scratch) and SKIP_DIRS are never entered, so
-    downloads under fetched/ and exports under build/ are not checked.
+    downloads under fetched/ and exports under build/ are not checked. Neither
+    is an example's assets/ folder, which holds a git-ignored export.
     """
     found = []
     for folder, dirs, files in os.walk(ROOT):
-        dirs[:] = [d for d in dirs if d not in SKIP_DIRS and not d.startswith(".")]
+        example = Path(folder).name == "example"
+        dirs[:] = [d for d in dirs if d not in SKIP_DIRS and not d.startswith(".") and not (example and d == "assets")]
         found += [Path(folder) / name for name in files if fnmatch.fnmatch(name, pattern)]
     return sorted(found)
 
