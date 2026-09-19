@@ -1,4 +1,4 @@
-.PHONY: validate badges index anatomy fetch export check-platforms
+.PHONY: validate badges index anatomy fetch export check-platforms new-category
 
 validate:
 	python3 scripts/validate.py
@@ -35,3 +35,9 @@ export:
 #   make check-platforms ONLY=android CATEGORY=fitness
 check-platforms:
 	CATEGORY=$(CATEGORY) scripts/check_platforms.sh $(ONLY)
+
+# Start a new category from templates/category/.
+#   make new-category NAME=recipes
+new-category:
+	@test -n "$(NAME)" || { echo "usage: make new-category NAME=recipes"; exit 1; }
+	python3 scripts/new_category.py $(NAME)
