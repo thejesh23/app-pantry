@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
-"""Run every check in scripts/checks/ and report all errors.
+"""Run every check and report all errors.
 
-Each check is a module with a run() function that returns a list of error
-strings. Add a rule by adding a file; nothing here needs to change.
+Shared checks live in scripts/checks/ and each category's own checks in
+categories/<category>/tools/checks/. A check is a module with a run()
+function that returns a list of error strings. Add a rule by adding a file;
+nothing here needs to change.
 """
 
 import importlib.util
