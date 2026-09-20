@@ -1,7 +1,8 @@
 # Android
 
-For Jetpack Compose apps. The export and the Kotlin in [android/](android/)
-are built and tested together by `make check-platforms ONLY=android`.
+For Jetpack Compose apps. The export and the Kotlin in
+[the fitness Android folder](../categories/fitness/platforms/android/) are built and tested together by
+`make check-platforms ONLY=android`.
 
 ## 1. Export
 
@@ -39,9 +40,10 @@ dependencies {
 }
 ```
 
-Copy `FitnessData.kt` and `MuscleMap.kt` from [android/](android/) and change
-the package name. A complete working set of build files, with the versions
-that were tested, is in [checks/android/](checks/android/).
+Copy `FitnessData.kt` and `MuscleMap.kt` from
+[the fitness Android folder](../categories/fitness/platforms/android/) and change the package name. A
+complete working set of build files, with the versions that were tested, is
+in [its check harness](../categories/fitness/platforms/checks/android/).
 
 ## 3. Load the data
 
@@ -154,14 +156,14 @@ val steps = exercise.translations[code]?.instructions ?: exercise.instructions
 ## How this was checked
 
 `make check-platforms ONLY=android` copies an export and the two Kotlin files
-into the small app in [checks/android/](checks/android/), then:
+into the small app in [the check harness](../categories/fitness/platforms/checks/android/), then:
 
 - builds a debug APK with Gradle, which compiles the Kotlin and links all 51
   drawables;
 - runs a unit test that decodes `fitness.json` and `muscle-map.json` with the
   models;
 - runs a Robolectric test that draws three icons and both muscle maps with
-  Compose and saves the image to `build/checks/android/app/build/render.png`.
+  Compose and saves the image to `build/checks/fitness/android/app/build/render.png`.
 
 Tested with Android Gradle Plugin 9.5.3, Kotlin 2.4.21, Compose BOM
 2026.11.01, compile SDK 37.2 and JDK 17. That Compose release needs compile
