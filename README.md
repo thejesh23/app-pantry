@@ -34,18 +34,23 @@ may not be reused from it.
 ## Layout
 
 ```
-categories/<category>/data/           JSON datasets
-categories/<category>/visuals/        SVG icons, illustrations, badges
-categories/<category>/manifest.json   generated index of the category
-categories/<category>/preview.html    generated contact sheet of the visuals
-categories/<category>/catalog/        generated Markdown pages of the data
-categories/<category>/BLUEPRINT.md    what an app of this kind needs
-schema/                               JSON Schemas for the data files
+categories/<category>/                one self-contained category:
+  category.json                         what it is and how its files link
+  data/  schema/  visuals/              JSON, its schemas, SVG artwork
+  tools/                                checks and generators only it needs
+  platforms/                            its reference code per platform
+  BLUEPRINT.md                          what an app of this kind needs
+  manifest.json  preview.html  catalog/ generated index, contact sheet, pages
+templates/category/                   the starting point for a new category
+schema/                               schemas shared by every category
 scripts/                              validation, generators, fetch and export
+platforms/                            a guide per platform, and shared code
 third_party/                          files copied from other open projects
 upstreams/                            registry of those projects and checksums
-platforms/                            a guide and reference code per platform
 ```
+
+Every category has the same shape and the shared scripts treat them all
+alike. [categories/README.md](categories/README.md) is the full contract.
 
 ## Using it
 
@@ -74,21 +79,26 @@ make badges     # rebuild badges from achievements.json
 make index      # rebuild manifest.json, preview.html and the catalogue
 make anatomy    # rebuild the anatomical muscle maps
 make fetch      # download the large third-party files into fetched/
-make export PLATFORM=...   # package the assets for one platform
+make export PLATFORM=...   # package a category for one platform
 make check-platforms       # build and test the reference code (needs the toolchains)
+make new-category NAME=... # start a new category from the template
 ```
 
 The checks need only Python 3.9 or newer, with no packages to install. They
-cover JSON syntax, schemas, unique ids, every cross-reference between files,
-SVG safety and icon rules, third-party licences and pins, that generated files
-are up to date, and that every platform export runs.
+cover JSON syntax, schemas, unique ids, every link a category declares
+between its files, SVG safety and icon rules, third-party licences and pins,
+documentation links, that generated files are up to date, that every platform
+export runs, and that a brand-new category made from the template passes all
+of it on its own.
 
 ## Status
 
 Fitness has data, visuals, an app blueprint and platform guides. The
 reference code is built and tested for web, iOS, Android and Flutter, and
 type-checked for React Native (`make check-platforms`). None of it has run on
-a phone or emulator. Next: design tokens, copy and audio, and more categories.
+a phone or emulator. The tooling is category-neutral and tested that way, so
+the next category starts with `make new-category`. Also next: design tokens,
+copy and audio.
 
 ## Licence
 
