@@ -22,8 +22,9 @@ build/ios/
 1. Drag `Fitness.xcassets` and the `Data` folder into the project navigator.
    Tick your app target. For `Data`, choose "Create groups" so both files end
    up at the top level of the bundle.
-2. Copy `FitnessData.swift` and `MuscleMapView.swift` from [ios/](ios/) into
-   the project.
+2. Copy `FitnessData.swift` and `MuscleMapView.swift` from
+   [the fitness iOS folder](../categories/fitness/platforms/ios/) and `AssetSupport.swift` from
+   [platforms/ios/](ios/) into the project.
 
 No packages are needed.
 
@@ -139,5 +140,5 @@ let steps = exercise.translations?[code]?.instructions ?? exercise.instructions
 iOS 17 (85 named images, no warnings, icons in template mode with vector data
 preserved), then compiles the two Swift files with Swift 6 and runs them
 against a real export: the models decode every exercise and workout, and
-`MuscleMapView` is rendered to `build/checks/ios/render.png`. The code runs as
+`MuscleMapView` is rendered to `build/checks/fitness/ios/render.png`. The code runs as
 a macOS command-line program there, not inside an iOS app on a device.
