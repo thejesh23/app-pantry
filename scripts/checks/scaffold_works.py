@@ -26,8 +26,8 @@ def validate(copy, mode):
     result = subprocess.run([sys.executable, str(copy / "scripts" / "validate.py")], capture_output=True, text=True, env=env)
     if result.returncode == 0:
         return []
-    lines = [line for line in (result.stdout + result.stderr).splitlines() if line.strip()]
-    return lines[:6] or ["validator failed with no output"]
+    lines = [line for line in (result.stdout + result.stderr).splitlines() if line.startswith("[")]
+    return lines or ["validator failed with no error lines"]
 
 
 def run():
@@ -37,16 +37,27 @@ def run():
     with tempfile.TemporaryDirectory() as folder:
         copy = Path(folder) / "repo"
         shutil.copytree(ROOT, copy, ignore=SKIP)
+        already = None  # errors the repo has without the new category, found only if needed
+
+        def new_errors(lines):
+            """Drop errors the repo already has: their own checks report those."""
+            nonlocal already
+            if lines and already is None:
+                plain = Path(folder) / "plain"
+                shutil.copytree(ROOT, plain, ignore=SKIP)
+                already = set(validate(plain, "beside"))
+            return [line for line in lines if line not in (already or set())][:6]
+
         made = subprocess.run([sys.executable, str(copy / "scripts" / "new_category.py"), NAME], capture_output=True, text=True)
         if made.returncode != 0:
             return [f"scripts/new_category.py failed: {(made.stderr or made.stdout).strip()[:300]}"]
 
-        errors += [f"new category beside the existing ones: {line}" for line in validate(copy, "beside")]
+        errors += [f"new category beside the existing ones: {line}" for line in new_errors(validate(copy, "beside"))]
 
         for other in sorted((copy / "categories").iterdir()):
             if other.is_dir() and other.name != NAME:
                 shutil.rmtree(other)
-        errors += [f"new category on its own: {line}" for line in validate(copy, "alone")]
+        errors += [f"new category on its own: {line}" for line in new_errors(validate(copy, "alone"))]
 
         # With one category, the export must not need --category.
         exported = subprocess.run(
