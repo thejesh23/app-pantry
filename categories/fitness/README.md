@@ -10,7 +10,8 @@ training programs, the reference tables they depend on, and matching artwork.
 - [BLUEPRINT.md](BLUEPRINT.md) describes the app around the assets: screens,
   the data your app stores, and the rules that connect them.
 - [platforms/](../../platforms/) has a guide and an export for web, iOS,
-  Android, Flutter and React Native.
+  Android, Flutter and React Native. The fitness code those guides use is in
+  [platforms/](platforms/) here.
 
 Ids are stable kebab-case strings. Store ids in your app, not names, so you
 can localise names later.
@@ -32,7 +33,9 @@ can localise names later.
 | `data/met-values.json` | MET values and the formula for estimating calories burned |
 | `data/barbell-loading.json` | Bar weights and plate sizes for a plate calculator |
 
-Every file is checked against a schema in [`schema/`](../../schema/).
+Every file is checked against a schema in [schema/](schema/). The links
+between files are declared in [category.json](category.json), and the rules
+too specific for that are in [tools/checks/](tools/checks/).
 
 ### An exercise
 
