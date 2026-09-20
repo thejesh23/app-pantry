@@ -1,6 +1,9 @@
 # Platforms
 
-How to turn a category's assets into a working app on each platform.
+How to turn a category's assets into a working app on each platform. The
+steps are the same for every category. The guides use fitness as the worked
+example; each category's own code is in `categories/<category>/platforms/`,
+and code any category can use is here in `platforms/<platform>/`.
 
 Every guide starts the same way: run the export for your platform, copy the
 output into your project, then use the reference code in this folder to load
@@ -8,16 +11,17 @@ the data and draw the artwork.
 
 ```
 make export PLATFORM=web            # or ios, android, flutter, react-native
+make export PLATFORM=web CATEGORY=fitness   # once there is more than one category
 ```
 
 The output lands in `build/<platform>/`, which git ignores.
 
 | Guide | Export gives you | Reference code | Checked how |
 |-------|------------------|----------------|-------------|
-| [web.md](web.md) | `data/`, `svg/`, an `icons.svg` sprite | [web/example/](web/example/), a runnable exercise browser | Run in a browser |
-| [ios.md](ios.md) | `Fitness.xcassets`, `Data/` | [ios/](ios/), Swift models and a SwiftUI muscle map | Catalogue compiled with `actool`; Swift compiled and run against a real export |
-| [android.md](android.md) | `res/drawable/` vector drawables, `assets/` | [android/](android/), Kotlin models and a Compose muscle map | Built into an APK with Gradle; models and drawing tested off-device |
-| [hybrid.md](hybrid.md) | Flutter: `assets/` and a pubspec snippet. React Native: `data/`, `svg/`, `icons.json` | [flutter/](flutter/), [react-native/](react-native/) | Flutter: analysed and run in a widget test. React Native: **type-checked only**, not run |
+| [web.md](web.md) | `data/`, `svg/`, an `icons.svg` sprite | [web/example/](../categories/fitness/platforms/web/example/), a runnable exercise browser | Run in a browser |
+| [ios.md](ios.md) | `Fitness.xcassets`, `Data/` | [ios/](../categories/fitness/platforms/ios/), Swift models and a SwiftUI muscle map | Catalogue compiled with `actool`; Swift compiled and run against a real export |
+| [android.md](android.md) | `res/drawable/` vector drawables, `assets/` | [android/](../categories/fitness/platforms/android/), Kotlin models and a Compose muscle map | Built into an APK with Gradle; models and drawing tested off-device |
+| [hybrid.md](hybrid.md) | Flutter: `assets/` and a pubspec snippet. React Native: `data/`, `svg/`, `icons.json` | [flutter/](../categories/fitness/platforms/flutter/), [react-native/](../categories/fitness/platforms/react-native/) | Flutter: analysed and run in a widget test. React Native: **type-checked only**, not run |
 
 Before writing screens, read the category's blueprint, which says what a
 complete app needs beyond these assets:
@@ -25,18 +29,22 @@ complete app needs beyond these assets:
 
 `make check-platforms` repeats all of those checks: it exports the assets,
 drops the reference code into the small harness projects in
-[checks/](checks/), and builds and tests each one. Platforms whose tools are
+[each category's platforms/checks/](../categories/fitness/platforms/checks/), and builds and tests each
+one ([how](checks/README.md)). Platforms whose tools are
 not installed are skipped. Nothing has been run on a phone or emulator.
 
 ## What every export contains
 
 | File | What it is |
 |------|------------|
-| `fitness.json` | The whole category in one file: `exercises`, `workouts`, `programs`, `muscles`, `equipment`, `achievements` and the lookup tables. One key per file in `data/`, hyphens turned into underscores. |
-| `muscle-map.json` | The front and back body maps as path data, for platforms that have to draw them. |
+| `<category>.json` | The whole category in one file. One key per file or folder in `data/`, hyphens turned into underscores. For fitness: `exercises`, `workouts`, `programs`, `muscles`, `equipment`, `achievements` and the lookup tables. |
+| `muscle-map.json` | Fitness only: the front and back body maps as path data, for platforms that have to draw them. |
 | `NOTICES.md` | The licence notices your app must carry for what this export includes. With the default options there are none. |
 
-## Options
+## Fitness options
+
+A category can add export options of its own. These are the fitness ones;
+`python3 scripts/export.py --category fitness --help` lists them.
 
 | Option | Adds | Licence | Needs first |
 |--------|------|---------|-------------|
@@ -85,5 +93,11 @@ or `hair`), an `id` for muscles, and path data `d` that uses only absolute
 ## Adding a platform
 
 Add a function to `scripts/export.py`, register it in `EXPORTERS`, and
-`scripts/checks/export_runs.py` will start running it. Write the guide last,
-from a real export.
+`scripts/checks/export_runs.py` will start running it for every category.
+Write the guide last, from a real export.
+
+## Adding a category
+
+Nothing here changes. The export already works for it. Its reference code and
+harness go in `categories/<category>/platforms/`:
+[categories/README.md](../categories/README.md).
