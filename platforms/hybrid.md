@@ -1,9 +1,10 @@
 # Hybrid: Flutter and React Native
 
 One export per framework, each shaped for how that framework loads assets.
-The Dart in [flutter/](flutter/) is analysed and run in a widget test. The
-TypeScript in [react-native/](react-native/) is type-checked, but not run in
-an app.
+The Dart in [the fitness Flutter folder](../categories/fitness/platforms/flutter/) is analysed and run in
+a widget test. The TypeScript in
+[the fitness React Native folder](../categories/fitness/platforms/react-native/) is type-checked, but not
+run in an app.
 
 If your hybrid app is a web view (Capacitor, Ionic, Tauri), follow
 [web.md](web.md) instead: it is a web page.
@@ -36,7 +37,8 @@ include sub-folders automatically, which is why every folder is listed.
 flutter pub add flutter_svg path_drawing
 ```
 
-Copy [flutter/fitness_assets.dart](flutter/fitness_assets.dart) into `lib/`.
+Copy [fitness_assets.dart](../categories/fitness/platforms/flutter/fitness_assets.dart) and the shared
+[asset_icon.dart](flutter/asset_icon.dart) into `lib/`.
 
 ### Use
 
@@ -92,8 +94,8 @@ npm install react-native-svg
 ```
 
 With Expo, use `npx expo install react-native-svg`. Copy
-[react-native/FitnessAssets.tsx](react-native/FitnessAssets.tsx) next to the
-`fitness/` folder, and make sure `resolveJsonModule` is on in `tsconfig.json`.
+[FitnessAssets.tsx](../categories/fitness/platforms/react-native/FitnessAssets.tsx) and the shared
+[AssetIcon.tsx](react-native/AssetIcon.tsx) next to the `fitness/` folder, and make sure `resolveJsonModule` is on in `tsconfig.json`.
 
 ### Use
 
@@ -146,7 +148,7 @@ SVGs are well formed, every exercise is present.
 and `fitness_assets.dart` go into a fresh project with the pubspec snippet
 pasted in. `flutter analyze` reports no issues, and a widget test loads the
 data from the asset bundle, builds three tinted icons, a badge and both muscle
-maps, and saves the frame to `build/checks/flutter/render.png`. Text inside
+maps, and saves the frame to `build/checks/fitness/flutter/render.png`. Text inside
 badges cannot be judged there, because Flutter tests draw all text as boxes.
 Nothing ran on a device.
 
