@@ -1,0 +1,18 @@
+{
+  "units": [
+    {"id": "time", "name": "time", "plural": "times"},
+    {"id": "glass", "name": "glass", "plural": "glasses"},
+    {"id": "cup", "name": "cup", "plural": "cups"},
+    {"id": "serving", "name": "serving", "plural": "servings"},
+    {"id": "page", "name": "page", "plural": "pages"},
+    {"id": "word", "name": "word", "plural": "words"},
+    {"id": "step", "name": "step", "plural": "steps"},
+    {"id": "kilometre", "name": "kilometre", "plural": "kilometres"},
+    {"id": "rep", "name": "rep", "plural": "reps"},
+    {"id": "hour", "name": "hour", "plural": "hours"},
+    {"id": "drink", "name": "drink", "plural": "drinks"},
+    {"id": "cigarette", "name": "cigarette", "plural": "cigarettes"},
+    {"id": "task", "name": "task", "plural": "tasks"},
+    {"id": "person", "name": "person", "plural": "people"}
+  ]
+}

@@ -4,6 +4,7 @@
   "counts": {
     "items": 1,
     "tags": 2,
+    "units": 14,
     "visuals": {
       "icons": 2,
       "illustrations": 1
@@ -30,6 +31,12 @@
       "path": "data/tags.json",
       "collections": {
         "tags": 2
+      }
+    },
+    {
+      "path": "data/units.json",
+      "collections": {
+        "units": 14
       }
     }
   ],
