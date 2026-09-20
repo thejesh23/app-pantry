@@ -11,6 +11,16 @@
   },
   "data_files": [
     {
+      "path": "data/habit-options.json",
+      "collections": {
+        "kinds": 2,
+        "tracking_types": 3,
+        "frequencies": 4,
+        "times_of_day": 4,
+        "difficulties": 3
+      }
+    },
+    {
       "path": "data/items/first-item.json",
       "collections": {
         "tags": 1

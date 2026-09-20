@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Habit options",
+  "description": "The vocabularies habits use: kind, tracking type, frequency, time of day and difficulty.",
+  "type": "object",
+  "required": ["kinds", "tracking_types", "frequencies", "times_of_day", "difficulties"],
+  "additionalProperties": false,
+  "properties": {
+    "kinds": {"$ref": "#/$defs/options"},
+    "tracking_types": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "description", "fields"],
+        "additionalProperties": false,
+        "properties": {
+          "id": {"$ref": "#/$defs/id"},
+          "name": {"type": "string", "minLength": 1},
+          "description": {"type": "string", "minLength": 1},
+          "fields": {"type": "array", "uniqueItems": true, "items": {"enum": ["value", "minutes"]}}
+        }
+      }
+    },
+    "frequencies": {"$ref": "#/$defs/options"},
+    "times_of_day": {"$ref": "#/$defs/options"},
+    "difficulties": {"$ref": "#/$defs/options"}
+  },
+  "$defs": {
+    "id": {"type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"},
+    "options": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "description"],
+        "additionalProperties": false,
+        "properties": {
+          "id": {"$ref": "#/$defs/id"},
+          "name": {"type": "string", "minLength": 1},
+          "description": {"type": "string", "minLength": 1}
+        }
+      }
+    }
+  }
+}

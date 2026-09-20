@@ -1,0 +1,28 @@
+{
+  "kinds": [
+    {"id": "build", "name": "Build", "description": "Something to do more often. A day counts when the target is reached."},
+    {"id": "quit", "name": "Quit", "description": "Something to do less or stop. A day counts when you stayed at or under the limit."}
+  ],
+  "tracking_types": [
+    {"id": "check", "name": "Done or not", "description": "One tap marks the day as done.", "fields": []},
+    {"id": "count", "name": "Count", "description": "Log a number towards a target, in the habit's unit.", "fields": ["value"]},
+    {"id": "duration", "name": "Time", "description": "Log minutes towards a target.", "fields": ["minutes"]}
+  ],
+  "frequencies": [
+    {"id": "daily", "name": "Every day", "description": "Due every day of the week."},
+    {"id": "weekdays", "name": "Weekdays", "description": "Due Monday to Friday. Weekends never break the streak."},
+    {"id": "times-per-week", "name": "Several times a week", "description": "Due a set number of times each week, on any days."},
+    {"id": "weekly", "name": "Once a week", "description": "Due once each week, on any day."}
+  ],
+  "times_of_day": [
+    {"id": "morning", "name": "Morning", "description": "From waking until noon."},
+    {"id": "afternoon", "name": "Afternoon", "description": "From noon until early evening."},
+    {"id": "evening", "name": "Evening", "description": "From early evening until bed."},
+    {"id": "anytime", "name": "Any time", "description": "No fixed part of the day."}
+  ],
+  "difficulties": [
+    {"id": "easy", "name": "Easy", "description": "Takes a couple of minutes and little willpower."},
+    {"id": "medium", "name": "Medium", "description": "Needs some planning or ten minutes or more."},
+    {"id": "hard", "name": "Hard", "description": "Demands real effort or goes against a strong urge."}
+  ]
+}
