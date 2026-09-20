@@ -2,7 +2,8 @@
 
 Exports each category for each platform into a temporary folder and checks
 that the JSON parses, the Android drawables and SVGs are well-formed XML,
-every collection made it into the bundle at full size, and NOTICES.md exists.
+every collection made it into the default bundle at full size, and NOTICES.md
+exists.
 A category's export hook can ask for more runs (VARIANTS) and more assertions
 (check_export). Options that need downloads are not exercised here.
 """
@@ -38,7 +39,7 @@ def run():
                     except Exception as error:  # report which export broke, not a traceback
                         errors.append(f"{where}: {type(error).__name__}: {error}")
                         continue
-                    for key, expected in counts.items():
+                    for key, expected in counts.items() if not options else ():  # an option may filter the data
                         value = bundle.get(key)
                         size = len(value[key]) if isinstance(value, dict) else len(value) if isinstance(value, list) else None
                         if size != expected:
