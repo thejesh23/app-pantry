@@ -28,6 +28,12 @@
       }
     },
     {
+      "path": "data/palette.json",
+      "collections": {
+        "colors": 12
+      }
+    },
+    {
       "path": "data/tags.json",
       "collections": {
         "tags": 2
