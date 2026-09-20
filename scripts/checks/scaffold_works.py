@@ -20,9 +20,9 @@ SKIP = shutil.ignore_patterns(".git", "fetched", "build", "node_modules", "__pyc
 NAME = "scaffold-check"
 
 
-def validate(copy):
+def validate(copy, mode):
     """Run the copy's own validator. Returns its error lines, or [] if it passed."""
-    env = dict(os.environ, APP_ASSETS_NESTED="1")
+    env = dict(os.environ, APP_ASSETS_NESTED=mode)
     result = subprocess.run([sys.executable, str(copy / "scripts" / "validate.py")], capture_output=True, text=True, env=env)
     if result.returncode == 0:
         return []
@@ -41,12 +41,12 @@ def run():
         if made.returncode != 0:
             return [f"scripts/new_category.py failed: {(made.stderr or made.stdout).strip()[:300]}"]
 
-        errors += [f"new category beside the existing ones: {line}" for line in validate(copy)]
+        errors += [f"new category beside the existing ones: {line}" for line in validate(copy, "beside")]
 
         for other in sorted((copy / "categories").iterdir()):
             if other.is_dir() and other.name != NAME:
                 shutil.rmtree(other)
-        errors += [f"new category on its own: {line}" for line in validate(copy)]
+        errors += [f"new category on its own: {line}" for line in validate(copy, "alone")]
 
         # With one category, the export must not need --category.
         exported = subprocess.run(
