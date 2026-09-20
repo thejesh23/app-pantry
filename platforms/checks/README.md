@@ -1,26 +1,32 @@
 # Platform checks
 
-Small harness projects that prove the reference code in `platforms/` builds
-and works against a real export. Run them with:
+`make check-platforms` proves that each category's platform reference code
+builds and works against a real export.
 
 ```
-make check-platforms              # every platform whose tools are installed
-make check-platforms ONLY=flutter
+make check-platforms                                # every platform, every category
+make check-platforms ONLY=flutter CATEGORY=fitness
 ```
 
-Each run exports the assets with every option on (anatomical map, photos,
-animations, Hindi translations), so `make fetch` must have been run once. Work happens in
-`build/checks/<platform>/`, which git ignores.
+A category takes part by having small harness projects in
+`categories/<category>/platforms/checks/<platform>/`. For each one the script
+exports the category with the options in `checks/export-options.txt`, puts
+the category's code from `platforms/<platform>/` and the shared code from
+this folder's siblings (`platforms/ios/`, `platforms/flutter/`, ...) next to
+the harness, and builds and tests the result in
+`build/checks/<category>/<platform>/`, which git ignores. Options that need
+downloads need `make fetch` to have been run once.
 
-| Folder | What it adds around the reference code | What the run does |
-|--------|----------------------------------------|-------------------|
-| `ios/` | A command-line `main.swift` | Compiles the asset catalogue with `actool`, compiles the Swift, decodes the export, renders the muscle map to `render.png` |
-| `android/` | A one-activity Compose app and two tests | Gradle builds a debug APK, a unit test decodes the export, a Robolectric test renders icons and maps to `app/build/render.png` |
-| `flutter/` | A `main.dart` and a widget test | `flutter create`, paste the pubspec snippet, `flutter analyze`, `flutter test`, which saves `render.png` |
-| `react-native/` | An `App.tsx` and a `tsconfig.json` | `npm install` the types, then a strict `tsc` type-check. Nothing is rendered |
+| Harness folder | What the harness holds | What the run does |
+|----------------|------------------------|-------------------|
+| `ios/` | A command-line `main.swift` | Compiles the asset catalogue with `actool`, compiles all the Swift together, runs it with the export folder and a path for `render.png` |
+| `android/` | A Gradle project with one Compose activity and unit tests | Copies the export into `res/` and `assets/` and the Kotlin beside the activity, then builds a debug APK and runs the tests |
+| `flutter/` | A `main.dart` and `*_test.dart` files | `flutter create`, pastes the pubspec snippet, `flutter analyze`, `flutter test` |
+| `react-native/` | `.tsx` files and a `tsconfig.json` | `npm install` the types, then a strict `tsc` type-check. Nothing is rendered |
 
 The harness files use the snippets from the guides, so a guide that stops
-compiling shows up here.
+compiling shows up here. [The fitness harnesses](../../categories/fitness/platforms/checks/)
+are the worked example.
 
 ## Tools
 
