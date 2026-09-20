@@ -7,6 +7,7 @@ outside it knows its name. The shared scripts treat every category the same.
 | Category | For |
 |----------|-----|
 | [fitness](fitness/) | Workout trackers, exercise libraries, training plans |
+| [habits](habits/) | Habit trackers, routine builders and streak apps |
 
 ## Starting a category
 
