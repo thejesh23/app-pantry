@@ -1,0 +1,21 @@
+{
+  "id": "habits",
+  "name": "Habits",
+  "summary": "Habit trackers, routine builders and streak apps",
+  "references": [
+    {
+      "from": "items/*.json:tags[]",
+      "to": [
+        "tags.json:tags[].id"
+      ]
+    }
+  ],
+  "named_after": [
+    {
+      "files": "visuals/icons/tags/*.svg",
+      "ids": [
+        "tags.json:tags[].id"
+      ]
+    }
+  ]
+}
