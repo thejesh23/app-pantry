@@ -293,5 +293,5 @@ async function start() {
 start().catch((error) => {
   const box = $("error");
   box.hidden = false;
-  box.textContent = `Could not load the assets (${error.message}). Run "make export PLATFORM=web" and copy build/web to platforms/web/example/assets.`;
+  box.textContent = `Could not load the assets (${error.message}). Run "make export PLATFORM=web" and copy build/web to the assets folder next to this page.`;
 });
