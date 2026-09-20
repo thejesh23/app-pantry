@@ -7,18 +7,25 @@ an export and a guide per platform under `platforms/`. The first category is
 ## Rules
 
 - Run `make validate` before every commit. It must pass with no errors.
+- A category is self-contained and nothing shared may name one. Fitness logic
+  lives in `categories/fitness/` (`schema/`, `tools/`, `platforms/`); code in
+  `scripts/`, `schema/` and `platforms/` must work for any category.
+  `make validate` proves it by building a category from `templates/category/`
+  and running every check with the other categories deleted.
 - The JSON and SVG files are the source of truth. Generated files are
   rebuilt by scripts, never edited by hand: `make badges` after changing
   `achievements.json`, then `make index` after changing any data or visual
   (it rebuilds `manifest.json`, `preview.html` and `catalog/`), and
   `make anatomy` after changing `muscles.json` names or the MuscleMap paths.
   A data change and its regenerated files go in the same commit.
-- A check is one file in `scripts/checks/` with a `run()` that returns error
-  strings. Add a rule by adding a file.
+- Declare links between a category's files in its `category.json`
+  (`references`, `named_after`, `one_each`). Write a check only for rules that
+  cannot be declared: one file in `categories/<category>/tools/checks/` with
+  `run(category)`, or in `scripts/checks/` with `run()` if it applies to every
+  category. Both return error strings.
 - Scripts use the Python standard library only (system Python is 3.9).
 - Ids are lowercase kebab-case and never change once added. Apps store them.
-- Every reference must resolve: an exercise's muscles and equipment must exist
-  in the taxonomy files, a workout's exercises must exist, and so on.
+- Every data file needs a schema in its category's `schema/` folder.
 - Never add a file under `third_party/` without a `SOURCES.yaml` entry and its
   licence text in `LICENSES/`. Only take CC0, Unlicense, MIT, ISC, BSD or
   Apache-2.0 material. No copyleft, no "free for personal use".
@@ -31,19 +38,22 @@ an export and a guide per platform under `platforms/`. The first category is
 - Original assets are CC0. Don't trace or copy artwork or text from other
   projects into `categories/`. Anything derived from third-party work stays
   under `third_party/`.
-- After changing anything in `platforms/` or `scripts/export.py`, run
-  `make check-platforms`. It builds and tests the reference code for iOS,
-  Android, Flutter and React Native against a real export (toolchains on this
-  Mac: Xcode, Node, Flutter and JDK 17 via Homebrew, Android SDK at
-  `/opt/homebrew/share/android-commandlinetools`).
+- Icons are 24x24, drawn with `currentColor`, no hard-coded colours.
+- After changing anything under a `platforms/` folder or `scripts/export.py`,
+  run `make check-platforms`. It builds and tests each category's reference
+  code for iOS, Android, Flutter and React Native against a real export
+  (toolchains on this Mac: Xcode, Node, Flutter and JDK 17 via Homebrew,
+  Android SDK at `/opt/homebrew/share/android-commandlinetools`).
 - Say exactly how far each platform's code was checked, in the file header and
   in its guide: built, tested, type-checked only, or not run on a device.
   Don't upgrade a claim without running the check that backs it.
-- Icons are 24x24, drawn with `currentColor`, no hard-coded colours.
 - Keep commits small: one data file, one icon batch or one rule per commit.
+  Stage explicit paths, and when a commit moves a file, check the commit
+  contains every file that depends on the move.
 
 ## Adding a category
 
-Create `categories/<name>/` with `data/` and `visuals/`. Reuse the existing
-schemas where the shape fits and add new ones under `schema/` where it
-doesn't.
+`make new-category NAME=<id>` copies `templates/category/` and builds its
+index, so it passes `make validate` at once. Replace the starter content from
+there. `categories/README.md` is the contract: what each folder is for, the
+`category.json` fields, and the hooks a category's `tools/` may provide.
