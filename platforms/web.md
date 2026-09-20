@@ -24,13 +24,13 @@ Copy the folder into your site's static files.
 
 ## 2. Run the example
 
-[web/example/](web/example/) is a small exercise browser: search, filter by
+[web/example/](../categories/fitness/platforms/web/example/) is a small exercise browser: search, filter by
 muscle group and by home-friendly equipment, see the worked muscles
 highlighted, read a workout.
 
 ```
-python3 scripts/export.py --platform web --out platforms/web/example/assets
-python3 -m http.server --directory platforms/web/example
+python3 scripts/export.py --platform web --out categories/fitness/platforms/web/example/assets
+python3 -m http.server --directory categories/fitness/platforms/web/example
 ```
 
 Then open http://localhost:8000. It has to be served: browsers block `fetch`
@@ -109,7 +109,7 @@ Open Exercise Figures. An `<img>` plays them:
 
 An `<img>` cannot be paused, and a loop nobody can stop is an accessibility
 failure. The example's `animation()` in
-[web/example/app.js](web/example/app.js) handles both cases: a Stop button
+[web/example/app.js](../categories/fitness/platforms/web/example/app.js) handles both cases: a Stop button
 swaps the animation for a still, and people who have asked their system for
 reduced motion start on the still.
 
