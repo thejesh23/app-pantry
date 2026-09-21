@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Routine",
+  "description": "A set of habits done together, in order. One file per routine in data/routines/.",
+  "type": "object",
+  "required": ["id", "name", "description", "time_of_day", "minutes", "items"],
+  "additionalProperties": false,
+  "properties": {
+    "id": {"$ref": "#/$defs/id"},
+    "name": {"type": "string", "minLength": 1, "maxLength": 40},
+    "description": {"type": "string", "minLength": 10, "maxLength": 160},
+    "time_of_day": {"$ref": "#/$defs/id"},
+    "minutes": {"type": "integer", "minimum": 1},
+    "items": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "object",
+        "required": ["habit"],
+        "additionalProperties": false,
+        "properties": {
+          "habit": {"$ref": "#/$defs/id"},
+          "note": {"type": "string", "minLength": 5, "maxLength": 100}
+        }
+      }
+    }
+  },
+  "$defs": {
+    "id": {"type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"}
+  }
+}
