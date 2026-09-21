@@ -3,7 +3,7 @@
   "generated_by": "scripts/build_index.py",
   "counts": {
     "habits": 80,
-    "routines": 3,
+    "routines": 4,
     "areas": 10,
     "units": 14,
     "visuals": {}
@@ -101,6 +101,12 @@
       "path": "data/routines/evening-wind-down.json",
       "collections": {
         "items": 6
+      }
+    },
+    {
+      "path": "data/routines/healthy-basics.json",
+      "collections": {
+        "items": 5
       }
     },
     {

@@ -1,0 +1,24 @@
+{
+  "id": "healthy-basics",
+  "name": "Healthy basics",
+  "description": "The handful of habits that do the most for how you feel day to day.",
+  "time_of_day": "anytime",
+  "minutes": 30,
+  "items": [
+    {
+      "habit": "drink-water"
+    },
+    {
+      "habit": "eat-fruit"
+    },
+    {
+      "habit": "eat-vegetables"
+    },
+    {
+      "habit": "walk"
+    },
+    {
+      "habit": "sleep-eight-hours"
+    }
+  ]
+}
