@@ -1,0 +1,24 @@
+{
+  "id": "weekly-reset",
+  "name": "Weekly reset",
+  "description": "An hour at the weekend that clears the decks for the week ahead.",
+  "time_of_day": "anytime",
+  "minutes": 60,
+  "items": [
+    {
+      "habit": "weekly-review"
+    },
+    {
+      "habit": "review-budget"
+    },
+    {
+      "habit": "do-laundry"
+    },
+    {
+      "habit": "clean-one-area"
+    },
+    {
+      "habit": "check-on-family"
+    }
+  ]
+}
