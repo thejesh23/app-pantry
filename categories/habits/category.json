@@ -50,6 +50,18 @@
       "to": [
         "units.json:units[].id"
       ]
+    },
+    {
+      "from": "routines/*.json:items[].habit",
+      "to": [
+        "habits/*.json:habits[].id"
+      ]
+    },
+    {
+      "from": "routines/*.json:time_of_day",
+      "to": [
+        "habit-options.json:times_of_day[].id"
+      ]
     }
   ]
 }

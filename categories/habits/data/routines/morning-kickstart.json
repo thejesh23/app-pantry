@@ -1,0 +1,25 @@
+{
+  "id": "morning-kickstart",
+  "name": "Morning kickstart",
+  "description": "Five small things that set up the day before it gets busy.",
+  "time_of_day": "morning",
+  "minutes": 25,
+  "items": [
+    {
+      "habit": "make-your-bed"
+    },
+    {
+      "habit": "drink-water",
+      "note": "One glass now counts towards the day's eight."
+    },
+    {
+      "habit": "morning-stretch"
+    },
+    {
+      "habit": "morning-daylight"
+    },
+    {
+      "habit": "plan-the-day"
+    }
+  ]
+}
