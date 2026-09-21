@@ -2,7 +2,7 @@
   "category": "habits",
   "generated_by": "scripts/build_index.py",
   "counts": {
-    "habits": 72,
+    "habits": 80,
     "areas": 10,
     "units": 14,
     "visuals": {}
@@ -26,6 +26,12 @@
     },
     {
       "path": "data/habits/connection.json",
+      "collections": {
+        "habits": 8
+      }
+    },
+    {
+      "path": "data/habits/digital-balance.json",
       "collections": {
         "habits": 8
       }

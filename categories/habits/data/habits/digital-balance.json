@@ -1,0 +1,162 @@
+{
+  "area": "digital-balance",
+  "name": "Digital balance",
+  "habits": [
+    {
+      "id": "phone-free-morning",
+      "name": "Phone-free morning",
+      "description": "Leave your phone alone for the first thirty minutes of the day.",
+      "area": "digital-balance",
+      "kind": "quit",
+      "tracking": "check",
+      "frequency": "daily",
+      "time_of_day": "morning",
+      "difficulty": "hard",
+      "icon": "phone-off",
+      "cue": "When I wake up",
+      "tiny_version": "Wait five minutes before picking up your phone.",
+      "why": "Starting with your own thoughts instead of other people's sets a calmer day.",
+      "tips": [
+        "Use a separate alarm clock.",
+        "Decide what you will do instead: stretch, shower, breakfast."
+      ]
+    },
+    {
+      "id": "limit-social-media",
+      "name": "Limit social media",
+      "description": "Keep social media under thirty minutes a day.",
+      "area": "digital-balance",
+      "kind": "quit",
+      "tracking": "duration",
+      "target": 30,
+      "frequency": "daily",
+      "time_of_day": "anytime",
+      "difficulty": "hard",
+      "icon": "phone-off",
+      "cue": "When I open a social app",
+      "tiny_version": "Close the app once when you notice you are scrolling.",
+      "why": "A limit turns endless scrolling back into something you choose.",
+      "tips": [
+        "Set an app timer on your phone.",
+        "Move the apps off your home screen."
+      ]
+    },
+    {
+      "id": "no-phone-at-meals",
+      "name": "No phone at meals",
+      "description": "Keep your phone off the table while you eat.",
+      "area": "digital-balance",
+      "kind": "quit",
+      "tracking": "check",
+      "frequency": "daily",
+      "time_of_day": "anytime",
+      "difficulty": "medium",
+      "icon": "phone-off",
+      "cue": "When I sit down to eat",
+      "tiny_version": "Put the phone in your pocket for one meal.",
+      "why": "Meals without a screen are more enjoyable and you notice when you are full.",
+      "tips": [
+        "Leave it in another room.",
+        "Agree the rule with the people you eat with."
+      ]
+    },
+    {
+      "id": "notifications-off",
+      "name": "Quiet notifications",
+      "description": "Keep notifications silenced during focused hours.",
+      "area": "digital-balance",
+      "kind": "build",
+      "tracking": "check",
+      "frequency": "weekdays",
+      "time_of_day": "morning",
+      "difficulty": "easy",
+      "icon": "bell-off",
+      "cue": "When I start work",
+      "tiny_version": "Mute one noisy app.",
+      "why": "Every ping costs minutes of attention, even when you ignore it.",
+      "tips": [
+        "Allow calls from a few people so you can relax about missing something.",
+        "Turn off badges as well as sounds."
+      ]
+    },
+    {
+      "id": "screen-free-hour",
+      "name": "Screen-free hour",
+      "description": "Spend one waking hour with no screens at all.",
+      "area": "digital-balance",
+      "kind": "build",
+      "tracking": "duration",
+      "target": 60,
+      "frequency": "daily",
+      "time_of_day": "evening",
+      "difficulty": "medium",
+      "icon": "no-screen",
+      "cue": "After dinner",
+      "tiny_version": "Take ten minutes with every screen off.",
+      "why": "An hour without screens gives your eyes and attention a real rest.",
+      "tips": [
+        "Plan what fills the hour: a walk, cooking, a book.",
+        "Put devices in a drawer."
+      ]
+    },
+    {
+      "id": "read-instead-of-scroll",
+      "name": "Read instead of scrolling",
+      "description": "When you would scroll, read ten pages instead.",
+      "area": "digital-balance",
+      "kind": "build",
+      "tracking": "count",
+      "unit": "page",
+      "target": 10,
+      "frequency": "daily",
+      "time_of_day": "anytime",
+      "difficulty": "medium",
+      "icon": "book",
+      "cue": "When I reach for my phone out of boredom",
+      "tiny_version": "Read one page before unlocking your phone.",
+      "why": "Swapping a habit is easier than stopping one cold.",
+      "tips": [
+        "Carry a book or e-reader everywhere.",
+        "Put a reading app where the social app used to be."
+      ]
+    },
+    {
+      "id": "phone-out-of-bedroom",
+      "name": "Phone out of the bedroom",
+      "description": "Charge your phone outside the bedroom overnight.",
+      "area": "digital-balance",
+      "kind": "quit",
+      "tracking": "check",
+      "frequency": "daily",
+      "time_of_day": "evening",
+      "difficulty": "medium",
+      "icon": "phone-off",
+      "cue": "When I plug in my phone at night",
+      "tiny_version": "Charge it across the room tonight.",
+      "why": "A bedroom without a phone means later scrolling and earlier checking both stop.",
+      "tips": [
+        "Buy a cheap alarm clock.",
+        "Set up the charger somewhere you pass on the way to bed."
+      ]
+    },
+    {
+      "id": "unsubscribe",
+      "name": "Unsubscribe from one thing",
+      "description": "Unsubscribe, unfollow or delete one source of noise.",
+      "area": "digital-balance",
+      "kind": "build",
+      "tracking": "check",
+      "frequency": "weekly",
+      "time_of_day": "anytime",
+      "difficulty": "easy",
+      "icon": "bell-off",
+      "cue": "When I clear my inbox on Friday",
+      "tiny_version": "Unsubscribe from one email list.",
+      "why": "Each thing removed is attention you keep every day afterwards.",
+      "tips": [
+        "Ask whether you would miss it within a month.",
+        "Start with promotional emails."
+      ]
+    }
+  ]
+}
