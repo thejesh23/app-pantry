@@ -2,7 +2,7 @@
   "category": "habits",
   "generated_by": "scripts/build_index.py",
   "counts": {
-    "habits": 16,
+    "habits": 24,
     "areas": 10,
     "units": 14,
     "visuals": {}
@@ -32,6 +32,12 @@
     },
     {
       "path": "data/habits/nutrition.json",
+      "collections": {
+        "habits": 8
+      }
+    },
+    {
+      "path": "data/habits/sleep.json",
       "collections": {
         "habits": 8
       }

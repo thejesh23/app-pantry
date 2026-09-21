@@ -1,0 +1,161 @@
+{
+  "area": "sleep",
+  "name": "Sleep",
+  "habits": [
+    {
+      "id": "bedtime",
+      "name": "Go to bed on time",
+      "description": "Be in bed by the time you set.",
+      "area": "sleep",
+      "kind": "build",
+      "tracking": "check",
+      "frequency": "daily",
+      "time_of_day": "evening",
+      "difficulty": "medium",
+      "icon": "bed",
+      "cue": "When my bedtime alarm rings",
+      "tiny_version": "Start getting ready for bed ten minutes earlier.",
+      "why": "A regular bedtime is the strongest lever for better sleep.",
+      "tips": [
+        "Set an alarm for bedtime, not just for waking.",
+        "Work backwards from when you must get up."
+      ]
+    },
+    {
+      "id": "wake-up-time",
+      "name": "Wake up on time",
+      "description": "Get up at the same time, without snoozing.",
+      "area": "sleep",
+      "kind": "build",
+      "tracking": "check",
+      "frequency": "daily",
+      "time_of_day": "morning",
+      "difficulty": "medium",
+      "icon": "alarm",
+      "cue": "When my alarm rings",
+      "tiny_version": "Sit up as soon as the alarm sounds.",
+      "why": "A fixed wake time sets your body clock, which makes falling asleep easier too.",
+      "tips": [
+        "Put the alarm across the room.",
+        "Keep the same time at weekends, within an hour."
+      ]
+    },
+    {
+      "id": "no-screens-before-bed",
+      "name": "No screens before bed",
+      "description": "Put screens away 30 minutes before bed.",
+      "area": "sleep",
+      "kind": "quit",
+      "tracking": "check",
+      "frequency": "daily",
+      "time_of_day": "evening",
+      "difficulty": "hard",
+      "icon": "no-screen",
+      "cue": "When I start getting ready for bed",
+      "tiny_version": "Put your phone down five minutes before bed.",
+      "why": "Screens keep your mind busy and push back the time you feel sleepy.",
+      "tips": [
+        "Charge your phone outside the bedroom.",
+        "Keep a book on the pillow."
+      ]
+    },
+    {
+      "id": "wind-down",
+      "name": "Wind-down routine",
+      "description": "Spend fifteen calm minutes before bed.",
+      "area": "sleep",
+      "kind": "build",
+      "tracking": "duration",
+      "target": 15,
+      "frequency": "daily",
+      "time_of_day": "evening",
+      "difficulty": "easy",
+      "icon": "moon",
+      "cue": "After I brush my teeth",
+      "tiny_version": "Dim the lights for the last five minutes of the day.",
+      "why": "A repeated wind-down tells your body that sleep is coming.",
+      "tips": [
+        "Do the same few things in the same order.",
+        "Lower the lights an hour before bed."
+      ]
+    },
+    {
+      "id": "no-late-caffeine",
+      "name": "No caffeine after noon",
+      "description": "Have no coffee, tea or energy drinks after midday.",
+      "area": "sleep",
+      "kind": "quit",
+      "tracking": "check",
+      "frequency": "daily",
+      "time_of_day": "afternoon",
+      "difficulty": "medium",
+      "icon": "cup",
+      "cue": "When I want an afternoon pick-me-up",
+      "tiny_version": "Swap one afternoon coffee for a herbal tea.",
+      "why": "Caffeine lingers for hours and makes sleep lighter even when you do fall asleep.",
+      "tips": [
+        "Take a short walk when the afternoon dip hits.",
+        "Keep decaf at your desk."
+      ]
+    },
+    {
+      "id": "sleep-eight-hours",
+      "name": "Sleep eight hours",
+      "description": "Get at least eight hours of sleep.",
+      "area": "sleep",
+      "kind": "build",
+      "tracking": "count",
+      "unit": "hour",
+      "target": 8,
+      "frequency": "daily",
+      "time_of_day": "morning",
+      "difficulty": "hard",
+      "icon": "bed",
+      "cue": "When I wake up, I log last night",
+      "tiny_version": "Go to bed fifteen minutes earlier tonight.",
+      "why": "Enough sleep improves mood, memory and appetite more than almost anything else.",
+      "tips": [
+        "Protect the hour before bed.",
+        "Count back eight and a half hours from your alarm to find your bedtime."
+      ]
+    },
+    {
+      "id": "make-your-bed",
+      "name": "Make your bed",
+      "description": "Make your bed after you get up.",
+      "area": "sleep",
+      "kind": "build",
+      "tracking": "check",
+      "frequency": "daily",
+      "time_of_day": "morning",
+      "difficulty": "easy",
+      "icon": "bed",
+      "cue": "After I get out of bed",
+      "tiny_version": "Pull the cover up.",
+      "why": "One small finished task sets the tone for the morning.",
+      "tips": [
+        "Use fewer pillows and covers so it takes under a minute."
+      ]
+    },
+    {
+      "id": "morning-daylight",
+      "name": "Morning daylight",
+      "description": "Get ten minutes of daylight soon after waking.",
+      "area": "sleep",
+      "kind": "build",
+      "tracking": "duration",
+      "target": 10,
+      "frequency": "daily",
+      "time_of_day": "morning",
+      "difficulty": "easy",
+      "icon": "sun",
+      "cue": "After breakfast",
+      "tiny_version": "Open the curtains and stand at the window for a minute.",
+      "why": "Morning light anchors your body clock and helps you feel sleepy at night.",
+      "tips": [
+        "Drink your coffee outside or by a window.",
+        "Combine it with a short walk."
+      ]
+    }
+  ]
+}
