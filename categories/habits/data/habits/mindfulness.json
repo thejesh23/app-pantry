@@ -1,0 +1,166 @@
+{
+  "area": "mindfulness",
+  "name": "Mindfulness",
+  "habits": [
+    {
+      "id": "meditate",
+      "name": "Meditate",
+      "description": "Sit quietly and meditate for ten minutes.",
+      "area": "mindfulness",
+      "kind": "build",
+      "tracking": "duration",
+      "target": 10,
+      "frequency": "daily",
+      "time_of_day": "morning",
+      "difficulty": "medium",
+      "icon": "meditate",
+      "cue": "After my morning coffee",
+      "tiny_version": "Take three slow breaths with your eyes closed.",
+      "why": "A few quiet minutes a day makes it easier to notice stress before it builds.",
+      "tips": [
+        "Sit in the same spot each day.",
+        "When your mind wanders, noticing it is the practice, not a failure."
+      ]
+    },
+    {
+      "id": "deep-breaths",
+      "name": "Deep breaths",
+      "description": "Pause for a minute of slow breathing, three times a day.",
+      "area": "mindfulness",
+      "kind": "build",
+      "tracking": "count",
+      "unit": "time",
+      "target": 3,
+      "frequency": "daily",
+      "time_of_day": "anytime",
+      "difficulty": "easy",
+      "icon": "breathe",
+      "cue": "Before I open my laptop",
+      "tiny_version": "Take one slow breath out, longer than the breath in.",
+      "why": "Slow breathing calms the body within a minute and works anywhere.",
+      "tips": [
+        "Breathe in for four counts and out for six.",
+        "Tie each pause to a doorway, a kettle or a red light."
+      ]
+    },
+    {
+      "id": "journal",
+      "name": "Write in a journal",
+      "description": "Write a few lines about your day.",
+      "area": "mindfulness",
+      "kind": "build",
+      "tracking": "check",
+      "frequency": "daily",
+      "time_of_day": "evening",
+      "difficulty": "easy",
+      "icon": "journal",
+      "cue": "After dinner",
+      "tiny_version": "Write one sentence.",
+      "why": "Putting the day into words clears your head and shows patterns over time.",
+      "tips": [
+        "Keep the notebook and pen on your pillow.",
+        "Start with what happened if you do not know what you feel."
+      ]
+    },
+    {
+      "id": "gratitude",
+      "name": "Gratitude list",
+      "description": "Write down three things you are grateful for.",
+      "area": "mindfulness",
+      "kind": "build",
+      "tracking": "count",
+      "unit": "time",
+      "target": 3,
+      "frequency": "daily",
+      "time_of_day": "evening",
+      "difficulty": "easy",
+      "icon": "heart",
+      "cue": "When I get into bed",
+      "tiny_version": "Name one good thing from today.",
+      "why": "Looking for good things trains you to notice them as they happen.",
+      "tips": [
+        "Be specific: a person, a moment, a taste.",
+        "Do not repeat yesterday's list."
+      ]
+    },
+    {
+      "id": "time-outdoors",
+      "name": "Time outdoors",
+      "description": "Spend twenty minutes outside.",
+      "area": "mindfulness",
+      "kind": "build",
+      "tracking": "duration",
+      "target": 20,
+      "frequency": "daily",
+      "time_of_day": "anytime",
+      "difficulty": "easy",
+      "icon": "tree",
+      "cue": "After work",
+      "tiny_version": "Step outside and look at the sky for a minute.",
+      "why": "Time outside lowers stress and gives your eyes and mind a rest from screens.",
+      "tips": [
+        "A balcony or a street counts.",
+        "Leave your headphones at home once a week."
+      ]
+    },
+    {
+      "id": "body-scan",
+      "name": "Body scan",
+      "description": "Do a slow head-to-toe body scan.",
+      "area": "mindfulness",
+      "kind": "build",
+      "tracking": "duration",
+      "target": 5,
+      "frequency": "times-per-week",
+      "times_per_week": 3,
+      "time_of_day": "evening",
+      "difficulty": "medium",
+      "icon": "meditate",
+      "cue": "When I lie down",
+      "tiny_version": "Relax your jaw and drop your shoulders.",
+      "why": "Noticing tension is the first step to letting it go.",
+      "tips": [
+        "Move your attention slowly from your feet up.",
+        "It is fine to fall asleep doing it."
+      ]
+    },
+    {
+      "id": "mindful-pause",
+      "name": "Mindful pause",
+      "description": "Stop for one minute and notice what is around you.",
+      "area": "mindfulness",
+      "kind": "build",
+      "tracking": "check",
+      "frequency": "daily",
+      "time_of_day": "afternoon",
+      "difficulty": "easy",
+      "icon": "breathe",
+      "cue": "When I sit down after lunch",
+      "tiny_version": "Name three things you can hear.",
+      "why": "A deliberate pause breaks autopilot and resets a rushed day.",
+      "tips": [
+        "Use your senses: five things you see, three you hear.",
+        "Do it before a task, not instead of one."
+      ]
+    },
+    {
+      "id": "evening-reflection",
+      "name": "Evening reflection",
+      "description": "Ask what went well today and what you would change.",
+      "area": "mindfulness",
+      "kind": "build",
+      "tracking": "check",
+      "frequency": "daily",
+      "time_of_day": "evening",
+      "difficulty": "easy",
+      "icon": "journal",
+      "cue": "After I brush my teeth at night",
+      "tiny_version": "Answer one question: what went well?",
+      "why": "A short review turns each day into something you can learn from.",
+      "tips": [
+        "Keep it to two questions.",
+        "Write the answer down once a week to see how it shifts."
+      ]
+    }
+  ]
+}
