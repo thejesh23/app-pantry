@@ -1,0 +1,162 @@
+{
+  "area": "home",
+  "name": "Home",
+  "habits": [
+    {
+      "id": "ten-minute-tidy",
+      "name": "Ten-minute tidy",
+      "description": "Set a timer and tidy for ten minutes.",
+      "area": "home",
+      "kind": "build",
+      "tracking": "duration",
+      "target": 10,
+      "frequency": "daily",
+      "time_of_day": "evening",
+      "difficulty": "easy",
+      "icon": "sparkle",
+      "cue": "After dinner",
+      "tiny_version": "Put away five things.",
+      "why": "Ten minutes a day keeps mess from ever becoming a weekend job.",
+      "tips": [
+        "Work in one room only.",
+        "Stop when the timer ends, even if you are not finished."
+      ]
+    },
+    {
+      "id": "wash-the-dishes",
+      "name": "Wash the dishes",
+      "description": "Leave the sink empty before bed.",
+      "area": "home",
+      "kind": "build",
+      "tracking": "check",
+      "frequency": "daily",
+      "time_of_day": "evening",
+      "difficulty": "easy",
+      "icon": "sparkle",
+      "cue": "After the last meal of the day",
+      "tiny_version": "Wash one item.",
+      "why": "Waking up to a clean kitchen makes the whole morning easier.",
+      "tips": [
+        "Fill the sink while you cook.",
+        "Wash as you go instead of all at the end."
+      ]
+    },
+    {
+      "id": "do-laundry",
+      "name": "Do the laundry",
+      "description": "Wash, dry and put away one load.",
+      "area": "home",
+      "kind": "build",
+      "tracking": "check",
+      "frequency": "times-per-week",
+      "times_per_week": 2,
+      "time_of_day": "anytime",
+      "difficulty": "medium",
+      "icon": "shirt",
+      "cue": "On Wednesday and Saturday mornings",
+      "tiny_version": "Put one load in the machine.",
+      "why": "Small regular loads never grow into a mountain.",
+      "tips": [
+        "Fold straight from the dryer or the line.",
+        "Give every item a place so putting away is quick."
+      ]
+    },
+    {
+      "id": "water-plants",
+      "name": "Water the plants",
+      "description": "Check your plants and water the ones that need it.",
+      "area": "home",
+      "kind": "build",
+      "tracking": "check",
+      "frequency": "times-per-week",
+      "times_per_week": 2,
+      "time_of_day": "morning",
+      "difficulty": "easy",
+      "icon": "plant",
+      "cue": "On Monday and Thursday mornings",
+      "tiny_version": "Water one plant.",
+      "why": "Plants forgive a lot, but not being forgotten for weeks.",
+      "tips": [
+        "Touch the soil first: only water when it is dry.",
+        "Keep the watering can filled and visible."
+      ]
+    },
+    {
+      "id": "declutter",
+      "name": "Let one thing go",
+      "description": "Remove one thing you no longer need.",
+      "area": "home",
+      "kind": "build",
+      "tracking": "check",
+      "frequency": "daily",
+      "time_of_day": "anytime",
+      "difficulty": "easy",
+      "icon": "box",
+      "cue": "When I open a drawer or cupboard",
+      "tiny_version": "Put one item in a donation bag.",
+      "why": "One item a day clears a home without a painful big clear-out.",
+      "tips": [
+        "Keep a box by the door for things leaving the house.",
+        "Start with the easy items: duplicates and broken things."
+      ]
+    },
+    {
+      "id": "prepare-tomorrow",
+      "name": "Prepare for tomorrow",
+      "description": "Lay out what you need for the next day.",
+      "area": "home",
+      "kind": "build",
+      "tracking": "check",
+      "frequency": "weekdays",
+      "time_of_day": "evening",
+      "difficulty": "easy",
+      "icon": "checklist",
+      "cue": "Before I start my wind-down",
+      "tiny_version": "Pack your bag.",
+      "why": "Mornings go better when the decisions were made the night before.",
+      "tips": [
+        "Choose your clothes, pack your bag, check your calendar.",
+        "Keep keys and wallet in one fixed spot."
+      ]
+    },
+    {
+      "id": "clean-one-area",
+      "name": "Clean one area",
+      "description": "Clean one surface, room or appliance.",
+      "area": "home",
+      "kind": "build",
+      "tracking": "check",
+      "frequency": "times-per-week",
+      "times_per_week": 3,
+      "time_of_day": "anytime",
+      "difficulty": "medium",
+      "icon": "sparkle",
+      "cue": "After breakfast on cleaning days",
+      "tiny_version": "Wipe one surface.",
+      "why": "Rotating through small areas keeps the whole home clean with no marathon.",
+      "tips": [
+        "List the areas and work down the list.",
+        "Put on music or a podcast."
+      ]
+    },
+    {
+      "id": "recycling",
+      "name": "Take out the recycling",
+      "description": "Empty the recycling and bins before they overflow.",
+      "area": "home",
+      "kind": "build",
+      "tracking": "check",
+      "frequency": "weekly",
+      "time_of_day": "evening",
+      "difficulty": "easy",
+      "icon": "box",
+      "cue": "The evening before collection day",
+      "tiny_version": "Carry one bag out.",
+      "why": "A small weekly chore is easy to forget until it becomes a big one.",
+      "tips": [
+        "Set a reminder for collection day.",
+        "Flatten boxes as soon as they are empty."
+      ]
+    }
+  ]
+}
