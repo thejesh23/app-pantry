@@ -1,0 +1,160 @@
+{
+  "area": "connection",
+  "name": "Connection",
+  "habits": [
+    {
+      "id": "call-someone",
+      "name": "Call someone",
+      "description": "Call a friend or relative, just to talk.",
+      "area": "connection",
+      "kind": "build",
+      "tracking": "check",
+      "frequency": "times-per-week",
+      "times_per_week": 2,
+      "time_of_day": "evening",
+      "difficulty": "easy",
+      "icon": "phone",
+      "cue": "On my walk home",
+      "tiny_version": "Send a voice message.",
+      "why": "Hearing a voice keeps a relationship warm in a way texts do not.",
+      "tips": [
+        "Keep a short list of people you want to stay close to.",
+        "Five minutes is a real call."
+      ]
+    },
+    {
+      "id": "message-a-friend",
+      "name": "Message a friend",
+      "description": "Send a message to someone you have not spoken to lately.",
+      "area": "connection",
+      "kind": "build",
+      "tracking": "check",
+      "frequency": "daily",
+      "time_of_day": "anytime",
+      "difficulty": "easy",
+      "icon": "chat",
+      "cue": "With my morning coffee",
+      "tiny_version": "Send one line: thinking of you.",
+      "why": "Friendships fade through silence, and one message is enough to break it.",
+      "tips": [
+        "Share a photo or memory to make replying easy.",
+        "Do not wait for a reason."
+      ]
+    },
+    {
+      "id": "shared-meal",
+      "name": "Share a meal",
+      "description": "Eat a meal with family or friends, without screens.",
+      "area": "connection",
+      "kind": "build",
+      "tracking": "check",
+      "frequency": "times-per-week",
+      "times_per_week": 3,
+      "time_of_day": "evening",
+      "difficulty": "medium",
+      "icon": "people",
+      "cue": "When dinner is ready",
+      "tiny_version": "Sit down together for ten minutes.",
+      "why": "Regular shared meals are where everyday closeness is built.",
+      "tips": [
+        "Put phones in another room.",
+        "Ask one question everyone answers."
+      ]
+    },
+    {
+      "id": "act-of-kindness",
+      "name": "Do something kind",
+      "description": "Do one small kind thing for someone.",
+      "area": "connection",
+      "kind": "build",
+      "tracking": "check",
+      "frequency": "daily",
+      "time_of_day": "anytime",
+      "difficulty": "easy",
+      "icon": "heart",
+      "cue": "When I notice someone could use a hand",
+      "tiny_version": "Hold a door or give a sincere compliment.",
+      "why": "Small kindnesses lift the other person's day and your own.",
+      "tips": [
+        "Look for chances instead of planning them.",
+        "It counts even if nobody notices."
+      ]
+    },
+    {
+      "id": "say-thank-you",
+      "name": "Say thank you",
+      "description": "Thank someone specifically for something they did.",
+      "area": "connection",
+      "kind": "build",
+      "tracking": "check",
+      "frequency": "daily",
+      "time_of_day": "anytime",
+      "difficulty": "easy",
+      "icon": "heart",
+      "cue": "At the end of the working day",
+      "tiny_version": "Send one thank-you message.",
+      "why": "People rarely hear what they did well, and it costs you a sentence.",
+      "tips": [
+        "Name what they did and why it mattered.",
+        "Say it in person when you can."
+      ]
+    },
+    {
+      "id": "meet-in-person",
+      "name": "Meet in person",
+      "description": "Spend time face to face with a friend.",
+      "area": "connection",
+      "kind": "build",
+      "tracking": "check",
+      "frequency": "weekly",
+      "time_of_day": "anytime",
+      "difficulty": "medium",
+      "icon": "people",
+      "cue": "When I plan my weekend",
+      "tiny_version": "Suggest a date to one person.",
+      "why": "Time together in person does more for a friendship than weeks of messages.",
+      "tips": [
+        "Make it recurring: same day, same place.",
+        "A walk is easier to arrange than a dinner."
+      ]
+    },
+    {
+      "id": "listen-fully",
+      "name": "Listen fully",
+      "description": "Have one conversation with your phone away and no interrupting.",
+      "area": "connection",
+      "kind": "build",
+      "tracking": "check",
+      "frequency": "daily",
+      "time_of_day": "anytime",
+      "difficulty": "medium",
+      "icon": "chat",
+      "cue": "When someone starts telling me about their day",
+      "tiny_version": "Put your phone face down during one conversation.",
+      "why": "Full attention is rare, and people feel the difference at once.",
+      "tips": [
+        "Ask one more question before giving your view.",
+        "Let silences sit."
+      ]
+    },
+    {
+      "id": "check-on-family",
+      "name": "Check on family",
+      "description": "Get in touch with an older relative or someone on their own.",
+      "area": "connection",
+      "kind": "build",
+      "tracking": "check",
+      "frequency": "weekly",
+      "time_of_day": "anytime",
+      "difficulty": "easy",
+      "icon": "phone",
+      "cue": "On Sunday afternoon",
+      "tiny_version": "Send a photo of your week.",
+      "why": "A regular check-in means a great deal to someone who hears from few people.",
+      "tips": [
+        "Pick a fixed day so they can look forward to it.",
+        "Ask about their week, not just their health."
+      ]
+    }
+  ]
+}
