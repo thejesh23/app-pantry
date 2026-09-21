@@ -1,0 +1,161 @@
+{
+  "area": "money",
+  "name": "Money",
+  "habits": [
+    {
+      "id": "track-spending",
+      "name": "Track your spending",
+      "description": "Write down everything you spent today.",
+      "area": "money",
+      "kind": "build",
+      "tracking": "check",
+      "frequency": "daily",
+      "time_of_day": "evening",
+      "difficulty": "easy",
+      "icon": "wallet",
+      "cue": "When I get home",
+      "tiny_version": "Note your largest purchase of the day.",
+      "why": "You cannot change spending you have never looked at.",
+      "tips": [
+        "Log each purchase as you pay, not from memory.",
+        "Round to whole amounts: close enough is fine."
+      ]
+    },
+    {
+      "id": "no-spend-day",
+      "name": "No-spend day",
+      "description": "Go two days a week without buying anything non-essential.",
+      "area": "money",
+      "kind": "build",
+      "tracking": "check",
+      "frequency": "times-per-week",
+      "times_per_week": 2,
+      "time_of_day": "anytime",
+      "difficulty": "medium",
+      "icon": "wallet",
+      "cue": "When I am about to buy something I do not need today",
+      "tiny_version": "Skip one small purchase.",
+      "why": "Regular no-spend days break the reflex of buying to fill a gap.",
+      "tips": [
+        "Decide the days in advance.",
+        "Bring lunch and coffee from home on those days."
+      ]
+    },
+    {
+      "id": "save-daily",
+      "name": "Put money aside",
+      "description": "Move a small fixed amount into savings.",
+      "area": "money",
+      "kind": "build",
+      "tracking": "check",
+      "frequency": "daily",
+      "time_of_day": "morning",
+      "difficulty": "easy",
+      "icon": "piggy",
+      "cue": "After I check my balance",
+      "tiny_version": "Move the price of one coffee.",
+      "why": "Small automatic amounts grow into a cushion without feeling like sacrifice.",
+      "tips": [
+        "Automate it if your bank allows.",
+        "Save first, spend what is left."
+      ]
+    },
+    {
+      "id": "review-budget",
+      "name": "Review your budget",
+      "description": "Compare this week's spending with your plan.",
+      "area": "money",
+      "kind": "build",
+      "tracking": "check",
+      "frequency": "weekly",
+      "time_of_day": "anytime",
+      "difficulty": "medium",
+      "icon": "chart",
+      "cue": "On Sunday evening",
+      "tiny_version": "Look at one category.",
+      "why": "A weekly check catches a drift before it becomes a problem.",
+      "tips": [
+        "Look only at the biggest three categories.",
+        "Adjust the plan instead of feeling guilty."
+      ]
+    },
+    {
+      "id": "pack-lunch",
+      "name": "Pack your lunch",
+      "description": "Bring lunch from home.",
+      "area": "money",
+      "kind": "build",
+      "tracking": "check",
+      "frequency": "weekdays",
+      "time_of_day": "morning",
+      "difficulty": "medium",
+      "icon": "cook",
+      "cue": "After dinner, with the leftovers",
+      "tiny_version": "Pack one thing from home.",
+      "why": "Lunch bought out every day is one of the easiest costs to cut.",
+      "tips": [
+        "Cook extra at dinner.",
+        "Keep the containers where you can see them."
+      ]
+    },
+    {
+      "id": "wait-before-buying",
+      "name": "Wait before buying",
+      "description": "Wait a day before any unplanned purchase.",
+      "area": "money",
+      "kind": "quit",
+      "tracking": "check",
+      "frequency": "daily",
+      "time_of_day": "anytime",
+      "difficulty": "hard",
+      "icon": "timer",
+      "cue": "When I want something I had not planned to buy",
+      "tiny_version": "Add it to a list instead of the basket.",
+      "why": "Most impulse wants fade within a day, and the ones that do not were worth it.",
+      "tips": [
+        "Keep a wish list with dates.",
+        "Remove saved cards from shopping sites."
+      ]
+    },
+    {
+      "id": "check-accounts",
+      "name": "Check your accounts",
+      "description": "Look at your balances and recent transactions.",
+      "area": "money",
+      "kind": "build",
+      "tracking": "check",
+      "frequency": "times-per-week",
+      "times_per_week": 2,
+      "time_of_day": "morning",
+      "difficulty": "easy",
+      "icon": "chart",
+      "cue": "On Monday and Friday mornings",
+      "tiny_version": "Open your banking app and look at the balance.",
+      "why": "Looking regularly removes the dread and catches mistakes and forgotten subscriptions.",
+      "tips": [
+        "Cancel one unused subscription whenever you spot it.",
+        "Keep it to five minutes."
+      ]
+    },
+    {
+      "id": "learn-about-money",
+      "name": "Learn about money",
+      "description": "Read or listen to something about personal finance.",
+      "area": "money",
+      "kind": "build",
+      "tracking": "duration",
+      "target": 15,
+      "frequency": "weekly",
+      "time_of_day": "anytime",
+      "difficulty": "easy",
+      "icon": "book",
+      "cue": "With my weekend coffee",
+      "tiny_version": "Read one article.",
+      "why": "A little knowledge compounds in money decisions for decades.",
+      "tips": [
+        "Pick one topic a month.",
+        "Be wary of anything that promises fast returns."
+      ]
+    }
+  ]
+}
