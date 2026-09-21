@@ -1,0 +1,28 @@
+{
+  "id": "deep-work-day",
+  "name": "Deep work day",
+  "description": "A working day built around one protected block of focus.",
+  "time_of_day": "morning",
+  "minutes": 120,
+  "items": [
+    {
+      "habit": "plan-the-day"
+    },
+    {
+      "habit": "notifications-off"
+    },
+    {
+      "habit": "deep-work",
+      "note": "Do this before opening email."
+    },
+    {
+      "habit": "take-breaks"
+    },
+    {
+      "habit": "top-three"
+    },
+    {
+      "habit": "shutdown-ritual"
+    }
+  ]
+}
