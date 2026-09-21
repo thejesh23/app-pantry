@@ -1,0 +1,21 @@
+{
+  "id": "calm-mind",
+  "name": "Calm mind",
+  "description": "Four ways to slow down, spread across the day.",
+  "time_of_day": "anytime",
+  "minutes": 35,
+  "items": [
+    {
+      "habit": "deep-breaths"
+    },
+    {
+      "habit": "meditate"
+    },
+    {
+      "habit": "time-outdoors"
+    },
+    {
+      "habit": "journal"
+    }
+  ]
+}
