@@ -1,0 +1,167 @@
+{
+  "area": "nutrition",
+  "name": "Nutrition",
+  "habits": [
+    {
+      "id": "drink-water",
+      "name": "Drink water",
+      "description": "Drink eight glasses of water through the day.",
+      "area": "nutrition",
+      "kind": "build",
+      "tracking": "count",
+      "unit": "glass",
+      "target": 8,
+      "frequency": "daily",
+      "time_of_day": "anytime",
+      "difficulty": "easy",
+      "icon": "water",
+      "cue": "After each meal",
+      "tiny_version": "Drink one glass when you wake up.",
+      "why": "Staying hydrated helps your energy, concentration and digestion.",
+      "tips": [
+        "Keep a filled bottle where you can see it.",
+        "Tie each glass to something you already do, like making coffee."
+      ]
+    },
+    {
+      "id": "eat-vegetables",
+      "name": "Eat vegetables",
+      "description": "Have three servings of vegetables.",
+      "area": "nutrition",
+      "kind": "build",
+      "tracking": "count",
+      "unit": "serving",
+      "target": 3,
+      "frequency": "daily",
+      "time_of_day": "anytime",
+      "difficulty": "medium",
+      "icon": "vegetables",
+      "cue": "When I plate a meal",
+      "tiny_version": "Add one handful of vegetables to a meal you already eat.",
+      "why": "Vegetables add fibre and nutrients and make meals more filling.",
+      "tips": [
+        "Keep frozen vegetables in the freezer for busy days.",
+        "Fill half the plate first."
+      ]
+    },
+    {
+      "id": "eat-fruit",
+      "name": "Eat a piece of fruit",
+      "description": "Eat at least one piece of fruit.",
+      "area": "nutrition",
+      "kind": "build",
+      "tracking": "check",
+      "frequency": "daily",
+      "time_of_day": "anytime",
+      "difficulty": "easy",
+      "icon": "fruit",
+      "cue": "With breakfast",
+      "tiny_version": "Put one piece of fruit in your bag.",
+      "why": "Fruit is the easiest swap for a sugary snack.",
+      "tips": [
+        "Keep a bowl of fruit where you would normally reach for snacks.",
+        "Buy what is in season: it tastes better."
+      ]
+    },
+    {
+      "id": "cook-at-home",
+      "name": "Cook at home",
+      "description": "Cook dinner at home four times a week.",
+      "area": "nutrition",
+      "kind": "build",
+      "tracking": "check",
+      "frequency": "times-per-week",
+      "times_per_week": 4,
+      "time_of_day": "evening",
+      "difficulty": "medium",
+      "icon": "cook",
+      "cue": "When I get home on weeknights",
+      "tiny_version": "Make one simple meal you already know.",
+      "why": "Home cooking usually means more vegetables, less salt and a lower bill.",
+      "tips": [
+        "Plan the four meals on Sunday.",
+        "Cook double and eat the rest tomorrow."
+      ]
+    },
+    {
+      "id": "eat-breakfast",
+      "name": "Eat breakfast",
+      "description": "Start the day with a proper breakfast.",
+      "area": "nutrition",
+      "kind": "build",
+      "tracking": "check",
+      "frequency": "daily",
+      "time_of_day": "morning",
+      "difficulty": "easy",
+      "icon": "fruit",
+      "cue": "After I get dressed",
+      "tiny_version": "Eat one thing before you leave, even a banana.",
+      "why": "A real breakfast steadies your energy and heads off mid-morning snacking.",
+      "tips": [
+        "Prepare it the night before.",
+        "Pick two breakfasts and rotate them."
+      ]
+    },
+    {
+      "id": "limit-sugary-drinks",
+      "name": "Limit sugary drinks",
+      "description": "Have at most one sugary drink a day.",
+      "area": "nutrition",
+      "kind": "quit",
+      "tracking": "count",
+      "unit": "drink",
+      "target": 1,
+      "frequency": "daily",
+      "time_of_day": "anytime",
+      "difficulty": "medium",
+      "icon": "cup",
+      "cue": "When I want something sweet to drink",
+      "tiny_version": "Swap one sugary drink for water today.",
+      "why": "Sugary drinks are the largest source of added sugar for most people.",
+      "tips": [
+        "Keep sparkling water in the fridge.",
+        "Order the small size when you do have one."
+      ]
+    },
+    {
+      "id": "limit-coffee",
+      "name": "Limit coffee",
+      "description": "Stop at two cups of coffee a day.",
+      "area": "nutrition",
+      "kind": "quit",
+      "tracking": "count",
+      "unit": "cup",
+      "target": 2,
+      "frequency": "daily",
+      "time_of_day": "morning",
+      "difficulty": "medium",
+      "icon": "cup",
+      "cue": "When I reach for another cup",
+      "tiny_version": "Make your next cup a decaf.",
+      "why": "Keeping caffeine moderate steadies your energy and protects your sleep.",
+      "tips": [
+        "Drink a glass of water before each coffee.",
+        "Set a time after which you switch to decaf."
+      ]
+    },
+    {
+      "id": "take-vitamins",
+      "name": "Take vitamins",
+      "description": "Take your daily vitamins or supplements.",
+      "area": "nutrition",
+      "kind": "build",
+      "tracking": "check",
+      "frequency": "daily",
+      "time_of_day": "morning",
+      "difficulty": "easy",
+      "icon": "vitamins",
+      "cue": "After breakfast",
+      "tiny_version": "Put the bottle next to your toothbrush.",
+      "why": "Anything taken daily only works if you remember it daily.",
+      "tips": [
+        "Use a weekly pill box so you can see whether today is done.",
+        "Keep them where you eat breakfast."
+      ]
+    }
+  ]
+}
