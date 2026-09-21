@@ -1,0 +1,170 @@
+{
+  "area": "learning",
+  "name": "Learning",
+  "habits": [
+    {
+      "id": "read",
+      "name": "Read",
+      "description": "Read twenty pages of a book.",
+      "area": "learning",
+      "kind": "build",
+      "tracking": "count",
+      "unit": "page",
+      "target": 20,
+      "frequency": "daily",
+      "time_of_day": "evening",
+      "difficulty": "easy",
+      "icon": "book",
+      "cue": "When I get into bed",
+      "tiny_version": "Read one page.",
+      "why": "Twenty pages a day is about twenty books a year.",
+      "tips": [
+        "Keep the book where your phone usually sits.",
+        "Stop reading books you do not enjoy."
+      ]
+    },
+    {
+      "id": "language-practice",
+      "name": "Practise a language",
+      "description": "Spend fifteen minutes on a language you are learning.",
+      "area": "learning",
+      "kind": "build",
+      "tracking": "duration",
+      "target": 15,
+      "frequency": "daily",
+      "time_of_day": "anytime",
+      "difficulty": "medium",
+      "icon": "language",
+      "cue": "On my commute",
+      "tiny_version": "Review five words.",
+      "why": "Languages reward short daily contact far more than long weekly sessions.",
+      "tips": [
+        "Speak out loud, even alone.",
+        "Mix listening, reading and speaking through the week."
+      ]
+    },
+    {
+      "id": "learn-a-word",
+      "name": "Learn a new word",
+      "description": "Learn one new word and use it in a sentence.",
+      "area": "learning",
+      "kind": "build",
+      "tracking": "check",
+      "frequency": "daily",
+      "time_of_day": "morning",
+      "difficulty": "easy",
+      "icon": "language",
+      "cue": "With my morning coffee",
+      "tiny_version": "Look up one word you read today.",
+      "why": "One word a day is 365 a year, and using it once is what makes it stick.",
+      "tips": [
+        "Write the word where you will see it again.",
+        "Say your sentence to another person."
+      ]
+    },
+    {
+      "id": "practise-instrument",
+      "name": "Practise an instrument",
+      "description": "Practise your instrument for twenty minutes.",
+      "area": "learning",
+      "kind": "build",
+      "tracking": "duration",
+      "target": 20,
+      "frequency": "times-per-week",
+      "times_per_week": 5,
+      "time_of_day": "evening",
+      "difficulty": "medium",
+      "icon": "music",
+      "cue": "After dinner",
+      "tiny_version": "Play one scale or one song.",
+      "why": "Short, regular practice builds skill faster than occasional long sessions.",
+      "tips": [
+        "Leave the instrument out of its case.",
+        "Start with the hard part while you are fresh."
+      ]
+    },
+    {
+      "id": "write",
+      "name": "Write",
+      "description": "Write three hundred words.",
+      "area": "learning",
+      "kind": "build",
+      "tracking": "count",
+      "unit": "word",
+      "target": 300,
+      "frequency": "daily",
+      "time_of_day": "morning",
+      "difficulty": "medium",
+      "icon": "pen",
+      "cue": "Before I check messages",
+      "tiny_version": "Write one sentence.",
+      "why": "Writing a little every day finishes drafts that waiting for free time never will.",
+      "tips": [
+        "End each session mid-thought so tomorrow starts easily.",
+        "Do not edit while you draft."
+      ]
+    },
+    {
+      "id": "course-lesson",
+      "name": "Take a lesson",
+      "description": "Finish one lesson of a course you are taking.",
+      "area": "learning",
+      "kind": "build",
+      "tracking": "check",
+      "frequency": "times-per-week",
+      "times_per_week": 4,
+      "time_of_day": "evening",
+      "difficulty": "medium",
+      "icon": "cap",
+      "cue": "After work on study days",
+      "tiny_version": "Open the course and watch two minutes.",
+      "why": "A course only pays off if you reach the end, and steady lessons get you there.",
+      "tips": [
+        "Pick the days in advance.",
+        "Take notes by hand to stay with it."
+      ]
+    },
+    {
+      "id": "listen-and-learn",
+      "name": "Listen and learn",
+      "description": "Listen to a podcast or audiobook that teaches you something.",
+      "area": "learning",
+      "kind": "build",
+      "tracking": "duration",
+      "target": 20,
+      "frequency": "times-per-week",
+      "times_per_week": 3,
+      "time_of_day": "anytime",
+      "difficulty": "easy",
+      "icon": "headphones",
+      "cue": "When I start the washing up",
+      "tiny_version": "Queue one episode.",
+      "why": "Chores and commutes can carry learning that would not otherwise fit in your day.",
+      "tips": [
+        "Keep a short list of what you want to learn about.",
+        "Note one idea afterwards."
+      ]
+    },
+    {
+      "id": "review-notes",
+      "name": "Review your notes",
+      "description": "Spend ten minutes going over notes from this week.",
+      "area": "learning",
+      "kind": "build",
+      "tracking": "duration",
+      "target": 10,
+      "frequency": "times-per-week",
+      "times_per_week": 2,
+      "time_of_day": "evening",
+      "difficulty": "easy",
+      "icon": "book",
+      "cue": "On Wednesday and Sunday evenings",
+      "tiny_version": "Re-read one page of notes.",
+      "why": "Going back over something after a few days is what moves it into long-term memory.",
+      "tips": [
+        "Cover the page and try to recall it first.",
+        "Rewrite anything you no longer understand."
+      ]
+    }
+  ]
+}
