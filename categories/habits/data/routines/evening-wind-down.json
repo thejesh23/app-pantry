@@ -1,0 +1,27 @@
+{
+  "id": "evening-wind-down",
+  "name": "Evening wind-down",
+  "description": "Close the day in order: get tomorrow ready, switch off screens, slow down, sleep.",
+  "time_of_day": "evening",
+  "minutes": 40,
+  "items": [
+    {
+      "habit": "prepare-tomorrow"
+    },
+    {
+      "habit": "wash-the-dishes"
+    },
+    {
+      "habit": "no-screens-before-bed"
+    },
+    {
+      "habit": "wind-down"
+    },
+    {
+      "habit": "gratitude"
+    },
+    {
+      "habit": "bedtime"
+    }
+  ]
+}
