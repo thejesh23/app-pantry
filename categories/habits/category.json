@@ -8,6 +8,12 @@
       "to": [
         "tags.json:tags[].id"
       ]
+    },
+    {
+      "from": "areas.json:areas[].color",
+      "to": [
+        "palette.json:colors[].id"
+      ]
     }
   ],
   "named_after": [

@@ -1,0 +1,14 @@
+{
+  "areas": [
+    {"id": "movement", "name": "Movement", "description": "Walking, stretching and exercise, in small daily doses.", "color": "orange"},
+    {"id": "nutrition", "name": "Nutrition", "description": "Eating and drinking in a way that keeps your energy steady.", "color": "green"},
+    {"id": "sleep", "name": "Sleep", "description": "Going to bed, waking up and winding down on a rhythm.", "color": "indigo"},
+    {"id": "mindfulness", "name": "Mindfulness", "description": "Slowing down, noticing and reflecting.", "color": "teal"},
+    {"id": "learning", "name": "Learning", "description": "Reading, practising and building a skill a little at a time.", "color": "blue"},
+    {"id": "focus", "name": "Focus", "description": "Planning the day and protecting time for work that matters.", "color": "violet"},
+    {"id": "home", "name": "Home", "description": "Keeping your space tidy enough that it stays out of your way.", "color": "amber"},
+    {"id": "money", "name": "Money", "description": "Knowing where your money goes and keeping a little back.", "color": "lime"},
+    {"id": "connection", "name": "Connection", "description": "Staying in touch with the people you care about.", "color": "pink"},
+    {"id": "digital-balance", "name": "Digital balance", "description": "Using screens on purpose instead of by default.", "color": "cyan"}
+  ]
+}
