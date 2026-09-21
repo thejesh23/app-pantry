@@ -8,6 +8,48 @@
       "to": [
         "palette.json:colors[].id"
       ]
+    },
+    {
+      "from": "habits/*.json:habits[].area",
+      "to": [
+        "areas.json:areas[].id"
+      ]
+    },
+    {
+      "from": "habits/*.json:habits[].kind",
+      "to": [
+        "habit-options.json:kinds[].id"
+      ]
+    },
+    {
+      "from": "habits/*.json:habits[].tracking",
+      "to": [
+        "habit-options.json:tracking_types[].id"
+      ]
+    },
+    {
+      "from": "habits/*.json:habits[].frequency",
+      "to": [
+        "habit-options.json:frequencies[].id"
+      ]
+    },
+    {
+      "from": "habits/*.json:habits[].time_of_day",
+      "to": [
+        "habit-options.json:times_of_day[].id"
+      ]
+    },
+    {
+      "from": "habits/*.json:habits[].difficulty",
+      "to": [
+        "habit-options.json:difficulties[].id"
+      ]
+    },
+    {
+      "from": "habits/*.json:habits[].unit",
+      "to": [
+        "units.json:units[].id"
+      ]
     }
   ]
 }

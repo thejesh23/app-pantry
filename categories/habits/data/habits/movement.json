@@ -1,0 +1,168 @@
+{
+  "area": "movement",
+  "name": "Movement",
+  "habits": [
+    {
+      "id": "walk",
+      "name": "Go for a walk",
+      "description": "Walk for ten minutes, outdoors if you can.",
+      "area": "movement",
+      "kind": "build",
+      "tracking": "duration",
+      "target": 10,
+      "frequency": "daily",
+      "time_of_day": "anytime",
+      "difficulty": "easy",
+      "icon": "walk",
+      "cue": "After lunch",
+      "tiny_version": "Walk to the end of the street and back.",
+      "why": "A short daily walk lifts your mood and adds up to real fitness over a year.",
+      "tips": [
+        "Leave your shoes by the door.",
+        "Walk a route you like, not the most efficient one."
+      ]
+    },
+    {
+      "id": "step-goal",
+      "name": "Reach your step goal",
+      "description": "Reach 8,000 steps by the end of the day.",
+      "area": "movement",
+      "kind": "build",
+      "tracking": "count",
+      "unit": "step",
+      "target": 8000,
+      "frequency": "daily",
+      "time_of_day": "anytime",
+      "difficulty": "medium",
+      "icon": "walk",
+      "cue": "When I check my phone in the afternoon",
+      "tiny_version": "Take one extra lap around the block.",
+      "why": "A step target turns scattered movement into something you can see and finish.",
+      "tips": [
+        "Check your count mid-afternoon while there is still time.",
+        "Take calls standing or walking."
+      ]
+    },
+    {
+      "id": "morning-stretch",
+      "name": "Morning stretch",
+      "description": "Stretch for five minutes after you get up.",
+      "area": "movement",
+      "kind": "build",
+      "tracking": "duration",
+      "target": 5,
+      "frequency": "daily",
+      "time_of_day": "morning",
+      "difficulty": "easy",
+      "icon": "stretch",
+      "cue": "After I get out of bed",
+      "tiny_version": "Reach both arms overhead and hold for three breaths.",
+      "why": "Stretching first thing eases stiffness and makes the rest of the morning feel easier.",
+      "tips": [
+        "Do the same three stretches every day so there is nothing to decide.",
+        "Move slowly and never push into pain."
+      ]
+    },
+    {
+      "id": "strength-session",
+      "name": "Strength session",
+      "description": "Do a strength workout three times a week.",
+      "area": "movement",
+      "kind": "build",
+      "tracking": "check",
+      "frequency": "times-per-week",
+      "times_per_week": 3,
+      "time_of_day": "anytime",
+      "difficulty": "hard",
+      "icon": "strength",
+      "cue": "After work on set days",
+      "tiny_version": "Do one set of one exercise.",
+      "why": "Regular strength work keeps muscle and bone strong as you age.",
+      "tips": [
+        "Put the sessions in your calendar like appointments.",
+        "Leave a rest day between sessions."
+      ]
+    },
+    {
+      "id": "push-ups",
+      "name": "Do push-ups",
+      "description": "Do ten push-ups, on your knees if needed.",
+      "area": "movement",
+      "kind": "build",
+      "tracking": "count",
+      "unit": "rep",
+      "target": 10,
+      "frequency": "daily",
+      "time_of_day": "morning",
+      "difficulty": "medium",
+      "icon": "strength",
+      "cue": "After I brush my teeth",
+      "tiny_version": "Do two push-ups.",
+      "why": "A few push-ups a day builds upper-body strength without a gym or a schedule.",
+      "tips": [
+        "Lower the target until it feels almost too easy, then add one a week.",
+        "Use a kitchen counter to make them lighter."
+      ]
+    },
+    {
+      "id": "go-for-a-run",
+      "name": "Go for a run",
+      "description": "Run or jog three times a week.",
+      "area": "movement",
+      "kind": "build",
+      "tracking": "check",
+      "frequency": "times-per-week",
+      "times_per_week": 3,
+      "time_of_day": "morning",
+      "difficulty": "hard",
+      "icon": "run",
+      "cue": "After I wake up on run days",
+      "tiny_version": "Put on your running shoes and step outside.",
+      "why": "Running a few times a week strengthens your heart and clears your head.",
+      "tips": [
+        "Lay out your kit the night before.",
+        "Go slow enough that you could hold a conversation."
+      ]
+    },
+    {
+      "id": "take-the-stairs",
+      "name": "Take the stairs",
+      "description": "Choose the stairs over the lift at least once.",
+      "area": "movement",
+      "kind": "build",
+      "tracking": "check",
+      "frequency": "weekdays",
+      "time_of_day": "anytime",
+      "difficulty": "easy",
+      "icon": "walk",
+      "cue": "When I reach a lift",
+      "tiny_version": "Climb one flight, then take the lift.",
+      "why": "Stairs are free, short bursts of effort hidden in an ordinary day.",
+      "tips": [
+        "Decide the rule once: stairs for anything under four floors.",
+        "Going down counts too."
+      ]
+    },
+    {
+      "id": "stand-up-breaks",
+      "name": "Stand-up breaks",
+      "description": "Stand up and move six times during the working day.",
+      "area": "movement",
+      "kind": "build",
+      "tracking": "count",
+      "unit": "time",
+      "target": 6,
+      "frequency": "weekdays",
+      "time_of_day": "anytime",
+      "difficulty": "easy",
+      "icon": "stretch",
+      "cue": "When a meeting or task ends",
+      "tiny_version": "Stand up once before lunch.",
+      "why": "Breaking up long sitting eases your back and keeps your energy up.",
+      "tips": [
+        "Refill your water each time you stand.",
+        "Set a quiet hourly chime."
+      ]
+    }
+  ]
+}

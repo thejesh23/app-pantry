@@ -2,6 +2,7 @@
   "category": "habits",
   "generated_by": "scripts/build_index.py",
   "counts": {
+    "habits": 8,
     "areas": 10,
     "units": 14,
     "visuals": {}
@@ -21,6 +22,12 @@
         "frequencies": 4,
         "times_of_day": 4,
         "difficulties": 3
+      }
+    },
+    {
+      "path": "data/habits/movement.json",
+      "collections": {
+        "habits": 8
       }
     },
     {
