@@ -1,0 +1,164 @@
+{
+  "area": "focus",
+  "name": "Focus",
+  "habits": [
+    {
+      "id": "plan-the-day",
+      "name": "Plan the day",
+      "description": "Write down what you will do today before you start.",
+      "area": "focus",
+      "kind": "build",
+      "tracking": "check",
+      "frequency": "weekdays",
+      "time_of_day": "morning",
+      "difficulty": "easy",
+      "icon": "checklist",
+      "cue": "When I sit down to work",
+      "tiny_version": "Write the single most important task.",
+      "why": "Deciding once in the morning saves you from deciding all day.",
+      "tips": [
+        "Plan on paper before opening anything with notifications.",
+        "Leave gaps: days never go to plan."
+      ]
+    },
+    {
+      "id": "top-three",
+      "name": "Finish your top three",
+      "description": "Complete the three tasks you chose as most important.",
+      "area": "focus",
+      "kind": "build",
+      "tracking": "count",
+      "unit": "task",
+      "target": 3,
+      "frequency": "weekdays",
+      "time_of_day": "anytime",
+      "difficulty": "medium",
+      "icon": "checklist",
+      "cue": "After I plan the day",
+      "tiny_version": "Finish one task before lunch.",
+      "why": "Three finished priorities beats ten started ones.",
+      "tips": [
+        "Do the hardest of the three first.",
+        "If three is too many this week, pick one."
+      ]
+    },
+    {
+      "id": "deep-work",
+      "name": "Deep work block",
+      "description": "Work on one thing for an hour without interruptions.",
+      "area": "focus",
+      "kind": "build",
+      "tracking": "duration",
+      "target": 60,
+      "frequency": "weekdays",
+      "time_of_day": "morning",
+      "difficulty": "hard",
+      "icon": "target",
+      "cue": "After I plan the day",
+      "tiny_version": "Work for ten minutes with notifications off.",
+      "why": "Uninterrupted time is where difficult work actually gets done.",
+      "tips": [
+        "Close everything you do not need for the task.",
+        "Tell people when you will be back."
+      ]
+    },
+    {
+      "id": "clear-inbox",
+      "name": "Clear your inbox",
+      "description": "Process your inbox down to empty once.",
+      "area": "focus",
+      "kind": "build",
+      "tracking": "check",
+      "frequency": "weekdays",
+      "time_of_day": "afternoon",
+      "difficulty": "medium",
+      "icon": "inbox",
+      "cue": "After lunch",
+      "tiny_version": "Reply to or archive five messages.",
+      "why": "An inbox you empty once a day stops pulling at your attention the rest of the time.",
+      "tips": [
+        "Decide on each message once: reply, schedule or archive.",
+        "Check at set times, not all day."
+      ]
+    },
+    {
+      "id": "take-breaks",
+      "name": "Take real breaks",
+      "description": "Take four breaks away from your screen.",
+      "area": "focus",
+      "kind": "build",
+      "tracking": "count",
+      "unit": "time",
+      "target": 4,
+      "frequency": "weekdays",
+      "time_of_day": "anytime",
+      "difficulty": "easy",
+      "icon": "timer",
+      "cue": "When a timer ends",
+      "tiny_version": "Stand up and look out of a window for a minute.",
+      "why": "Short breaks keep your attention sharp through the afternoon.",
+      "tips": [
+        "Leave your phone at the desk.",
+        "Work in blocks of 50 minutes with 10 off."
+      ]
+    },
+    {
+      "id": "single-task",
+      "name": "One thing at a time",
+      "description": "Work with only one task open for 25 minutes.",
+      "area": "focus",
+      "kind": "build",
+      "tracking": "duration",
+      "target": 25,
+      "frequency": "weekdays",
+      "time_of_day": "anytime",
+      "difficulty": "medium",
+      "icon": "target",
+      "cue": "When I start a new task",
+      "tiny_version": "Close one tab you are not using.",
+      "why": "Switching between tasks costs more time and care than it feels like.",
+      "tips": [
+        "Write stray thoughts on paper instead of acting on them.",
+        "Use full-screen mode."
+      ]
+    },
+    {
+      "id": "shutdown-ritual",
+      "name": "End-of-day shutdown",
+      "description": "Close the day: note where you stopped and what comes first tomorrow.",
+      "area": "focus",
+      "kind": "build",
+      "tracking": "check",
+      "frequency": "weekdays",
+      "time_of_day": "evening",
+      "difficulty": "easy",
+      "icon": "checklist",
+      "cue": "Before I close my laptop",
+      "tiny_version": "Write tomorrow's first task.",
+      "why": "A clear ending lets you stop thinking about work once you leave it.",
+      "tips": [
+        "Do it at the same time each day.",
+        "Say a closing phrase out loud. It helps."
+      ]
+    },
+    {
+      "id": "weekly-review",
+      "name": "Weekly review",
+      "description": "Look back at the week and plan the next one.",
+      "area": "focus",
+      "kind": "build",
+      "tracking": "check",
+      "frequency": "weekly",
+      "time_of_day": "anytime",
+      "difficulty": "medium",
+      "icon": "calendar",
+      "cue": "On Friday afternoon",
+      "tiny_version": "List three things that went well this week.",
+      "why": "A weekly look back catches what slipped and sets up the week ahead.",
+      "tips": [
+        "Use the same short checklist each time.",
+        "Book it as a recurring appointment."
+      ]
+    }
+  ]
+}
