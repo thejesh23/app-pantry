@@ -2,7 +2,7 @@
   "category": "habits",
   "generated_by": "scripts/build_index.py",
   "counts": {
-    "challenges": 3,
+    "challenges": 4,
     "habits": 80,
     "routines": 10,
     "areas": 10,
@@ -32,6 +32,13 @@
     },
     {
       "path": "data/challenges/three-weeks-of-calm.json",
+      "collections": {
+        "habits": 2,
+        "phases": 3
+      }
+    },
+    {
+      "path": "data/challenges/walk-more.json",
       "collections": {
         "habits": 2,
         "phases": 3

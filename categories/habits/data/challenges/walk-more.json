@@ -1,0 +1,46 @@
+{
+  "id": "walk-more",
+  "name": "Walk more",
+  "description": "A month that raises your daily steps in three stages.",
+  "days": 30,
+  "difficulty": "medium",
+  "habits": [
+    "step-goal",
+    "walk"
+  ],
+  "phases": [
+    {
+      "name": "Baseline",
+      "from_day": 1,
+      "to_day": 10,
+      "targets": [
+        {
+          "habit": "step-goal",
+          "target": 5000
+        }
+      ]
+    },
+    {
+      "name": "Step up",
+      "from_day": 11,
+      "to_day": 20,
+      "targets": [
+        {
+          "habit": "step-goal",
+          "target": 6500
+        }
+      ]
+    },
+    {
+      "name": "Goal",
+      "from_day": 21,
+      "to_day": 30,
+      "targets": [
+        {
+          "habit": "step-goal",
+          "target": 8000
+        }
+      ]
+    }
+  ]
+}
