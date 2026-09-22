@@ -62,6 +62,24 @@
       "to": [
         "habit-options.json:times_of_day[].id"
       ]
+    },
+    {
+      "from": "challenges/*.json:habits[]",
+      "to": [
+        "habits/*.json:habits[].id"
+      ]
+    },
+    {
+      "from": "challenges/*.json:phases[].targets[].habit",
+      "to": [
+        "habits/*.json:habits[].id"
+      ]
+    },
+    {
+      "from": "challenges/*.json:difficulty",
+      "to": [
+        "habit-options.json:difficulties[].id"
+      ]
     }
   ]
 }

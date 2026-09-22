@@ -1,0 +1,45 @@
+{
+  "id": "hydration-week",
+  "name": "Hydration week",
+  "description": "Seven days to make water your default drink, building up to eight glasses.",
+  "days": 7,
+  "difficulty": "easy",
+  "habits": [
+    "drink-water"
+  ],
+  "phases": [
+    {
+      "name": "Start",
+      "from_day": 1,
+      "to_day": 2,
+      "targets": [
+        {
+          "habit": "drink-water",
+          "target": 4
+        }
+      ]
+    },
+    {
+      "name": "Build",
+      "from_day": 3,
+      "to_day": 4,
+      "targets": [
+        {
+          "habit": "drink-water",
+          "target": 6
+        }
+      ]
+    },
+    {
+      "name": "Full",
+      "from_day": 5,
+      "to_day": 7,
+      "targets": [
+        {
+          "habit": "drink-water",
+          "target": 8
+        }
+      ]
+    }
+  ]
+}
