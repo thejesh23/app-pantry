@@ -1,0 +1,21 @@
+{
+  "id": "money-check",
+  "name": "Money check",
+  "description": "Know where your money goes without thinking about it all day.",
+  "time_of_day": "anytime",
+  "minutes": 15,
+  "items": [
+    {
+      "habit": "track-spending"
+    },
+    {
+      "habit": "save-daily"
+    },
+    {
+      "habit": "check-accounts"
+    },
+    {
+      "habit": "review-budget"
+    }
+  ]
+}
