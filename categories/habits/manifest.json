@@ -3,7 +3,7 @@
   "generated_by": "scripts/build_index.py",
   "counts": {
     "habits": 80,
-    "routines": 7,
+    "routines": 8,
     "areas": 10,
     "units": 14,
     "visuals": {}
@@ -111,6 +111,12 @@
     },
     {
       "path": "data/routines/healthy-basics.json",
+      "collections": {
+        "items": 5
+      }
+    },
+    {
+      "path": "data/routines/less-screen-time.json",
       "collections": {
         "items": 5
       }

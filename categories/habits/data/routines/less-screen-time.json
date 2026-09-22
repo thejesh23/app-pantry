@@ -1,0 +1,24 @@
+{
+  "id": "less-screen-time",
+  "name": "Less screen time",
+  "description": "Fences around your phone at the times it does the most harm.",
+  "time_of_day": "anytime",
+  "minutes": 60,
+  "items": [
+    {
+      "habit": "phone-free-morning"
+    },
+    {
+      "habit": "no-phone-at-meals"
+    },
+    {
+      "habit": "read-instead-of-scroll"
+    },
+    {
+      "habit": "screen-free-hour"
+    },
+    {
+      "habit": "phone-out-of-bedroom"
+    }
+  ]
+}
