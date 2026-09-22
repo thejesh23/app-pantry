@@ -1,0 +1,21 @@
+{
+  "id": "stay-in-touch",
+  "name": "Stay in touch",
+  "description": "Small daily gestures that keep relationships alive.",
+  "time_of_day": "anytime",
+  "minutes": 15,
+  "items": [
+    {
+      "habit": "message-a-friend"
+    },
+    {
+      "habit": "say-thank-you"
+    },
+    {
+      "habit": "act-of-kindness"
+    },
+    {
+      "habit": "call-someone"
+    }
+  ]
+}

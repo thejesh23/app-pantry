@@ -3,7 +3,7 @@
   "generated_by": "scripts/build_index.py",
   "counts": {
     "habits": 80,
-    "routines": 8,
+    "routines": 9,
     "areas": 10,
     "units": 14,
     "visuals": {}
@@ -125,6 +125,12 @@
       "path": "data/routines/morning-kickstart.json",
       "collections": {
         "items": 5
+      }
+    },
+    {
+      "path": "data/routines/stay-in-touch.json",
+      "collections": {
+        "items": 4
       }
     },
     {
