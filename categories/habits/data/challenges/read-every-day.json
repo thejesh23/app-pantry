@@ -1,0 +1,45 @@
+{
+  "id": "read-every-day",
+  "name": "Read every day",
+  "description": "Thirty days of daily reading, starting with five pages and ending at twenty.",
+  "days": 30,
+  "difficulty": "medium",
+  "habits": [
+    "read"
+  ],
+  "phases": [
+    {
+      "name": "Five pages",
+      "from_day": 1,
+      "to_day": 7,
+      "targets": [
+        {
+          "habit": "read",
+          "target": 5
+        }
+      ]
+    },
+    {
+      "name": "Ten pages",
+      "from_day": 8,
+      "to_day": 14,
+      "targets": [
+        {
+          "habit": "read",
+          "target": 10
+        }
+      ]
+    },
+    {
+      "name": "Twenty pages",
+      "from_day": 15,
+      "to_day": 30,
+      "targets": [
+        {
+          "habit": "read",
+          "target": 20
+        }
+      ]
+    }
+  ]
+}

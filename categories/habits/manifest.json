@@ -2,7 +2,7 @@
   "category": "habits",
   "generated_by": "scripts/build_index.py",
   "counts": {
-    "challenges": 1,
+    "challenges": 2,
     "habits": 80,
     "routines": 10,
     "areas": 10,
@@ -18,6 +18,13 @@
     },
     {
       "path": "data/challenges/hydration-week.json",
+      "collections": {
+        "habits": 1,
+        "phases": 3
+      }
+    },
+    {
+      "path": "data/challenges/read-every-day.json",
       "collections": {
         "habits": 1,
         "phases": 3
