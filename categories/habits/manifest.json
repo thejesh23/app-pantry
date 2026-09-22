@@ -2,7 +2,7 @@
   "category": "habits",
   "generated_by": "scripts/build_index.py",
   "counts": {
-    "challenges": 2,
+    "challenges": 3,
     "habits": 80,
     "routines": 10,
     "areas": 10,
@@ -27,6 +27,13 @@
       "path": "data/challenges/read-every-day.json",
       "collections": {
         "habits": 1,
+        "phases": 3
+      }
+    },
+    {
+      "path": "data/challenges/three-weeks-of-calm.json",
+      "collections": {
+        "habits": 2,
         "phases": 3
       }
     },

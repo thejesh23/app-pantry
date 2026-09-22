@@ -1,0 +1,46 @@
+{
+  "id": "three-weeks-of-calm",
+  "name": "Three weeks of calm",
+  "description": "Twenty-one days of meditation that grows from three minutes to ten.",
+  "days": 21,
+  "difficulty": "medium",
+  "habits": [
+    "meditate",
+    "deep-breaths"
+  ],
+  "phases": [
+    {
+      "name": "Three minutes",
+      "from_day": 1,
+      "to_day": 7,
+      "targets": [
+        {
+          "habit": "meditate",
+          "target": 3
+        }
+      ]
+    },
+    {
+      "name": "Five minutes",
+      "from_day": 8,
+      "to_day": 14,
+      "targets": [
+        {
+          "habit": "meditate",
+          "target": 5
+        }
+      ]
+    },
+    {
+      "name": "Ten minutes",
+      "from_day": 15,
+      "to_day": 21,
+      "targets": [
+        {
+          "habit": "meditate",
+          "target": 10
+        }
+      ]
+    }
+  ]
+}
