@@ -2,7 +2,7 @@
   "category": "habits",
   "generated_by": "scripts/build_index.py",
   "counts": {
-    "challenges": 4,
+    "challenges": 5,
     "habits": 80,
     "routines": 10,
     "areas": 10,
@@ -14,6 +14,13 @@
       "path": "data/areas.json",
       "collections": {
         "areas": 10
+      }
+    },
+    {
+      "path": "data/challenges/digital-reset.json",
+      "collections": {
+        "habits": 4,
+        "phases": 2
       }
     },
     {

@@ -1,0 +1,45 @@
+{
+  "id": "digital-reset",
+  "name": "Digital reset",
+  "description": "Two weeks of putting your phone back in its place.",
+  "days": 14,
+  "difficulty": "hard",
+  "habits": [
+    "phone-free-morning",
+    "limit-social-media",
+    "screen-free-hour",
+    "phone-out-of-bedroom"
+  ],
+  "phases": [
+    {
+      "name": "Ease in",
+      "from_day": 1,
+      "to_day": 7,
+      "targets": [
+        {
+          "habit": "limit-social-media",
+          "target": 45
+        },
+        {
+          "habit": "screen-free-hour",
+          "target": 30
+        }
+      ]
+    },
+    {
+      "name": "Hold the line",
+      "from_day": 8,
+      "to_day": 14,
+      "targets": [
+        {
+          "habit": "limit-social-media",
+          "target": 30
+        },
+        {
+          "habit": "screen-free-hour",
+          "target": 60
+        }
+      ]
+    }
+  ]
+}
