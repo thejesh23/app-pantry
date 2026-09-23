@@ -1,0 +1,307 @@
+{
+  "tiers": [
+    {
+      "id": "bronze",
+      "name": "Bronze",
+      "color": "#B4733A"
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "color": "#8A94A3"
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "#D4A017"
+    },
+    {
+      "id": "platinum",
+      "name": "Platinum",
+      "color": "#3B82C4"
+    }
+  ],
+  "metrics": [
+    {
+      "id": "check-ins",
+      "name": "Check-ins",
+      "description": "Total number of times any habit was completed."
+    },
+    {
+      "id": "streak-days",
+      "name": "Longest streak",
+      "description": "The longest run of days in a row for a single habit."
+    },
+    {
+      "id": "perfect-days",
+      "name": "Perfect days",
+      "description": "Days on which every habit that was due got done."
+    },
+    {
+      "id": "perfect-weeks",
+      "name": "Perfect weeks",
+      "description": "Calendar weeks in which every due habit got done every day."
+    },
+    {
+      "id": "comebacks",
+      "name": "Comebacks",
+      "description": "Times a habit was picked up again after a missed day."
+    },
+    {
+      "id": "early-check-ins",
+      "name": "Early check-ins",
+      "description": "Habits completed before nine in the morning."
+    },
+    {
+      "id": "routines-completed",
+      "name": "Routines completed",
+      "description": "Times every habit in a routine was done on the same day."
+    },
+    {
+      "id": "challenges-finished",
+      "name": "Challenges finished",
+      "description": "Challenges completed through their last day."
+    },
+    {
+      "id": "habits-kept",
+      "name": "Habits kept",
+      "description": "Habits with a completion rate of at least 80 percent over 30 days."
+    }
+  ],
+  "achievements": [
+    {
+      "id": "first-check-in",
+      "name": "First Step",
+      "description": "Complete a habit for the first time.",
+      "tier": "bronze",
+      "metric": "check-ins",
+      "threshold": 1,
+      "label": "1"
+    },
+    {
+      "id": "check-ins-10",
+      "name": "Warming Up",
+      "description": "Complete habits 10 times.",
+      "tier": "bronze",
+      "metric": "check-ins",
+      "threshold": 10,
+      "label": "10"
+    },
+    {
+      "id": "check-ins-100",
+      "name": "Hundred Up",
+      "description": "Complete habits 100 times.",
+      "tier": "silver",
+      "metric": "check-ins",
+      "threshold": 100,
+      "label": "100"
+    },
+    {
+      "id": "check-ins-500",
+      "name": "Five Hundred",
+      "description": "Complete habits 500 times.",
+      "tier": "gold",
+      "metric": "check-ins",
+      "threshold": 500,
+      "label": "500"
+    },
+    {
+      "id": "check-ins-1000",
+      "name": "One Thousand",
+      "description": "Complete habits 1,000 times.",
+      "tier": "platinum",
+      "metric": "check-ins",
+      "threshold": 1000,
+      "label": "1K"
+    },
+    {
+      "id": "streak-3",
+      "name": "Three in a Row",
+      "description": "Keep one habit going for 3 days.",
+      "tier": "bronze",
+      "metric": "streak-days",
+      "threshold": 3,
+      "label": "3"
+    },
+    {
+      "id": "streak-7",
+      "name": "Full Week",
+      "description": "Keep one habit going for 7 days.",
+      "tier": "bronze",
+      "metric": "streak-days",
+      "threshold": 7,
+      "label": "7"
+    },
+    {
+      "id": "streak-14",
+      "name": "Fortnight",
+      "description": "Keep one habit going for 14 days.",
+      "tier": "silver",
+      "metric": "streak-days",
+      "threshold": 14,
+      "label": "14"
+    },
+    {
+      "id": "streak-30",
+      "name": "Whole Month",
+      "description": "Keep one habit going for 30 days.",
+      "tier": "silver",
+      "metric": "streak-days",
+      "threshold": 30,
+      "label": "30"
+    },
+    {
+      "id": "streak-66",
+      "name": "Automatic",
+      "description": "Keep one habit going for 66 days.",
+      "tier": "gold",
+      "metric": "streak-days",
+      "threshold": 66,
+      "label": "66"
+    },
+    {
+      "id": "streak-100",
+      "name": "Century",
+      "description": "Keep one habit going for 100 days.",
+      "tier": "gold",
+      "metric": "streak-days",
+      "threshold": 100,
+      "label": "100"
+    },
+    {
+      "id": "streak-365",
+      "name": "Every Single Day",
+      "description": "Keep one habit going for a full year.",
+      "tier": "platinum",
+      "metric": "streak-days",
+      "threshold": 365,
+      "label": "365"
+    },
+    {
+      "id": "perfect-day",
+      "name": "Clean Sweep",
+      "description": "Finish every due habit in one day.",
+      "tier": "bronze",
+      "metric": "perfect-days",
+      "threshold": 1,
+      "label": "1"
+    },
+    {
+      "id": "perfect-days-10",
+      "name": "Ten Clean Sweeps",
+      "description": "Have 10 perfect days.",
+      "tier": "silver",
+      "metric": "perfect-days",
+      "threshold": 10,
+      "label": "10"
+    },
+    {
+      "id": "perfect-days-50",
+      "name": "Fifty Clean Sweeps",
+      "description": "Have 50 perfect days.",
+      "tier": "gold",
+      "metric": "perfect-days",
+      "threshold": 50,
+      "label": "50"
+    },
+    {
+      "id": "perfect-week",
+      "name": "Perfect Week",
+      "description": "Finish every due habit for a whole week.",
+      "tier": "silver",
+      "metric": "perfect-weeks",
+      "threshold": 1,
+      "label": "1W"
+    },
+    {
+      "id": "perfect-weeks-10",
+      "name": "Ten Perfect Weeks",
+      "description": "Have 10 perfect weeks.",
+      "tier": "platinum",
+      "metric": "perfect-weeks",
+      "threshold": 10,
+      "label": "10W"
+    },
+    {
+      "id": "comeback",
+      "name": "Back On It",
+      "description": "Pick a habit up again after missing a day.",
+      "tier": "bronze",
+      "metric": "comebacks",
+      "threshold": 1,
+      "label": "1"
+    },
+    {
+      "id": "comebacks-5",
+      "name": "Never Twice",
+      "description": "Come back from a missed day 5 times.",
+      "tier": "silver",
+      "metric": "comebacks",
+      "threshold": 5,
+      "label": "5"
+    },
+    {
+      "id": "early-bird",
+      "name": "Early Bird",
+      "description": "Complete 10 habits before nine in the morning.",
+      "tier": "silver",
+      "metric": "early-check-ins",
+      "threshold": 10,
+      "label": "AM"
+    },
+    {
+      "id": "routine-10",
+      "name": "In the Groove",
+      "description": "Complete a routine 10 times.",
+      "tier": "bronze",
+      "metric": "routines-completed",
+      "threshold": 10,
+      "label": "10"
+    },
+    {
+      "id": "routine-100",
+      "name": "Second Nature",
+      "description": "Complete a routine 100 times.",
+      "tier": "gold",
+      "metric": "routines-completed",
+      "threshold": 100,
+      "label": "100"
+    },
+    {
+      "id": "challenge-1",
+      "name": "Challenger",
+      "description": "Finish your first challenge.",
+      "tier": "silver",
+      "metric": "challenges-finished",
+      "threshold": 1,
+      "label": "1"
+    },
+    {
+      "id": "challenge-5",
+      "name": "Seasoned",
+      "description": "Finish 5 challenges.",
+      "tier": "gold",
+      "metric": "challenges-finished",
+      "threshold": 5,
+      "label": "5"
+    },
+    {
+      "id": "habits-kept-1",
+      "name": "It Stuck",
+      "description": "Keep one habit above 80 percent for 30 days.",
+      "tier": "silver",
+      "metric": "habits-kept",
+      "threshold": 1,
+      "label": "1"
+    },
+    {
+      "id": "habits-kept-5",
+      "name": "Five That Stuck",
+      "description": "Keep five habits above 80 percent for 30 days.",
+      "tier": "platinum",
+      "metric": "habits-kept",
+      "threshold": 5,
+      "label": "5"
+    }
+  ]
+}

@@ -5,12 +5,23 @@
     "challenges": 8,
     "habits": 80,
     "routines": 10,
+    "achievements": 26,
     "areas": 10,
     "messages": 32,
     "units": 14,
-    "visuals": {}
+    "visuals": {
+      "badges": 26
+    }
   },
   "data_files": [
+    {
+      "path": "data/achievements.json",
+      "collections": {
+        "tiers": 4,
+        "metrics": 9,
+        "achievements": 26
+      }
+    },
     {
       "path": "data/areas.json",
       "collections": {
@@ -231,5 +242,162 @@
       }
     }
   ],
-  "visuals": []
+  "visuals": [
+    {
+      "path": "visuals/badges/challenge-1.svg",
+      "kind": "badges",
+      "name": "challenge-1",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/challenge-5.svg",
+      "kind": "badges",
+      "name": "challenge-5",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/check-ins-10.svg",
+      "kind": "badges",
+      "name": "check-ins-10",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/check-ins-100.svg",
+      "kind": "badges",
+      "name": "check-ins-100",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/check-ins-1000.svg",
+      "kind": "badges",
+      "name": "check-ins-1000",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/check-ins-500.svg",
+      "kind": "badges",
+      "name": "check-ins-500",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/comeback.svg",
+      "kind": "badges",
+      "name": "comeback",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/comebacks-5.svg",
+      "kind": "badges",
+      "name": "comebacks-5",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/early-bird.svg",
+      "kind": "badges",
+      "name": "early-bird",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/first-check-in.svg",
+      "kind": "badges",
+      "name": "first-check-in",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/habits-kept-1.svg",
+      "kind": "badges",
+      "name": "habits-kept-1",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/habits-kept-5.svg",
+      "kind": "badges",
+      "name": "habits-kept-5",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/perfect-day.svg",
+      "kind": "badges",
+      "name": "perfect-day",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/perfect-days-10.svg",
+      "kind": "badges",
+      "name": "perfect-days-10",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/perfect-days-50.svg",
+      "kind": "badges",
+      "name": "perfect-days-50",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/perfect-week.svg",
+      "kind": "badges",
+      "name": "perfect-week",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/perfect-weeks-10.svg",
+      "kind": "badges",
+      "name": "perfect-weeks-10",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/routine-10.svg",
+      "kind": "badges",
+      "name": "routine-10",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/routine-100.svg",
+      "kind": "badges",
+      "name": "routine-100",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/streak-100.svg",
+      "kind": "badges",
+      "name": "streak-100",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/streak-14.svg",
+      "kind": "badges",
+      "name": "streak-14",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/streak-3.svg",
+      "kind": "badges",
+      "name": "streak-3",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/streak-30.svg",
+      "kind": "badges",
+      "name": "streak-30",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/streak-365.svg",
+      "kind": "badges",
+      "name": "streak-365",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/streak-66.svg",
+      "kind": "badges",
+      "name": "streak-66",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/streak-7.svg",
+      "kind": "badges",
+      "name": "streak-7",
+      "view_box": "0 0 96 96"
+    }
+  ]
 }

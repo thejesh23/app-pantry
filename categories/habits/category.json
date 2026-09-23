@@ -2,6 +2,9 @@
   "id": "habits",
   "name": "Habits",
   "summary": "Habit trackers, routine builders and streak apps",
+  "features": [
+    "badges"
+  ],
   "references": [
     {
       "from": "areas.json:areas[].color",
@@ -85,6 +88,26 @@
       "from": "messages.json:messages[].context",
       "to": [
         "messages.json:contexts[].id"
+      ]
+    },
+    {
+      "from": "achievements.json:achievements[].tier",
+      "to": [
+        "achievements.json:tiers[].id"
+      ]
+    },
+    {
+      "from": "achievements.json:achievements[].metric",
+      "to": [
+        "achievements.json:metrics[].id"
+      ]
+    }
+  ],
+  "named_after": [
+    {
+      "files": "visuals/badges/*.svg",
+      "ids": [
+        "achievements.json:achievements[].id"
       ]
     }
   ]
