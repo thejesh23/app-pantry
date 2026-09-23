@@ -10,7 +10,8 @@
     "messages": 32,
     "units": 14,
     "visuals": {
-      "badges": 26
+      "badges": 26,
+      "icons": 10
     }
   },
   "data_files": [
@@ -398,6 +399,66 @@
       "kind": "badges",
       "name": "streak-7",
       "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/icons/areas/connection.svg",
+      "kind": "icons/areas",
+      "name": "connection",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/areas/digital-balance.svg",
+      "kind": "icons/areas",
+      "name": "digital-balance",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/areas/focus.svg",
+      "kind": "icons/areas",
+      "name": "focus",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/areas/home.svg",
+      "kind": "icons/areas",
+      "name": "home",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/areas/learning.svg",
+      "kind": "icons/areas",
+      "name": "learning",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/areas/mindfulness.svg",
+      "kind": "icons/areas",
+      "name": "mindfulness",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/areas/money.svg",
+      "kind": "icons/areas",
+      "name": "money",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/areas/movement.svg",
+      "kind": "icons/areas",
+      "name": "movement",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/areas/nutrition.svg",
+      "kind": "icons/areas",
+      "name": "nutrition",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/areas/sleep.svg",
+      "kind": "icons/areas",
+      "name": "sleep",
+      "view_box": "0 0 24 24"
     }
   ]
 }
