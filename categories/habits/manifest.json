@@ -6,6 +6,7 @@
     "habits": 80,
     "routines": 10,
     "areas": 10,
+    "messages": 32,
     "units": 14,
     "visuals": {}
   },
@@ -140,6 +141,14 @@
       "path": "data/habits/sleep.json",
       "collections": {
         "habits": 8
+      }
+    },
+    {
+      "path": "data/messages.json",
+      "collections": {
+        "contexts": 7,
+        "placeholders": 3,
+        "messages": 32
       }
     },
     {

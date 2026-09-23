@@ -80,6 +80,12 @@
       "to": [
         "habit-options.json:difficulties[].id"
       ]
+    },
+    {
+      "from": "messages.json:messages[].context",
+      "to": [
+        "messages.json:contexts[].id"
+      ]
     }
   ]
 }

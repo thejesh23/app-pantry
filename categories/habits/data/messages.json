@@ -1,0 +1,50 @@
+{
+  "contexts": [
+    {"id": "reminder", "name": "Reminder", "description": "A nudge at the time the user chose for a habit."},
+    {"id": "completed", "name": "Completed", "description": "Shown right after a habit is marked done."},
+    {"id": "milestone", "name": "Streak milestone", "description": "Shown when a streak reaches a milestone from streaks.json."},
+    {"id": "missed", "name": "Missed yesterday", "description": "Shown the day after a due habit was not done."},
+    {"id": "comeback", "name": "Comeback", "description": "Shown when a habit is done again after a gap."},
+    {"id": "all-done", "name": "All done today", "description": "Shown when every habit due today is done."},
+    {"id": "weekly-review", "name": "Weekly review", "description": "A summary line at the end of the week."}
+  ],
+  "placeholders": [
+    {"id": "habit", "description": "The habit's name."},
+    {"id": "streak", "description": "The current streak in days."},
+    {"id": "rate", "description": "The week's completion rate as a whole number of percent."}
+  ],
+  "messages": [
+    {"id": "reminder-1", "context": "reminder", "text": "Time for {habit}."},
+    {"id": "reminder-2", "context": "reminder", "text": "{habit}: two minutes is enough to keep it going."},
+    {"id": "reminder-3", "context": "reminder", "text": "A good moment for {habit}?"},
+    {"id": "reminder-4", "context": "reminder", "text": "{habit} is still open today."},
+    {"id": "reminder-5", "context": "reminder", "text": "Day {streak} is waiting. {habit}?"},
+    {"id": "reminder-6", "context": "reminder", "text": "Start small: the tiny version of {habit} counts."},
+    {"id": "completed-1", "context": "completed", "text": "Done. That is {streak} days in a row."},
+    {"id": "completed-2", "context": "completed", "text": "{habit}: done for today."},
+    {"id": "completed-3", "context": "completed", "text": "Another day of {habit}."},
+    {"id": "completed-4", "context": "completed", "text": "Checked off. See you tomorrow."},
+    {"id": "completed-5", "context": "completed", "text": "That one is finished."},
+    {"id": "milestone-1", "context": "milestone", "text": "{streak} days of {habit}."},
+    {"id": "milestone-2", "context": "milestone", "text": "{streak} days in a row. That took real consistency."},
+    {"id": "milestone-3", "context": "milestone", "text": "You have kept {habit} going for {streak} days."},
+    {"id": "milestone-4", "context": "milestone", "text": "A {streak}-day streak. Worth a moment to notice."},
+    {"id": "missed-1", "context": "missed", "text": "Yesterday slipped. Today is a fresh day for {habit}."},
+    {"id": "missed-2", "context": "missed", "text": "One missed day changes very little. Two in a row is what to avoid."},
+    {"id": "missed-3", "context": "missed", "text": "No {habit} yesterday. The tiny version today gets you moving again."},
+    {"id": "missed-4", "context": "missed", "text": "Missing once is normal. Pick {habit} back up today."},
+    {"id": "missed-5", "context": "missed", "text": "Yesterday did not happen. What would make today easier?"},
+    {"id": "comeback-1", "context": "comeback", "text": "Welcome back. {habit} is done for today."},
+    {"id": "comeback-2", "context": "comeback", "text": "Back on it. Day one counts as much as day one hundred."},
+    {"id": "comeback-3", "context": "comeback", "text": "You picked {habit} up again. That is the skill that matters."},
+    {"id": "comeback-4", "context": "comeback", "text": "A new streak starts today."},
+    {"id": "all-done-1", "context": "all-done", "text": "Everything for today is done."},
+    {"id": "all-done-2", "context": "all-done", "text": "A full day. Nothing left on the list."},
+    {"id": "all-done-3", "context": "all-done", "text": "All done. Enjoy the rest of your day."},
+    {"id": "all-done-4", "context": "all-done", "text": "That is every habit for today."},
+    {"id": "weekly-review-1", "context": "weekly-review", "text": "You completed {rate}% of your habits this week."},
+    {"id": "weekly-review-2", "context": "weekly-review", "text": "This week: {rate}% done. Which habit was easiest, and why?"},
+    {"id": "weekly-review-3", "context": "weekly-review", "text": "{rate}% this week. Is there one habit to make smaller for next week?"},
+    {"id": "weekly-review-4", "context": "weekly-review", "text": "Week finished at {rate}%. Keep what worked."}
+  ]
+}
