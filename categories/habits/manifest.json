@@ -2,7 +2,7 @@
   "category": "habits",
   "generated_by": "scripts/build_index.py",
   "counts": {
-    "challenges": 6,
+    "challenges": 7,
     "habits": 80,
     "routines": 10,
     "areas": 10,
@@ -49,6 +49,13 @@
       "collections": {
         "habits": 2,
         "phases": 3
+      }
+    },
+    {
+      "path": "data/challenges/tidy-home-week.json",
+      "collections": {
+        "habits": 3,
+        "phases": 1
       }
     },
     {

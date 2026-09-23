@@ -1,0 +1,25 @@
+{
+  "id": "tidy-home-week",
+  "name": "Tidy home week",
+  "description": "Seven days of small jobs that leave the whole home in order.",
+  "days": 7,
+  "difficulty": "easy",
+  "habits": [
+    "ten-minute-tidy",
+    "wash-the-dishes",
+    "declutter"
+  ],
+  "phases": [
+    {
+      "name": "Every day",
+      "from_day": 1,
+      "to_day": 7,
+      "targets": [
+        {
+          "habit": "ten-minute-tidy",
+          "target": 10
+        }
+      ]
+    }
+  ]
+}
