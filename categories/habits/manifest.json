@@ -209,6 +209,13 @@
       }
     },
     {
+      "path": "data/streaks.json",
+      "collections": {
+        "milestones": 10,
+        "rate_bands": 4
+      }
+    },
+    {
       "path": "data/units.json",
       "collections": {
         "units": 14

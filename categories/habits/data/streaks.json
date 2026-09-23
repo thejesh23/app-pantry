@@ -1,0 +1,25 @@
+{
+  "milestones": [
+    {"id": "days-3", "days": 3, "name": "Three in a row", "message": "Three days running. The start is the hardest part."},
+    {"id": "days-7", "days": 7, "name": "One week", "message": "A full week. This is becoming part of your days."},
+    {"id": "days-14", "days": 14, "name": "Two weeks", "message": "Two weeks without a gap."},
+    {"id": "days-21", "days": 21, "name": "Three weeks", "message": "Three weeks. You have done this more often than not for most of a month."},
+    {"id": "days-30", "days": 30, "name": "One month", "message": "A whole month. Few people get this far."},
+    {"id": "days-50", "days": 50, "name": "Fifty days", "message": "Fifty days in a row."},
+    {"id": "days-66", "days": 66, "name": "Sixty-six days", "message": "Sixty-six days. For many habits this is about when they start to feel automatic."},
+    {"id": "days-100", "days": 100, "name": "One hundred days", "message": "One hundred days. This is simply something you do now."},
+    {"id": "days-180", "days": 180, "name": "Half a year", "message": "Half a year of showing up."},
+    {"id": "days-365", "days": 365, "name": "One year", "message": "A full year. Every single day."}
+  ],
+  "freezes": {
+    "earn_every_days": 7,
+    "max_held": 2,
+    "description": "A freeze covers one missed day so that illness or travel does not wipe out a long streak. One is earned for every seven days in a row, and at most two can be held."
+  },
+  "rate_bands": [
+    {"id": "perfect", "name": "Perfect", "min_percent": 100, "description": "Every due day done."},
+    {"id": "strong", "name": "Strong", "min_percent": 80, "description": "Done on at least four days in five."},
+    {"id": "steady", "name": "Steady", "min_percent": 50, "description": "Done more often than not."},
+    {"id": "starting", "name": "Getting started", "min_percent": 0, "description": "Done on fewer than half the due days."}
+  ]
+}
