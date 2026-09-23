@@ -2,7 +2,7 @@
   "category": "habits",
   "generated_by": "scripts/build_index.py",
   "counts": {
-    "challenges": 5,
+    "challenges": 6,
     "habits": 80,
     "routines": 10,
     "areas": 10,
@@ -35,6 +35,13 @@
       "collections": {
         "habits": 1,
         "phases": 3
+      }
+    },
+    {
+      "path": "data/challenges/sleep-reset.json",
+      "collections": {
+        "habits": 5,
+        "phases": 2
       }
     },
     {

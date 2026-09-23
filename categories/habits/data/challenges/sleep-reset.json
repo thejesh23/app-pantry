@@ -1,0 +1,38 @@
+{
+  "id": "sleep-reset",
+  "name": "Sleep reset",
+  "description": "Fourteen nights to settle into a steady sleep rhythm.",
+  "days": 14,
+  "difficulty": "medium",
+  "habits": [
+    "bedtime",
+    "wake-up-time",
+    "no-late-caffeine",
+    "no-screens-before-bed",
+    "wind-down"
+  ],
+  "phases": [
+    {
+      "name": "Set the times",
+      "from_day": 1,
+      "to_day": 7,
+      "targets": [
+        {
+          "habit": "wind-down",
+          "target": 10
+        }
+      ]
+    },
+    {
+      "name": "Protect the evening",
+      "from_day": 8,
+      "to_day": 14,
+      "targets": [
+        {
+          "habit": "wind-down",
+          "target": 15
+        }
+      ]
+    }
+  ]
+}
