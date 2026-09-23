@@ -1,0 +1,56 @@
+{
+  "id": "push-up-month",
+  "name": "Push-up month",
+  "description": "Thirty days from five push-ups a day to fifteen.",
+  "days": 30,
+  "difficulty": "hard",
+  "habits": [
+    "push-ups"
+  ],
+  "phases": [
+    {
+      "name": "Five",
+      "from_day": 1,
+      "to_day": 7,
+      "targets": [
+        {
+          "habit": "push-ups",
+          "target": 5
+        }
+      ]
+    },
+    {
+      "name": "Eight",
+      "from_day": 8,
+      "to_day": 14,
+      "targets": [
+        {
+          "habit": "push-ups",
+          "target": 8
+        }
+      ]
+    },
+    {
+      "name": "Twelve",
+      "from_day": 15,
+      "to_day": 21,
+      "targets": [
+        {
+          "habit": "push-ups",
+          "target": 12
+        }
+      ]
+    },
+    {
+      "name": "Fifteen",
+      "from_day": 22,
+      "to_day": 30,
+      "targets": [
+        {
+          "habit": "push-ups",
+          "target": 15
+        }
+      ]
+    }
+  ]
+}

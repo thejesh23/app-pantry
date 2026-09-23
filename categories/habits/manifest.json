@@ -2,7 +2,7 @@
   "category": "habits",
   "generated_by": "scripts/build_index.py",
   "counts": {
-    "challenges": 7,
+    "challenges": 8,
     "habits": 80,
     "routines": 10,
     "areas": 10,
@@ -28,6 +28,13 @@
       "collections": {
         "habits": 1,
         "phases": 3
+      }
+    },
+    {
+      "path": "data/challenges/push-up-month.json",
+      "collections": {
+        "habits": 1,
+        "phases": 4
       }
     },
     {
