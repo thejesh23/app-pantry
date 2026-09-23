@@ -11,7 +11,7 @@
     "units": 14,
     "visuals": {
       "badges": 26,
-      "icons": 10
+      "icons": 14
     }
   },
   "data_files": [
@@ -458,6 +458,30 @@
       "path": "visuals/icons/areas/sleep.svg",
       "kind": "icons/areas",
       "name": "sleep",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/habits/run.svg",
+      "kind": "icons/habits",
+      "name": "run",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/habits/strength.svg",
+      "kind": "icons/habits",
+      "name": "strength",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/habits/stretch.svg",
+      "kind": "icons/habits",
+      "name": "stretch",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/habits/walk.svg",
+      "kind": "icons/habits",
+      "name": "walk",
       "view_box": "0 0 24 24"
     }
   ]
