@@ -51,7 +51,7 @@
       "frequency": "daily",
       "time_of_day": "morning",
       "difficulty": "easy",
-      "icon": "piggy",
+      "icon": "savings",
       "cue": "After I check my balance",
       "tiny_version": "Move the price of one coffee.",
       "why": "Small automatic amounts grow into a cushion without feeling like sacrifice.",
