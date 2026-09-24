@@ -11,7 +11,7 @@
     "units": 14,
     "visuals": {
       "badges": 26,
-      "icons": 20
+      "icons": 25
     }
   },
   "data_files": [
@@ -461,6 +461,18 @@
       "view_box": "0 0 24 24"
     },
     {
+      "path": "visuals/icons/habits/alarm.svg",
+      "kind": "icons/habits",
+      "name": "alarm",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/habits/bed.svg",
+      "kind": "icons/habits",
+      "name": "bed",
+      "view_box": "0 0 24 24"
+    },
+    {
       "path": "visuals/icons/habits/cook.svg",
       "kind": "icons/habits",
       "name": "cook",
@@ -479,6 +491,18 @@
       "view_box": "0 0 24 24"
     },
     {
+      "path": "visuals/icons/habits/moon.svg",
+      "kind": "icons/habits",
+      "name": "moon",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/habits/no-screen.svg",
+      "kind": "icons/habits",
+      "name": "no-screen",
+      "view_box": "0 0 24 24"
+    },
+    {
       "path": "visuals/icons/habits/run.svg",
       "kind": "icons/habits",
       "name": "run",
@@ -494,6 +518,12 @@
       "path": "visuals/icons/habits/stretch.svg",
       "kind": "icons/habits",
       "name": "stretch",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/habits/sun.svg",
+      "kind": "icons/habits",
+      "name": "sun",
       "view_box": "0 0 24 24"
     },
     {
