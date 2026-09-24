@@ -11,7 +11,7 @@
     "units": 14,
     "visuals": {
       "badges": 26,
-      "icons": 48
+      "icons": 51
     }
   },
   "data_files": [
@@ -509,6 +509,12 @@
       "view_box": "0 0 24 24"
     },
     {
+      "path": "visuals/icons/habits/chat.svg",
+      "kind": "icons/habits",
+      "name": "chat",
+      "view_box": "0 0 24 24"
+    },
+    {
       "path": "visuals/icons/habits/checklist.svg",
       "kind": "icons/habits",
       "name": "checklist",
@@ -590,6 +596,18 @@
       "path": "visuals/icons/habits/pen.svg",
       "kind": "icons/habits",
       "name": "pen",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/habits/people.svg",
+      "kind": "icons/habits",
+      "name": "people",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/habits/phone.svg",
+      "kind": "icons/habits",
+      "name": "phone",
       "view_box": "0 0 24 24"
     },
     {
