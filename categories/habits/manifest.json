@@ -11,7 +11,7 @@
     "units": 14,
     "visuals": {
       "badges": 26,
-      "icons": 36
+      "icons": 41
     }
   },
   "data_files": [
@@ -485,9 +485,21 @@
       "view_box": "0 0 24 24"
     },
     {
+      "path": "visuals/icons/habits/calendar.svg",
+      "kind": "icons/habits",
+      "name": "calendar",
+      "view_box": "0 0 24 24"
+    },
+    {
       "path": "visuals/icons/habits/cap.svg",
       "kind": "icons/habits",
       "name": "cap",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/habits/checklist.svg",
+      "kind": "icons/habits",
+      "name": "checklist",
       "view_box": "0 0 24 24"
     },
     {
@@ -518,6 +530,12 @@
       "path": "visuals/icons/habits/heart.svg",
       "kind": "icons/habits",
       "name": "heart",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/habits/inbox.svg",
+      "kind": "icons/habits",
+      "name": "inbox",
       "view_box": "0 0 24 24"
     },
     {
@@ -584,6 +602,18 @@
       "path": "visuals/icons/habits/sun.svg",
       "kind": "icons/habits",
       "name": "sun",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/habits/target.svg",
+      "kind": "icons/habits",
+      "name": "target",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/habits/timer.svg",
+      "kind": "icons/habits",
+      "name": "timer",
       "view_box": "0 0 24 24"
     },
     {
