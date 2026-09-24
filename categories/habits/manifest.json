@@ -11,7 +11,7 @@
     "units": 14,
     "visuals": {
       "badges": 26,
-      "icons": 14
+      "icons": 20
     }
   },
   "data_files": [
@@ -461,6 +461,24 @@
       "view_box": "0 0 24 24"
     },
     {
+      "path": "visuals/icons/habits/cook.svg",
+      "kind": "icons/habits",
+      "name": "cook",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/habits/cup.svg",
+      "kind": "icons/habits",
+      "name": "cup",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/habits/fruit.svg",
+      "kind": "icons/habits",
+      "name": "fruit",
+      "view_box": "0 0 24 24"
+    },
+    {
       "path": "visuals/icons/habits/run.svg",
       "kind": "icons/habits",
       "name": "run",
@@ -479,9 +497,27 @@
       "view_box": "0 0 24 24"
     },
     {
+      "path": "visuals/icons/habits/vegetables.svg",
+      "kind": "icons/habits",
+      "name": "vegetables",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/habits/vitamins.svg",
+      "kind": "icons/habits",
+      "name": "vitamins",
+      "view_box": "0 0 24 24"
+    },
+    {
       "path": "visuals/icons/habits/walk.svg",
       "kind": "icons/habits",
       "name": "walk",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/habits/water.svg",
+      "kind": "icons/habits",
+      "name": "water",
       "view_box": "0 0 24 24"
     }
   ]
