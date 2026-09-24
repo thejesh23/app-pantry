@@ -11,7 +11,7 @@
     "units": 14,
     "visuals": {
       "badges": 26,
-      "icons": 25
+      "icons": 30
     }
   },
   "data_files": [
@@ -473,6 +473,12 @@
       "view_box": "0 0 24 24"
     },
     {
+      "path": "visuals/icons/habits/breathe.svg",
+      "kind": "icons/habits",
+      "name": "breathe",
+      "view_box": "0 0 24 24"
+    },
+    {
       "path": "visuals/icons/habits/cook.svg",
       "kind": "icons/habits",
       "name": "cook",
@@ -488,6 +494,24 @@
       "path": "visuals/icons/habits/fruit.svg",
       "kind": "icons/habits",
       "name": "fruit",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/habits/heart.svg",
+      "kind": "icons/habits",
+      "name": "heart",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/habits/journal.svg",
+      "kind": "icons/habits",
+      "name": "journal",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/habits/meditate.svg",
+      "kind": "icons/habits",
+      "name": "meditate",
       "view_box": "0 0 24 24"
     },
     {
@@ -524,6 +548,12 @@
       "path": "visuals/icons/habits/sun.svg",
       "kind": "icons/habits",
       "name": "sun",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/habits/tree.svg",
+      "kind": "icons/habits",
+      "name": "tree",
       "view_box": "0 0 24 24"
     },
     {
