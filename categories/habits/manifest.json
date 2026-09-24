@@ -11,7 +11,7 @@
     "units": 14,
     "visuals": {
       "badges": 26,
-      "icons": 41
+      "icons": 45
     }
   },
   "data_files": [
@@ -479,6 +479,12 @@
       "view_box": "0 0 24 24"
     },
     {
+      "path": "visuals/icons/habits/box.svg",
+      "kind": "icons/habits",
+      "name": "box",
+      "view_box": "0 0 24 24"
+    },
+    {
       "path": "visuals/icons/habits/breathe.svg",
       "kind": "icons/habits",
       "name": "breathe",
@@ -581,9 +587,27 @@
       "view_box": "0 0 24 24"
     },
     {
+      "path": "visuals/icons/habits/plant.svg",
+      "kind": "icons/habits",
+      "name": "plant",
+      "view_box": "0 0 24 24"
+    },
+    {
       "path": "visuals/icons/habits/run.svg",
       "kind": "icons/habits",
       "name": "run",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/habits/shirt.svg",
+      "kind": "icons/habits",
+      "name": "shirt",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/habits/sparkle.svg",
+      "kind": "icons/habits",
+      "name": "sparkle",
       "view_box": "0 0 24 24"
     },
     {
