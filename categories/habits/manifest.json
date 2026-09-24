@@ -11,7 +11,7 @@
     "units": 14,
     "visuals": {
       "badges": 26,
-      "icons": 30
+      "icons": 36
     }
   },
   "data_files": [
@@ -473,9 +473,21 @@
       "view_box": "0 0 24 24"
     },
     {
+      "path": "visuals/icons/habits/book.svg",
+      "kind": "icons/habits",
+      "name": "book",
+      "view_box": "0 0 24 24"
+    },
+    {
       "path": "visuals/icons/habits/breathe.svg",
       "kind": "icons/habits",
       "name": "breathe",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/habits/cap.svg",
+      "kind": "icons/habits",
+      "name": "cap",
       "view_box": "0 0 24 24"
     },
     {
@@ -497,6 +509,12 @@
       "view_box": "0 0 24 24"
     },
     {
+      "path": "visuals/icons/habits/headphones.svg",
+      "kind": "icons/habits",
+      "name": "headphones",
+      "view_box": "0 0 24 24"
+    },
+    {
       "path": "visuals/icons/habits/heart.svg",
       "kind": "icons/habits",
       "name": "heart",
@@ -506,6 +524,12 @@
       "path": "visuals/icons/habits/journal.svg",
       "kind": "icons/habits",
       "name": "journal",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/habits/language.svg",
+      "kind": "icons/habits",
+      "name": "language",
       "view_box": "0 0 24 24"
     },
     {
@@ -521,9 +545,21 @@
       "view_box": "0 0 24 24"
     },
     {
+      "path": "visuals/icons/habits/music.svg",
+      "kind": "icons/habits",
+      "name": "music",
+      "view_box": "0 0 24 24"
+    },
+    {
       "path": "visuals/icons/habits/no-screen.svg",
       "kind": "icons/habits",
       "name": "no-screen",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/habits/pen.svg",
+      "kind": "icons/habits",
+      "name": "pen",
       "view_box": "0 0 24 24"
     },
     {
