@@ -11,7 +11,7 @@
     "units": 14,
     "visuals": {
       "badges": 26,
-      "icons": 45
+      "icons": 48
     }
   },
   "data_files": [
@@ -503,6 +503,12 @@
       "view_box": "0 0 24 24"
     },
     {
+      "path": "visuals/icons/habits/chart.svg",
+      "kind": "icons/habits",
+      "name": "chart",
+      "view_box": "0 0 24 24"
+    },
+    {
       "path": "visuals/icons/habits/checklist.svg",
       "kind": "icons/habits",
       "name": "checklist",
@@ -599,6 +605,12 @@
       "view_box": "0 0 24 24"
     },
     {
+      "path": "visuals/icons/habits/savings.svg",
+      "kind": "icons/habits",
+      "name": "savings",
+      "view_box": "0 0 24 24"
+    },
+    {
       "path": "visuals/icons/habits/shirt.svg",
       "kind": "icons/habits",
       "name": "shirt",
@@ -662,6 +674,12 @@
       "path": "visuals/icons/habits/walk.svg",
       "kind": "icons/habits",
       "name": "walk",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/habits/wallet.svg",
+      "kind": "icons/habits",
+      "name": "wallet",
       "view_box": "0 0 24 24"
     },
     {
