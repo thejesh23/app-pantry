@@ -10,6 +10,7 @@
     "messages": 32,
     "units": 14,
     "visuals": {
+      "app-icon": 1,
       "badges": 26,
       "icons": 72,
       "illustrations": 5
@@ -245,6 +246,12 @@
     }
   ],
   "visuals": [
+    {
+      "path": "visuals/app-icon/check.svg",
+      "kind": "app-icon",
+      "name": "check",
+      "view_box": "0 0 1024 1024"
+    },
     {
       "path": "visuals/badges/challenge-1.svg",
       "kind": "badges",

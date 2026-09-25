@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-label="App icon: tick">
+  <title>App icon: tick</title>
+  <defs>
+    <linearGradient id="bg-check" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#63E6BE"/>
+      <stop offset="1" stop-color="#087F5B"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#bg-check)"/>
+  <path d="M286 534l160 160 300-340" fill="none" stroke="#FFFFFF" stroke-width="96" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
