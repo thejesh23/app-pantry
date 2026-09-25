@@ -123,6 +123,12 @@
         "areas.json:areas[].id"
       ],
       "file": "visuals/icons/areas/{id}.svg"
+    },
+    {
+      "ids": [
+        "habits/*.json:habits[].icon"
+      ],
+      "file": "visuals/icons/habits/{id}.svg"
     }
   ]
 }
