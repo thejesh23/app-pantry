@@ -11,7 +11,7 @@
     "units": 14,
     "visuals": {
       "badges": 26,
-      "icons": 51
+      "icons": 53
     }
   },
   "data_files": [
@@ -473,6 +473,12 @@
       "view_box": "0 0 24 24"
     },
     {
+      "path": "visuals/icons/habits/bell-off.svg",
+      "kind": "icons/habits",
+      "name": "bell-off",
+      "view_box": "0 0 24 24"
+    },
+    {
       "path": "visuals/icons/habits/book.svg",
       "kind": "icons/habits",
       "name": "book",
@@ -602,6 +608,12 @@
       "path": "visuals/icons/habits/people.svg",
       "kind": "icons/habits",
       "name": "people",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/habits/phone-off.svg",
+      "kind": "icons/habits",
+      "name": "phone-off",
       "view_box": "0 0 24 24"
     },
     {
