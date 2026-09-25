@@ -11,7 +11,7 @@
     "units": 14,
     "visuals": {
       "badges": 26,
-      "icons": 61
+      "icons": 68
     }
   },
   "data_files": [
@@ -731,9 +731,27 @@
       "view_box": "0 0 24 24"
     },
     {
+      "path": "visuals/icons/ui/calendar.svg",
+      "kind": "icons/ui",
+      "name": "calendar",
+      "view_box": "0 0 24 24"
+    },
+    {
       "path": "visuals/icons/ui/check.svg",
       "kind": "icons/ui",
       "name": "check",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/ui/freeze.svg",
+      "kind": "icons/ui",
+      "name": "freeze",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/ui/goal.svg",
+      "kind": "icons/ui",
+      "name": "goal",
       "view_box": "0 0 24 24"
     },
     {
@@ -749,15 +767,39 @@
       "view_box": "0 0 24 24"
     },
     {
+      "path": "visuals/icons/ui/reminder.svg",
+      "kind": "icons/ui",
+      "name": "reminder",
+      "view_box": "0 0 24 24"
+    },
+    {
       "path": "visuals/icons/ui/reorder.svg",
       "kind": "icons/ui",
       "name": "reorder",
       "view_box": "0 0 24 24"
     },
     {
+      "path": "visuals/icons/ui/repeat.svg",
+      "kind": "icons/ui",
+      "name": "repeat",
+      "view_box": "0 0 24 24"
+    },
+    {
       "path": "visuals/icons/ui/skip.svg",
       "kind": "icons/ui",
       "name": "skip",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/ui/stats.svg",
+      "kind": "icons/ui",
+      "name": "stats",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/ui/streak.svg",
+      "kind": "icons/ui",
+      "name": "streak",
       "view_box": "0 0 24 24"
     },
     {
