@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" role="img" aria-label="A checklist with every item ticked and the sun behind it">
+  <title>All done today</title>
+  <ellipse cx="120" cy="92" rx="98" ry="64" fill="#FFF9DB"/>
+  <ellipse cx="120" cy="158" rx="62" ry="6" fill="#FFEC99"/>
+  <circle cx="176" cy="46" r="22" fill="#FFD43B"/>
+  <path d="M176 12v8M210 46h-8M200 22l-6 6M152 22l6 6" fill="none" stroke="#FAB005" stroke-width="3" stroke-linecap="round"/>
+  <rect x="62" y="38" width="108" height="110" rx="12" fill="#FFFFFF" stroke="#FFE066" stroke-width="3"/>
+  <circle cx="84" cy="64" r="9" fill="#0CA678"/>
+  <path d="M80 64l3 3 6-6" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="100" y="59" width="52" height="10" rx="5" fill="#CED4DA"/>
+  <circle cx="84" cy="93" r="9" fill="#0CA678"/>
+  <path d="M80 93l3 3 6-6" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="100" y="88" width="40" height="10" rx="5" fill="#CED4DA"/>
+  <circle cx="84" cy="122" r="9" fill="#0CA678"/>
+  <path d="M80 122l3 3 6-6" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="100" y="117" width="46" height="10" rx="5" fill="#CED4DA"/>
+</svg>
