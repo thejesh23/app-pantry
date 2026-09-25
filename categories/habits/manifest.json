@@ -11,7 +11,7 @@
     "units": 14,
     "visuals": {
       "badges": 26,
-      "icons": 68
+      "icons": 72
     }
   },
   "data_files": [
@@ -725,6 +725,18 @@
       "view_box": "0 0 24 24"
     },
     {
+      "path": "visuals/icons/ui/afternoon.svg",
+      "kind": "icons/ui",
+      "name": "afternoon",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/ui/anytime.svg",
+      "kind": "icons/ui",
+      "name": "anytime",
+      "view_box": "0 0 24 24"
+    },
+    {
       "path": "visuals/icons/ui/archive.svg",
       "kind": "icons/ui",
       "name": "archive",
@@ -743,6 +755,12 @@
       "view_box": "0 0 24 24"
     },
     {
+      "path": "visuals/icons/ui/evening.svg",
+      "kind": "icons/ui",
+      "name": "evening",
+      "view_box": "0 0 24 24"
+    },
+    {
       "path": "visuals/icons/ui/freeze.svg",
       "kind": "icons/ui",
       "name": "freeze",
@@ -752,6 +770,12 @@
       "path": "visuals/icons/ui/goal.svg",
       "kind": "icons/ui",
       "name": "goal",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/ui/morning.svg",
+      "kind": "icons/ui",
+      "name": "morning",
       "view_box": "0 0 24 24"
     },
     {
