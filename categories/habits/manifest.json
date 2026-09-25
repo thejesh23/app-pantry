@@ -12,7 +12,7 @@
     "visuals": {
       "badges": 26,
       "icons": 72,
-      "illustrations": 4
+      "illustrations": 5
     }
   },
   "data_files": [
@@ -855,6 +855,12 @@
       "path": "visuals/illustrations/fresh-start.svg",
       "kind": "illustrations",
       "name": "fresh-start",
+      "view_box": "0 0 240 180"
+    },
+    {
+      "path": "visuals/illustrations/weekly-review.svg",
+      "kind": "illustrations",
+      "name": "weekly-review",
       "view_box": "0 0 240 180"
     }
   ]
