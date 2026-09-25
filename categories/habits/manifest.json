@@ -11,7 +11,8 @@
     "units": 14,
     "visuals": {
       "badges": 26,
-      "icons": 72
+      "icons": 72,
+      "illustrations": 1
     }
   },
   "data_files": [
@@ -831,6 +832,12 @@
       "kind": "icons/ui",
       "name": "undo",
       "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/illustrations/empty-habits.svg",
+      "kind": "illustrations",
+      "name": "empty-habits",
+      "view_box": "0 0 240 180"
     }
   ]
 }
