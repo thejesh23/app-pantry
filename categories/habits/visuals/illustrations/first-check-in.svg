@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" role="img" aria-label="A large tick in a circle with confetti around it">
+  <title>First check-in</title>
+  <ellipse cx="120" cy="92" rx="98" ry="64" fill="#E6FCF5"/>
+  <ellipse cx="120" cy="158" rx="54" ry="6" fill="#C3FAE8"/>
+  <circle cx="120" cy="90" r="46" fill="#0CA678"/>
+  <path d="M98 91l15 15 30-32" fill="none" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M46 52v12M40 58h12M196 40v12M190 46h12M54 130l8 8M62 130l-8 8" fill="none" stroke="#F59F00" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="70" cy="30" r="4" fill="#FFD43B"/>
+  <circle cx="182" cy="128" r="5" fill="#FFD43B"/>
+  <circle cx="204" cy="86" r="3" fill="#F783AC"/>
+  <circle cx="34" cy="92" r="3" fill="#F783AC"/>
+</svg>

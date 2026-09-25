@@ -12,7 +12,7 @@
     "visuals": {
       "badges": 26,
       "icons": 72,
-      "illustrations": 1
+      "illustrations": 2
     }
   },
   "data_files": [
@@ -837,6 +837,12 @@
       "path": "visuals/illustrations/empty-habits.svg",
       "kind": "illustrations",
       "name": "empty-habits",
+      "view_box": "0 0 240 180"
+    },
+    {
+      "path": "visuals/illustrations/first-check-in.svg",
+      "kind": "illustrations",
+      "name": "first-check-in",
       "view_box": "0 0 240 180"
     }
   ]
