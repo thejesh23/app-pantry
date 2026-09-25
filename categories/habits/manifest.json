@@ -10,7 +10,7 @@
     "messages": 32,
     "units": 14,
     "visuals": {
-      "app-icon": 1,
+      "app-icon": 2,
       "badges": 26,
       "icons": 72,
       "illustrations": 5
@@ -250,6 +250,12 @@
       "path": "visuals/app-icon/check.svg",
       "kind": "app-icon",
       "name": "check",
+      "view_box": "0 0 1024 1024"
+    },
+    {
+      "path": "visuals/app-icon/ring.svg",
+      "kind": "app-icon",
+      "name": "ring",
       "view_box": "0 0 1024 1024"
     },
     {
