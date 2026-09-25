@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" role="img" aria-label="A small sprout growing in a pot">
+  <title>A fresh start</title>
+  <ellipse cx="120" cy="92" rx="98" ry="64" fill="#EBFBEE"/>
+  <ellipse cx="120" cy="158" rx="54" ry="6" fill="#B2F2BB"/>
+  <path d="M120 112V70" fill="none" stroke="#2F9E44" stroke-width="6" stroke-linecap="round"/>
+  <path d="M120 84c0-20-14-32-38-32 0 20 14 32 38 32z" fill="#51CF66"/>
+  <path d="M120 72c0-16 12-26 32-26 0 16-12 26-32 26z" fill="#40C057"/>
+  <path d="M88 110h64l-7 40a6 6 0 0 1-6 5h-38a6 6 0 0 1-6-5z" fill="#E8590C"/>
+  <rect x="82" y="102" width="76" height="14" rx="5" fill="#F76707"/>
+  <path d="M190 52v12M184 58h12M48 66v10M43 71h10" fill="none" stroke="#FAB005" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="62" cy="38" r="4" fill="#FFD43B"/>
+</svg>
