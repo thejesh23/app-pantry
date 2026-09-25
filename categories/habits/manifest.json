@@ -11,7 +11,7 @@
     "units": 14,
     "visuals": {
       "badges": 26,
-      "icons": 53
+      "icons": 61
     }
   },
   "data_files": [
@@ -716,6 +716,54 @@
       "path": "visuals/icons/habits/water.svg",
       "kind": "icons/habits",
       "name": "water",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/ui/add.svg",
+      "kind": "icons/ui",
+      "name": "add",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/ui/archive.svg",
+      "kind": "icons/ui",
+      "name": "archive",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/ui/check.svg",
+      "kind": "icons/ui",
+      "name": "check",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/ui/note.svg",
+      "kind": "icons/ui",
+      "name": "note",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/ui/pause.svg",
+      "kind": "icons/ui",
+      "name": "pause",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/ui/reorder.svg",
+      "kind": "icons/ui",
+      "name": "reorder",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/ui/skip.svg",
+      "kind": "icons/ui",
+      "name": "skip",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/ui/undo.svg",
+      "kind": "icons/ui",
+      "name": "undo",
       "view_box": "0 0 24 24"
     }
   ]
