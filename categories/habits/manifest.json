@@ -245,6 +245,1010 @@
       }
     }
   ],
+  "habits": [
+    {
+      "id": "call-someone",
+      "name": "Call someone",
+      "area": "connection",
+      "kind": "build",
+      "tracking": "check",
+      "frequency": "times-per-week",
+      "time_of_day": "evening",
+      "difficulty": "easy",
+      "icon": "phone"
+    },
+    {
+      "id": "message-a-friend",
+      "name": "Message a friend",
+      "area": "connection",
+      "kind": "build",
+      "tracking": "check",
+      "frequency": "daily",
+      "time_of_day": "anytime",
+      "difficulty": "easy",
+      "icon": "chat"
+    },
+    {
+      "id": "shared-meal",
+      "name": "Share a meal",
+      "area": "connection",
+      "kind": "build",
+      "tracking": "check",
+      "frequency": "times-per-week",
+      "time_of_day": "evening",
+      "difficulty": "medium",
+      "icon": "people"
+    },
+    {
+      "id": "act-of-kindness",
+      "name": "Do something kind",
+      "area": "connection",
+      "kind": "build",
+      "tracking": "check",
+      "frequency": "daily",
+      "time_of_day": "anytime",
+      "difficulty": "easy",
+      "icon": "heart"
+    },
+    {
+      "id": "say-thank-you",
+      "name": "Say thank you",
+      "area": "connection",
+      "kind": "build",
+      "tracking": "check",
+      "frequency": "daily",
+      "time_of_day": "anytime",
+      "difficulty": "easy",
+      "icon": "heart"
+    },
+    {
+      "id": "meet-in-person",
+      "name": "Meet in person",
+      "area": "connection",
+      "kind": "build",
+      "tracking": "check",
+      "frequency": "weekly",
+      "time_of_day": "anytime",
+      "difficulty": "medium",
+      "icon": "people"
+    },
+    {
+      "id": "listen-fully",
+      "name": "Listen fully",
+      "area": "connection",
+      "kind": "build",
+      "tracking": "check",
+      "frequency": "daily",
+      "time_of_day": "anytime",
+      "difficulty": "medium",
+      "icon": "chat"
+    },
+    {
+      "id": "check-on-family",
+      "name": "Check on family",
+      "area": "connection",
+      "kind": "build",
+      "tracking": "check",
+      "frequency": "weekly",
+      "time_of_day": "anytime",
+      "difficulty": "easy",
+      "icon": "phone"
+    },
+    {
+      "id": "phone-free-morning",
+      "name": "Phone-free morning",
+      "area": "digital-balance",
+      "kind": "quit",
+      "tracking": "check",
+      "frequency": "daily",
+      "time_of_day": "morning",
+      "difficulty": "hard",
+      "icon": "phone-off"
+    },
+    {
+      "id": "limit-social-media",
+      "name": "Limit social media",
+      "area": "digital-balance",
+      "kind": "quit",
+      "tracking": "duration",
+      "frequency": "daily",
+      "time_of_day": "anytime",
+      "difficulty": "hard",
+      "icon": "phone-off"
+    },
+    {
+      "id": "no-phone-at-meals",
+      "name": "No phone at meals",
+      "area": "digital-balance",
+      "kind": "quit",
+      "tracking": "check",
+      "frequency": "daily",
+      "time_of_day": "anytime",
+      "difficulty": "medium",
+      "icon": "phone-off"
+    },
+    {
+      "id": "notifications-off",
+      "name": "Quiet notifications",
+      "area": "digital-balance",
+      "kind": "build",
+      "tracking": "check",
+      "frequency": "weekdays",
+      "time_of_day": "morning",
+      "difficulty": "easy",
+      "icon": "bell-off"
+    },
+    {
+      "id": "screen-free-hour",
+      "name": "Screen-free hour",
+      "area": "digital-balance",
+      "kind": "build",
+      "tracking": "duration",
+      "frequency": "daily",
+      "time_of_day": "evening",
+      "difficulty": "medium",
+      "icon": "no-screen"
+    },
+    {
+      "id": "read-instead-of-scroll",
+      "name": "Read instead of scrolling",
+      "area": "digital-balance",
+      "kind": "build",
+      "tracking": "count",
+      "frequency": "daily",
+      "time_of_day": "anytime",
+      "difficulty": "medium",
+      "icon": "book"
+    },
+    {
+      "id": "phone-out-of-bedroom",
+      "name": "Phone out of the bedroom",
+      "area": "digital-balance",
+      "kind": "quit",
+      "tracking": "check",
+      "frequency": "daily",
+      "time_of_day": "evening",
+      "difficulty": "medium",
+      "icon": "phone-off"
+    },
+    {
+      "id": "unsubscribe",
+      "name": "Unsubscribe from one thing",
+      "area": "digital-balance",
+      "kind": "build",
+      "tracking": "check",
+      "frequency": "weekly",
+      "time_of_day": "anytime",
+      "difficulty": "easy",
+      "icon": "bell-off"
+    },
+    {
+      "id": "plan-the-day",
+      "name": "Plan the day",
+      "area": "focus",
+      "kind": "build",
+      "tracking": "check",
+      "frequency": "weekdays",
+      "time_of_day": "morning",
+      "difficulty": "easy",
+      "icon": "checklist"
+    },
+    {
+      "id": "top-three",
+      "name": "Finish your top three",
+      "area": "focus",
+      "kind": "build",
+      "tracking": "count",
+      "frequency": "weekdays",
+      "time_of_day": "anytime",
+      "difficulty": "medium",
+      "icon": "checklist"
+    },
+    {
+      "id": "deep-work",
+      "name": "Deep work block",
+      "area": "focus",
+      "kind": "build",
+      "tracking": "duration",
+      "frequency": "weekdays",
+      "time_of_day": "morning",
+      "difficulty": "hard",
+      "icon": "target"
+    },
+    {
+      "id": "clear-inbox",
+      "name": "Clear your inbox",
+      "area": "focus",
+      "kind": "build",
+      "tracking": "check",
+      "frequency": "weekdays",
+      "time_of_day": "afternoon",
+      "difficulty": "medium",
+      "icon": "inbox"
+    },
+    {
+      "id": "take-breaks",
+      "name": "Take real breaks",
+      "area": "focus",
+      "kind": "build",
+      "tracking": "count",
+      "frequency": "weekdays",
+      "time_of_day": "anytime",
+      "difficulty": "easy",
+      "icon": "timer"
+    },
+    {
+      "id": "single-task",
+      "name": "One thing at a time",
+      "area": "focus",
+      "kind": "build",
+      "tracking": "duration",
+      "frequency": "weekdays",
+      "time_of_day": "anytime",
+      "difficulty": "medium",
+      "icon": "target"
+    },
+    {
+      "id": "shutdown-ritual",
+      "name": "End-of-day shutdown",
+      "area": "focus",
+      "kind": "build",
+      "tracking": "check",
+      "frequency": "weekdays",
+      "time_of_day": "evening",
+      "difficulty": "easy",
+      "icon": "checklist"
+    },
+    {
+      "id": "weekly-review",
+      "name": "Weekly review",
+      "area": "focus",
+      "kind": "build",
+      "tracking": "check",
+      "frequency": "weekly",
+      "time_of_day": "anytime",
+      "difficulty": "medium",
+      "icon": "calendar"
+    },
+    {
+      "id": "ten-minute-tidy",
+      "name": "Ten-minute tidy",
+      "area": "home",
+      "kind": "build",
+      "tracking": "duration",
+      "frequency": "daily",
+      "time_of_day": "evening",
+      "difficulty": "easy",
+      "icon": "sparkle"
+    },
+    {
+      "id": "wash-the-dishes",
+      "name": "Wash the dishes",
+      "area": "home",
+      "kind": "build",
+      "tracking": "check",
+      "frequency": "daily",
+      "time_of_day": "evening",
+      "difficulty": "easy",
+      "icon": "sparkle"
+    },
+    {
+      "id": "do-laundry",
+      "name": "Do the laundry",
+      "area": "home",
+      "kind": "build",
+      "tracking": "check",
+      "frequency": "times-per-week",
+      "time_of_day": "anytime",
+      "difficulty": "medium",
+      "icon": "shirt"
+    },
+    {
+      "id": "water-plants",
+      "name": "Water the plants",
+      "area": "home",
+      "kind": "build",
+      "tracking": "check",
+      "frequency": "times-per-week",
+      "time_of_day": "morning",
+      "difficulty": "easy",
+      "icon": "plant"
+    },
+    {
+      "id": "declutter",
+      "name": "Let one thing go",
+      "area": "home",
+      "kind": "build",
+      "tracking": "check",
+      "frequency": "daily",
+      "time_of_day": "anytime",
+      "difficulty": "easy",
+      "icon": "box"
+    },
+    {
+      "id": "prepare-tomorrow",
+      "name": "Prepare for tomorrow",
+      "area": "home",
+      "kind": "build",
+      "tracking": "check",
+      "frequency": "weekdays",
+      "time_of_day": "evening",
+      "difficulty": "easy",
+      "icon": "checklist"
+    },
+    {
+      "id": "clean-one-area",
+      "name": "Clean one area",
+      "area": "home",
+      "kind": "build",
+      "tracking": "check",
+      "frequency": "times-per-week",
+      "time_of_day": "anytime",
+      "difficulty": "medium",
+      "icon": "sparkle"
+    },
+    {
+      "id": "recycling",
+      "name": "Take out the recycling",
+      "area": "home",
+      "kind": "build",
+      "tracking": "check",
+      "frequency": "weekly",
+      "time_of_day": "evening",
+      "difficulty": "easy",
+      "icon": "box"
+    },
+    {
+      "id": "read",
+      "name": "Read",
+      "area": "learning",
+      "kind": "build",
+      "tracking": "count",
+      "frequency": "daily",
+      "time_of_day": "evening",
+      "difficulty": "easy",
+      "icon": "book"
+    },
+    {
+      "id": "language-practice",
+      "name": "Practise a language",
+      "area": "learning",
+      "kind": "build",
+      "tracking": "duration",
+      "frequency": "daily",
+      "time_of_day": "anytime",
+      "difficulty": "medium",
+      "icon": "language"
+    },
+    {
+      "id": "learn-a-word",
+      "name": "Learn a new word",
+      "area": "learning",
+      "kind": "build",
+      "tracking": "check",
+      "frequency": "daily",
+      "time_of_day": "morning",
+      "difficulty": "easy",
+      "icon": "language"
+    },
+    {
+      "id": "practise-instrument",
+      "name": "Practise an instrument",
+      "area": "learning",
+      "kind": "build",
+      "tracking": "duration",
+      "frequency": "times-per-week",
+      "time_of_day": "evening",
+      "difficulty": "medium",
+      "icon": "music"
+    },
+    {
+      "id": "write",
+      "name": "Write",
+      "area": "learning",
+      "kind": "build",
+      "tracking": "count",
+      "frequency": "daily",
+      "time_of_day": "morning",
+      "difficulty": "medium",
+      "icon": "pen"
+    },
+    {
+      "id": "course-lesson",
+      "name": "Take a lesson",
+      "area": "learning",
+      "kind": "build",
+      "tracking": "check",
+      "frequency": "times-per-week",
+      "time_of_day": "evening",
+      "difficulty": "medium",
+      "icon": "cap"
+    },
+    {
+      "id": "listen-and-learn",
+      "name": "Listen and learn",
+      "area": "learning",
+      "kind": "build",
+      "tracking": "duration",
+      "frequency": "times-per-week",
+      "time_of_day": "anytime",
+      "difficulty": "easy",
+      "icon": "headphones"
+    },
+    {
+      "id": "review-notes",
+      "name": "Review your notes",
+      "area": "learning",
+      "kind": "build",
+      "tracking": "duration",
+      "frequency": "times-per-week",
+      "time_of_day": "evening",
+      "difficulty": "easy",
+      "icon": "book"
+    },
+    {
+      "id": "meditate",
+      "name": "Meditate",
+      "area": "mindfulness",
+      "kind": "build",
+      "tracking": "duration",
+      "frequency": "daily",
+      "time_of_day": "morning",
+      "difficulty": "medium",
+      "icon": "meditate"
+    },
+    {
+      "id": "deep-breaths",
+      "name": "Deep breaths",
+      "area": "mindfulness",
+      "kind": "build",
+      "tracking": "count",
+      "frequency": "daily",
+      "time_of_day": "anytime",
+      "difficulty": "easy",
+      "icon": "breathe"
+    },
+    {
+      "id": "journal",
+      "name": "Write in a journal",
+      "area": "mindfulness",
+      "kind": "build",
+      "tracking": "check",
+      "frequency": "daily",
+      "time_of_day": "evening",
+      "difficulty": "easy",
+      "icon": "journal"
+    },
+    {
+      "id": "gratitude",
+      "name": "Gratitude list",
+      "area": "mindfulness",
+      "kind": "build",
+      "tracking": "count",
+      "frequency": "daily",
+      "time_of_day": "evening",
+      "difficulty": "easy",
+      "icon": "heart"
+    },
+    {
+      "id": "time-outdoors",
+      "name": "Time outdoors",
+      "area": "mindfulness",
+      "kind": "build",
+      "tracking": "duration",
+      "frequency": "daily",
+      "time_of_day": "anytime",
+      "difficulty": "easy",
+      "icon": "tree"
+    },
+    {
+      "id": "body-scan",
+      "name": "Body scan",
+      "area": "mindfulness",
+      "kind": "build",
+      "tracking": "duration",
+      "frequency": "times-per-week",
+      "time_of_day": "evening",
+      "difficulty": "medium",
+      "icon": "meditate"
+    },
+    {
+      "id": "mindful-pause",
+      "name": "Mindful pause",
+      "area": "mindfulness",
+      "kind": "build",
+      "tracking": "check",
+      "frequency": "daily",
+      "time_of_day": "afternoon",
+      "difficulty": "easy",
+      "icon": "breathe"
+    },
+    {
+      "id": "evening-reflection",
+      "name": "Evening reflection",
+      "area": "mindfulness",
+      "kind": "build",
+      "tracking": "check",
+      "frequency": "daily",
+      "time_of_day": "evening",
+      "difficulty": "easy",
+      "icon": "journal"
+    },
+    {
+      "id": "track-spending",
+      "name": "Track your spending",
+      "area": "money",
+      "kind": "build",
+      "tracking": "check",
+      "frequency": "daily",
+      "time_of_day": "evening",
+      "difficulty": "easy",
+      "icon": "wallet"
+    },
+    {
+      "id": "no-spend-day",
+      "name": "No-spend day",
+      "area": "money",
+      "kind": "build",
+      "tracking": "check",
+      "frequency": "times-per-week",
+      "time_of_day": "anytime",
+      "difficulty": "medium",
+      "icon": "wallet"
+    },
+    {
+      "id": "save-daily",
+      "name": "Put money aside",
+      "area": "money",
+      "kind": "build",
+      "tracking": "check",
+      "frequency": "daily",
+      "time_of_day": "morning",
+      "difficulty": "easy",
+      "icon": "savings"
+    },
+    {
+      "id": "review-budget",
+      "name": "Review your budget",
+      "area": "money",
+      "kind": "build",
+      "tracking": "check",
+      "frequency": "weekly",
+      "time_of_day": "anytime",
+      "difficulty": "medium",
+      "icon": "chart"
+    },
+    {
+      "id": "pack-lunch",
+      "name": "Pack your lunch",
+      "area": "money",
+      "kind": "build",
+      "tracking": "check",
+      "frequency": "weekdays",
+      "time_of_day": "morning",
+      "difficulty": "medium",
+      "icon": "cook"
+    },
+    {
+      "id": "wait-before-buying",
+      "name": "Wait before buying",
+      "area": "money",
+      "kind": "quit",
+      "tracking": "check",
+      "frequency": "daily",
+      "time_of_day": "anytime",
+      "difficulty": "hard",
+      "icon": "timer"
+    },
+    {
+      "id": "check-accounts",
+      "name": "Check your accounts",
+      "area": "money",
+      "kind": "build",
+      "tracking": "check",
+      "frequency": "times-per-week",
+      "time_of_day": "morning",
+      "difficulty": "easy",
+      "icon": "chart"
+    },
+    {
+      "id": "learn-about-money",
+      "name": "Learn about money",
+      "area": "money",
+      "kind": "build",
+      "tracking": "duration",
+      "frequency": "weekly",
+      "time_of_day": "anytime",
+      "difficulty": "easy",
+      "icon": "book"
+    },
+    {
+      "id": "walk",
+      "name": "Go for a walk",
+      "area": "movement",
+      "kind": "build",
+      "tracking": "duration",
+      "frequency": "daily",
+      "time_of_day": "anytime",
+      "difficulty": "easy",
+      "icon": "walk"
+    },
+    {
+      "id": "step-goal",
+      "name": "Reach your step goal",
+      "area": "movement",
+      "kind": "build",
+      "tracking": "count",
+      "frequency": "daily",
+      "time_of_day": "anytime",
+      "difficulty": "medium",
+      "icon": "walk"
+    },
+    {
+      "id": "morning-stretch",
+      "name": "Morning stretch",
+      "area": "movement",
+      "kind": "build",
+      "tracking": "duration",
+      "frequency": "daily",
+      "time_of_day": "morning",
+      "difficulty": "easy",
+      "icon": "stretch"
+    },
+    {
+      "id": "strength-session",
+      "name": "Strength session",
+      "area": "movement",
+      "kind": "build",
+      "tracking": "check",
+      "frequency": "times-per-week",
+      "time_of_day": "anytime",
+      "difficulty": "hard",
+      "icon": "strength"
+    },
+    {
+      "id": "push-ups",
+      "name": "Do push-ups",
+      "area": "movement",
+      "kind": "build",
+      "tracking": "count",
+      "frequency": "daily",
+      "time_of_day": "morning",
+      "difficulty": "medium",
+      "icon": "strength"
+    },
+    {
+      "id": "go-for-a-run",
+      "name": "Go for a run",
+      "area": "movement",
+      "kind": "build",
+      "tracking": "check",
+      "frequency": "times-per-week",
+      "time_of_day": "morning",
+      "difficulty": "hard",
+      "icon": "run"
+    },
+    {
+      "id": "take-the-stairs",
+      "name": "Take the stairs",
+      "area": "movement",
+      "kind": "build",
+      "tracking": "check",
+      "frequency": "weekdays",
+      "time_of_day": "anytime",
+      "difficulty": "easy",
+      "icon": "walk"
+    },
+    {
+      "id": "stand-up-breaks",
+      "name": "Stand-up breaks",
+      "area": "movement",
+      "kind": "build",
+      "tracking": "count",
+      "frequency": "weekdays",
+      "time_of_day": "anytime",
+      "difficulty": "easy",
+      "icon": "stretch"
+    },
+    {
+      "id": "drink-water",
+      "name": "Drink water",
+      "area": "nutrition",
+      "kind": "build",
+      "tracking": "count",
+      "frequency": "daily",
+      "time_of_day": "anytime",
+      "difficulty": "easy",
+      "icon": "water"
+    },
+    {
+      "id": "eat-vegetables",
+      "name": "Eat vegetables",
+      "area": "nutrition",
+      "kind": "build",
+      "tracking": "count",
+      "frequency": "daily",
+      "time_of_day": "anytime",
+      "difficulty": "medium",
+      "icon": "vegetables"
+    },
+    {
+      "id": "eat-fruit",
+      "name": "Eat a piece of fruit",
+      "area": "nutrition",
+      "kind": "build",
+      "tracking": "check",
+      "frequency": "daily",
+      "time_of_day": "anytime",
+      "difficulty": "easy",
+      "icon": "fruit"
+    },
+    {
+      "id": "cook-at-home",
+      "name": "Cook at home",
+      "area": "nutrition",
+      "kind": "build",
+      "tracking": "check",
+      "frequency": "times-per-week",
+      "time_of_day": "evening",
+      "difficulty": "medium",
+      "icon": "cook"
+    },
+    {
+      "id": "eat-breakfast",
+      "name": "Eat breakfast",
+      "area": "nutrition",
+      "kind": "build",
+      "tracking": "check",
+      "frequency": "daily",
+      "time_of_day": "morning",
+      "difficulty": "easy",
+      "icon": "fruit"
+    },
+    {
+      "id": "limit-sugary-drinks",
+      "name": "Limit sugary drinks",
+      "area": "nutrition",
+      "kind": "quit",
+      "tracking": "count",
+      "frequency": "daily",
+      "time_of_day": "anytime",
+      "difficulty": "medium",
+      "icon": "cup"
+    },
+    {
+      "id": "limit-coffee",
+      "name": "Limit coffee",
+      "area": "nutrition",
+      "kind": "quit",
+      "tracking": "count",
+      "frequency": "daily",
+      "time_of_day": "morning",
+      "difficulty": "medium",
+      "icon": "cup"
+    },
+    {
+      "id": "take-vitamins",
+      "name": "Take vitamins",
+      "area": "nutrition",
+      "kind": "build",
+      "tracking": "check",
+      "frequency": "daily",
+      "time_of_day": "morning",
+      "difficulty": "easy",
+      "icon": "vitamins"
+    },
+    {
+      "id": "bedtime",
+      "name": "Go to bed on time",
+      "area": "sleep",
+      "kind": "build",
+      "tracking": "check",
+      "frequency": "daily",
+      "time_of_day": "evening",
+      "difficulty": "medium",
+      "icon": "bed"
+    },
+    {
+      "id": "wake-up-time",
+      "name": "Wake up on time",
+      "area": "sleep",
+      "kind": "build",
+      "tracking": "check",
+      "frequency": "daily",
+      "time_of_day": "morning",
+      "difficulty": "medium",
+      "icon": "alarm"
+    },
+    {
+      "id": "no-screens-before-bed",
+      "name": "No screens before bed",
+      "area": "sleep",
+      "kind": "quit",
+      "tracking": "check",
+      "frequency": "daily",
+      "time_of_day": "evening",
+      "difficulty": "hard",
+      "icon": "no-screen"
+    },
+    {
+      "id": "wind-down",
+      "name": "Wind-down routine",
+      "area": "sleep",
+      "kind": "build",
+      "tracking": "duration",
+      "frequency": "daily",
+      "time_of_day": "evening",
+      "difficulty": "easy",
+      "icon": "moon"
+    },
+    {
+      "id": "no-late-caffeine",
+      "name": "No caffeine after noon",
+      "area": "sleep",
+      "kind": "quit",
+      "tracking": "check",
+      "frequency": "daily",
+      "time_of_day": "afternoon",
+      "difficulty": "medium",
+      "icon": "cup"
+    },
+    {
+      "id": "sleep-eight-hours",
+      "name": "Sleep eight hours",
+      "area": "sleep",
+      "kind": "build",
+      "tracking": "count",
+      "frequency": "daily",
+      "time_of_day": "morning",
+      "difficulty": "hard",
+      "icon": "bed"
+    },
+    {
+      "id": "make-your-bed",
+      "name": "Make your bed",
+      "area": "sleep",
+      "kind": "build",
+      "tracking": "check",
+      "frequency": "daily",
+      "time_of_day": "morning",
+      "difficulty": "easy",
+      "icon": "bed"
+    },
+    {
+      "id": "morning-daylight",
+      "name": "Morning daylight",
+      "area": "sleep",
+      "kind": "build",
+      "tracking": "duration",
+      "frequency": "daily",
+      "time_of_day": "morning",
+      "difficulty": "easy",
+      "icon": "sun"
+    }
+  ],
+  "routines": [
+    {
+      "id": "calm-mind",
+      "name": "Calm mind",
+      "time_of_day": "anytime",
+      "minutes": 35,
+      "habits": 4
+    },
+    {
+      "id": "deep-work-day",
+      "name": "Deep work day",
+      "time_of_day": "morning",
+      "minutes": 120,
+      "habits": 6
+    },
+    {
+      "id": "evening-wind-down",
+      "name": "Evening wind-down",
+      "time_of_day": "evening",
+      "minutes": 40,
+      "habits": 6
+    },
+    {
+      "id": "healthy-basics",
+      "name": "Healthy basics",
+      "time_of_day": "anytime",
+      "minutes": 30,
+      "habits": 5
+    },
+    {
+      "id": "less-screen-time",
+      "name": "Less screen time",
+      "time_of_day": "anytime",
+      "minutes": 60,
+      "habits": 5
+    },
+    {
+      "id": "money-check",
+      "name": "Money check",
+      "time_of_day": "anytime",
+      "minutes": 15,
+      "habits": 4
+    },
+    {
+      "id": "morning-kickstart",
+      "name": "Morning kickstart",
+      "time_of_day": "morning",
+      "minutes": 25,
+      "habits": 5
+    },
+    {
+      "id": "stay-in-touch",
+      "name": "Stay in touch",
+      "time_of_day": "anytime",
+      "minutes": 15,
+      "habits": 4
+    },
+    {
+      "id": "study-session",
+      "name": "Study session",
+      "time_of_day": "anytime",
+      "minutes": 75,
+      "habits": 5
+    },
+    {
+      "id": "weekly-reset",
+      "name": "Weekly reset",
+      "time_of_day": "anytime",
+      "minutes": 60,
+      "habits": 5
+    }
+  ],
+  "challenges": [
+    {
+      "id": "digital-reset",
+      "name": "Digital reset",
+      "days": 14,
+      "difficulty": "hard"
+    },
+    {
+      "id": "hydration-week",
+      "name": "Hydration week",
+      "days": 7,
+      "difficulty": "easy"
+    },
+    {
+      "id": "push-up-month",
+      "name": "Push-up month",
+      "days": 30,
+      "difficulty": "hard"
+    },
+    {
+      "id": "read-every-day",
+      "name": "Read every day",
+      "days": 30,
+      "difficulty": "medium"
+    },
+    {
+      "id": "sleep-reset",
+      "name": "Sleep reset",
+      "days": 14,
+      "difficulty": "medium"
+    },
+    {
+      "id": "three-weeks-of-calm",
+      "name": "Three weeks of calm",
+      "days": 21,
+      "difficulty": "medium"
+    },
+    {
+      "id": "tidy-home-week",
+      "name": "Tidy home week",
+      "days": 7,
+      "difficulty": "easy"
+    },
+    {
+      "id": "walk-more",
+      "name": "Walk more",
+      "days": 30,
+      "difficulty": "medium"
+    }
+  ],
   "visuals": [
     {
       "path": "visuals/app-icon/check.svg",
