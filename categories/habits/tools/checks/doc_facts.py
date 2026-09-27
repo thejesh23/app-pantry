@@ -24,6 +24,8 @@ CLAIMS = [
     ("categories/habits/README.md", "{illustrations} empty-state and celebration illustrations"),
     ("categories/habits/README.md", "{badges} achievement badges"),
     ("categories/habits/BLUEPRINT.md", "recompute the {metrics} metrics named in"),
+    ("README.md", "{habits} habits in {areas} life areas, {routines} routines, {challenges} challenges, {achievements} achievements"),
+    ("README.md", "{icons} icons, {illustrations} illustrations, {badges} badges"),
 ]
 WORDS = {7: "seven", 9: "nine"}
 
@@ -44,6 +46,7 @@ def facts(category):
         "achievements": len(achievements["achievements"]),
         "metrics": len(achievements["metrics"]),
         "colors": len(load_json(data / "palette.json")["colors"]),
+        "icons": len(list((visuals / "icons").rglob("*.svg"))),
         "area_icons": len(list((visuals / "icons" / "areas").glob("*.svg"))),
         "habit_icons": len(list((visuals / "icons" / "habits").glob("*.svg"))),
         "ui_icons": len(list((visuals / "icons" / "ui").glob("*.svg"))),
