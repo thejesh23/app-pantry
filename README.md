@@ -4,16 +4,19 @@ Ready-made assets for building apps, organised by app category. Pick a
 category, copy what you need, and start from real data and artwork instead of
 placeholders.
 
-The first category is **fitness** (workout and exercise apps).
+There are two categories so far: **fitness** (workout and exercise apps) and
+**habits** (habit trackers and routine builders).
 
 ## What's inside
 
 | Category | Data | Visuals |
 |----------|------|---------|
 | [fitness](categories/fitness/) | 142 exercises, 18 workouts, 8 programs, 27 achievements, plus muscles, equipment, units, MET values, heart-rate zones and barbell loading tables | 51 icons, front and back muscle maps, 5 illustrations, 27 badges, 3 app icon templates and a splash template |
+| [habits](categories/habits/) | 80 habits in 10 life areas, 10 routines, 8 challenges, 26 achievements, plus streak rules, reminder messages, units and a colour palette | 72 icons, 5 illustrations, 26 badges, 3 app icon templates and a splash template |
 
-Browse it without opening any JSON in the
-[fitness catalogue](categories/fitness/catalog/).
+Browse them without opening any JSON in the
+[fitness catalogue](categories/fitness/catalog/) and the
+[habits catalogue](categories/habits/catalog/).
 
 ## Built on other open projects
 
