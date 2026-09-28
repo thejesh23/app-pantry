@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Habit library</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Habit library</h1>
+    <nav id="tabs" aria-label="Sections">
+      <button type="button" data-tab="habits" aria-pressed="true">Habits</button>
+      <button type="button" data-tab="routines" aria-pressed="false">Routines</button>
+      <button type="button" data-tab="challenges" aria-pressed="false">Challenges</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="habits">
+      <div class="filters">
+        <input id="search" type="search" placeholder="Search habits" aria-label="Search habits">
+        <label><input id="easy-only" type="checkbox"> Easy habits only</label>
+        <div id="areas" class="chips" role="group" aria-label="Area"></div>
+      </div>
+      <div class="columns">
+        <ul id="habit-list" class="list"></ul>
+        <article id="habit-detail" class="detail" aria-live="polite"></article>
+      </div>
+    </section>
+
+    <section id="routines" hidden>
+      <div class="columns">
+        <ul id="routine-list" class="list"></ul>
+        <article id="routine-detail" class="detail" aria-live="polite"></article>
+      </div>
+    </section>
+
+    <section id="challenges" hidden>
+      <div class="columns">
+        <ul id="challenge-list" class="list"></ul>
+        <article id="challenge-detail" class="detail" aria-live="polite"></article>
+      </div>
+    </section>
+  </main>
+
+  <p id="error" hidden></p>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
