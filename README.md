@@ -60,7 +60,7 @@ alike. [categories/README.md](categories/README.md) is the full contract.
 Export the assets in the layout your platform expects, then follow its guide:
 
 ```
-make export PLATFORM=web      # or ios, android, flutter, react-native
+make export PLATFORM=web CATEGORY=fitness   # or ios, android, flutter, react-native
 ```
 
 | Platform | Guide |
@@ -82,7 +82,7 @@ make badges     # rebuild badges from achievements.json
 make index      # rebuild manifest.json, preview.html and the catalogue
 make anatomy    # rebuild the anatomical muscle maps
 make fetch      # download the large third-party files into fetched/
-make export PLATFORM=...   # package a category for one platform
+make export PLATFORM=... CATEGORY=...   # package a category for one platform
 make check-platforms       # build and test the reference code (needs the toolchains)
 make new-category NAME=... # start a new category from the template
 ```
