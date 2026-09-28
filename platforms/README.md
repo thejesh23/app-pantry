@@ -11,7 +11,7 @@ the data and draw the artwork.
 
 ```
 make export PLATFORM=web            # or ios, android, flutter, react-native
-make export PLATFORM=web CATEGORY=fitness   # once there is more than one category
+make export PLATFORM=web CATEGORY=fitness   # name the category: there is more than one
 ```
 
 The output lands in `build/<platform>/`, which git ignores.
@@ -23,9 +23,14 @@ The output lands in `build/<platform>/`, which git ignores.
 | [android.md](android.md) | `res/drawable/` vector drawables, `assets/` | [android/](../categories/fitness/platforms/android/), Kotlin models and a Compose muscle map | Built into an APK with Gradle; models and drawing tested off-device |
 | [hybrid.md](hybrid.md) | Flutter: `assets/` and a pubspec snippet. React Native: `data/`, `svg/`, `icons.json` | [flutter/](../categories/fitness/platforms/flutter/), [react-native/](../categories/fitness/platforms/react-native/) | Flutter: analysed and run in a widget test. React Native: **type-checked only**, not run |
 
+The table links to the fitness code. The habits category has the same set:
+[models, icon helpers, harnesses and a web example](../categories/habits/platforms/),
+checked the same way. Export it with `make export PLATFORM=ios CATEGORY=habits`.
+
 Before writing screens, read the category's blueprint, which says what a
 complete app needs beyond these assets:
-[fitness blueprint](../categories/fitness/BLUEPRINT.md).
+[fitness blueprint](../categories/fitness/BLUEPRINT.md),
+[habits blueprint](../categories/habits/BLUEPRINT.md).
 
 `make check-platforms` repeats all of those checks: it exports the assets,
 drops the reference code into the small harness projects in
