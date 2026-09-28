@@ -10,8 +10,7 @@ output into your project, then use the reference code in this folder to load
 the data and draw the artwork.
 
 ```
-make export PLATFORM=web            # or ios, android, flutter, react-native
-make export PLATFORM=web CATEGORY=fitness   # name the category: there is more than one
+make export PLATFORM=web CATEGORY=fitness   # or ios, android, flutter, react-native
 ```
 
 The output lands in `build/<platform>/`, which git ignores.
@@ -61,7 +60,7 @@ A category can add export options of its own. These are the fitness ones;
 Pass them through `ARGS`:
 
 ```
-make export PLATFORM=ios ARGS="--body male --photos --animations --languages hi,es"
+make export PLATFORM=ios CATEGORY=fitness ARGS="--body male --photos --animations --languages hi,es"
 ```
 
 The animations are simple code-drawn mannequin loops, not the stock GIFs most
