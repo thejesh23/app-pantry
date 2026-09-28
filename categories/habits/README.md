@@ -11,7 +11,9 @@ copy a tracker needs, and matching artwork.
 - [BLUEPRINT.md](BLUEPRINT.md) describes the app around the assets: screens,
   the data your app stores, and how streaks and schedules are worked out.
 - [platforms/](../../platforms/) has a guide and an export for web, iOS,
-  Android, Flutter and React Native.
+  Android, Flutter and React Native. The habits code those steps use is in
+  [platforms/](platforms/) here: typed models, icon helpers and a runnable
+  [web example](platforms/web/example/).
 
 Ids are stable kebab-case strings. Store ids in your app, not names, so you
 can localise names later.
