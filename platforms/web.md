@@ -6,7 +6,7 @@ step: the data is JSON and the artwork is SVG.
 ## 1. Export
 
 ```
-make export PLATFORM=web
+make export PLATFORM=web CATEGORY=fitness
 ```
 
 ```
@@ -29,7 +29,7 @@ muscle group and by home-friendly equipment, see the worked muscles
 highlighted, read a workout.
 
 ```
-python3 scripts/export.py --platform web --out categories/fitness/platforms/web/example/assets
+python3 scripts/export.py --platform web --category fitness --out categories/fitness/platforms/web/example/assets
 python3 -m http.server --directory categories/fitness/platforms/web/example
 ```
 
