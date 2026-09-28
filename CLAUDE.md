@@ -1,14 +1,14 @@
 # app-assets
 
 Assets for building apps, grouped by app category under `categories/`, with
-an export and a guide per platform under `platforms/`. The first category is
-`fitness`.
+an export and a guide per platform under `platforms/`. Categories so far:
+`fitness` and `habits`.
 
 ## Rules
 
 - Run `make validate` before every commit. It must pass with no errors.
-- A category is self-contained and nothing shared may name one. Fitness logic
-  lives in `categories/fitness/` (`schema/`, `tools/`, `platforms/`); code in
+- A category is self-contained and nothing shared may name one. A category's
+  logic lives in its own folder (`schema/`, `tools/`, `platforms/`); code in
   `scripts/`, `schema/` and `platforms/` must work for any category.
   `make validate` proves it by building a category from `templates/category/`
   and running every check with the other categories deleted.
@@ -50,6 +50,9 @@ an export and a guide per platform under `platforms/`. The first category is
 - Keep commits small: one data file, one icon batch or one rule per commit.
   Stage explicit paths, and when a commit moves a file, check the commit
   contains every file that depends on the move.
+- Generated files describe everything in the working tree, so have only one
+  commit's worth of new data or visuals on disk when you regenerate and
+  commit. Otherwise the commit's manifest lists files it does not contain.
 
 ## Adding a category
 
