@@ -8,7 +8,7 @@
     "achievements": 26,
     "areas": 10,
     "messages": 32,
-    "units": 14,
+    "units": 15,
     "visuals": {
       "app-icon": 4,
       "badges": 26,
@@ -241,7 +241,7 @@
     {
       "path": "data/units.json",
       "collections": {
-        "units": 14
+        "units": 15
       }
     }
   ],

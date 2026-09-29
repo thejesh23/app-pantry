@@ -13,6 +13,7 @@
     {"id": "drink", "name": "drink", "plural": "drinks"},
     {"id": "cigarette", "name": "cigarette", "plural": "cigarettes"},
     {"id": "task", "name": "task", "plural": "tasks"},
-    {"id": "person", "name": "person", "plural": "people"}
+    {"id": "person", "name": "person", "plural": "people"},
+    {"id": "thing", "name": "thing", "plural": "things"}
   ]
 }

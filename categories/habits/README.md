@@ -25,7 +25,7 @@ can localise names later.
 | `data/habits/*.json` | 80 habits in 10 files, one per area |
 | `data/areas.json` | 10 areas of life that habits are grouped into, each with a colour |
 | `data/habit-options.json` | The vocabularies habits use: kind, tracking type, frequency, time of day, difficulty |
-| `data/units.json` | 14 units a counted habit can be counted in, with singular and plural |
+| `data/units.json` | 15 units a counted habit can be counted in, with singular and plural. Some are there for habits a user makes up |
 | `data/routines/*.json` | 10 routines: habits done together, in order |
 | `data/challenges/*.json` | 8 challenges: a fixed number of days with targets that step up |
 | `data/streaks.json` | Streak milestones, how streak freezes are earned, and completion bands |
