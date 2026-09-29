@@ -7,7 +7,7 @@ For Jetpack Compose apps. The export and the Kotlin in
 ## 1. Export
 
 ```
-make export PLATFORM=android
+make export PLATFORM=android CATEGORY=fitness
 ```
 
 ```
