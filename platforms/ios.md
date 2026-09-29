@@ -5,7 +5,7 @@ For SwiftUI apps on iOS 17 or later. The same code works on iPadOS and macOS.
 ## 1. Export
 
 ```
-make export PLATFORM=ios
+make export PLATFORM=ios CATEGORY=fitness
 ```
 
 ```
