@@ -1,4 +1,5 @@
-// Models for assets/fitness/data/fitness.json from `make export PLATFORM=android`.
+// Models for assets/fitness/data/fitness.json from
+// `make export PLATFORM=android CATEGORY=fitness`.
 //
 // Needs the kotlinx.serialization plugin and
 // org.jetbrains.kotlinx:kotlinx-serialization-json.

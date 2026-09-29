@@ -1,4 +1,4 @@
-// Models for Data/fitness.json from `make export PLATFORM=ios`.
+// Models for Data/fitness.json from `make export PLATFORM=ios CATEGORY=fitness`.
 // Add the Data folder to your app target, then call `FitnessData.load()`.
 //
 // Only the parts most apps need are modelled. The JSON has more (programs,

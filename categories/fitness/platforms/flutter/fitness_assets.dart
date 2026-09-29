@@ -2,7 +2,7 @@
 //
 // Needs flutter_svg (icons, illustrations, badges), path_drawing (the muscle
 // map) and asset_icon.dart from platforms/flutter/. Copy `assets/` from
-// `make export PLATFORM=flutter` into your project and paste
+// `make export PLATFORM=flutter CATEGORY=fitness` into your project and paste
 // pubspec-assets.yaml under `flutter:` in pubspec.yaml.
 //
 // Analysed and tested by `make check-platforms ONLY=flutter`: no analyzer

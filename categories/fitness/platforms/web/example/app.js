@@ -1,5 +1,5 @@
 // A small exercise browser built only on the exported assets.
-// Run `make export PLATFORM=web` and copy build/web to ./assets first.
+// Run `make export PLATFORM=web CATEGORY=fitness` and copy build/web to ./assets first.
 
 const ASSETS = "assets";
 const SVG_NS = "http://www.w3.org/2000/svg";
@@ -293,5 +293,5 @@ async function start() {
 start().catch((error) => {
   const box = $("error");
   box.hidden = false;
-  box.textContent = `Could not load the assets (${error.message}). Run "make export PLATFORM=web" and copy build/web to the assets folder next to this page.`;
+  box.textContent = `Could not load the assets (${error.message}). Run "make export PLATFORM=web CATEGORY=fitness" and copy build/web to the assets folder next to this page.`;
 });

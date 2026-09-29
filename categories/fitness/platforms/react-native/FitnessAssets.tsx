@@ -1,8 +1,9 @@
 // Icons and the muscle map for React Native, drawn with react-native-svg from
 // the path data in the export. No SVG transformer or Metro config is needed.
 //
-// Copy the folder from `make export PLATFORM=react-native` to ./fitness, and
-// AssetIcon.tsx from platforms/react-native/ next to this file.
+// Copy the folder from `make export PLATFORM=react-native CATEGORY=fitness`
+// to ./fitness, and AssetIcon.tsx from platforms/react-native/ next to this
+// file.
 //
 // Type-checked in strict mode by `make check-platforms ONLY=react-native`
 // against a real export and the react-native and react-native-svg types.
