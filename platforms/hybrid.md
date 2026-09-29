@@ -14,7 +14,7 @@ If your hybrid app is a web view (Capacitor, Ionic, Tauri), follow
 ### Export
 
 ```
-make export PLATFORM=flutter
+make export PLATFORM=flutter CATEGORY=fitness
 ```
 
 ```
@@ -73,7 +73,7 @@ map is painted from `muscle-map.json` with a `CustomPainter`.
 ### Export
 
 ```
-make export PLATFORM=react-native
+make export PLATFORM=react-native CATEGORY=fitness
 ```
 
 ```
