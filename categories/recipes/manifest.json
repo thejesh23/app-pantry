@@ -4,6 +4,7 @@
   "counts": {
     "aisles": 12,
     "allergens": 14,
+    "courses": 9,
     "diets": 7,
     "sources": 9,
     "units": 17,
@@ -20,6 +21,12 @@
       "path": "data/allergens.json",
       "collections": {
         "allergens": 14
+      }
+    },
+    {
+      "path": "data/courses.json",
+      "collections": {
+        "courses": 9
       }
     },
     {

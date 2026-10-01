@@ -1,0 +1,49 @@
+{
+  "courses": [
+    {
+      "id": "breakfast",
+      "name": "Breakfast",
+      "description": "The first meal of the day."
+    },
+    {
+      "id": "main",
+      "name": "Main course",
+      "description": "The centre of a lunch or dinner."
+    },
+    {
+      "id": "soup",
+      "name": "Soup",
+      "description": "Soups and broths, as a starter or a light meal."
+    },
+    {
+      "id": "salad",
+      "name": "Salad",
+      "description": "Salads that work as a side or a light meal."
+    },
+    {
+      "id": "side",
+      "name": "Side dish",
+      "description": "Something to serve alongside a main course."
+    },
+    {
+      "id": "dessert",
+      "name": "Dessert",
+      "description": "Sweet dishes to end a meal."
+    },
+    {
+      "id": "baking",
+      "name": "Baking",
+      "description": "Bread, cakes and biscuits."
+    },
+    {
+      "id": "snack",
+      "name": "Snack",
+      "description": "Small things to eat between meals, including dips."
+    },
+    {
+      "id": "drink",
+      "name": "Drink",
+      "description": "Smoothies and other drinks."
+    }
+  ]
+}
