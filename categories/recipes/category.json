@@ -8,6 +8,18 @@
       "to": [
         "units.json:kinds[].id"
       ]
+    },
+    {
+      "from": "diets.json:diets[].excludes_sources[]",
+      "to": [
+        "sources.json:sources[].id"
+      ]
+    },
+    {
+      "from": "diets.json:diets[].excludes_allergens[]",
+      "to": [
+        "allergens.json:allergens[].id"
+      ]
     }
   ]
 }

@@ -1,0 +1,82 @@
+{
+  "diets": [
+    {
+      "id": "vegetarian",
+      "name": "Vegetarian",
+      "description": "No meat, poultry, fish or shellfish.",
+      "excludes_sources": [
+        "meat",
+        "poultry",
+        "fish",
+        "shellfish"
+      ],
+      "excludes_allergens": []
+    },
+    {
+      "id": "vegan",
+      "name": "Vegan",
+      "description": "Nothing from an animal.",
+      "excludes_sources": [
+        "meat",
+        "poultry",
+        "fish",
+        "shellfish",
+        "dairy",
+        "egg",
+        "honey"
+      ],
+      "excludes_allergens": []
+    },
+    {
+      "id": "pescatarian",
+      "name": "Pescatarian",
+      "description": "No meat or poultry. Fish and shellfish are fine.",
+      "excludes_sources": [
+        "meat",
+        "poultry"
+      ],
+      "excludes_allergens": []
+    },
+    {
+      "id": "gluten-free",
+      "name": "Gluten-free",
+      "description": "No cereals containing gluten.",
+      "excludes_sources": [],
+      "excludes_allergens": [
+        "gluten"
+      ]
+    },
+    {
+      "id": "dairy-free",
+      "name": "Dairy-free",
+      "description": "No milk or foods made from it.",
+      "excludes_sources": [
+        "dairy"
+      ],
+      "excludes_allergens": [
+        "milk"
+      ]
+    },
+    {
+      "id": "egg-free",
+      "name": "Egg-free",
+      "description": "No eggs.",
+      "excludes_sources": [
+        "egg"
+      ],
+      "excludes_allergens": [
+        "eggs"
+      ]
+    },
+    {
+      "id": "nut-free",
+      "name": "Nut-free",
+      "description": "No tree nuts or peanuts.",
+      "excludes_sources": [],
+      "excludes_allergens": [
+        "tree-nuts",
+        "peanuts"
+      ]
+    }
+  ]
+}
