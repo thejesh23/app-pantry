@@ -69,7 +69,7 @@
       "area": "mindfulness",
       "kind": "build",
       "tracking": "count",
-      "unit": "time",
+      "unit": "thing",
       "target": 3,
       "frequency": "daily",
       "time_of_day": "evening",

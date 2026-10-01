@@ -11,7 +11,7 @@ Slowing down, noticing and reflecting.
 | [Meditate](#meditate) | 10 minutes | Every day | Morning | Medium |
 | [Deep breaths](#deep-breaths) | 3 times | Every day | Any time | Easy |
 | [Write in a journal](#journal) | Done or not | Every day | Evening | Easy |
-| [Gratitude list](#gratitude) | 3 times | Every day | Evening | Easy |
+| [Gratitude list](#gratitude) | 3 things | Every day | Evening | Easy |
 | [Time outdoors](#time-outdoors) | 20 minutes | Every day | Any time | Easy |
 | [Body scan](#body-scan) | 5 minutes | 3 times a week | Evening | Medium |
 | [Mindful pause](#mindful-pause) | Done or not | Every day | Afternoon | Easy |
@@ -78,7 +78,7 @@ Write down three things you are grateful for.
 
 `gratitude` · build · icon `heart`
 
-- **Target:** 3 times
+- **Target:** 3 things
 - **Schedule:** Every day, evening
 - **Cue:** When I get into bed
 - **Tiny version:** Name one good thing from today.
