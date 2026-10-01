@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Units",
+  "description": "Units that recipe amounts are written in. Weight and volume units convert through to_base (grams and millilitres). Count units, such as a clove or a tin, do not convert. The unit `piece` has an empty name: '2 onions', not '2 pieces onions'.",
+  "type": "object",
+  "required": ["kinds", "units"],
+  "additionalProperties": false,
+  "properties": {
+    "kinds": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "base"],
+        "additionalProperties": false,
+        "properties": {
+          "id": {"$ref": "#/$defs/id"},
+          "name": {"type": "string", "minLength": 1},
+          "base": {"type": ["string", "null"]}
+        }
+      }
+    },
+    "units": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "plural", "symbol", "kind", "system"],
+        "additionalProperties": false,
+        "properties": {
+          "id": {"$ref": "#/$defs/id"},
+          "name": {"type": "string"},
+          "plural": {"type": "string"},
+          "symbol": {"type": "string"},
+          "kind": {"$ref": "#/$defs/id"},
+          "system": {"enum": ["metric", "us", "any"]},
+          "to_base": {"type": "number", "minimum": 0}
+        }
+      }
+    }
+  },
+  "$defs": {
+    "id": {"type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"}
+  }
+}

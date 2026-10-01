@@ -4,17 +4,9 @@
   "summary": "Cookbooks, meal planners and shopping-list apps",
   "references": [
     {
-      "from": "items/*.json:tags[]",
+      "from": "units.json:units[].kind",
       "to": [
-        "tags.json:tags[].id"
-      ]
-    }
-  ],
-  "named_after": [
-    {
-      "files": "visuals/icons/tags/*.svg",
-      "ids": [
-        "tags.json:tags[].id"
+        "units.json:kinds[].id"
       ]
     }
   ]

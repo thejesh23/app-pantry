@@ -1,0 +1,26 @@
+{
+  "kinds": [
+    {"id": "mass", "name": "Weight", "base": "g"},
+    {"id": "volume", "name": "Volume", "base": "ml"},
+    {"id": "count", "name": "Count", "base": null}
+  ],
+  "units": [
+    {"id": "g", "name": "gram", "plural": "grams", "symbol": "g", "kind": "mass", "system": "metric", "to_base": 1},
+    {"id": "kg", "name": "kilogram", "plural": "kilograms", "symbol": "kg", "kind": "mass", "system": "metric", "to_base": 1000},
+    {"id": "oz", "name": "ounce", "plural": "ounces", "symbol": "oz", "kind": "mass", "system": "us", "to_base": 28.35},
+    {"id": "lb", "name": "pound", "plural": "pounds", "symbol": "lb", "kind": "mass", "system": "us", "to_base": 453.6},
+    {"id": "ml", "name": "millilitre", "plural": "millilitres", "symbol": "ml", "kind": "volume", "system": "metric", "to_base": 1},
+    {"id": "l", "name": "litre", "plural": "litres", "symbol": "l", "kind": "volume", "system": "metric", "to_base": 1000},
+    {"id": "tsp", "name": "teaspoon", "plural": "teaspoons", "symbol": "tsp", "kind": "volume", "system": "any", "to_base": 5},
+    {"id": "tbsp", "name": "tablespoon", "plural": "tablespoons", "symbol": "tbsp", "kind": "volume", "system": "any", "to_base": 15},
+    {"id": "cup", "name": "cup", "plural": "cups", "symbol": "cup", "kind": "volume", "system": "us", "to_base": 240},
+    {"id": "fl-oz", "name": "fluid ounce", "plural": "fluid ounces", "symbol": "fl oz", "kind": "volume", "system": "us", "to_base": 29.57},
+    {"id": "piece", "name": "", "plural": "", "symbol": "", "kind": "count", "system": "any"},
+    {"id": "clove", "name": "clove", "plural": "cloves", "symbol": "clove", "kind": "count", "system": "any"},
+    {"id": "slice", "name": "slice", "plural": "slices", "symbol": "slice", "kind": "count", "system": "any"},
+    {"id": "sprig", "name": "sprig", "plural": "sprigs", "symbol": "sprig", "kind": "count", "system": "any"},
+    {"id": "pinch", "name": "pinch", "plural": "pinches", "symbol": "pinch", "kind": "count", "system": "any"},
+    {"id": "handful", "name": "handful", "plural": "handfuls", "symbol": "handful", "kind": "count", "system": "any"},
+    {"id": "tin", "name": "tin", "plural": "tins", "symbol": "tin", "kind": "count", "system": "any"}
+  ]
+}

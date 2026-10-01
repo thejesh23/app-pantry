@@ -2,45 +2,17 @@
   "category": "recipes",
   "generated_by": "scripts/build_index.py",
   "counts": {
-    "items": 1,
-    "tags": 2,
-    "visuals": {
-      "icons": 2,
-      "illustrations": 1
-    }
+    "units": 17,
+    "visuals": {}
   },
   "data_files": [
     {
-      "path": "data/items/first-item.json",
+      "path": "data/units.json",
       "collections": {
-        "tags": 1
-      }
-    },
-    {
-      "path": "data/tags.json",
-      "collections": {
-        "tags": 2
+        "kinds": 3,
+        "units": 17
       }
     }
   ],
-  "visuals": [
-    {
-      "path": "visuals/icons/tags/favourite.svg",
-      "kind": "icons/tags",
-      "name": "favourite",
-      "view_box": "0 0 24 24"
-    },
-    {
-      "path": "visuals/icons/tags/starter.svg",
-      "kind": "icons/tags",
-      "name": "starter",
-      "view_box": "0 0 24 24"
-    },
-    {
-      "path": "visuals/illustrations/empty-list.svg",
-      "kind": "illustrations",
-      "name": "empty-list",
-      "view_box": "0 0 320 240"
-    }
-  ]
+  "visuals": []
 }

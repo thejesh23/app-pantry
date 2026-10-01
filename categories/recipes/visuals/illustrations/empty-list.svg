@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" role="img" aria-labelledby="title">
-  <title id="title">An empty list waiting for its first item</title>
-  <rect x="70" y="40" width="180" height="160" rx="14" fill="#E2E5EA"/>
-  <rect x="94" y="72" width="132" height="14" rx="7" fill="#AEB6C2"/>
-  <rect x="94" y="104" width="96" height="14" rx="7" fill="#C9CED6"/>
-  <rect x="94" y="136" width="116" height="14" rx="7" fill="#C9CED6"/>
-  <circle cx="236" cy="186" r="26" fill="#E5484D"/>
-  <path d="M236 174v24M224 186h24" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
-</svg>
