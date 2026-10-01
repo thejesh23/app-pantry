@@ -1,0 +1,49 @@
+{
+  "sources": [
+    {
+      "id": "plant",
+      "name": "Plant",
+      "description": "Vegetables, fruit, grains, pulses, nuts, oils and anything else from plants or fungi."
+    },
+    {
+      "id": "dairy",
+      "name": "Dairy",
+      "description": "Milk and anything made from it."
+    },
+    {
+      "id": "egg",
+      "name": "Egg",
+      "description": "Eggs and foods made mostly of egg."
+    },
+    {
+      "id": "meat",
+      "name": "Meat",
+      "description": "Beef, pork, lamb and other red meat, fresh or cured."
+    },
+    {
+      "id": "poultry",
+      "name": "Poultry",
+      "description": "Chicken, turkey and other birds."
+    },
+    {
+      "id": "fish",
+      "name": "Fish",
+      "description": "Fish, fresh or tinned."
+    },
+    {
+      "id": "shellfish",
+      "name": "Shellfish",
+      "description": "Prawns, mussels and other crustaceans and molluscs."
+    },
+    {
+      "id": "honey",
+      "name": "Honey",
+      "description": "Honey and other bee products."
+    },
+    {
+      "id": "mineral",
+      "name": "Mineral",
+      "description": "Salt, water and raising agents: not from a plant or an animal."
+    }
+  ]
+}
