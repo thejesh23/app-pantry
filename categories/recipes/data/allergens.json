@@ -1,0 +1,74 @@
+{
+  "allergens": [
+    {
+      "id": "gluten",
+      "name": "Cereals containing gluten",
+      "description": "Wheat, rye, barley and oats, and foods made from them."
+    },
+    {
+      "id": "crustaceans",
+      "name": "Crustaceans",
+      "description": "Prawns, crab, lobster and similar."
+    },
+    {
+      "id": "eggs",
+      "name": "Eggs",
+      "description": "Eggs and foods containing egg."
+    },
+    {
+      "id": "fish",
+      "name": "Fish",
+      "description": "Fish and foods containing fish, such as fish sauce."
+    },
+    {
+      "id": "peanuts",
+      "name": "Peanuts",
+      "description": "Peanuts and peanut products."
+    },
+    {
+      "id": "soy",
+      "name": "Soya",
+      "description": "Soya beans and products such as tofu and soy sauce."
+    },
+    {
+      "id": "milk",
+      "name": "Milk",
+      "description": "Milk and dairy foods, including butter and cheese."
+    },
+    {
+      "id": "tree-nuts",
+      "name": "Tree nuts",
+      "description": "Almonds, hazelnuts, walnuts, cashews, pecans, pistachios and similar."
+    },
+    {
+      "id": "celery",
+      "name": "Celery",
+      "description": "Celery stalks, leaves, seeds and celeriac."
+    },
+    {
+      "id": "mustard",
+      "name": "Mustard",
+      "description": "Mustard seeds, powder and prepared mustard."
+    },
+    {
+      "id": "sesame",
+      "name": "Sesame",
+      "description": "Sesame seeds, oil and tahini."
+    },
+    {
+      "id": "sulphites",
+      "name": "Sulphites",
+      "description": "Sulphur dioxide and sulphites, found in some dried fruit, wine and vinegar."
+    },
+    {
+      "id": "lupin",
+      "name": "Lupin",
+      "description": "Lupin seeds and flour."
+    },
+    {
+      "id": "molluscs",
+      "name": "Molluscs",
+      "description": "Mussels, squid, oysters and similar."
+    }
+  ]
+}
