@@ -1,0 +1,76 @@
+{
+  "aisles": [
+    {
+      "id": "produce",
+      "name": "Fruit and vegetables",
+      "description": "Fresh fruit, vegetables and herbs.",
+      "order": 1
+    },
+    {
+      "id": "bakery",
+      "name": "Bakery",
+      "description": "Bread, wraps and other baked goods.",
+      "order": 2
+    },
+    {
+      "id": "dairy-eggs",
+      "name": "Dairy and eggs",
+      "description": "Milk, cheese, yogurt, butter and eggs.",
+      "order": 3
+    },
+    {
+      "id": "meat-poultry",
+      "name": "Meat and poultry",
+      "description": "Fresh and cured meat, chicken and other poultry.",
+      "order": 4
+    },
+    {
+      "id": "fish-seafood",
+      "name": "Fish and seafood",
+      "description": "Fresh, frozen and tinned fish and shellfish.",
+      "order": 5
+    },
+    {
+      "id": "pantry",
+      "name": "Pasta, rice and pulses",
+      "description": "Dry goods that keep: pasta, rice, grains, lentils and beans.",
+      "order": 6
+    },
+    {
+      "id": "tins-jars",
+      "name": "Tins and jars",
+      "description": "Tinned tomatoes, beans, stock and other preserved foods.",
+      "order": 7
+    },
+    {
+      "id": "baking",
+      "name": "Baking",
+      "description": "Flour, sugar, raising agents, chocolate, nuts and dried fruit.",
+      "order": 8
+    },
+    {
+      "id": "oils-condiments",
+      "name": "Oils and condiments",
+      "description": "Cooking oils, vinegars, sauces and spreads.",
+      "order": 9
+    },
+    {
+      "id": "spices",
+      "name": "Herbs and spices",
+      "description": "Dried herbs, spices and seasonings.",
+      "order": 10
+    },
+    {
+      "id": "frozen",
+      "name": "Frozen",
+      "description": "Frozen vegetables and fruit.",
+      "order": 11
+    },
+    {
+      "id": "drinks",
+      "name": "Drinks",
+      "description": "Juice, plant milks and other drinks.",
+      "order": 12
+    }
+  ]
+}

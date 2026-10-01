@@ -2,10 +2,17 @@
   "category": "recipes",
   "generated_by": "scripts/build_index.py",
   "counts": {
+    "aisles": 12,
     "units": 17,
     "visuals": {}
   },
   "data_files": [
+    {
+      "path": "data/aisles.json",
+      "collections": {
+        "aisles": 12
+      }
+    },
     {
       "path": "data/units.json",
       "collections": {
