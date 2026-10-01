@@ -8,6 +8,7 @@ outside it knows its name. The shared scripts treat every category the same.
 |----------|-----|
 | [fitness](fitness/) | Workout trackers, exercise libraries, training plans |
 | [habits](habits/) | Habit trackers, routine builders and streak apps |
+| [recipes](recipes/) | Cookbooks, meal planners and shopping-list apps |
 
 ## Starting a category
 
