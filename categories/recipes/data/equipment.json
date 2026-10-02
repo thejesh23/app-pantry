@@ -1,0 +1,89 @@
+{
+  "equipment": [
+    {
+      "id": "oven",
+      "name": "Oven",
+      "description": "A conventional or fan oven."
+    },
+    {
+      "id": "hob",
+      "name": "Hob",
+      "description": "A stovetop burner or ring."
+    },
+    {
+      "id": "grill",
+      "name": "Grill",
+      "description": "An overhead grill, called a broiler in the US."
+    },
+    {
+      "id": "frying-pan",
+      "name": "Frying pan",
+      "description": "A wide shallow pan."
+    },
+    {
+      "id": "saucepan",
+      "name": "Saucepan",
+      "description": "A medium pan with a lid."
+    },
+    {
+      "id": "large-pot",
+      "name": "Large pot",
+      "description": "A deep pot for pasta, soup and stews."
+    },
+    {
+      "id": "wok",
+      "name": "Wok",
+      "description": "A deep round pan for stir-frying. A large frying pan also works."
+    },
+    {
+      "id": "baking-tray",
+      "name": "Baking tray",
+      "description": "A flat metal tray for the oven."
+    },
+    {
+      "id": "roasting-tin",
+      "name": "Roasting tin",
+      "description": "A deep metal tin for roasting."
+    },
+    {
+      "id": "ovenproof-dish",
+      "name": "Ovenproof dish",
+      "description": "A ceramic or glass dish for bakes and crumbles."
+    },
+    {
+      "id": "loaf-tin",
+      "name": "Loaf tin",
+      "description": "A deep rectangular tin of about 900 g or 2 lb."
+    },
+    {
+      "id": "mixing-bowl",
+      "name": "Mixing bowl",
+      "description": "A large bowl."
+    },
+    {
+      "id": "whisk",
+      "name": "Whisk",
+      "description": "A balloon whisk or a fork."
+    },
+    {
+      "id": "blender",
+      "name": "Blender",
+      "description": "A jug or stick blender."
+    },
+    {
+      "id": "grater",
+      "name": "Grater",
+      "description": "A box or flat grater."
+    },
+    {
+      "id": "colander",
+      "name": "Colander",
+      "description": "A colander or sieve for draining."
+    },
+    {
+      "id": "masher",
+      "name": "Potato masher",
+      "description": "A masher or a sturdy fork."
+    }
+  ]
+}

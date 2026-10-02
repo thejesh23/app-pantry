@@ -8,6 +8,7 @@
     "cuisines": 12,
     "diets": 7,
     "difficulties": 3,
+    "equipment": 17,
     "sources": 9,
     "units": 17,
     "visuals": {}
@@ -47,6 +48,12 @@
       "path": "data/difficulties.json",
       "collections": {
         "difficulties": 3
+      }
+    },
+    {
+      "path": "data/equipment.json",
+      "collections": {
+        "equipment": 17
       }
     },
     {
