@@ -5,6 +5,7 @@
     "aisles": 12,
     "allergens": 14,
     "courses": 9,
+    "cuisines": 12,
     "diets": 7,
     "sources": 9,
     "units": 17,
@@ -27,6 +28,12 @@
       "path": "data/courses.json",
       "collections": {
         "courses": 9
+      }
+    },
+    {
+      "path": "data/cuisines.json",
+      "collections": {
+        "cuisines": 12
       }
     },
     {

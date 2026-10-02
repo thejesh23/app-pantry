@@ -1,0 +1,64 @@
+{
+  "cuisines": [
+    {
+      "id": "italian",
+      "name": "Italian",
+      "description": "Pasta, risotto and dishes built on olive oil, tomato and herbs."
+    },
+    {
+      "id": "french",
+      "name": "French",
+      "description": "Classic techniques, butter, cream and wine."
+    },
+    {
+      "id": "british",
+      "name": "British",
+      "description": "Roasts, bakes and puddings."
+    },
+    {
+      "id": "american",
+      "name": "American",
+      "description": "Diner and home classics from the United States."
+    },
+    {
+      "id": "mexican",
+      "name": "Mexican",
+      "description": "Tortillas, beans, chillies and lime."
+    },
+    {
+      "id": "indian",
+      "name": "Indian",
+      "description": "Spiced curries, dals and rice dishes."
+    },
+    {
+      "id": "chinese",
+      "name": "Chinese",
+      "description": "Stir-fries, rice and noodle dishes."
+    },
+    {
+      "id": "thai",
+      "name": "Thai",
+      "description": "Fragrant curries and stir-fries with lime, chilli and herbs."
+    },
+    {
+      "id": "japanese",
+      "name": "Japanese",
+      "description": "Rice, noodles and dishes seasoned with soy."
+    },
+    {
+      "id": "middle-eastern",
+      "name": "Middle Eastern",
+      "description": "Pulses, grains, tahini, yogurt and warm spices."
+    },
+    {
+      "id": "mediterranean",
+      "name": "Mediterranean",
+      "description": "Vegetables, olive oil, fish and pulses from around the Mediterranean."
+    },
+    {
+      "id": "international",
+      "name": "International",
+      "description": "Dishes that do not belong to one cuisine."
+    }
+  ]
+}
