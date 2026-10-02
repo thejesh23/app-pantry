@@ -1,0 +1,37 @@
+{
+  "aisle": "bakery",
+  "name": "Bakery",
+  "ingredients": [
+    {
+      "id": "bread",
+      "name": "bread",
+      "plural": "bread",
+      "aisle": "bakery",
+      "source": "plant",
+      "allergens": [
+        "gluten"
+      ],
+      "default_unit": "slice"
+    },
+    {
+      "id": "tortilla",
+      "name": "flour tortilla",
+      "plural": "flour tortillas",
+      "aisle": "bakery",
+      "source": "plant",
+      "allergens": [
+        "gluten"
+      ],
+      "default_unit": "piece"
+    },
+    {
+      "id": "taco-shell",
+      "name": "taco shell",
+      "plural": "taco shells",
+      "aisle": "bakery",
+      "source": "plant",
+      "allergens": [],
+      "default_unit": "piece"
+    }
+  ]
+}
