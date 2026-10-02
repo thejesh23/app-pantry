@@ -1,0 +1,19 @@
+{
+  "difficulties": [
+    {
+      "id": "easy",
+      "name": "Easy",
+      "description": "No special skill: chop, stir and wait."
+    },
+    {
+      "id": "medium",
+      "name": "Medium",
+      "description": "A few things happening at once, or a technique to get right."
+    },
+    {
+      "id": "hard",
+      "name": "Hard",
+      "description": "Needs practice, timing or patience."
+    }
+  ]
+}

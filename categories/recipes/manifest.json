@@ -7,6 +7,7 @@
     "courses": 9,
     "cuisines": 12,
     "diets": 7,
+    "difficulties": 3,
     "sources": 9,
     "units": 17,
     "visuals": {}
@@ -40,6 +41,12 @@
       "path": "data/diets.json",
       "collections": {
         "diets": 7
+      }
+    },
+    {
+      "path": "data/difficulties.json",
+      "collections": {
+        "difficulties": 3
       }
     },
     {
