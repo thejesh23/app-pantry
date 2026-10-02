@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Ingredients",
+  "description": "Ingredients recipes are made from, one file per shop aisle in data/ingredients/. Each says where it comes from and which allergens it typically contains, which is what diets and allergen warnings are worked out from.",
+  "type": "object",
+  "required": ["aisle", "name", "ingredients"],
+  "additionalProperties": false,
+  "properties": {
+    "aisle": {"$ref": "#/$defs/id"},
+    "name": {"type": "string", "minLength": 1},
+    "ingredients": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "plural", "aisle", "source", "allergens", "default_unit"],
+        "additionalProperties": false,
+        "properties": {
+          "id": {"$ref": "#/$defs/id"},
+          "name": {"type": "string", "minLength": 1},
+          "plural": {"type": "string", "minLength": 1},
+          "aisle": {"$ref": "#/$defs/id"},
+          "source": {"$ref": "#/$defs/id"},
+          "allergens": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/id"}},
+          "default_unit": {"$ref": "#/$defs/id"}
+        }
+      }
+    }
+  },
+  "$defs": {
+    "id": {"type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"}
+  }
+}
