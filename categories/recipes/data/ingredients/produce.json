@@ -1,0 +1,260 @@
+{
+  "aisle": "produce",
+  "name": "Fruit and vegetables",
+  "ingredients": [
+    {
+      "id": "onion",
+      "name": "onion",
+      "plural": "onions",
+      "aisle": "produce",
+      "source": "plant",
+      "allergens": [],
+      "default_unit": "piece"
+    },
+    {
+      "id": "red-onion",
+      "name": "red onion",
+      "plural": "red onions",
+      "aisle": "produce",
+      "source": "plant",
+      "allergens": [],
+      "default_unit": "piece"
+    },
+    {
+      "id": "spring-onion",
+      "name": "spring onion",
+      "plural": "spring onions",
+      "aisle": "produce",
+      "source": "plant",
+      "allergens": [],
+      "default_unit": "piece"
+    },
+    {
+      "id": "garlic",
+      "name": "garlic",
+      "plural": "garlic",
+      "aisle": "produce",
+      "source": "plant",
+      "allergens": [],
+      "default_unit": "clove"
+    },
+    {
+      "id": "ginger",
+      "name": "fresh ginger",
+      "plural": "fresh ginger",
+      "aisle": "produce",
+      "source": "plant",
+      "allergens": [],
+      "default_unit": "g"
+    },
+    {
+      "id": "carrot",
+      "name": "carrot",
+      "plural": "carrots",
+      "aisle": "produce",
+      "source": "plant",
+      "allergens": [],
+      "default_unit": "piece"
+    },
+    {
+      "id": "celery",
+      "name": "celery stick",
+      "plural": "celery sticks",
+      "aisle": "produce",
+      "source": "plant",
+      "allergens": [
+        "celery"
+      ],
+      "default_unit": "piece"
+    },
+    {
+      "id": "potato",
+      "name": "potato",
+      "plural": "potatoes",
+      "aisle": "produce",
+      "source": "plant",
+      "allergens": [],
+      "default_unit": "g"
+    },
+    {
+      "id": "sweet-potato",
+      "name": "sweet potato",
+      "plural": "sweet potatoes",
+      "aisle": "produce",
+      "source": "plant",
+      "allergens": [],
+      "default_unit": "piece"
+    },
+    {
+      "id": "tomato",
+      "name": "tomato",
+      "plural": "tomatoes",
+      "aisle": "produce",
+      "source": "plant",
+      "allergens": [],
+      "default_unit": "piece"
+    },
+    {
+      "id": "cherry-tomato",
+      "name": "cherry tomato",
+      "plural": "cherry tomatoes",
+      "aisle": "produce",
+      "source": "plant",
+      "allergens": [],
+      "default_unit": "g"
+    },
+    {
+      "id": "cucumber",
+      "name": "cucumber",
+      "plural": "cucumbers",
+      "aisle": "produce",
+      "source": "plant",
+      "allergens": [],
+      "default_unit": "piece"
+    },
+    {
+      "id": "red-pepper",
+      "name": "red pepper",
+      "plural": "red peppers",
+      "aisle": "produce",
+      "source": "plant",
+      "allergens": [],
+      "default_unit": "piece"
+    },
+    {
+      "id": "courgette",
+      "name": "courgette",
+      "plural": "courgettes",
+      "aisle": "produce",
+      "source": "plant",
+      "allergens": [],
+      "default_unit": "piece"
+    },
+    {
+      "id": "mushroom",
+      "name": "mushroom",
+      "plural": "mushrooms",
+      "aisle": "produce",
+      "source": "plant",
+      "allergens": [],
+      "default_unit": "g"
+    },
+    {
+      "id": "spinach",
+      "name": "spinach",
+      "plural": "spinach",
+      "aisle": "produce",
+      "source": "plant",
+      "allergens": [],
+      "default_unit": "g"
+    },
+    {
+      "id": "lettuce",
+      "name": "lettuce",
+      "plural": "lettuces",
+      "aisle": "produce",
+      "source": "plant",
+      "allergens": [],
+      "default_unit": "piece"
+    },
+    {
+      "id": "broccoli",
+      "name": "broccoli",
+      "plural": "broccoli",
+      "aisle": "produce",
+      "source": "plant",
+      "allergens": [],
+      "default_unit": "g"
+    },
+    {
+      "id": "green-beans",
+      "name": "green beans",
+      "plural": "green beans",
+      "aisle": "produce",
+      "source": "plant",
+      "allergens": [],
+      "default_unit": "g"
+    },
+    {
+      "id": "chilli",
+      "name": "fresh chilli",
+      "plural": "fresh chillies",
+      "aisle": "produce",
+      "source": "plant",
+      "allergens": [],
+      "default_unit": "piece"
+    },
+    {
+      "id": "avocado",
+      "name": "avocado",
+      "plural": "avocados",
+      "aisle": "produce",
+      "source": "plant",
+      "allergens": [],
+      "default_unit": "piece"
+    },
+    {
+      "id": "lemon",
+      "name": "lemon",
+      "plural": "lemons",
+      "aisle": "produce",
+      "source": "plant",
+      "allergens": [],
+      "default_unit": "piece"
+    },
+    {
+      "id": "lime",
+      "name": "lime",
+      "plural": "limes",
+      "aisle": "produce",
+      "source": "plant",
+      "allergens": [],
+      "default_unit": "piece"
+    },
+    {
+      "id": "banana",
+      "name": "banana",
+      "plural": "bananas",
+      "aisle": "produce",
+      "source": "plant",
+      "allergens": [],
+      "default_unit": "piece"
+    },
+    {
+      "id": "apple",
+      "name": "apple",
+      "plural": "apples",
+      "aisle": "produce",
+      "source": "plant",
+      "allergens": [],
+      "default_unit": "piece"
+    },
+    {
+      "id": "parsley",
+      "name": "fresh parsley",
+      "plural": "fresh parsley",
+      "aisle": "produce",
+      "source": "plant",
+      "allergens": [],
+      "default_unit": "handful"
+    },
+    {
+      "id": "coriander",
+      "name": "fresh coriander",
+      "plural": "fresh coriander",
+      "aisle": "produce",
+      "source": "plant",
+      "allergens": [],
+      "default_unit": "handful"
+    },
+    {
+      "id": "basil",
+      "name": "fresh basil",
+      "plural": "fresh basil",
+      "aisle": "produce",
+      "source": "plant",
+      "allergens": [],
+      "default_unit": "handful"
+    }
+  ]
+}

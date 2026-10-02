@@ -20,6 +20,30 @@
       "to": [
         "allergens.json:allergens[].id"
       ]
+    },
+    {
+      "from": "ingredients/*.json:ingredients[].aisle",
+      "to": [
+        "aisles.json:aisles[].id"
+      ]
+    },
+    {
+      "from": "ingredients/*.json:ingredients[].source",
+      "to": [
+        "sources.json:sources[].id"
+      ]
+    },
+    {
+      "from": "ingredients/*.json:ingredients[].allergens[]",
+      "to": [
+        "allergens.json:allergens[].id"
+      ]
+    },
+    {
+      "from": "ingredients/*.json:ingredients[].default_unit",
+      "to": [
+        "units.json:units[].id"
+      ]
     }
   ]
 }
