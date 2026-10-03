@@ -1,0 +1,15 @@
+{
+  "aisle": "drinks",
+  "name": "Drinks",
+  "ingredients": [
+    {
+      "id": "orange-juice",
+      "name": "orange juice",
+      "plural": "orange juice",
+      "aisle": "drinks",
+      "source": "plant",
+      "allergens": [],
+      "default_unit": "ml"
+    }
+  ]
+}
