@@ -2,7 +2,7 @@
   "category": "recipes",
   "generated_by": "scripts/build_index.py",
   "counts": {
-    "ingredients": 80,
+    "ingredients": 93,
     "aisles": 12,
     "allergens": 14,
     "courses": 9,
@@ -103,6 +103,12 @@
       "path": "data/ingredients/produce.json",
       "collections": {
         "ingredients": 28
+      }
+    },
+    {
+      "path": "data/ingredients/spices.json",
+      "collections": {
+        "ingredients": 13
       }
     },
     {

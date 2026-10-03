@@ -1,0 +1,126 @@
+{
+  "aisle": "spices",
+  "name": "Herbs and spices",
+  "ingredients": [
+    {
+      "id": "salt",
+      "name": "salt",
+      "plural": "salt",
+      "aisle": "spices",
+      "source": "mineral",
+      "allergens": [],
+      "default_unit": "pinch"
+    },
+    {
+      "id": "black-pepper",
+      "name": "black pepper",
+      "plural": "black pepper",
+      "aisle": "spices",
+      "source": "plant",
+      "allergens": [],
+      "default_unit": "pinch"
+    },
+    {
+      "id": "ground-cumin",
+      "name": "ground cumin",
+      "plural": "ground cumin",
+      "aisle": "spices",
+      "source": "plant",
+      "allergens": [],
+      "default_unit": "tsp"
+    },
+    {
+      "id": "ground-coriander",
+      "name": "ground coriander",
+      "plural": "ground coriander",
+      "aisle": "spices",
+      "source": "plant",
+      "allergens": [],
+      "default_unit": "tsp"
+    },
+    {
+      "id": "turmeric",
+      "name": "ground turmeric",
+      "plural": "ground turmeric",
+      "aisle": "spices",
+      "source": "plant",
+      "allergens": [],
+      "default_unit": "tsp"
+    },
+    {
+      "id": "smoked-paprika",
+      "name": "smoked paprika",
+      "plural": "smoked paprika",
+      "aisle": "spices",
+      "source": "plant",
+      "allergens": [],
+      "default_unit": "tsp"
+    },
+    {
+      "id": "chilli-powder",
+      "name": "chilli powder",
+      "plural": "chilli powder",
+      "aisle": "spices",
+      "source": "plant",
+      "allergens": [],
+      "default_unit": "tsp"
+    },
+    {
+      "id": "chilli-flakes",
+      "name": "chilli flakes",
+      "plural": "chilli flakes",
+      "aisle": "spices",
+      "source": "plant",
+      "allergens": [],
+      "default_unit": "pinch"
+    },
+    {
+      "id": "curry-powder",
+      "name": "curry powder",
+      "plural": "curry powder",
+      "aisle": "spices",
+      "source": "plant",
+      "allergens": [
+        "mustard",
+        "celery"
+      ],
+      "default_unit": "tbsp"
+    },
+    {
+      "id": "garam-masala",
+      "name": "garam masala",
+      "plural": "garam masala",
+      "aisle": "spices",
+      "source": "plant",
+      "allergens": [],
+      "default_unit": "tsp"
+    },
+    {
+      "id": "dried-oregano",
+      "name": "dried oregano",
+      "plural": "dried oregano",
+      "aisle": "spices",
+      "source": "plant",
+      "allergens": [],
+      "default_unit": "tsp"
+    },
+    {
+      "id": "dried-thyme",
+      "name": "dried thyme",
+      "plural": "dried thyme",
+      "aisle": "spices",
+      "source": "plant",
+      "allergens": [],
+      "default_unit": "tsp"
+    },
+    {
+      "id": "cinnamon",
+      "name": "ground cinnamon",
+      "plural": "ground cinnamon",
+      "aisle": "spices",
+      "source": "plant",
+      "allergens": [],
+      "default_unit": "tsp"
+    }
+  ]
+}
