@@ -1,0 +1,17 @@
+{
+  "aisle": "fish-seafood",
+  "name": "Fish and seafood",
+  "ingredients": [
+    {
+      "id": "salmon-fillet",
+      "name": "salmon fillet",
+      "plural": "salmon fillets",
+      "aisle": "fish-seafood",
+      "source": "fish",
+      "allergens": [
+        "fish"
+      ],
+      "default_unit": "piece"
+    }
+  ]
+}
