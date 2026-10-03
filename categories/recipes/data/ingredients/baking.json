@@ -1,0 +1,114 @@
+{
+  "aisle": "baking",
+  "name": "Baking",
+  "ingredients": [
+    {
+      "id": "plain-flour",
+      "name": "plain flour",
+      "plural": "plain flour",
+      "aisle": "baking",
+      "source": "plant",
+      "allergens": [
+        "gluten"
+      ],
+      "default_unit": "g"
+    },
+    {
+      "id": "self-raising-flour",
+      "name": "self-raising flour",
+      "plural": "self-raising flour",
+      "aisle": "baking",
+      "source": "plant",
+      "allergens": [
+        "gluten"
+      ],
+      "default_unit": "g"
+    },
+    {
+      "id": "sugar",
+      "name": "caster sugar",
+      "plural": "caster sugar",
+      "aisle": "baking",
+      "source": "plant",
+      "allergens": [],
+      "default_unit": "g"
+    },
+    {
+      "id": "brown-sugar",
+      "name": "soft brown sugar",
+      "plural": "soft brown sugar",
+      "aisle": "baking",
+      "source": "plant",
+      "allergens": [],
+      "default_unit": "g"
+    },
+    {
+      "id": "baking-powder",
+      "name": "baking powder",
+      "plural": "baking powder",
+      "aisle": "baking",
+      "source": "mineral",
+      "allergens": [],
+      "default_unit": "tsp"
+    },
+    {
+      "id": "bicarbonate-of-soda",
+      "name": "bicarbonate of soda",
+      "plural": "bicarbonate of soda",
+      "aisle": "baking",
+      "source": "mineral",
+      "allergens": [],
+      "default_unit": "tsp"
+    },
+    {
+      "id": "dark-chocolate",
+      "name": "dark chocolate",
+      "plural": "dark chocolate",
+      "aisle": "baking",
+      "source": "plant",
+      "allergens": [
+        "milk",
+        "soy"
+      ],
+      "default_unit": "g"
+    },
+    {
+      "id": "vanilla-extract",
+      "name": "vanilla extract",
+      "plural": "vanilla extract",
+      "aisle": "baking",
+      "source": "plant",
+      "allergens": [],
+      "default_unit": "tsp"
+    },
+    {
+      "id": "honey",
+      "name": "honey",
+      "plural": "honey",
+      "aisle": "baking",
+      "source": "honey",
+      "allergens": [],
+      "default_unit": "tbsp"
+    },
+    {
+      "id": "golden-syrup",
+      "name": "golden syrup",
+      "plural": "golden syrup",
+      "aisle": "baking",
+      "source": "plant",
+      "allergens": [],
+      "default_unit": "tbsp"
+    },
+    {
+      "id": "walnuts",
+      "name": "walnuts",
+      "plural": "walnuts",
+      "aisle": "baking",
+      "source": "plant",
+      "allergens": [
+        "tree-nuts"
+      ],
+      "default_unit": "g"
+    }
+  ]
+}
