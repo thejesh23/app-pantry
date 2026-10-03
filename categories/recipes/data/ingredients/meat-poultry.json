@@ -1,0 +1,33 @@
+{
+  "aisle": "meat-poultry",
+  "name": "Meat and poultry",
+  "ingredients": [
+    {
+      "id": "chicken-breast",
+      "name": "chicken breast",
+      "plural": "chicken breasts",
+      "aisle": "meat-poultry",
+      "source": "poultry",
+      "allergens": [],
+      "default_unit": "piece"
+    },
+    {
+      "id": "chicken-thigh",
+      "name": "chicken thigh",
+      "plural": "chicken thighs",
+      "aisle": "meat-poultry",
+      "source": "poultry",
+      "allergens": [],
+      "default_unit": "piece"
+    },
+    {
+      "id": "minced-beef",
+      "name": "minced beef",
+      "plural": "minced beef",
+      "aisle": "meat-poultry",
+      "source": "meat",
+      "allergens": [],
+      "default_unit": "g"
+    }
+  ]
+}
