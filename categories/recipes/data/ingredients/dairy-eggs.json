@@ -1,0 +1,94 @@
+{
+  "aisle": "dairy-eggs",
+  "name": "Dairy and eggs",
+  "ingredients": [
+    {
+      "id": "milk",
+      "name": "milk",
+      "plural": "milk",
+      "aisle": "dairy-eggs",
+      "source": "dairy",
+      "allergens": [
+        "milk"
+      ],
+      "default_unit": "ml"
+    },
+    {
+      "id": "butter",
+      "name": "butter",
+      "plural": "butter",
+      "aisle": "dairy-eggs",
+      "source": "dairy",
+      "allergens": [
+        "milk"
+      ],
+      "default_unit": "g"
+    },
+    {
+      "id": "egg",
+      "name": "egg",
+      "plural": "eggs",
+      "aisle": "dairy-eggs",
+      "source": "egg",
+      "allergens": [
+        "eggs"
+      ],
+      "default_unit": "piece"
+    },
+    {
+      "id": "cheddar",
+      "name": "cheddar",
+      "plural": "cheddar",
+      "aisle": "dairy-eggs",
+      "source": "dairy",
+      "allergens": [
+        "milk"
+      ],
+      "default_unit": "g"
+    },
+    {
+      "id": "parmesan",
+      "name": "parmesan",
+      "plural": "parmesan",
+      "aisle": "dairy-eggs",
+      "source": "dairy",
+      "allergens": [
+        "milk"
+      ],
+      "default_unit": "g"
+    },
+    {
+      "id": "feta",
+      "name": "feta",
+      "plural": "feta",
+      "aisle": "dairy-eggs",
+      "source": "dairy",
+      "allergens": [
+        "milk"
+      ],
+      "default_unit": "g"
+    },
+    {
+      "id": "yogurt",
+      "name": "plain yogurt",
+      "plural": "plain yogurt",
+      "aisle": "dairy-eggs",
+      "source": "dairy",
+      "allergens": [
+        "milk"
+      ],
+      "default_unit": "g"
+    },
+    {
+      "id": "double-cream",
+      "name": "double cream",
+      "plural": "double cream",
+      "aisle": "dairy-eggs",
+      "source": "dairy",
+      "allergens": [
+        "milk"
+      ],
+      "default_unit": "ml"
+    }
+  ]
+}

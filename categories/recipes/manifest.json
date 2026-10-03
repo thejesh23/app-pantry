@@ -2,7 +2,7 @@
   "category": "recipes",
   "generated_by": "scripts/build_index.py",
   "counts": {
-    "ingredients": 31,
+    "ingredients": 39,
     "aisles": 12,
     "allergens": 14,
     "courses": 9,
@@ -61,6 +61,12 @@
       "path": "data/ingredients/bakery.json",
       "collections": {
         "ingredients": 3
+      }
+    },
+    {
+      "path": "data/ingredients/dairy-eggs.json",
+      "collections": {
+        "ingredients": 8
       }
     },
     {
