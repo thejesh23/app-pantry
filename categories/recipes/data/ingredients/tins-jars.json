@@ -1,0 +1,100 @@
+{
+  "aisle": "tins-jars",
+  "name": "Tins and jars",
+  "ingredients": [
+    {
+      "id": "chopped-tomatoes",
+      "name": "chopped tomatoes",
+      "plural": "chopped tomatoes",
+      "aisle": "tins-jars",
+      "source": "plant",
+      "allergens": [],
+      "default_unit": "tin"
+    },
+    {
+      "id": "tomato-puree",
+      "name": "tomato purée",
+      "plural": "tomato purée",
+      "aisle": "tins-jars",
+      "source": "plant",
+      "allergens": [],
+      "default_unit": "tbsp"
+    },
+    {
+      "id": "chickpeas",
+      "name": "chickpeas",
+      "plural": "chickpeas",
+      "aisle": "tins-jars",
+      "source": "plant",
+      "allergens": [],
+      "default_unit": "tin"
+    },
+    {
+      "id": "kidney-beans",
+      "name": "kidney beans",
+      "plural": "kidney beans",
+      "aisle": "tins-jars",
+      "source": "plant",
+      "allergens": [],
+      "default_unit": "tin"
+    },
+    {
+      "id": "black-beans",
+      "name": "black beans",
+      "plural": "black beans",
+      "aisle": "tins-jars",
+      "source": "plant",
+      "allergens": [],
+      "default_unit": "tin"
+    },
+    {
+      "id": "cannellini-beans",
+      "name": "cannellini beans",
+      "plural": "cannellini beans",
+      "aisle": "tins-jars",
+      "source": "plant",
+      "allergens": [],
+      "default_unit": "tin"
+    },
+    {
+      "id": "coconut-milk",
+      "name": "coconut milk",
+      "plural": "coconut milk",
+      "aisle": "tins-jars",
+      "source": "plant",
+      "allergens": [],
+      "default_unit": "tin"
+    },
+    {
+      "id": "vegetable-stock",
+      "name": "vegetable stock",
+      "plural": "vegetable stock",
+      "aisle": "tins-jars",
+      "source": "plant",
+      "allergens": [
+        "celery"
+      ],
+      "default_unit": "ml"
+    },
+    {
+      "id": "chicken-stock",
+      "name": "chicken stock",
+      "plural": "chicken stock",
+      "aisle": "tins-jars",
+      "source": "poultry",
+      "allergens": [
+        "celery"
+      ],
+      "default_unit": "ml"
+    },
+    {
+      "id": "olives",
+      "name": "black olives",
+      "plural": "black olives",
+      "aisle": "tins-jars",
+      "source": "plant",
+      "allergens": [],
+      "default_unit": "g"
+    }
+  ]
+}
