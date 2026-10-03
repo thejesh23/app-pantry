@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Recipe",
+  "description": "One recipe per file in data/recipes/. Amounts are for `servings` portions, in metric units. `diets` and `allergens` follow from the ingredients and are checked against them.",
+  "type": "object",
+  "required": [
+    "id", "name", "description", "course", "cuisine", "servings", "prep_minutes", "cook_minutes",
+    "difficulty", "diets", "allergens", "equipment", "ingredients", "steps", "tips"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "id": {"$ref": "#/$defs/id"},
+    "name": {"type": "string", "minLength": 1, "maxLength": 50},
+    "description": {"type": "string", "minLength": 10, "maxLength": 120},
+    "course": {"$ref": "#/$defs/id"},
+    "cuisine": {"$ref": "#/$defs/id"},
+    "servings": {"type": "integer", "minimum": 1},
+    "prep_minutes": {"type": "integer", "minimum": 0},
+    "cook_minutes": {"type": "integer", "minimum": 0},
+    "difficulty": {"$ref": "#/$defs/id"},
+    "diets": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/id"}},
+    "allergens": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/id"}},
+    "equipment": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/id"}},
+    "ingredients": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "object",
+        "required": ["ingredient"],
+        "additionalProperties": false,
+        "properties": {
+          "ingredient": {"$ref": "#/$defs/id"},
+          "amount": {"type": "number", "minimum": 0},
+          "unit": {"$ref": "#/$defs/id"},
+          "note": {"type": "string", "minLength": 2, "maxLength": 60},
+          "optional": {"type": "boolean"}
+        }
+      }
+    },
+    "steps": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "object",
+        "required": ["text"],
+        "additionalProperties": false,
+        "properties": {
+          "text": {"type": "string", "minLength": 10, "maxLength": 320},
+          "timer_minutes": {"type": "integer", "minimum": 1},
+          "temperature_c": {"type": "integer", "minimum": 50, "maximum": 260}
+        }
+      }
+    },
+    "tips": {"type": "array", "items": {"type": "string", "minLength": 5}},
+    "storage": {"type": "string", "minLength": 10, "maxLength": 160}
+  },
+  "$defs": {
+    "id": {"type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"}
+  }
+}
