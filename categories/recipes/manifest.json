@@ -2,7 +2,7 @@
   "category": "recipes",
   "generated_by": "scripts/build_index.py",
   "counts": {
-    "ingredients": 93,
+    "ingredients": 96,
     "aisles": 12,
     "allergens": 14,
     "courses": 9,
@@ -79,6 +79,12 @@
       "path": "data/ingredients/fish-seafood.json",
       "collections": {
         "ingredients": 1
+      }
+    },
+    {
+      "path": "data/ingredients/frozen.json",
+      "collections": {
+        "ingredients": 3
       }
     },
     {

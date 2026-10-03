@@ -1,0 +1,33 @@
+{
+  "aisle": "frozen",
+  "name": "Frozen",
+  "ingredients": [
+    {
+      "id": "peas",
+      "name": "frozen peas",
+      "plural": "frozen peas",
+      "aisle": "frozen",
+      "source": "plant",
+      "allergens": [],
+      "default_unit": "g"
+    },
+    {
+      "id": "sweetcorn",
+      "name": "frozen sweetcorn",
+      "plural": "frozen sweetcorn",
+      "aisle": "frozen",
+      "source": "plant",
+      "allergens": [],
+      "default_unit": "g"
+    },
+    {
+      "id": "mixed-berries",
+      "name": "frozen mixed berries",
+      "plural": "frozen mixed berries",
+      "aisle": "frozen",
+      "source": "plant",
+      "allergens": [],
+      "default_unit": "g"
+    }
+  ]
+}
