@@ -2,7 +2,7 @@
   "category": "recipes",
   "generated_by": "scripts/build_index.py",
   "counts": {
-    "ingredients": 43,
+    "ingredients": 52,
     "aisles": 12,
     "allergens": 14,
     "courses": 9,
@@ -79,6 +79,12 @@
       "path": "data/ingredients/meat-poultry.json",
       "collections": {
         "ingredients": 3
+      }
+    },
+    {
+      "path": "data/ingredients/pantry.json",
+      "collections": {
+        "ingredients": 9
       }
     },
     {

@@ -1,0 +1,100 @@
+{
+  "aisle": "pantry",
+  "name": "Pasta, rice and pulses",
+  "ingredients": [
+    {
+      "id": "spaghetti",
+      "name": "spaghetti",
+      "plural": "spaghetti",
+      "aisle": "pantry",
+      "source": "plant",
+      "allergens": [
+        "gluten"
+      ],
+      "default_unit": "g"
+    },
+    {
+      "id": "macaroni",
+      "name": "macaroni",
+      "plural": "macaroni",
+      "aisle": "pantry",
+      "source": "plant",
+      "allergens": [
+        "gluten"
+      ],
+      "default_unit": "g"
+    },
+    {
+      "id": "rice",
+      "name": "long-grain rice",
+      "plural": "long-grain rice",
+      "aisle": "pantry",
+      "source": "plant",
+      "allergens": [],
+      "default_unit": "g"
+    },
+    {
+      "id": "risotto-rice",
+      "name": "risotto rice",
+      "plural": "risotto rice",
+      "aisle": "pantry",
+      "source": "plant",
+      "allergens": [],
+      "default_unit": "g"
+    },
+    {
+      "id": "couscous",
+      "name": "couscous",
+      "plural": "couscous",
+      "aisle": "pantry",
+      "source": "plant",
+      "allergens": [
+        "gluten"
+      ],
+      "default_unit": "g"
+    },
+    {
+      "id": "red-lentils",
+      "name": "red lentils",
+      "plural": "red lentils",
+      "aisle": "pantry",
+      "source": "plant",
+      "allergens": [],
+      "default_unit": "g"
+    },
+    {
+      "id": "rolled-oats",
+      "name": "rolled oats",
+      "plural": "rolled oats",
+      "aisle": "pantry",
+      "source": "plant",
+      "allergens": [
+        "gluten"
+      ],
+      "default_unit": "g"
+    },
+    {
+      "id": "egg-noodles",
+      "name": "egg noodles",
+      "plural": "egg noodles",
+      "aisle": "pantry",
+      "source": "plant",
+      "allergens": [
+        "gluten",
+        "eggs"
+      ],
+      "default_unit": "g"
+    },
+    {
+      "id": "tofu",
+      "name": "firm tofu",
+      "plural": "firm tofu",
+      "aisle": "pantry",
+      "source": "plant",
+      "allergens": [
+        "soy"
+      ],
+      "default_unit": "g"
+    }
+  ]
+}
