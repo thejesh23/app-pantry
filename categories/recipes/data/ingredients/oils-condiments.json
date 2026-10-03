@@ -1,0 +1,80 @@
+{
+  "aisle": "oils-condiments",
+  "name": "Oils and condiments",
+  "ingredients": [
+    {
+      "id": "olive-oil",
+      "name": "olive oil",
+      "plural": "olive oil",
+      "aisle": "oils-condiments",
+      "source": "plant",
+      "allergens": [],
+      "default_unit": "tbsp"
+    },
+    {
+      "id": "vegetable-oil",
+      "name": "vegetable oil",
+      "plural": "vegetable oil",
+      "aisle": "oils-condiments",
+      "source": "plant",
+      "allergens": [],
+      "default_unit": "tbsp"
+    },
+    {
+      "id": "sesame-oil",
+      "name": "sesame oil",
+      "plural": "sesame oil",
+      "aisle": "oils-condiments",
+      "source": "plant",
+      "allergens": [
+        "sesame"
+      ],
+      "default_unit": "tsp"
+    },
+    {
+      "id": "soy-sauce",
+      "name": "soy sauce",
+      "plural": "soy sauce",
+      "aisle": "oils-condiments",
+      "source": "plant",
+      "allergens": [
+        "soy",
+        "gluten"
+      ],
+      "default_unit": "tbsp"
+    },
+    {
+      "id": "white-wine-vinegar",
+      "name": "white wine vinegar",
+      "plural": "white wine vinegar",
+      "aisle": "oils-condiments",
+      "source": "plant",
+      "allergens": [
+        "sulphites"
+      ],
+      "default_unit": "tbsp"
+    },
+    {
+      "id": "mustard",
+      "name": "Dijon mustard",
+      "plural": "Dijon mustard",
+      "aisle": "oils-condiments",
+      "source": "plant",
+      "allergens": [
+        "mustard"
+      ],
+      "default_unit": "tsp"
+    },
+    {
+      "id": "tahini",
+      "name": "tahini",
+      "plural": "tahini",
+      "aisle": "oils-condiments",
+      "source": "plant",
+      "allergens": [
+        "sesame"
+      ],
+      "default_unit": "tbsp"
+    }
+  ]
+}
