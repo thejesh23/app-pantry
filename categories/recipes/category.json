@@ -44,6 +44,54 @@
       "to": [
         "units.json:units[].id"
       ]
+    },
+    {
+      "from": "recipes/*.json:course",
+      "to": [
+        "courses.json:courses[].id"
+      ]
+    },
+    {
+      "from": "recipes/*.json:cuisine",
+      "to": [
+        "cuisines.json:cuisines[].id"
+      ]
+    },
+    {
+      "from": "recipes/*.json:difficulty",
+      "to": [
+        "difficulties.json:difficulties[].id"
+      ]
+    },
+    {
+      "from": "recipes/*.json:diets[]",
+      "to": [
+        "diets.json:diets[].id"
+      ]
+    },
+    {
+      "from": "recipes/*.json:allergens[]",
+      "to": [
+        "allergens.json:allergens[].id"
+      ]
+    },
+    {
+      "from": "recipes/*.json:equipment[]",
+      "to": [
+        "equipment.json:equipment[].id"
+      ]
+    },
+    {
+      "from": "recipes/*.json:ingredients[].ingredient",
+      "to": [
+        "ingredients/*.json:ingredients[].id"
+      ]
+    },
+    {
+      "from": "recipes/*.json:ingredients[].unit",
+      "to": [
+        "units.json:units[].id"
+      ]
     }
   ]
 }

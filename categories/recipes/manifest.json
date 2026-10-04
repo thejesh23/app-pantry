@@ -3,6 +3,7 @@
   "generated_by": "scripts/build_index.py",
   "counts": {
     "ingredients": 97,
+    "recipes": 1,
     "aisles": 12,
     "allergens": 14,
     "courses": 9,
@@ -127,6 +128,17 @@
       "path": "data/ingredients/tins-jars.json",
       "collections": {
         "ingredients": 10
+      }
+    },
+    {
+      "path": "data/recipes/overnight-oats.json",
+      "collections": {
+        "diets": 4,
+        "allergens": 2,
+        "equipment": 1,
+        "ingredients": 6,
+        "steps": 3,
+        "tips": 2
       }
     },
     {

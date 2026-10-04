@@ -1,0 +1,74 @@
+{
+  "id": "overnight-oats",
+  "name": "Overnight oats",
+  "description": "Oats soaked in milk and yogurt overnight, ready to eat cold in the morning.",
+  "course": "breakfast",
+  "cuisine": "international",
+  "servings": 2,
+  "prep_minutes": 5,
+  "cook_minutes": 0,
+  "difficulty": "easy",
+  "diets": [
+    "vegetarian",
+    "pescatarian",
+    "egg-free",
+    "nut-free"
+  ],
+  "allergens": [
+    "gluten",
+    "milk"
+  ],
+  "equipment": [
+    "mixing-bowl"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "rolled-oats",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "ingredient": "milk",
+      "amount": 250,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "yogurt",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "ingredient": "honey",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "ingredient": "mixed-berries",
+      "amount": 100,
+      "unit": "g",
+      "note": "thawed if frozen"
+    },
+    {
+      "ingredient": "cinnamon",
+      "amount": 0.5,
+      "unit": "tsp",
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "text": "Stir the oats, milk, yogurt, honey and cinnamon together in a bowl or two jars."
+    },
+    {
+      "text": "Cover and leave in the fridge overnight, or for at least four hours."
+    },
+    {
+      "text": "Stir, loosen with a splash of milk if it is too thick, and top with the berries."
+    }
+  ],
+  "tips": [
+    "Make three or four jars at once: they keep well.",
+    "Swap the berries for sliced banana or grated apple."
+  ],
+  "storage": "Keeps in the fridge for three days."
+}
