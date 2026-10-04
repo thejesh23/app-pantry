@@ -3,7 +3,7 @@
   "generated_by": "scripts/build_index.py",
   "counts": {
     "ingredients": 97,
-    "recipes": 1,
+    "recipes": 2,
     "aisles": 12,
     "allergens": 14,
     "courses": 9,
@@ -138,6 +138,17 @@
         "equipment": 1,
         "ingredients": 6,
         "steps": 3,
+        "tips": 2
+      }
+    },
+    {
+      "path": "data/recipes/porridge-with-berries.json",
+      "collections": {
+        "diets": 4,
+        "allergens": 2,
+        "equipment": 2,
+        "ingredients": 5,
+        "steps": 4,
         "tips": 2
       }
     },

@@ -1,0 +1,71 @@
+{
+  "id": "porridge-with-berries",
+  "name": "Porridge with berries",
+  "description": "Creamy stovetop porridge topped with berries and a little honey.",
+  "course": "breakfast",
+  "cuisine": "british",
+  "servings": 2,
+  "prep_minutes": 2,
+  "cook_minutes": 8,
+  "difficulty": "easy",
+  "diets": [
+    "vegetarian",
+    "pescatarian",
+    "egg-free",
+    "nut-free"
+  ],
+  "allergens": [
+    "gluten",
+    "milk"
+  ],
+  "equipment": [
+    "hob",
+    "saucepan"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "rolled-oats",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "ingredient": "milk",
+      "amount": 500,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "salt",
+      "amount": 1,
+      "unit": "pinch"
+    },
+    {
+      "ingredient": "mixed-berries",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "ingredient": "honey",
+      "amount": 1,
+      "unit": "tbsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": "Put the oats, milk and salt in a saucepan over a medium heat."
+    },
+    {
+      "text": "Bring to a gentle simmer, stirring often, and cook until thick and creamy.",
+      "timer_minutes": 6
+    },
+    {
+      "text": "Warm the berries in a small pan or the microwave until just soft."
+    },
+    {
+      "text": "Spoon the porridge into bowls and top with the berries and honey."
+    }
+  ],
+  "tips": [
+    "Use half milk and half water for a lighter bowl.",
+    "Stir constantly for the last minute to stop it catching."
+  ]
+}
