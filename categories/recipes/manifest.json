@@ -3,7 +3,7 @@
   "generated_by": "scripts/build_index.py",
   "counts": {
     "ingredients": 97,
-    "recipes": 2,
+    "recipes": 3,
     "aisles": 12,
     "allergens": 14,
     "courses": 9,
@@ -150,6 +150,17 @@
         "ingredients": 5,
         "steps": 4,
         "tips": 2
+      }
+    },
+    {
+      "path": "data/recipes/scrambled-eggs-on-toast.json",
+      "collections": {
+        "diets": 3,
+        "allergens": 3,
+        "equipment": 2,
+        "ingredients": 6,
+        "steps": 5,
+        "tips": 1
       }
     },
     {

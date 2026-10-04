@@ -1,0 +1,76 @@
+{
+  "id": "scrambled-eggs-on-toast",
+  "name": "Scrambled eggs on toast",
+  "description": "Soft, slowly cooked scrambled eggs piled on buttered toast.",
+  "course": "breakfast",
+  "cuisine": "british",
+  "servings": 2,
+  "prep_minutes": 3,
+  "cook_minutes": 5,
+  "difficulty": "easy",
+  "diets": [
+    "vegetarian",
+    "pescatarian",
+    "nut-free"
+  ],
+  "allergens": [
+    "gluten",
+    "eggs",
+    "milk"
+  ],
+  "equipment": [
+    "hob",
+    "frying-pan"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "egg",
+      "amount": 4,
+      "unit": "piece"
+    },
+    {
+      "ingredient": "milk",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "ingredient": "butter",
+      "amount": 15,
+      "unit": "g"
+    },
+    {
+      "ingredient": "bread",
+      "amount": 2,
+      "unit": "slice"
+    },
+    {
+      "ingredient": "salt",
+      "note": "to taste"
+    },
+    {
+      "ingredient": "black-pepper",
+      "note": "to taste"
+    }
+  ],
+  "steps": [
+    {
+      "text": "Beat the eggs with the milk and a pinch of salt."
+    },
+    {
+      "text": "Melt the butter in a frying pan over a low heat and pour in the eggs."
+    },
+    {
+      "text": "Stir slowly with a spatula, folding the eggs from the edge to the middle, until they are just set but still glossy.",
+      "timer_minutes": 3
+    },
+    {
+      "text": "Toast the bread while the eggs cook. Take the pan off the heat a little before the eggs look done: they keep cooking."
+    },
+    {
+      "text": "Spoon the eggs onto the toast and finish with black pepper."
+    }
+  ],
+  "tips": [
+    "Low heat is the whole trick: high heat makes the eggs rubbery."
+  ]
+}
