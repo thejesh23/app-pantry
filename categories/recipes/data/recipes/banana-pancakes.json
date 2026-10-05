@@ -1,0 +1,95 @@
+{
+  "id": "banana-pancakes",
+  "name": "Banana pancakes",
+  "description": "Fluffy pancakes with mashed banana in the batter and sliced banana on top.",
+  "course": "breakfast",
+  "cuisine": "american",
+  "servings": 4,
+  "prep_minutes": 10,
+  "cook_minutes": 15,
+  "difficulty": "easy",
+  "diets": [
+    "vegetarian",
+    "pescatarian",
+    "nut-free"
+  ],
+  "allergens": [
+    "gluten",
+    "eggs",
+    "milk"
+  ],
+  "equipment": [
+    "hob",
+    "frying-pan",
+    "mixing-bowl",
+    "whisk"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "self-raising-flour",
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "ingredient": "baking-powder",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "ingredient": "sugar",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "ingredient": "egg",
+      "amount": 1,
+      "unit": "piece"
+    },
+    {
+      "ingredient": "milk",
+      "amount": 250,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "banana",
+      "amount": 2,
+      "unit": "piece",
+      "note": "one mashed, one sliced"
+    },
+    {
+      "ingredient": "vegetable-oil",
+      "amount": 1,
+      "unit": "tbsp",
+      "note": "for frying"
+    },
+    {
+      "ingredient": "honey",
+      "amount": 2,
+      "unit": "tbsp",
+      "note": "to serve",
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "text": "Whisk the flour, baking powder and sugar in a bowl."
+    },
+    {
+      "text": "Whisk in the egg and milk until smooth, then stir in the mashed banana."
+    },
+    {
+      "text": "Heat a little oil in a frying pan over a medium heat. Drop in spoonfuls of batter, well apart."
+    },
+    {
+      "text": "Cook until bubbles appear on the surface, then flip and cook the other side until golden.",
+      "timer_minutes": 2
+    },
+    {
+      "text": "Repeat with the rest of the batter. Serve with the sliced banana and honey."
+    }
+  ],
+  "tips": [
+    "A very ripe banana gives the most flavour.",
+    "Keep cooked pancakes warm in a low oven while you finish the batch."
+  ]
+}

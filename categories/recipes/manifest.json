@@ -3,7 +3,7 @@
   "generated_by": "scripts/build_index.py",
   "counts": {
     "ingredients": 97,
-    "recipes": 3,
+    "recipes": 4,
     "aisles": 12,
     "allergens": 14,
     "courses": 9,
@@ -128,6 +128,17 @@
       "path": "data/ingredients/tins-jars.json",
       "collections": {
         "ingredients": 10
+      }
+    },
+    {
+      "path": "data/recipes/banana-pancakes.json",
+      "collections": {
+        "diets": 3,
+        "allergens": 3,
+        "equipment": 4,
+        "ingredients": 8,
+        "steps": 5,
+        "tips": 2
       }
     },
     {
