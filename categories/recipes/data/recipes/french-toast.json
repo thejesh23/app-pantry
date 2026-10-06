@@ -1,0 +1,88 @@
+{
+  "id": "french-toast",
+  "name": "French toast",
+  "description": "Bread soaked in sweetened egg and fried in butter until golden.",
+  "course": "breakfast",
+  "cuisine": "french",
+  "servings": 2,
+  "prep_minutes": 5,
+  "cook_minutes": 10,
+  "difficulty": "easy",
+  "diets": [
+    "vegetarian",
+    "pescatarian",
+    "nut-free"
+  ],
+  "allergens": [
+    "gluten",
+    "eggs",
+    "milk"
+  ],
+  "equipment": [
+    "hob",
+    "frying-pan",
+    "mixing-bowl",
+    "whisk"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "egg",
+      "amount": 2,
+      "unit": "piece"
+    },
+    {
+      "ingredient": "milk",
+      "amount": 100,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "sugar",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "ingredient": "cinnamon",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "ingredient": "bread",
+      "amount": 4,
+      "unit": "slice",
+      "note": "slightly stale is best"
+    },
+    {
+      "ingredient": "butter",
+      "amount": 20,
+      "unit": "g"
+    },
+    {
+      "ingredient": "honey",
+      "amount": 2,
+      "unit": "tbsp",
+      "note": "to serve",
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "text": "Whisk the eggs, milk, sugar and cinnamon in a shallow bowl."
+    },
+    {
+      "text": "Soak each slice of bread in the mixture for about twenty seconds a side."
+    },
+    {
+      "text": "Melt half the butter in a frying pan over a medium heat."
+    },
+    {
+      "text": "Fry two slices until golden underneath, then turn and cook the other side.",
+      "timer_minutes": 3
+    },
+    {
+      "text": "Repeat with the remaining butter and bread. Serve hot with honey."
+    }
+  ],
+  "tips": [
+    "Day-old bread soaks up the egg without falling apart."
+  ]
+}

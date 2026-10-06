@@ -3,7 +3,7 @@
   "generated_by": "scripts/build_index.py",
   "counts": {
     "ingredients": 97,
-    "recipes": 4,
+    "recipes": 5,
     "aisles": 12,
     "allergens": 14,
     "courses": 9,
@@ -139,6 +139,17 @@
         "ingredients": 8,
         "steps": 5,
         "tips": 2
+      }
+    },
+    {
+      "path": "data/recipes/french-toast.json",
+      "collections": {
+        "diets": 3,
+        "allergens": 3,
+        "equipment": 4,
+        "ingredients": 7,
+        "steps": 5,
+        "tips": 1
       }
     },
     {
