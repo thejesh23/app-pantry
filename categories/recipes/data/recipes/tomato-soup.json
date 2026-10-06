@@ -1,0 +1,105 @@
+{
+  "id": "tomato-soup",
+  "name": "Tomato soup",
+  "description": "A smooth tomato soup from tinned tomatoes, ready in half an hour.",
+  "course": "soup",
+  "cuisine": "international",
+  "servings": 4,
+  "prep_minutes": 10,
+  "cook_minutes": 25,
+  "difficulty": "easy",
+  "diets": [
+    "vegetarian",
+    "pescatarian",
+    "gluten-free",
+    "egg-free",
+    "nut-free"
+  ],
+  "allergens": [
+    "milk",
+    "celery"
+  ],
+  "equipment": [
+    "hob",
+    "large-pot",
+    "blender"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "olive-oil",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "ingredient": "onion",
+      "amount": 1,
+      "unit": "piece",
+      "note": "chopped"
+    },
+    {
+      "ingredient": "carrot",
+      "amount": 1,
+      "unit": "piece",
+      "note": "chopped"
+    },
+    {
+      "ingredient": "garlic",
+      "amount": 2,
+      "unit": "clove",
+      "note": "chopped"
+    },
+    {
+      "ingredient": "chopped-tomatoes",
+      "amount": 2,
+      "unit": "tin"
+    },
+    {
+      "ingredient": "vegetable-stock",
+      "amount": 500,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "sugar",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "ingredient": "double-cream",
+      "amount": 50,
+      "unit": "ml",
+      "optional": true
+    },
+    {
+      "ingredient": "salt",
+      "note": "to taste"
+    },
+    {
+      "ingredient": "black-pepper",
+      "note": "to taste"
+    }
+  ],
+  "steps": [
+    {
+      "text": "Heat the oil in a large pot over a medium heat. Cook the onion and carrot until soft but not brown.",
+      "timer_minutes": 8
+    },
+    {
+      "text": "Add the garlic and cook for a minute more."
+    },
+    {
+      "text": "Add the tomatoes, stock and sugar. Bring to the boil, then lower the heat and simmer.",
+      "timer_minutes": 15
+    },
+    {
+      "text": "Blend until smooth. Take care: hot soup can spit, so fill a jug blender no more than half full."
+    },
+    {
+      "text": "Stir in the cream if using, season with salt and pepper, and reheat gently."
+    }
+  ],
+  "tips": [
+    "The sugar takes the sharp edge off tinned tomatoes.",
+    "Leave out the cream for a vegan soup."
+  ],
+  "storage": "Keeps in the fridge for three days and freezes well."
+}

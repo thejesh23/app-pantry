@@ -3,7 +3,7 @@
   "generated_by": "scripts/build_index.py",
   "counts": {
     "ingredients": 97,
-    "recipes": 7,
+    "recipes": 8,
     "aisles": 12,
     "allergens": 14,
     "courses": 9,
@@ -194,6 +194,17 @@
         "ingredients": 6,
         "steps": 5,
         "tips": 1
+      }
+    },
+    {
+      "path": "data/recipes/tomato-soup.json",
+      "collections": {
+        "diets": 5,
+        "allergens": 2,
+        "equipment": 3,
+        "ingredients": 10,
+        "steps": 5,
+        "tips": 2
       }
     },
     {
