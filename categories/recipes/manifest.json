@@ -3,7 +3,7 @@
   "generated_by": "scripts/build_index.py",
   "counts": {
     "ingredients": 97,
-    "recipes": 6,
+    "recipes": 7,
     "aisles": 12,
     "allergens": 14,
     "courses": 9,
@@ -193,6 +193,17 @@
         "equipment": 2,
         "ingredients": 6,
         "steps": 5,
+        "tips": 1
+      }
+    },
+    {
+      "path": "data/recipes/vegetable-omelette.json",
+      "collections": {
+        "diets": 4,
+        "allergens": 2,
+        "equipment": 3,
+        "ingredients": 8,
+        "steps": 4,
         "tips": 1
       }
     },

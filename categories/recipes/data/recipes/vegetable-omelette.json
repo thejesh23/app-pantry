@@ -1,0 +1,88 @@
+{
+  "id": "vegetable-omelette",
+  "name": "Vegetable omelette",
+  "description": "A quick omelette filled with mushrooms, pepper, spinach and cheese.",
+  "course": "breakfast",
+  "cuisine": "french",
+  "servings": 1,
+  "prep_minutes": 5,
+  "cook_minutes": 8,
+  "difficulty": "easy",
+  "diets": [
+    "vegetarian",
+    "pescatarian",
+    "gluten-free",
+    "nut-free"
+  ],
+  "allergens": [
+    "eggs",
+    "milk"
+  ],
+  "equipment": [
+    "hob",
+    "frying-pan",
+    "grater"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "egg",
+      "amount": 3,
+      "unit": "piece"
+    },
+    {
+      "ingredient": "mushroom",
+      "amount": 50,
+      "unit": "g",
+      "note": "sliced"
+    },
+    {
+      "ingredient": "red-pepper",
+      "amount": 0.5,
+      "unit": "piece",
+      "note": "diced"
+    },
+    {
+      "ingredient": "spinach",
+      "amount": 30,
+      "unit": "g"
+    },
+    {
+      "ingredient": "cheddar",
+      "amount": 30,
+      "unit": "g",
+      "note": "grated"
+    },
+    {
+      "ingredient": "butter",
+      "amount": 10,
+      "unit": "g"
+    },
+    {
+      "ingredient": "salt",
+      "note": "to taste"
+    },
+    {
+      "ingredient": "black-pepper",
+      "note": "to taste"
+    }
+  ],
+  "steps": [
+    {
+      "text": "Beat the eggs with a pinch of salt and pepper."
+    },
+    {
+      "text": "Melt half the butter in a frying pan over a medium heat. Cook the mushrooms and pepper until soft, add the spinach and stir until it wilts. Tip onto a plate.",
+      "timer_minutes": 4
+    },
+    {
+      "text": "Melt the rest of the butter in the pan and pour in the eggs. Stir gently for a few seconds, then leave to set underneath.",
+      "timer_minutes": 2
+    },
+    {
+      "text": "Scatter the vegetables and cheese over one half, fold the other half over and slide onto a plate."
+    }
+  ],
+  "tips": [
+    "Cook the vegetables first so they do not make the omelette watery."
+  ]
+}
