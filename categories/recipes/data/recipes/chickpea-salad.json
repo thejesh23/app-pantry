@@ -1,0 +1,98 @@
+{
+  "id": "chickpea-salad",
+  "name": "Chickpea salad",
+  "description": "Chickpeas, tomato and cucumber in a lemon and cumin dressing.",
+  "course": "salad",
+  "cuisine": "middle-eastern",
+  "servings": 4,
+  "prep_minutes": 10,
+  "cook_minutes": 0,
+  "difficulty": "easy",
+  "diets": [
+    "vegetarian",
+    "vegan",
+    "pescatarian",
+    "gluten-free",
+    "dairy-free",
+    "egg-free",
+    "nut-free"
+  ],
+  "allergens": [],
+  "equipment": [
+    "mixing-bowl"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "chickpeas",
+      "amount": 2,
+      "unit": "tin",
+      "note": "drained and rinsed"
+    },
+    {
+      "ingredient": "cucumber",
+      "amount": 0.5,
+      "unit": "piece",
+      "note": "diced"
+    },
+    {
+      "ingredient": "cherry-tomato",
+      "amount": 200,
+      "unit": "g",
+      "note": "halved"
+    },
+    {
+      "ingredient": "red-onion",
+      "amount": 0.5,
+      "unit": "piece",
+      "note": "finely chopped"
+    },
+    {
+      "ingredient": "parsley",
+      "amount": 1,
+      "unit": "handful",
+      "note": "chopped"
+    },
+    {
+      "ingredient": "olive-oil",
+      "amount": 3,
+      "unit": "tbsp"
+    },
+    {
+      "ingredient": "lemon",
+      "amount": 1,
+      "unit": "piece",
+      "note": "juice only"
+    },
+    {
+      "ingredient": "ground-cumin",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "ingredient": "salt",
+      "note": "to taste"
+    },
+    {
+      "ingredient": "black-pepper",
+      "note": "to taste"
+    }
+  ],
+  "steps": [
+    {
+      "text": "Put the chickpeas, cucumber, tomatoes, onion and parsley in a large bowl."
+    },
+    {
+      "text": "Whisk the oil, lemon juice and cumin with a pinch of salt and pepper."
+    },
+    {
+      "text": "Pour the dressing over the salad and toss well."
+    },
+    {
+      "text": "Leave for ten minutes before serving so the chickpeas take up the dressing."
+    }
+  ],
+  "tips": [
+    "Good in a lunchbox: it does not wilt."
+  ],
+  "storage": "Keeps in the fridge for three days."
+}

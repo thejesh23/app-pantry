@@ -3,7 +3,7 @@
   "generated_by": "scripts/build_index.py",
   "counts": {
     "ingredients": 97,
-    "recipes": 11,
+    "recipes": 12,
     "aisles": 12,
     "allergens": 14,
     "courses": 9,
@@ -161,6 +161,17 @@
         "ingredients": 11,
         "steps": 6,
         "tips": 2
+      }
+    },
+    {
+      "path": "data/recipes/chickpea-salad.json",
+      "collections": {
+        "diets": 7,
+        "allergens": 0,
+        "equipment": 1,
+        "ingredients": 10,
+        "steps": 4,
+        "tips": 1
       }
     },
     {
