@@ -1,0 +1,86 @@
+{
+  "id": "avocado-toast-with-egg",
+  "name": "Avocado toast with egg",
+  "description": "Crushed avocado on toast with a fried egg on top.",
+  "course": "breakfast",
+  "cuisine": "international",
+  "servings": 2,
+  "prep_minutes": 5,
+  "cook_minutes": 5,
+  "difficulty": "easy",
+  "diets": [
+    "vegetarian",
+    "pescatarian",
+    "dairy-free",
+    "nut-free"
+  ],
+  "allergens": [
+    "gluten",
+    "eggs"
+  ],
+  "equipment": [
+    "hob",
+    "frying-pan"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "bread",
+      "amount": 2,
+      "unit": "slice"
+    },
+    {
+      "ingredient": "avocado",
+      "amount": 1,
+      "unit": "piece",
+      "note": "ripe"
+    },
+    {
+      "ingredient": "lemon",
+      "amount": 0.5,
+      "unit": "piece",
+      "note": "juice only"
+    },
+    {
+      "ingredient": "egg",
+      "amount": 2,
+      "unit": "piece"
+    },
+    {
+      "ingredient": "olive-oil",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "ingredient": "chilli-flakes",
+      "amount": 1,
+      "unit": "pinch",
+      "optional": true
+    },
+    {
+      "ingredient": "salt",
+      "note": "to taste"
+    },
+    {
+      "ingredient": "black-pepper",
+      "note": "to taste"
+    }
+  ],
+  "steps": [
+    {
+      "text": "Halve the avocado, scoop the flesh into a bowl and crush it with a fork. Stir in the lemon juice and a pinch of salt."
+    },
+    {
+      "text": "Heat the oil in a frying pan over a medium heat and fry the eggs until the whites are set.",
+      "timer_minutes": 3
+    },
+    {
+      "text": "Toast the bread."
+    },
+    {
+      "text": "Spread the avocado over the toast, top each slice with an egg and finish with pepper and chilli flakes."
+    }
+  ],
+  "tips": [
+    "An avocado is ripe when it gives slightly near the stalk."
+  ]
+}

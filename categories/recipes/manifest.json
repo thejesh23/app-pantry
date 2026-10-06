@@ -3,7 +3,7 @@
   "generated_by": "scripts/build_index.py",
   "counts": {
     "ingredients": 97,
-    "recipes": 5,
+    "recipes": 6,
     "aisles": 12,
     "allergens": 14,
     "courses": 9,
@@ -128,6 +128,17 @@
       "path": "data/ingredients/tins-jars.json",
       "collections": {
         "ingredients": 10
+      }
+    },
+    {
+      "path": "data/recipes/avocado-toast-with-egg.json",
+      "collections": {
+        "diets": 4,
+        "allergens": 2,
+        "equipment": 2,
+        "ingredients": 8,
+        "steps": 4,
+        "tips": 1
       }
     },
     {
