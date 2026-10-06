@@ -3,7 +3,7 @@
   "generated_by": "scripts/build_index.py",
   "counts": {
     "ingredients": 97,
-    "recipes": 9,
+    "recipes": 10,
     "aisles": 12,
     "allergens": 14,
     "courses": 9,
@@ -149,6 +149,17 @@
         "equipment": 4,
         "ingredients": 8,
         "steps": 5,
+        "tips": 2
+      }
+    },
+    {
+      "path": "data/recipes/chicken-noodle-soup.json",
+      "collections": {
+        "diets": 2,
+        "allergens": 3,
+        "equipment": 2,
+        "ingredients": 11,
+        "steps": 6,
         "tips": 2
       }
     },

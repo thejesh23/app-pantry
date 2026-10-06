@@ -1,0 +1,113 @@
+{
+  "id": "chicken-noodle-soup",
+  "name": "Chicken noodle soup",
+  "description": "A clear soup of poached chicken, vegetables and noodles.",
+  "course": "soup",
+  "cuisine": "american",
+  "servings": 4,
+  "prep_minutes": 10,
+  "cook_minutes": 25,
+  "difficulty": "easy",
+  "diets": [
+    "dairy-free",
+    "nut-free"
+  ],
+  "allergens": [
+    "gluten",
+    "eggs",
+    "celery"
+  ],
+  "equipment": [
+    "hob",
+    "large-pot"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "olive-oil",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "ingredient": "onion",
+      "amount": 1,
+      "unit": "piece",
+      "note": "chopped"
+    },
+    {
+      "ingredient": "carrot",
+      "amount": 2,
+      "unit": "piece",
+      "note": "sliced"
+    },
+    {
+      "ingredient": "celery",
+      "amount": 2,
+      "unit": "piece",
+      "note": "sliced"
+    },
+    {
+      "ingredient": "garlic",
+      "amount": 2,
+      "unit": "clove",
+      "note": "chopped"
+    },
+    {
+      "ingredient": "chicken-stock",
+      "amount": 1200,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "chicken-breast",
+      "amount": 2,
+      "unit": "piece"
+    },
+    {
+      "ingredient": "egg-noodles",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "ingredient": "parsley",
+      "amount": 1,
+      "unit": "handful",
+      "note": "chopped",
+      "optional": true
+    },
+    {
+      "ingredient": "salt",
+      "note": "to taste"
+    },
+    {
+      "ingredient": "black-pepper",
+      "note": "to taste"
+    }
+  ],
+  "steps": [
+    {
+      "text": "Heat the oil in a large pot over a medium heat. Cook the onion, carrot and celery until starting to soften.",
+      "timer_minutes": 5
+    },
+    {
+      "text": "Add the garlic, then the stock, and bring to a simmer."
+    },
+    {
+      "text": "Lower in the whole chicken breasts and simmer gently until cooked through, with no pink in the middle.",
+      "timer_minutes": 15
+    },
+    {
+      "text": "Lift the chicken out and shred it with two forks."
+    },
+    {
+      "text": "Add the noodles to the pot and cook until tender.",
+      "timer_minutes": 4
+    },
+    {
+      "text": "Return the chicken, season, and stir in the parsley."
+    }
+  ],
+  "tips": [
+    "Keep the soup at a gentle simmer: boiling makes the chicken tough.",
+    "Chicken is cooked when the thickest part reaches 74°C."
+  ],
+  "storage": "Keeps in the fridge for two days. The noodles soften as it stands."
+}
