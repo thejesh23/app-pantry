@@ -1,0 +1,73 @@
+{
+  "id": "roast-potatoes",
+  "name": "Roast potatoes",
+  "description": "Potatoes boiled, roughed up and roasted until crisp outside and fluffy inside.",
+  "course": "side",
+  "cuisine": "british",
+  "servings": 4,
+  "prep_minutes": 10,
+  "cook_minutes": 60,
+  "difficulty": "medium",
+  "diets": [
+    "vegetarian",
+    "vegan",
+    "pescatarian",
+    "gluten-free",
+    "dairy-free",
+    "egg-free",
+    "nut-free"
+  ],
+  "allergens": [],
+  "equipment": [
+    "oven",
+    "hob",
+    "large-pot",
+    "roasting-tin",
+    "colander"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "potato",
+      "amount": 1000,
+      "unit": "g",
+      "note": "peeled, in large chunks"
+    },
+    {
+      "ingredient": "vegetable-oil",
+      "amount": 3,
+      "unit": "tbsp"
+    },
+    {
+      "ingredient": "salt",
+      "note": "to taste"
+    }
+  ],
+  "steps": [
+    {
+      "text": "Heat the oven.",
+      "temperature_c": 200
+    },
+    {
+      "text": "Put the potatoes in a large pot of cold salted water, bring to the boil and cook until the outsides are just soft.",
+      "timer_minutes": 8
+    },
+    {
+      "text": "Drain well, then shake the colander to rough up the edges. Leave to steam dry for a couple of minutes."
+    },
+    {
+      "text": "Put the oil in a roasting tin and heat it in the oven.",
+      "timer_minutes": 5
+    },
+    {
+      "text": "Carefully add the potatoes to the hot oil, turn to coat and sprinkle with salt."
+    },
+    {
+      "text": "Roast until deep golden and crisp, turning twice.",
+      "timer_minutes": 45
+    }
+  ],
+  "tips": [
+    "Floury potatoes such as Maris Piper or russet crisp best.",
+    "The roughed-up edges are what turn crunchy."
+  ]
+}
