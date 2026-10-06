@@ -1,0 +1,114 @@
+{
+  "id": "roasted-vegetable-couscous",
+  "name": "Roasted vegetable couscous",
+  "description": "Couscous tossed with roasted peppers, courgette and onion, with lemon and herbs.",
+  "course": "salad",
+  "cuisine": "mediterranean",
+  "servings": 4,
+  "prep_minutes": 15,
+  "cook_minutes": 30,
+  "difficulty": "easy",
+  "diets": [
+    "vegetarian",
+    "pescatarian",
+    "egg-free",
+    "nut-free"
+  ],
+  "allergens": [
+    "gluten",
+    "milk",
+    "celery"
+  ],
+  "equipment": [
+    "oven",
+    "roasting-tin",
+    "mixing-bowl"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "red-pepper",
+      "amount": 2,
+      "unit": "piece",
+      "note": "in chunks"
+    },
+    {
+      "ingredient": "courgette",
+      "amount": 2,
+      "unit": "piece",
+      "note": "in chunks"
+    },
+    {
+      "ingredient": "red-onion",
+      "amount": 1,
+      "unit": "piece",
+      "note": "in wedges"
+    },
+    {
+      "ingredient": "olive-oil",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "ingredient": "couscous",
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "ingredient": "vegetable-stock",
+      "amount": 300,
+      "unit": "ml",
+      "note": "hot"
+    },
+    {
+      "ingredient": "lemon",
+      "amount": 1,
+      "unit": "piece",
+      "note": "juice only"
+    },
+    {
+      "ingredient": "parsley",
+      "amount": 1,
+      "unit": "handful",
+      "note": "chopped"
+    },
+    {
+      "ingredient": "feta",
+      "amount": 100,
+      "unit": "g",
+      "note": "crumbled",
+      "optional": true
+    },
+    {
+      "ingredient": "salt",
+      "note": "to taste"
+    },
+    {
+      "ingredient": "black-pepper",
+      "note": "to taste"
+    }
+  ],
+  "steps": [
+    {
+      "text": "Heat the oven.",
+      "temperature_c": 200
+    },
+    {
+      "text": "Toss the peppers, courgettes and onion with the oil and a pinch of salt in a roasting tin. Roast until soft and browned at the edges, turning once.",
+      "timer_minutes": 30
+    },
+    {
+      "text": "Put the couscous in a bowl, pour over the hot stock, cover and leave until the liquid is absorbed.",
+      "timer_minutes": 5
+    },
+    {
+      "text": "Fluff the couscous with a fork. Stir in the roasted vegetables, lemon juice and parsley, and season."
+    },
+    {
+      "text": "Scatter over the feta if using."
+    }
+  ],
+  "tips": [
+    "Spread the vegetables in one layer so they roast instead of steaming."
+  ],
+  "storage": "Keeps in the fridge for three days. Good warm or cold."
+}
