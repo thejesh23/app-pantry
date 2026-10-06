@@ -3,7 +3,7 @@
   "generated_by": "scripts/build_index.py",
   "counts": {
     "ingredients": 97,
-    "recipes": 10,
+    "recipes": 11,
     "aisles": 12,
     "allergens": 14,
     "courses": 9,
@@ -172,6 +172,17 @@
         "ingredients": 7,
         "steps": 5,
         "tips": 1
+      }
+    },
+    {
+      "path": "data/recipes/greek-salad.json",
+      "collections": {
+        "diets": 5,
+        "allergens": 2,
+        "equipment": 1,
+        "ingredients": 10,
+        "steps": 4,
+        "tips": 2
       }
     },
     {

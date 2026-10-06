@@ -1,0 +1,97 @@
+{
+  "id": "greek-salad",
+  "name": "Greek salad",
+  "description": "Tomato, cucumber, olives and feta with oregano and olive oil.",
+  "course": "salad",
+  "cuisine": "mediterranean",
+  "servings": 4,
+  "prep_minutes": 15,
+  "cook_minutes": 0,
+  "difficulty": "easy",
+  "diets": [
+    "vegetarian",
+    "pescatarian",
+    "gluten-free",
+    "egg-free",
+    "nut-free"
+  ],
+  "allergens": [
+    "milk",
+    "sulphites"
+  ],
+  "equipment": [
+    "mixing-bowl"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "tomato",
+      "amount": 4,
+      "unit": "piece",
+      "note": "cut into wedges"
+    },
+    {
+      "ingredient": "cucumber",
+      "amount": 1,
+      "unit": "piece",
+      "note": "thickly sliced"
+    },
+    {
+      "ingredient": "red-onion",
+      "amount": 1,
+      "unit": "piece",
+      "note": "thinly sliced"
+    },
+    {
+      "ingredient": "olives",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "ingredient": "feta",
+      "amount": 200,
+      "unit": "g",
+      "note": "in large pieces"
+    },
+    {
+      "ingredient": "olive-oil",
+      "amount": 3,
+      "unit": "tbsp"
+    },
+    {
+      "ingredient": "white-wine-vinegar",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "ingredient": "dried-oregano",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "ingredient": "salt",
+      "note": "to taste"
+    },
+    {
+      "ingredient": "black-pepper",
+      "note": "to taste"
+    }
+  ],
+  "steps": [
+    {
+      "text": "Put the tomato, cucumber, onion and olives in a large bowl."
+    },
+    {
+      "text": "Whisk the oil, vinegar and oregano with a pinch of salt and pepper."
+    },
+    {
+      "text": "Pour the dressing over the salad and toss gently."
+    },
+    {
+      "text": "Lay the feta on top and finish with a little more oregano."
+    }
+  ],
+  "tips": [
+    "Salt lightly: the feta and olives are already salty.",
+    "Use the ripest tomatoes you can find."
+  ]
+}
