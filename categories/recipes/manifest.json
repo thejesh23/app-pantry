@@ -3,7 +3,7 @@
   "generated_by": "scripts/build_index.py",
   "counts": {
     "ingredients": 97,
-    "recipes": 8,
+    "recipes": 9,
     "aisles": 12,
     "allergens": 14,
     "courses": 9,
@@ -161,6 +161,17 @@
         "ingredients": 7,
         "steps": 5,
         "tips": 1
+      }
+    },
+    {
+      "path": "data/recipes/lentil-soup.json",
+      "collections": {
+        "diets": 7,
+        "allergens": 1,
+        "equipment": 2,
+        "ingredients": 11,
+        "steps": 4,
+        "tips": 2
       }
     },
     {

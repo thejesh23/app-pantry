@@ -1,0 +1,108 @@
+{
+  "id": "lentil-soup",
+  "name": "Red lentil soup",
+  "description": "A thick, gently spiced soup of red lentils and carrot with lemon.",
+  "course": "soup",
+  "cuisine": "middle-eastern",
+  "servings": 4,
+  "prep_minutes": 10,
+  "cook_minutes": 30,
+  "difficulty": "easy",
+  "diets": [
+    "vegetarian",
+    "vegan",
+    "pescatarian",
+    "gluten-free",
+    "dairy-free",
+    "egg-free",
+    "nut-free"
+  ],
+  "allergens": [
+    "celery"
+  ],
+  "equipment": [
+    "hob",
+    "large-pot"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "olive-oil",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "ingredient": "onion",
+      "amount": 1,
+      "unit": "piece",
+      "note": "chopped"
+    },
+    {
+      "ingredient": "carrot",
+      "amount": 2,
+      "unit": "piece",
+      "note": "diced"
+    },
+    {
+      "ingredient": "garlic",
+      "amount": 2,
+      "unit": "clove",
+      "note": "chopped"
+    },
+    {
+      "ingredient": "ground-cumin",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "ingredient": "turmeric",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "ingredient": "red-lentils",
+      "amount": 200,
+      "unit": "g",
+      "note": "rinsed"
+    },
+    {
+      "ingredient": "vegetable-stock",
+      "amount": 1000,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lemon",
+      "amount": 0.5,
+      "unit": "piece",
+      "note": "juice only"
+    },
+    {
+      "ingredient": "salt",
+      "note": "to taste"
+    },
+    {
+      "ingredient": "black-pepper",
+      "note": "to taste"
+    }
+  ],
+  "steps": [
+    {
+      "text": "Heat the oil in a large pot over a medium heat. Cook the onion and carrot until soft.",
+      "timer_minutes": 8
+    },
+    {
+      "text": "Stir in the garlic, cumin and turmeric and cook for a minute."
+    },
+    {
+      "text": "Add the lentils and stock. Bring to the boil, then simmer until the lentils have broken down.",
+      "timer_minutes": 20
+    },
+    {
+      "text": "Stir in the lemon juice and season. Blend half the soup for a smoother texture if you like."
+    }
+  ],
+  "tips": [
+    "Red lentils need no soaking.",
+    "Add a splash of water when reheating: it thickens as it stands."
+  ],
+  "storage": "Keeps in the fridge for four days and freezes well."
+}
