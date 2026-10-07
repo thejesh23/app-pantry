@@ -3,7 +3,7 @@
   "generated_by": "scripts/build_index.py",
   "counts": {
     "ingredients": 97,
-    "recipes": 23,
+    "recipes": 24,
     "aisles": 12,
     "allergens": 14,
     "courses": 9,
@@ -149,6 +149,17 @@
         "equipment": 4,
         "ingredients": 8,
         "steps": 5,
+        "tips": 2
+      }
+    },
+    {
+      "path": "data/recipes/chicken-curry.json",
+      "collections": {
+        "diets": 4,
+        "allergens": 2,
+        "equipment": 2,
+        "ingredients": 10,
+        "steps": 6,
         "tips": 2
       }
     },

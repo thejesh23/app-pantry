@@ -1,0 +1,110 @@
+{
+  "id": "chicken-curry",
+  "name": "Chicken curry",
+  "description": "Chicken thighs simmered in a mild tomato and coconut curry sauce.",
+  "course": "main",
+  "cuisine": "indian",
+  "servings": 4,
+  "prep_minutes": 15,
+  "cook_minutes": 35,
+  "difficulty": "easy",
+  "diets": [
+    "gluten-free",
+    "dairy-free",
+    "egg-free",
+    "nut-free"
+  ],
+  "allergens": [
+    "celery",
+    "mustard"
+  ],
+  "equipment": [
+    "hob",
+    "large-pot"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "vegetable-oil",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "ingredient": "onion",
+      "amount": 1,
+      "unit": "piece",
+      "note": "finely chopped"
+    },
+    {
+      "ingredient": "garlic",
+      "amount": 3,
+      "unit": "clove",
+      "note": "chopped"
+    },
+    {
+      "ingredient": "ginger",
+      "amount": 15,
+      "unit": "g",
+      "note": "grated"
+    },
+    {
+      "ingredient": "curry-powder",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "ingredient": "chicken-thigh",
+      "amount": 8,
+      "unit": "piece",
+      "note": "boneless and skinless, in chunks"
+    },
+    {
+      "ingredient": "chopped-tomatoes",
+      "amount": 1,
+      "unit": "tin"
+    },
+    {
+      "ingredient": "coconut-milk",
+      "amount": 1,
+      "unit": "tin"
+    },
+    {
+      "ingredient": "coriander",
+      "amount": 1,
+      "unit": "handful",
+      "note": "chopped",
+      "optional": true
+    },
+    {
+      "ingredient": "salt",
+      "note": "to taste"
+    }
+  ],
+  "steps": [
+    {
+      "text": "Heat the oil in a large pot over a medium heat. Cook the onion until soft and golden.",
+      "timer_minutes": 8
+    },
+    {
+      "text": "Add the garlic, ginger and curry powder and stir for a minute."
+    },
+    {
+      "text": "Add the chicken and turn it in the spices until it is no longer pink on the outside.",
+      "timer_minutes": 4
+    },
+    {
+      "text": "Add the tomatoes and coconut milk, season, and bring to a simmer."
+    },
+    {
+      "text": "Cook gently, uncovered, until the chicken is cooked through and the sauce has thickened.",
+      "timer_minutes": 20
+    },
+    {
+      "text": "Scatter with coriander and serve with rice."
+    }
+  ],
+  "tips": [
+    "Thighs stay juicier than breast in a curry.",
+    "Chicken is cooked when the thickest piece reaches 74°C."
+  ],
+  "storage": "Keeps in the fridge for three days and freezes well."
+}
