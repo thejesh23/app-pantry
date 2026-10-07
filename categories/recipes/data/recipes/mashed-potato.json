@@ -1,0 +1,73 @@
+{
+  "id": "mashed-potato",
+  "name": "Mashed potato",
+  "description": "Smooth, buttery mashed potato.",
+  "course": "side",
+  "cuisine": "british",
+  "servings": 4,
+  "prep_minutes": 10,
+  "cook_minutes": 20,
+  "difficulty": "easy",
+  "diets": [
+    "vegetarian",
+    "pescatarian",
+    "gluten-free",
+    "egg-free",
+    "nut-free"
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "equipment": [
+    "hob",
+    "large-pot",
+    "colander",
+    "masher"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "potato",
+      "amount": 1000,
+      "unit": "g",
+      "note": "peeled, in even chunks"
+    },
+    {
+      "ingredient": "butter",
+      "amount": 50,
+      "unit": "g"
+    },
+    {
+      "ingredient": "milk",
+      "amount": 100,
+      "unit": "ml",
+      "note": "warmed"
+    },
+    {
+      "ingredient": "salt",
+      "note": "to taste"
+    },
+    {
+      "ingredient": "black-pepper",
+      "note": "to taste"
+    }
+  ],
+  "steps": [
+    {
+      "text": "Put the potatoes in a large pot of cold salted water, bring to the boil and simmer until a knife slides in easily.",
+      "timer_minutes": 18
+    },
+    {
+      "text": "Drain well and return to the pot over a low heat for a minute to drive off the steam."
+    },
+    {
+      "text": "Mash until smooth, then beat in the butter and warm milk."
+    },
+    {
+      "text": "Season with salt and pepper."
+    }
+  ],
+  "tips": [
+    "Warm milk keeps the mash hot and smooth.",
+    "Do not use a blender: it turns potatoes gluey."
+  ]
+}

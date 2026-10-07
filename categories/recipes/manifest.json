@@ -3,7 +3,7 @@
   "generated_by": "scripts/build_index.py",
   "counts": {
     "ingredients": 97,
-    "recipes": 16,
+    "recipes": 17,
     "aisles": 12,
     "allergens": 14,
     "courses": 9,
@@ -214,6 +214,17 @@
         "allergens": 1,
         "equipment": 2,
         "ingredients": 11,
+        "steps": 4,
+        "tips": 2
+      }
+    },
+    {
+      "path": "data/recipes/mashed-potato.json",
+      "collections": {
+        "diets": 5,
+        "allergens": 1,
+        "equipment": 4,
+        "ingredients": 5,
         "steps": 4,
         "tips": 2
       }
