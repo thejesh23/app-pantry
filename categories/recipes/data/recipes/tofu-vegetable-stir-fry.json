@@ -1,0 +1,110 @@
+{
+  "id": "tofu-vegetable-stir-fry",
+  "name": "Tofu and vegetable stir-fry",
+  "description": "Golden tofu with broccoli, pepper and mushrooms in ginger and soy.",
+  "course": "main",
+  "cuisine": "chinese",
+  "servings": 4,
+  "prep_minutes": 15,
+  "cook_minutes": 15,
+  "difficulty": "easy",
+  "diets": [
+    "vegetarian",
+    "vegan",
+    "pescatarian",
+    "dairy-free",
+    "egg-free",
+    "nut-free"
+  ],
+  "allergens": [
+    "gluten",
+    "soy",
+    "sesame"
+  ],
+  "equipment": [
+    "hob",
+    "wok"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "tofu",
+      "amount": 400,
+      "unit": "g",
+      "note": "pressed dry, in cubes"
+    },
+    {
+      "ingredient": "vegetable-oil",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "ingredient": "red-pepper",
+      "amount": 1,
+      "unit": "piece",
+      "note": "sliced"
+    },
+    {
+      "ingredient": "broccoli",
+      "amount": 200,
+      "unit": "g",
+      "note": "in small florets"
+    },
+    {
+      "ingredient": "mushroom",
+      "amount": 150,
+      "unit": "g",
+      "note": "sliced"
+    },
+    {
+      "ingredient": "garlic",
+      "amount": 2,
+      "unit": "clove",
+      "note": "chopped"
+    },
+    {
+      "ingredient": "ginger",
+      "amount": 15,
+      "unit": "g",
+      "note": "grated"
+    },
+    {
+      "ingredient": "soy-sauce",
+      "amount": 3,
+      "unit": "tbsp"
+    },
+    {
+      "ingredient": "sesame-oil",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "ingredient": "spring-onion",
+      "amount": 2,
+      "unit": "piece",
+      "note": "sliced"
+    }
+  ],
+  "steps": [
+    {
+      "text": "Heat half the oil in a wok over a medium-high heat. Fry the tofu, turning now and then, until golden on all sides. Tip onto a plate.",
+      "timer_minutes": 8
+    },
+    {
+      "text": "Add the rest of the oil, then the pepper, broccoli and mushrooms. Stir-fry until just tender.",
+      "timer_minutes": 4
+    },
+    {
+      "text": "Add the garlic and ginger and stir for half a minute."
+    },
+    {
+      "text": "Return the tofu, add the soy sauce and sesame oil, and toss gently until hot.",
+      "timer_minutes": 1
+    },
+    {
+      "text": "Scatter with the spring onion and serve with rice or noodles."
+    }
+  ],
+  "tips": [
+    "Press the tofu between kitchen paper for ten minutes first so it browns instead of steaming."
+  ]
+}

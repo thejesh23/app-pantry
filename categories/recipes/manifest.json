@@ -3,7 +3,7 @@
   "generated_by": "scripts/build_index.py",
   "counts": {
     "ingredients": 97,
-    "recipes": 22,
+    "recipes": 23,
     "aisles": 12,
     "allergens": 14,
     "courses": 9,
@@ -337,6 +337,17 @@
         "ingredients": 2,
         "steps": 5,
         "tips": 2
+      }
+    },
+    {
+      "path": "data/recipes/tofu-vegetable-stir-fry.json",
+      "collections": {
+        "diets": 6,
+        "allergens": 3,
+        "equipment": 2,
+        "ingredients": 10,
+        "steps": 5,
+        "tips": 1
       }
     },
     {
