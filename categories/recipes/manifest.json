@@ -3,7 +3,7 @@
   "generated_by": "scripts/build_index.py",
   "counts": {
     "ingredients": 97,
-    "recipes": 18,
+    "recipes": 19,
     "aisles": 12,
     "allergens": 14,
     "courses": 9,
@@ -303,6 +303,17 @@
         "equipment": 2,
         "ingredients": 2,
         "steps": 5,
+        "tips": 2
+      }
+    },
+    {
+      "path": "data/recipes/tomato-basil-pasta.json",
+      "collections": {
+        "diets": 4,
+        "allergens": 2,
+        "equipment": 4,
+        "ingredients": 9,
+        "steps": 6,
         "tips": 2
       }
     },

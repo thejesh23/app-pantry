@@ -1,0 +1,104 @@
+{
+  "id": "tomato-basil-pasta",
+  "name": "Tomato and basil pasta",
+  "description": "Spaghetti in a quick garlic and tomato sauce with fresh basil.",
+  "course": "main",
+  "cuisine": "italian",
+  "servings": 4,
+  "prep_minutes": 5,
+  "cook_minutes": 20,
+  "difficulty": "easy",
+  "diets": [
+    "vegetarian",
+    "pescatarian",
+    "egg-free",
+    "nut-free"
+  ],
+  "allergens": [
+    "gluten",
+    "milk"
+  ],
+  "equipment": [
+    "hob",
+    "large-pot",
+    "frying-pan",
+    "colander"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "spaghetti",
+      "amount": 400,
+      "unit": "g"
+    },
+    {
+      "ingredient": "olive-oil",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "ingredient": "garlic",
+      "amount": 3,
+      "unit": "clove",
+      "note": "thinly sliced"
+    },
+    {
+      "ingredient": "chopped-tomatoes",
+      "amount": 2,
+      "unit": "tin"
+    },
+    {
+      "ingredient": "sugar",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "ingredient": "basil",
+      "amount": 1,
+      "unit": "handful",
+      "note": "torn"
+    },
+    {
+      "ingredient": "parmesan",
+      "amount": 40,
+      "unit": "g",
+      "note": "finely grated",
+      "optional": true
+    },
+    {
+      "ingredient": "salt",
+      "note": "to taste"
+    },
+    {
+      "ingredient": "black-pepper",
+      "note": "to taste"
+    }
+  ],
+  "steps": [
+    {
+      "text": "Bring a large pot of well-salted water to the boil."
+    },
+    {
+      "text": "Heat the oil in a frying pan over a medium heat and cook the garlic until fragrant but not brown.",
+      "timer_minutes": 1
+    },
+    {
+      "text": "Add the tomatoes and sugar, season, and simmer until thickened.",
+      "timer_minutes": 12
+    },
+    {
+      "text": "Meanwhile cook the spaghetti until just tender, following the packet time.",
+      "timer_minutes": 10
+    },
+    {
+      "text": "Scoop out a cup of the cooking water, then drain the pasta."
+    },
+    {
+      "text": "Toss the pasta with the sauce and a splash of the cooking water. Stir in the basil and serve with the parmesan."
+    }
+  ],
+  "tips": [
+    "The starchy pasta water helps the sauce cling.",
+    "Leave out the parmesan for a vegan dish."
+  ],
+  "storage": "The sauce keeps in the fridge for four days and freezes well."
+}
