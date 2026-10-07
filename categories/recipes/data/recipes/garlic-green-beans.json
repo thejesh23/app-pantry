@@ -1,0 +1,79 @@
+{
+  "id": "garlic-green-beans",
+  "name": "Garlic green beans",
+  "description": "Green beans boiled until just tender, then tossed with garlic and lemon.",
+  "course": "side",
+  "cuisine": "french",
+  "servings": 4,
+  "prep_minutes": 5,
+  "cook_minutes": 8,
+  "difficulty": "easy",
+  "diets": [
+    "vegetarian",
+    "vegan",
+    "pescatarian",
+    "gluten-free",
+    "dairy-free",
+    "egg-free",
+    "nut-free"
+  ],
+  "allergens": [],
+  "equipment": [
+    "hob",
+    "saucepan",
+    "frying-pan",
+    "colander"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "green-beans",
+      "amount": 400,
+      "unit": "g",
+      "note": "trimmed"
+    },
+    {
+      "ingredient": "olive-oil",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "ingredient": "garlic",
+      "amount": 2,
+      "unit": "clove",
+      "note": "thinly sliced"
+    },
+    {
+      "ingredient": "lemon",
+      "amount": 0.5,
+      "unit": "piece",
+      "note": "juice only"
+    },
+    {
+      "ingredient": "salt",
+      "note": "to taste"
+    },
+    {
+      "ingredient": "black-pepper",
+      "note": "to taste"
+    }
+  ],
+  "steps": [
+    {
+      "text": "Boil the beans in salted water until just tender but still bright green, then drain.",
+      "timer_minutes": 4
+    },
+    {
+      "text": "Heat the oil in a frying pan over a medium heat and cook the garlic until it starts to colour.",
+      "timer_minutes": 1
+    },
+    {
+      "text": "Add the beans and toss until coated and hot."
+    },
+    {
+      "text": "Squeeze over the lemon juice and season."
+    }
+  ],
+  "tips": [
+    "Do not let the garlic brown: it turns bitter."
+  ]
+}
