@@ -1,0 +1,92 @@
+{
+  "id": "roasted-vegetables",
+  "name": "Roasted vegetables",
+  "description": "A tray of mixed vegetables roasted with thyme until sweet and caramelised.",
+  "course": "side",
+  "cuisine": "mediterranean",
+  "servings": 4,
+  "prep_minutes": 10,
+  "cook_minutes": 35,
+  "difficulty": "easy",
+  "diets": [
+    "vegetarian",
+    "vegan",
+    "pescatarian",
+    "gluten-free",
+    "dairy-free",
+    "egg-free",
+    "nut-free"
+  ],
+  "allergens": [],
+  "equipment": [
+    "oven",
+    "roasting-tin"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "carrot",
+      "amount": 2,
+      "unit": "piece",
+      "note": "in thick slices"
+    },
+    {
+      "ingredient": "sweet-potato",
+      "amount": 1,
+      "unit": "piece",
+      "note": "in chunks"
+    },
+    {
+      "ingredient": "red-pepper",
+      "amount": 1,
+      "unit": "piece",
+      "note": "in chunks"
+    },
+    {
+      "ingredient": "courgette",
+      "amount": 1,
+      "unit": "piece",
+      "note": "in chunks"
+    },
+    {
+      "ingredient": "red-onion",
+      "amount": 1,
+      "unit": "piece",
+      "note": "in wedges"
+    },
+    {
+      "ingredient": "olive-oil",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "ingredient": "dried-thyme",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "ingredient": "salt",
+      "note": "to taste"
+    },
+    {
+      "ingredient": "black-pepper",
+      "note": "to taste"
+    }
+  ],
+  "steps": [
+    {
+      "text": "Heat the oven.",
+      "temperature_c": 200
+    },
+    {
+      "text": "Toss all the vegetables with the oil, thyme, salt and pepper in a large roasting tin."
+    },
+    {
+      "text": "Spread out in one layer and roast until tender and browned, turning halfway.",
+      "timer_minutes": 35
+    }
+  ],
+  "tips": [
+    "Cut harder vegetables smaller so everything is done together."
+  ],
+  "storage": "Keeps in the fridge for three days."
+}

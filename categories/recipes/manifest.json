@@ -3,7 +3,7 @@
   "generated_by": "scripts/build_index.py",
   "counts": {
     "ingredients": 97,
-    "recipes": 17,
+    "recipes": 18,
     "aisles": 12,
     "allergens": 14,
     "courses": 9,
@@ -270,6 +270,17 @@
         "equipment": 3,
         "ingredients": 11,
         "steps": 5,
+        "tips": 1
+      }
+    },
+    {
+      "path": "data/recipes/roasted-vegetables.json",
+      "collections": {
+        "diets": 7,
+        "allergens": 0,
+        "equipment": 2,
+        "ingredients": 9,
+        "steps": 3,
         "tips": 1
       }
     },
