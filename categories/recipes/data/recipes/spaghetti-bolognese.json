@@ -1,0 +1,123 @@
+{
+  "id": "spaghetti-bolognese",
+  "name": "Spaghetti bolognese",
+  "description": "Spaghetti with a slow-simmered beef and tomato sauce.",
+  "course": "main",
+  "cuisine": "italian",
+  "servings": 4,
+  "prep_minutes": 15,
+  "cook_minutes": 50,
+  "difficulty": "easy",
+  "diets": [
+    "egg-free",
+    "nut-free"
+  ],
+  "allergens": [
+    "gluten",
+    "milk",
+    "celery"
+  ],
+  "equipment": [
+    "hob",
+    "large-pot",
+    "saucepan",
+    "colander"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "olive-oil",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "ingredient": "onion",
+      "amount": 1,
+      "unit": "piece",
+      "note": "finely chopped"
+    },
+    {
+      "ingredient": "carrot",
+      "amount": 1,
+      "unit": "piece",
+      "note": "finely chopped"
+    },
+    {
+      "ingredient": "celery",
+      "amount": 1,
+      "unit": "piece",
+      "note": "finely chopped"
+    },
+    {
+      "ingredient": "garlic",
+      "amount": 2,
+      "unit": "clove",
+      "note": "chopped"
+    },
+    {
+      "ingredient": "minced-beef",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "ingredient": "tomato-puree",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "ingredient": "chopped-tomatoes",
+      "amount": 2,
+      "unit": "tin"
+    },
+    {
+      "ingredient": "dried-oregano",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "ingredient": "spaghetti",
+      "amount": 400,
+      "unit": "g"
+    },
+    {
+      "ingredient": "parmesan",
+      "amount": 40,
+      "unit": "g",
+      "note": "finely grated",
+      "optional": true
+    },
+    {
+      "ingredient": "salt",
+      "note": "to taste"
+    },
+    {
+      "ingredient": "black-pepper",
+      "note": "to taste"
+    }
+  ],
+  "steps": [
+    {
+      "text": "Heat the oil in a saucepan over a medium heat. Cook the onion, carrot and celery until soft.",
+      "timer_minutes": 8
+    },
+    {
+      "text": "Add the garlic, then turn up the heat and add the beef. Break it up and cook until browned all over, with no pink left.",
+      "timer_minutes": 6
+    },
+    {
+      "text": "Stir in the tomato purée, tomatoes and oregano. Season, bring to a simmer, then cook gently with the lid ajar, stirring now and then.",
+      "timer_minutes": 35
+    },
+    {
+      "text": "Cook the spaghetti in a large pot of salted boiling water until just tender, then drain.",
+      "timer_minutes": 10
+    },
+    {
+      "text": "Serve the sauce over the spaghetti with the parmesan."
+    }
+  ],
+  "tips": [
+    "The longer it simmers, the better it tastes: an hour is not too long.",
+    "Make double and freeze half."
+  ],
+  "storage": "The sauce keeps in the fridge for three days and freezes well."
+}
