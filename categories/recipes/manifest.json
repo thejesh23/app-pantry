@@ -3,7 +3,7 @@
   "generated_by": "scripts/build_index.py",
   "counts": {
     "ingredients": 97,
-    "recipes": 20,
+    "recipes": 21,
     "aisles": 12,
     "allergens": 14,
     "courses": 9,
@@ -215,6 +215,17 @@
         "equipment": 2,
         "ingredients": 11,
         "steps": 4,
+        "tips": 2
+      }
+    },
+    {
+      "path": "data/recipes/macaroni-cheese.json",
+      "collections": {
+        "diets": 4,
+        "allergens": 3,
+        "equipment": 8,
+        "ingredients": 8,
+        "steps": 7,
         "tips": 2
       }
     },

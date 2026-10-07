@@ -1,0 +1,105 @@
+{
+  "id": "macaroni-cheese",
+  "name": "Macaroni cheese",
+  "description": "Macaroni in a cheddar sauce, baked until golden on top.",
+  "course": "main",
+  "cuisine": "british",
+  "servings": 4,
+  "prep_minutes": 10,
+  "cook_minutes": 30,
+  "difficulty": "medium",
+  "diets": [
+    "vegetarian",
+    "pescatarian",
+    "egg-free",
+    "nut-free"
+  ],
+  "allergens": [
+    "gluten",
+    "milk",
+    "mustard"
+  ],
+  "equipment": [
+    "oven",
+    "hob",
+    "large-pot",
+    "saucepan",
+    "whisk",
+    "grater",
+    "colander",
+    "ovenproof-dish"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "macaroni",
+      "amount": 350,
+      "unit": "g"
+    },
+    {
+      "ingredient": "butter",
+      "amount": 40,
+      "unit": "g"
+    },
+    {
+      "ingredient": "plain-flour",
+      "amount": 40,
+      "unit": "g"
+    },
+    {
+      "ingredient": "milk",
+      "amount": 600,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "cheddar",
+      "amount": 200,
+      "unit": "g",
+      "note": "grated"
+    },
+    {
+      "ingredient": "mustard",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "ingredient": "salt",
+      "note": "to taste"
+    },
+    {
+      "ingredient": "black-pepper",
+      "note": "to taste"
+    }
+  ],
+  "steps": [
+    {
+      "text": "Heat the oven.",
+      "temperature_c": 200
+    },
+    {
+      "text": "Cook the macaroni in a large pot of salted boiling water for two minutes less than the packet says, then drain.",
+      "timer_minutes": 8
+    },
+    {
+      "text": "Melt the butter in a saucepan over a medium heat, stir in the flour and cook for a minute."
+    },
+    {
+      "text": "Add the milk a little at a time, whisking until smooth after each addition. Simmer, stirring, until thickened.",
+      "timer_minutes": 5
+    },
+    {
+      "text": "Take off the heat and stir in the mustard and three-quarters of the cheese. Season."
+    },
+    {
+      "text": "Mix the macaroni into the sauce, tip into an ovenproof dish and scatter with the remaining cheese."
+    },
+    {
+      "text": "Bake until bubbling and golden.",
+      "timer_minutes": 15
+    }
+  ],
+  "tips": [
+    "Add the milk slowly at first to avoid lumps.",
+    "A mature cheddar gives the most flavour."
+  ],
+  "storage": "Keeps in the fridge for two days. Reheat until piping hot."
+}
