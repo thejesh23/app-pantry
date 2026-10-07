@@ -1,0 +1,117 @@
+{
+  "id": "chickpea-spinach-curry",
+  "name": "Chickpea and spinach curry",
+  "description": "Chickpeas and spinach in a spiced coconut and tomato sauce.",
+  "course": "main",
+  "cuisine": "indian",
+  "servings": 4,
+  "prep_minutes": 10,
+  "cook_minutes": 25,
+  "difficulty": "easy",
+  "diets": [
+    "vegetarian",
+    "vegan",
+    "pescatarian",
+    "gluten-free",
+    "dairy-free",
+    "egg-free",
+    "nut-free"
+  ],
+  "allergens": [
+    "celery",
+    "mustard"
+  ],
+  "equipment": [
+    "hob",
+    "large-pot"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "vegetable-oil",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "ingredient": "onion",
+      "amount": 1,
+      "unit": "piece",
+      "note": "finely chopped"
+    },
+    {
+      "ingredient": "garlic",
+      "amount": 3,
+      "unit": "clove",
+      "note": "chopped"
+    },
+    {
+      "ingredient": "ginger",
+      "amount": 15,
+      "unit": "g",
+      "note": "grated"
+    },
+    {
+      "ingredient": "curry-powder",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "ingredient": "ground-cumin",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "ingredient": "chopped-tomatoes",
+      "amount": 1,
+      "unit": "tin"
+    },
+    {
+      "ingredient": "coconut-milk",
+      "amount": 1,
+      "unit": "tin"
+    },
+    {
+      "ingredient": "chickpeas",
+      "amount": 2,
+      "unit": "tin",
+      "note": "drained and rinsed"
+    },
+    {
+      "ingredient": "spinach",
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "ingredient": "lemon",
+      "amount": 0.5,
+      "unit": "piece",
+      "note": "juice only"
+    },
+    {
+      "ingredient": "salt",
+      "note": "to taste"
+    }
+  ],
+  "steps": [
+    {
+      "text": "Heat the oil in a large pot over a medium heat. Cook the onion until soft.",
+      "timer_minutes": 8
+    },
+    {
+      "text": "Add the garlic, ginger, curry powder and cumin and stir for a minute."
+    },
+    {
+      "text": "Add the tomatoes, coconut milk and chickpeas. Season, bring to a simmer and cook until slightly thickened.",
+      "timer_minutes": 15
+    },
+    {
+      "text": "Stir in the spinach a handful at a time until it wilts."
+    },
+    {
+      "text": "Finish with the lemon juice and serve with rice."
+    }
+  ],
+  "tips": [
+    "Frozen spinach works too: add it straight from the freezer."
+  ],
+  "storage": "Keeps in the fridge for four days and freezes well."
+}

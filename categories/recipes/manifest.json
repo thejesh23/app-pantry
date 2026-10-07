@@ -3,7 +3,7 @@
   "generated_by": "scripts/build_index.py",
   "counts": {
     "ingredients": 97,
-    "recipes": 24,
+    "recipes": 25,
     "aisles": 12,
     "allergens": 14,
     "courses": 9,
@@ -193,6 +193,17 @@
         "equipment": 1,
         "ingredients": 10,
         "steps": 4,
+        "tips": 1
+      }
+    },
+    {
+      "path": "data/recipes/chickpea-spinach-curry.json",
+      "collections": {
+        "diets": 7,
+        "allergens": 2,
+        "equipment": 2,
+        "ingredients": 12,
+        "steps": 5,
         "tips": 1
       }
     },
