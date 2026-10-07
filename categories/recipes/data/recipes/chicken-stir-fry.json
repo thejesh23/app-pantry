@@ -1,0 +1,108 @@
+{
+  "id": "chicken-stir-fry",
+  "name": "Chicken stir-fry",
+  "description": "Strips of chicken and crisp vegetables in a ginger and soy sauce.",
+  "course": "main",
+  "cuisine": "chinese",
+  "servings": 4,
+  "prep_minutes": 15,
+  "cook_minutes": 12,
+  "difficulty": "easy",
+  "diets": [
+    "dairy-free",
+    "egg-free",
+    "nut-free"
+  ],
+  "allergens": [
+    "gluten",
+    "soy",
+    "sesame"
+  ],
+  "equipment": [
+    "hob",
+    "wok"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "vegetable-oil",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "ingredient": "chicken-breast",
+      "amount": 2,
+      "unit": "piece",
+      "note": "in thin strips"
+    },
+    {
+      "ingredient": "red-pepper",
+      "amount": 1,
+      "unit": "piece",
+      "note": "sliced"
+    },
+    {
+      "ingredient": "broccoli",
+      "amount": 200,
+      "unit": "g",
+      "note": "in small florets"
+    },
+    {
+      "ingredient": "carrot",
+      "amount": 1,
+      "unit": "piece",
+      "note": "in thin slices"
+    },
+    {
+      "ingredient": "garlic",
+      "amount": 2,
+      "unit": "clove",
+      "note": "chopped"
+    },
+    {
+      "ingredient": "ginger",
+      "amount": 15,
+      "unit": "g",
+      "note": "grated"
+    },
+    {
+      "ingredient": "soy-sauce",
+      "amount": 3,
+      "unit": "tbsp"
+    },
+    {
+      "ingredient": "sesame-oil",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "ingredient": "spring-onion",
+      "amount": 2,
+      "unit": "piece",
+      "note": "sliced"
+    }
+  ],
+  "steps": [
+    {
+      "text": "Heat half the oil in a wok over a high heat. Stir-fry the chicken until golden and cooked through, with no pink in the middle. Tip onto a plate.",
+      "timer_minutes": 5
+    },
+    {
+      "text": "Add the rest of the oil, then the pepper, broccoli and carrot. Stir-fry until just tender, adding a splash of water if the pan gets dry.",
+      "timer_minutes": 4
+    },
+    {
+      "text": "Add the garlic and ginger and stir for half a minute."
+    },
+    {
+      "text": "Return the chicken, add the soy sauce and sesame oil, and toss until everything is hot and glossy.",
+      "timer_minutes": 1
+    },
+    {
+      "text": "Scatter with the spring onion and serve with rice or noodles."
+    }
+  ],
+  "tips": [
+    "Have everything chopped before you start: stir-frying is fast.",
+    "A very hot pan is what keeps the vegetables crisp."
+  ]
+}

@@ -3,7 +3,7 @@
   "generated_by": "scripts/build_index.py",
   "counts": {
     "ingredients": 97,
-    "recipes": 21,
+    "recipes": 22,
     "aisles": 12,
     "allergens": 14,
     "courses": 9,
@@ -160,6 +160,17 @@
         "equipment": 2,
         "ingredients": 11,
         "steps": 6,
+        "tips": 2
+      }
+    },
+    {
+      "path": "data/recipes/chicken-stir-fry.json",
+      "collections": {
+        "diets": 3,
+        "allergens": 3,
+        "equipment": 2,
+        "ingredients": 10,
+        "steps": 5,
         "tips": 2
       }
     },
