@@ -3,7 +3,7 @@
   "generated_by": "scripts/build_index.py",
   "counts": {
     "ingredients": 97,
-    "recipes": 25,
+    "recipes": 26,
     "aisles": 12,
     "allergens": 14,
     "courses": 9,
@@ -204,6 +204,17 @@
         "equipment": 2,
         "ingredients": 12,
         "steps": 5,
+        "tips": 1
+      }
+    },
+    {
+      "path": "data/recipes/chilli-con-carne.json",
+      "collections": {
+        "diets": 4,
+        "allergens": 1,
+        "equipment": 2,
+        "ingredients": 14,
+        "steps": 6,
         "tips": 1
       }
     },

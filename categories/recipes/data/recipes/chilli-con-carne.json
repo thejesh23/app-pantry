@@ -1,0 +1,126 @@
+{
+  "id": "chilli-con-carne",
+  "name": "Chilli con carne",
+  "description": "Minced beef and kidney beans simmered with tomato, cumin and chilli.",
+  "course": "main",
+  "cuisine": "mexican",
+  "servings": 4,
+  "prep_minutes": 15,
+  "cook_minutes": 50,
+  "difficulty": "easy",
+  "diets": [
+    "gluten-free",
+    "dairy-free",
+    "egg-free",
+    "nut-free"
+  ],
+  "allergens": [
+    "celery"
+  ],
+  "equipment": [
+    "hob",
+    "large-pot"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "vegetable-oil",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "ingredient": "onion",
+      "amount": 1,
+      "unit": "piece",
+      "note": "chopped"
+    },
+    {
+      "ingredient": "red-pepper",
+      "amount": 1,
+      "unit": "piece",
+      "note": "diced"
+    },
+    {
+      "ingredient": "garlic",
+      "amount": 2,
+      "unit": "clove",
+      "note": "chopped"
+    },
+    {
+      "ingredient": "minced-beef",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "ingredient": "chilli-powder",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "ingredient": "ground-cumin",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "ingredient": "smoked-paprika",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "ingredient": "tomato-puree",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "ingredient": "chopped-tomatoes",
+      "amount": 1,
+      "unit": "tin"
+    },
+    {
+      "ingredient": "vegetable-stock",
+      "amount": 200,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "kidney-beans",
+      "amount": 1,
+      "unit": "tin",
+      "note": "drained and rinsed"
+    },
+    {
+      "ingredient": "salt",
+      "note": "to taste"
+    },
+    {
+      "ingredient": "black-pepper",
+      "note": "to taste"
+    }
+  ],
+  "steps": [
+    {
+      "text": "Heat the oil in a large pot over a medium heat. Cook the onion and pepper until soft.",
+      "timer_minutes": 6
+    },
+    {
+      "text": "Add the garlic, then turn up the heat and add the beef. Break it up and cook until browned all over.",
+      "timer_minutes": 6
+    },
+    {
+      "text": "Stir in the chilli powder, cumin and paprika and cook for a minute."
+    },
+    {
+      "text": "Add the tomato purée, tomatoes and stock. Season, bring to a simmer, cover and cook gently.",
+      "timer_minutes": 25
+    },
+    {
+      "text": "Add the kidney beans and simmer uncovered until thick.",
+      "timer_minutes": 10
+    },
+    {
+      "text": "Taste, adjust the seasoning and serve with rice."
+    }
+  ],
+  "tips": [
+    "Start with less chilli powder if you are unsure: you can add more at the end."
+  ],
+  "storage": "Keeps in the fridge for three days and freezes well. It tastes better the next day."
+}
