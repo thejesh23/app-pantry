@@ -1,0 +1,140 @@
+{
+  "id": "three-bean-chilli",
+  "name": "Three-bean chilli",
+  "description": "A meat-free chilli of kidney, black and cannellini beans with sweetcorn.",
+  "course": "main",
+  "cuisine": "mexican",
+  "servings": 4,
+  "prep_minutes": 10,
+  "cook_minutes": 35,
+  "difficulty": "easy",
+  "diets": [
+    "vegetarian",
+    "vegan",
+    "pescatarian",
+    "gluten-free",
+    "dairy-free",
+    "egg-free",
+    "nut-free"
+  ],
+  "allergens": [],
+  "equipment": [
+    "hob",
+    "large-pot"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "vegetable-oil",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "ingredient": "onion",
+      "amount": 1,
+      "unit": "piece",
+      "note": "chopped"
+    },
+    {
+      "ingredient": "red-pepper",
+      "amount": 1,
+      "unit": "piece",
+      "note": "diced"
+    },
+    {
+      "ingredient": "garlic",
+      "amount": 2,
+      "unit": "clove",
+      "note": "chopped"
+    },
+    {
+      "ingredient": "chilli-powder",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "ingredient": "ground-cumin",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "ingredient": "smoked-paprika",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "ingredient": "tomato-puree",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "ingredient": "chopped-tomatoes",
+      "amount": 2,
+      "unit": "tin"
+    },
+    {
+      "ingredient": "kidney-beans",
+      "amount": 1,
+      "unit": "tin",
+      "note": "drained and rinsed"
+    },
+    {
+      "ingredient": "black-beans",
+      "amount": 1,
+      "unit": "tin",
+      "note": "drained and rinsed"
+    },
+    {
+      "ingredient": "cannellini-beans",
+      "amount": 1,
+      "unit": "tin",
+      "note": "drained and rinsed"
+    },
+    {
+      "ingredient": "sweetcorn",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "ingredient": "coriander",
+      "amount": 1,
+      "unit": "handful",
+      "note": "chopped",
+      "optional": true
+    },
+    {
+      "ingredient": "salt",
+      "note": "to taste"
+    },
+    {
+      "ingredient": "black-pepper",
+      "note": "to taste"
+    }
+  ],
+  "steps": [
+    {
+      "text": "Heat the oil in a large pot over a medium heat. Cook the onion and pepper until soft.",
+      "timer_minutes": 6
+    },
+    {
+      "text": "Add the garlic, chilli powder, cumin and paprika and stir for a minute."
+    },
+    {
+      "text": "Add the tomato purée, tomatoes and all three beans. Season and bring to a simmer."
+    },
+    {
+      "text": "Cook gently, stirring now and then, until thick.",
+      "timer_minutes": 25
+    },
+    {
+      "text": "Stir in the sweetcorn and heat through.",
+      "timer_minutes": 3
+    },
+    {
+      "text": "Scatter with coriander and serve with rice."
+    }
+  ],
+  "tips": [
+    "Any tinned beans work: use what you have."
+  ],
+  "storage": "Keeps in the fridge for four days and freezes well."
+}
