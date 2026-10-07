@@ -3,7 +3,7 @@
   "generated_by": "scripts/build_index.py",
   "counts": {
     "ingredients": 97,
-    "recipes": 14,
+    "recipes": 15,
     "aisles": 12,
     "allergens": 14,
     "courses": 9,
@@ -260,6 +260,17 @@
         "ingredients": 6,
         "steps": 5,
         "tips": 1
+      }
+    },
+    {
+      "path": "data/recipes/steamed-rice.json",
+      "collections": {
+        "diets": 7,
+        "allergens": 0,
+        "equipment": 2,
+        "ingredients": 2,
+        "steps": 5,
+        "tips": 2
       }
     },
     {

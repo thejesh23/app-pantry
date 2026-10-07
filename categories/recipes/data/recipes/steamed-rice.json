@@ -1,0 +1,60 @@
+{
+  "id": "steamed-rice",
+  "name": "Steamed rice",
+  "description": "Fluffy long-grain rice cooked by the absorption method.",
+  "course": "side",
+  "cuisine": "international",
+  "servings": 4,
+  "prep_minutes": 2,
+  "cook_minutes": 17,
+  "difficulty": "easy",
+  "diets": [
+    "vegetarian",
+    "vegan",
+    "pescatarian",
+    "gluten-free",
+    "dairy-free",
+    "egg-free",
+    "nut-free"
+  ],
+  "allergens": [],
+  "equipment": [
+    "hob",
+    "saucepan"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "rice",
+      "amount": 300,
+      "unit": "g"
+    },
+    {
+      "ingredient": "salt",
+      "amount": 1,
+      "unit": "pinch"
+    }
+  ],
+  "steps": [
+    {
+      "text": "Rinse the rice in a sieve under cold water until the water runs clear."
+    },
+    {
+      "text": "Put the rice in a saucepan with 600 ml of cold water and the salt. Bring to the boil."
+    },
+    {
+      "text": "Stir once, cover with a tight lid and turn the heat to its lowest setting. Cook without lifting the lid.",
+      "timer_minutes": 12
+    },
+    {
+      "text": "Take off the heat and leave to stand, still covered.",
+      "timer_minutes": 5
+    },
+    {
+      "text": "Fluff with a fork and serve."
+    }
+  ],
+  "tips": [
+    "Use twice the volume of water to rice.",
+    "Cool leftover rice within an hour and keep it in the fridge for no more than a day."
+  ]
+}
