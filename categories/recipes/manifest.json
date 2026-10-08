@@ -3,7 +3,7 @@
   "generated_by": "scripts/build_index.py",
   "counts": {
     "ingredients": 97,
-    "recipes": 28,
+    "recipes": 29,
     "aisles": 12,
     "allergens": 14,
     "courses": 9,
@@ -139,6 +139,17 @@
         "ingredients": 8,
         "steps": 4,
         "tips": 1
+      }
+    },
+    {
+      "path": "data/recipes/baked-salmon.json",
+      "collections": {
+        "diets": 5,
+        "allergens": 1,
+        "equipment": 2,
+        "ingredients": 7,
+        "steps": 5,
+        "tips": 2
       }
     },
     {

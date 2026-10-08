@@ -1,0 +1,87 @@
+{
+  "id": "baked-salmon",
+  "name": "Baked salmon with lemon",
+  "description": "Salmon fillets baked with lemon, garlic and parsley.",
+  "course": "main",
+  "cuisine": "mediterranean",
+  "servings": 4,
+  "prep_minutes": 5,
+  "cook_minutes": 15,
+  "difficulty": "easy",
+  "diets": [
+    "pescatarian",
+    "gluten-free",
+    "dairy-free",
+    "egg-free",
+    "nut-free"
+  ],
+  "allergens": [
+    "fish"
+  ],
+  "equipment": [
+    "oven",
+    "baking-tray"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "salmon-fillet",
+      "amount": 4,
+      "unit": "piece"
+    },
+    {
+      "ingredient": "olive-oil",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "ingredient": "lemon",
+      "amount": 1,
+      "unit": "piece",
+      "note": "half sliced, half in wedges"
+    },
+    {
+      "ingredient": "garlic",
+      "amount": 2,
+      "unit": "clove",
+      "note": "finely chopped"
+    },
+    {
+      "ingredient": "parsley",
+      "amount": 1,
+      "unit": "handful",
+      "note": "chopped"
+    },
+    {
+      "ingredient": "salt",
+      "note": "to taste"
+    },
+    {
+      "ingredient": "black-pepper",
+      "note": "to taste"
+    }
+  ],
+  "steps": [
+    {
+      "text": "Heat the oven.",
+      "temperature_c": 200
+    },
+    {
+      "text": "Put the salmon on a lined baking tray, skin side down. Brush with the oil, scatter over the garlic and season."
+    },
+    {
+      "text": "Lay the lemon slices on top."
+    },
+    {
+      "text": "Bake until the fish flakes easily and is opaque in the middle.",
+      "timer_minutes": 12
+    },
+    {
+      "text": "Scatter with parsley and serve with the lemon wedges."
+    }
+  ],
+  "tips": [
+    "Thicker fillets need a few minutes more.",
+    "Take the salmon out of the fridge ten minutes before cooking so it cooks evenly."
+  ],
+  "storage": "Keeps in the fridge for two days. Good cold in a salad."
+}
