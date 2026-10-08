@@ -1,0 +1,131 @@
+{
+  "id": "beef-tacos",
+  "name": "Beef tacos",
+  "description": "Spiced minced beef in crisp taco shells with lettuce, tomato and cheese.",
+  "course": "main",
+  "cuisine": "mexican",
+  "servings": 4,
+  "prep_minutes": 15,
+  "cook_minutes": 20,
+  "difficulty": "easy",
+  "diets": [
+    "gluten-free",
+    "egg-free",
+    "nut-free"
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "equipment": [
+    "hob",
+    "frying-pan",
+    "grater"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "vegetable-oil",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "ingredient": "onion",
+      "amount": 1,
+      "unit": "piece",
+      "note": "finely chopped"
+    },
+    {
+      "ingredient": "garlic",
+      "amount": 2,
+      "unit": "clove",
+      "note": "chopped"
+    },
+    {
+      "ingredient": "minced-beef",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "ingredient": "chilli-powder",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "ingredient": "ground-cumin",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "ingredient": "smoked-paprika",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "ingredient": "tomato-puree",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "ingredient": "taco-shell",
+      "amount": 8,
+      "unit": "piece"
+    },
+    {
+      "ingredient": "lettuce",
+      "amount": 0.5,
+      "unit": "piece",
+      "note": "shredded"
+    },
+    {
+      "ingredient": "tomato",
+      "amount": 2,
+      "unit": "piece",
+      "note": "diced"
+    },
+    {
+      "ingredient": "cheddar",
+      "amount": 100,
+      "unit": "g",
+      "note": "grated"
+    },
+    {
+      "ingredient": "avocado",
+      "amount": 1,
+      "unit": "piece",
+      "note": "sliced",
+      "optional": true
+    },
+    {
+      "ingredient": "lime",
+      "amount": 1,
+      "unit": "piece",
+      "note": "in wedges"
+    },
+    {
+      "ingredient": "salt",
+      "note": "to taste"
+    }
+  ],
+  "steps": [
+    {
+      "text": "Heat the oil in a frying pan over a medium heat. Cook the onion until soft.",
+      "timer_minutes": 5
+    },
+    {
+      "text": "Add the garlic, then turn up the heat and add the beef. Break it up and cook until browned all over, with no pink left.",
+      "timer_minutes": 6
+    },
+    {
+      "text": "Stir in the chilli powder, cumin, paprika and tomato purée with a splash of water. Season and simmer until thick.",
+      "timer_minutes": 6
+    },
+    {
+      "text": "Warm the taco shells following the packet."
+    },
+    {
+      "text": "Fill the shells with the beef, then the lettuce, tomato, cheese and avocado. Serve with the lime wedges."
+    }
+  ],
+  "tips": [
+    "Put everything on the table and let people build their own."
+  ]
+}

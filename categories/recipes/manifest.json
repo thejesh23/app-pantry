@@ -3,7 +3,7 @@
   "generated_by": "scripts/build_index.py",
   "counts": {
     "ingredients": 97,
-    "recipes": 29,
+    "recipes": 30,
     "aisles": 12,
     "allergens": 14,
     "courses": 9,
@@ -161,6 +161,17 @@
         "ingredients": 8,
         "steps": 5,
         "tips": 2
+      }
+    },
+    {
+      "path": "data/recipes/beef-tacos.json",
+      "collections": {
+        "diets": 3,
+        "allergens": 1,
+        "equipment": 3,
+        "ingredients": 15,
+        "steps": 5,
+        "tips": 1
       }
     },
     {
