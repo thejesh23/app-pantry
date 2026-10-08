@@ -3,7 +3,7 @@
   "generated_by": "scripts/build_index.py",
   "counts": {
     "ingredients": 97,
-    "recipes": 32,
+    "recipes": 33,
     "aisles": 12,
     "allergens": 14,
     "courses": 9,
@@ -401,6 +401,17 @@
         "allergens": 3,
         "equipment": 2,
         "ingredients": 6,
+        "steps": 5,
+        "tips": 1
+      }
+    },
+    {
+      "path": "data/recipes/shakshuka.json",
+      "collections": {
+        "diets": 3,
+        "allergens": 3,
+        "equipment": 2,
+        "ingredients": 14,
         "steps": 5,
         "tips": 1
       }

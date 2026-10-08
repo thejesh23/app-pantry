@@ -1,0 +1,127 @@
+{
+  "id": "shakshuka",
+  "name": "Shakshuka",
+  "description": "Eggs poached in a spiced tomato and pepper sauce.",
+  "course": "main",
+  "cuisine": "middle-eastern",
+  "servings": 4,
+  "prep_minutes": 10,
+  "cook_minutes": 25,
+  "difficulty": "easy",
+  "diets": [
+    "vegetarian",
+    "pescatarian",
+    "nut-free"
+  ],
+  "allergens": [
+    "gluten",
+    "eggs",
+    "milk"
+  ],
+  "equipment": [
+    "hob",
+    "frying-pan"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "olive-oil",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "ingredient": "onion",
+      "amount": 1,
+      "unit": "piece",
+      "note": "sliced"
+    },
+    {
+      "ingredient": "red-pepper",
+      "amount": 1,
+      "unit": "piece",
+      "note": "sliced"
+    },
+    {
+      "ingredient": "garlic",
+      "amount": 3,
+      "unit": "clove",
+      "note": "chopped"
+    },
+    {
+      "ingredient": "ground-cumin",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "ingredient": "smoked-paprika",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "ingredient": "chilli-flakes",
+      "amount": 1,
+      "unit": "pinch"
+    },
+    {
+      "ingredient": "chopped-tomatoes",
+      "amount": 2,
+      "unit": "tin"
+    },
+    {
+      "ingredient": "egg",
+      "amount": 4,
+      "unit": "piece"
+    },
+    {
+      "ingredient": "feta",
+      "amount": 50,
+      "unit": "g",
+      "note": "crumbled",
+      "optional": true
+    },
+    {
+      "ingredient": "coriander",
+      "amount": 1,
+      "unit": "handful",
+      "note": "chopped",
+      "optional": true
+    },
+    {
+      "ingredient": "bread",
+      "amount": 4,
+      "unit": "slice",
+      "note": "to serve",
+      "optional": true
+    },
+    {
+      "ingredient": "salt",
+      "note": "to taste"
+    },
+    {
+      "ingredient": "black-pepper",
+      "note": "to taste"
+    }
+  ],
+  "steps": [
+    {
+      "text": "Heat the oil in a wide frying pan over a medium heat. Cook the onion and pepper until soft.",
+      "timer_minutes": 8
+    },
+    {
+      "text": "Add the garlic, cumin, paprika and chilli flakes and stir for a minute."
+    },
+    {
+      "text": "Add the tomatoes, season and simmer until thickened.",
+      "timer_minutes": 10
+    },
+    {
+      "text": "Make four hollows in the sauce and crack an egg into each. Cover and cook until the whites are set and the yolks still soft.",
+      "timer_minutes": 6
+    },
+    {
+      "text": "Scatter with feta and coriander and serve from the pan with bread."
+    }
+  ],
+  "tips": [
+    "A lid, or a baking tray over the pan, helps the tops of the eggs set."
+  ]
+}
