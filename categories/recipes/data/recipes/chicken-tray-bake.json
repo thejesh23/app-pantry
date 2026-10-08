@@ -1,0 +1,107 @@
+{
+  "id": "chicken-tray-bake",
+  "name": "Chicken and vegetable tray bake",
+  "description": "Chicken thighs roasted on one tray with potatoes, carrots and lemon.",
+  "course": "main",
+  "cuisine": "mediterranean",
+  "servings": 4,
+  "prep_minutes": 15,
+  "cook_minutes": 45,
+  "difficulty": "easy",
+  "diets": [
+    "gluten-free",
+    "dairy-free",
+    "egg-free",
+    "nut-free"
+  ],
+  "allergens": [],
+  "equipment": [
+    "oven",
+    "roasting-tin"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "chicken-thigh",
+      "amount": 8,
+      "unit": "piece",
+      "note": "bone in, skin on"
+    },
+    {
+      "ingredient": "potato",
+      "amount": 600,
+      "unit": "g",
+      "note": "in chunks"
+    },
+    {
+      "ingredient": "carrot",
+      "amount": 2,
+      "unit": "piece",
+      "note": "in thick slices"
+    },
+    {
+      "ingredient": "red-onion",
+      "amount": 1,
+      "unit": "piece",
+      "note": "in wedges"
+    },
+    {
+      "ingredient": "garlic",
+      "amount": 4,
+      "unit": "clove",
+      "note": "left whole"
+    },
+    {
+      "ingredient": "olive-oil",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "ingredient": "smoked-paprika",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "ingredient": "dried-thyme",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "ingredient": "lemon",
+      "amount": 1,
+      "unit": "piece",
+      "note": "in wedges"
+    },
+    {
+      "ingredient": "salt",
+      "note": "to taste"
+    },
+    {
+      "ingredient": "black-pepper",
+      "note": "to taste"
+    }
+  ],
+  "steps": [
+    {
+      "text": "Heat the oven.",
+      "temperature_c": 200
+    },
+    {
+      "text": "Put the potatoes, carrots, onion and garlic in a large roasting tin. Add half the oil, season and toss."
+    },
+    {
+      "text": "Rub the chicken with the rest of the oil, the paprika, thyme, salt and pepper. Sit the pieces skin side up on the vegetables and tuck in the lemon wedges."
+    },
+    {
+      "text": "Roast until the skin is crisp and the chicken is cooked through, with juices that run clear.",
+      "timer_minutes": 45
+    },
+    {
+      "text": "Rest for five minutes, then squeeze the roasted lemon over everything."
+    }
+  ],
+  "tips": [
+    "Use a tin large enough for one layer, or the vegetables will steam.",
+    "Chicken is cooked when the thickest part reaches 74°C."
+  ],
+  "storage": "Keeps in the fridge for two days."
+}

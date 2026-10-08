@@ -3,7 +3,7 @@
   "generated_by": "scripts/build_index.py",
   "counts": {
     "ingredients": 97,
-    "recipes": 27,
+    "recipes": 28,
     "aisles": 12,
     "allergens": 14,
     "courses": 9,
@@ -181,6 +181,17 @@
         "allergens": 3,
         "equipment": 2,
         "ingredients": 10,
+        "steps": 5,
+        "tips": 2
+      }
+    },
+    {
+      "path": "data/recipes/chicken-tray-bake.json",
+      "collections": {
+        "diets": 4,
+        "allergens": 0,
+        "equipment": 2,
+        "ingredients": 11,
         "steps": 5,
         "tips": 2
       }
