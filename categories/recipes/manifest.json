@@ -3,7 +3,7 @@
   "generated_by": "scripts/build_index.py",
   "counts": {
     "ingredients": 97,
-    "recipes": 30,
+    "recipes": 31,
     "aisles": 12,
     "allergens": 14,
     "courses": 9,
@@ -249,6 +249,17 @@
         "ingredients": 14,
         "steps": 6,
         "tips": 1
+      }
+    },
+    {
+      "path": "data/recipes/egg-fried-rice.json",
+      "collections": {
+        "diets": 4,
+        "allergens": 4,
+        "equipment": 2,
+        "ingredients": 9,
+        "steps": 5,
+        "tips": 2
       }
     },
     {

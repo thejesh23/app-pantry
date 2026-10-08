@@ -1,0 +1,103 @@
+{
+  "id": "egg-fried-rice",
+  "name": "Egg fried rice",
+  "description": "Cold cooked rice stir-fried with egg, peas and spring onion.",
+  "course": "main",
+  "cuisine": "chinese",
+  "servings": 4,
+  "prep_minutes": 10,
+  "cook_minutes": 10,
+  "difficulty": "easy",
+  "diets": [
+    "vegetarian",
+    "pescatarian",
+    "dairy-free",
+    "nut-free"
+  ],
+  "allergens": [
+    "gluten",
+    "eggs",
+    "soy",
+    "sesame"
+  ],
+  "equipment": [
+    "hob",
+    "wok"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "rice",
+      "amount": 300,
+      "unit": "g",
+      "note": "cooked, cooled and chilled"
+    },
+    {
+      "ingredient": "vegetable-oil",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "ingredient": "egg",
+      "amount": 3,
+      "unit": "piece",
+      "note": "beaten"
+    },
+    {
+      "ingredient": "carrot",
+      "amount": 1,
+      "unit": "piece",
+      "note": "finely diced"
+    },
+    {
+      "ingredient": "peas",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "ingredient": "spring-onion",
+      "amount": 3,
+      "unit": "piece",
+      "note": "sliced"
+    },
+    {
+      "ingredient": "garlic",
+      "amount": 2,
+      "unit": "clove",
+      "note": "chopped"
+    },
+    {
+      "ingredient": "soy-sauce",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "ingredient": "sesame-oil",
+      "amount": 1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "text": "Heat half the oil in a wok over a high heat. Pour in the eggs, stir until just set, then tip onto a plate.",
+      "timer_minutes": 1
+    },
+    {
+      "text": "Add the rest of the oil, then the carrot. Stir-fry for two minutes, then add the peas, garlic and most of the spring onion.",
+      "timer_minutes": 3
+    },
+    {
+      "text": "Add the rice, breaking up any clumps, and stir-fry until piping hot all the way through.",
+      "timer_minutes": 4
+    },
+    {
+      "text": "Return the egg, add the soy sauce and sesame oil, and toss well."
+    },
+    {
+      "text": "Scatter with the remaining spring onion."
+    }
+  ],
+  "tips": [
+    "Cold rice fries; warm rice turns sticky. Cook it the day before.",
+    "Cool cooked rice within an hour, keep it in the fridge, and use it within a day."
+  ]
+}
