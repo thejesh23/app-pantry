@@ -1,0 +1,117 @@
+{
+  "id": "mushroom-risotto",
+  "name": "Mushroom risotto",
+  "description": "Creamy risotto with mushrooms, finished with butter and parmesan.",
+  "course": "main",
+  "cuisine": "italian",
+  "servings": 4,
+  "prep_minutes": 10,
+  "cook_minutes": 35,
+  "difficulty": "medium",
+  "diets": [
+    "vegetarian",
+    "pescatarian",
+    "gluten-free",
+    "egg-free",
+    "nut-free"
+  ],
+  "allergens": [
+    "milk",
+    "celery"
+  ],
+  "equipment": [
+    "hob",
+    "large-pot",
+    "saucepan",
+    "grater"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "olive-oil",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "ingredient": "butter",
+      "amount": 30,
+      "unit": "g"
+    },
+    {
+      "ingredient": "onion",
+      "amount": 1,
+      "unit": "piece",
+      "note": "finely chopped"
+    },
+    {
+      "ingredient": "garlic",
+      "amount": 2,
+      "unit": "clove",
+      "note": "chopped"
+    },
+    {
+      "ingredient": "mushroom",
+      "amount": 300,
+      "unit": "g",
+      "note": "sliced"
+    },
+    {
+      "ingredient": "risotto-rice",
+      "amount": 300,
+      "unit": "g"
+    },
+    {
+      "ingredient": "vegetable-stock",
+      "amount": 1000,
+      "unit": "ml",
+      "note": "kept hot in a saucepan"
+    },
+    {
+      "ingredient": "parmesan",
+      "amount": 50,
+      "unit": "g",
+      "note": "finely grated"
+    },
+    {
+      "ingredient": "parsley",
+      "amount": 1,
+      "unit": "handful",
+      "note": "chopped",
+      "optional": true
+    },
+    {
+      "ingredient": "salt",
+      "note": "to taste"
+    },
+    {
+      "ingredient": "black-pepper",
+      "note": "to taste"
+    }
+  ],
+  "steps": [
+    {
+      "text": "Heat the oil and half the butter in a large pot over a medium heat. Cook the onion until soft.",
+      "timer_minutes": 6
+    },
+    {
+      "text": "Add the garlic and mushrooms and cook until the mushrooms are golden.",
+      "timer_minutes": 6
+    },
+    {
+      "text": "Stir in the rice and cook for a minute until the grains look glossy."
+    },
+    {
+      "text": "Add a ladleful of hot stock and stir until it is absorbed. Keep adding stock a ladleful at a time, stirring often, until the rice is creamy but still has a little bite.",
+      "timer_minutes": 20
+    },
+    {
+      "text": "Take off the heat. Stir in the rest of the butter and the parmesan, season, cover and rest for two minutes."
+    },
+    {
+      "text": "Scatter with parsley and serve at once."
+    }
+  ],
+  "tips": [
+    "Hot stock keeps the rice cooking evenly.",
+    "It should flow slowly when you tilt the pan: add a splash more stock if it is stiff."
+  ]
+}

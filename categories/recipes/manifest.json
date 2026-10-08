@@ -3,7 +3,7 @@
   "generated_by": "scripts/build_index.py",
   "counts": {
     "ingredients": 97,
-    "recipes": 31,
+    "recipes": 32,
     "aisles": 12,
     "allergens": 14,
     "courses": 9,
@@ -325,6 +325,17 @@
         "equipment": 4,
         "ingredients": 5,
         "steps": 4,
+        "tips": 2
+      }
+    },
+    {
+      "path": "data/recipes/mushroom-risotto.json",
+      "collections": {
+        "diets": 5,
+        "allergens": 2,
+        "equipment": 4,
+        "ingredients": 11,
+        "steps": 6,
         "tips": 2
       }
     },
