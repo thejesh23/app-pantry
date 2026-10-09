@@ -1,0 +1,123 @@
+{
+  "id": "lentil-dal",
+  "name": "Lentil dal",
+  "description": "Red lentils simmered until soft, finished with spiced onion and tomato.",
+  "course": "main",
+  "cuisine": "indian",
+  "servings": 4,
+  "prep_minutes": 10,
+  "cook_minutes": 30,
+  "difficulty": "easy",
+  "diets": [
+    "vegetarian",
+    "vegan",
+    "pescatarian",
+    "gluten-free",
+    "dairy-free",
+    "egg-free",
+    "nut-free"
+  ],
+  "allergens": [],
+  "equipment": [
+    "hob",
+    "saucepan",
+    "frying-pan"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "red-lentils",
+      "amount": 250,
+      "unit": "g",
+      "note": "rinsed"
+    },
+    {
+      "ingredient": "turmeric",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "ingredient": "vegetable-oil",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "ingredient": "onion",
+      "amount": 1,
+      "unit": "piece",
+      "note": "finely chopped"
+    },
+    {
+      "ingredient": "garlic",
+      "amount": 3,
+      "unit": "clove",
+      "note": "chopped"
+    },
+    {
+      "ingredient": "ginger",
+      "amount": 15,
+      "unit": "g",
+      "note": "grated"
+    },
+    {
+      "ingredient": "ground-cumin",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "ingredient": "garam-masala",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "ingredient": "tomato",
+      "amount": 2,
+      "unit": "piece",
+      "note": "chopped"
+    },
+    {
+      "ingredient": "lemon",
+      "amount": 0.5,
+      "unit": "piece",
+      "note": "juice only"
+    },
+    {
+      "ingredient": "coriander",
+      "amount": 1,
+      "unit": "handful",
+      "note": "chopped",
+      "optional": true
+    },
+    {
+      "ingredient": "salt",
+      "note": "to taste"
+    }
+  ],
+  "steps": [
+    {
+      "text": "Put the lentils in a saucepan with the turmeric and 800 ml of water. Bring to the boil, skim off any foam, then simmer until soft and thick.",
+      "timer_minutes": 20
+    },
+    {
+      "text": "Meanwhile heat the oil in a frying pan over a medium heat. Cook the onion until golden.",
+      "timer_minutes": 8
+    },
+    {
+      "text": "Add the garlic, ginger, cumin and garam masala and stir for a minute."
+    },
+    {
+      "text": "Add the tomatoes and cook until they break down.",
+      "timer_minutes": 4
+    },
+    {
+      "text": "Stir the onion mixture into the lentils, season with salt and simmer for a few minutes.",
+      "timer_minutes": 3
+    },
+    {
+      "text": "Finish with the lemon juice and coriander. Serve with rice or flatbread."
+    }
+  ],
+  "tips": [
+    "Add a splash of water if it gets too thick: dal should be spoonable."
+  ],
+  "storage": "Keeps in the fridge for four days and freezes well."
+}

@@ -3,7 +3,7 @@
   "generated_by": "scripts/build_index.py",
   "counts": {
     "ingredients": 97,
-    "recipes": 33,
+    "recipes": 34,
     "aisles": 12,
     "allergens": 14,
     "courses": 9,
@@ -293,6 +293,17 @@
         "ingredients": 10,
         "steps": 4,
         "tips": 2
+      }
+    },
+    {
+      "path": "data/recipes/lentil-dal.json",
+      "collections": {
+        "diets": 7,
+        "allergens": 0,
+        "equipment": 3,
+        "ingredients": 12,
+        "steps": 6,
+        "tips": 1
       }
     },
     {
