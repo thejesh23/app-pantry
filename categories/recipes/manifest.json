@@ -3,7 +3,7 @@
   "generated_by": "scripts/build_index.py",
   "counts": {
     "ingredients": 97,
-    "recipes": 36,
+    "recipes": 37,
     "aisles": 12,
     "allergens": 14,
     "courses": 9,
@@ -128,6 +128,17 @@
       "path": "data/ingredients/tins-jars.json",
       "collections": {
         "ingredients": 10
+      }
+    },
+    {
+      "path": "data/recipes/apple-crumble.json",
+      "collections": {
+        "diets": 4,
+        "allergens": 2,
+        "equipment": 3,
+        "ingredients": 7,
+        "steps": 6,
+        "tips": 2
       }
     },
     {

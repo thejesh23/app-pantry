@@ -1,0 +1,92 @@
+{
+  "id": "apple-crumble",
+  "name": "Apple crumble",
+  "description": "Soft cinnamon apples under a crisp oat crumble topping.",
+  "course": "dessert",
+  "cuisine": "british",
+  "servings": 6,
+  "prep_minutes": 15,
+  "cook_minutes": 40,
+  "difficulty": "easy",
+  "diets": [
+    "vegetarian",
+    "pescatarian",
+    "egg-free",
+    "nut-free"
+  ],
+  "allergens": [
+    "gluten",
+    "milk"
+  ],
+  "equipment": [
+    "oven",
+    "ovenproof-dish",
+    "mixing-bowl"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "apple",
+      "amount": 6,
+      "unit": "piece",
+      "note": "peeled, cored and cut into chunks"
+    },
+    {
+      "ingredient": "sugar",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "ingredient": "cinnamon",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "ingredient": "plain-flour",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "ingredient": "butter",
+      "amount": 100,
+      "unit": "g",
+      "note": "cold, in cubes"
+    },
+    {
+      "ingredient": "brown-sugar",
+      "amount": 80,
+      "unit": "g"
+    },
+    {
+      "ingredient": "rolled-oats",
+      "amount": 50,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "text": "Heat the oven.",
+      "temperature_c": 190
+    },
+    {
+      "text": "Toss the apples with the caster sugar and cinnamon in an ovenproof dish."
+    },
+    {
+      "text": "Rub the flour and butter together with your fingertips in a bowl until the mixture looks like rough breadcrumbs."
+    },
+    {
+      "text": "Stir in the brown sugar and oats, then scatter the topping evenly over the apples without pressing it down."
+    },
+    {
+      "text": "Bake until the top is golden and the fruit is bubbling at the edges.",
+      "timer_minutes": 40
+    },
+    {
+      "text": "Leave to stand for ten minutes before serving."
+    }
+  ],
+  "tips": [
+    "A few larger lumps in the topping give the best crunch.",
+    "Good with custard, cream or ice cream."
+  ],
+  "storage": "Keeps in the fridge for three days. Reheat in the oven to crisp the top."
+}
