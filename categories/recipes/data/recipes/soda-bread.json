@@ -1,0 +1,84 @@
+{
+  "id": "soda-bread",
+  "name": "Soda bread",
+  "description": "A quick loaf raised with bicarbonate of soda: no yeast and no kneading.",
+  "course": "baking",
+  "cuisine": "british",
+  "servings": 8,
+  "prep_minutes": 10,
+  "cook_minutes": 35,
+  "difficulty": "easy",
+  "diets": [
+    "vegetarian",
+    "pescatarian",
+    "egg-free",
+    "nut-free"
+  ],
+  "allergens": [
+    "gluten",
+    "milk"
+  ],
+  "equipment": [
+    "oven",
+    "baking-tray",
+    "mixing-bowl"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "plain-flour",
+      "amount": 450,
+      "unit": "g"
+    },
+    {
+      "ingredient": "bicarbonate-of-soda",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "ingredient": "salt",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "ingredient": "milk",
+      "amount": 375,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lemon",
+      "amount": 1,
+      "unit": "piece",
+      "note": "juice only"
+    }
+  ],
+  "steps": [
+    {
+      "text": "Heat the oven and dust a baking tray with flour.",
+      "temperature_c": 200
+    },
+    {
+      "text": "Stir the lemon juice into the milk and leave for five minutes until it thickens slightly."
+    },
+    {
+      "text": "Mix the flour, bicarbonate of soda and salt in a large bowl."
+    },
+    {
+      "text": "Pour in the milk and stir with a knife until it comes together into a soft, sticky dough. Do not knead."
+    },
+    {
+      "text": "Shape into a round on the tray and cut a deep cross in the top."
+    },
+    {
+      "text": "Bake until golden, and the base sounds hollow when tapped.",
+      "timer_minutes": 35
+    },
+    {
+      "text": "Cool on a rack before slicing."
+    }
+  ],
+  "tips": [
+    "Work quickly: the bicarbonate starts acting as soon as it meets the milk.",
+    "Best eaten the day it is made."
+  ],
+  "storage": "Keeps for two days wrapped in a cloth. Good toasted."
+}
