@@ -1,0 +1,106 @@
+{
+  "id": "banana-bread",
+  "name": "Banana bread",
+  "description": "A moist loaf that uses up overripe bananas.",
+  "course": "baking",
+  "cuisine": "american",
+  "servings": 10,
+  "prep_minutes": 15,
+  "cook_minutes": 55,
+  "difficulty": "easy",
+  "diets": [
+    "vegetarian",
+    "pescatarian"
+  ],
+  "allergens": [
+    "gluten",
+    "eggs",
+    "milk",
+    "tree-nuts"
+  ],
+  "equipment": [
+    "oven",
+    "loaf-tin",
+    "mixing-bowl"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "banana",
+      "amount": 3,
+      "unit": "piece",
+      "note": "very ripe, mashed"
+    },
+    {
+      "ingredient": "butter",
+      "amount": 100,
+      "unit": "g",
+      "note": "melted"
+    },
+    {
+      "ingredient": "brown-sugar",
+      "amount": 140,
+      "unit": "g"
+    },
+    {
+      "ingredient": "egg",
+      "amount": 2,
+      "unit": "piece",
+      "note": "beaten"
+    },
+    {
+      "ingredient": "self-raising-flour",
+      "amount": 225,
+      "unit": "g"
+    },
+    {
+      "ingredient": "baking-powder",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "ingredient": "cinnamon",
+      "amount": 1,
+      "unit": "tsp",
+      "optional": true
+    },
+    {
+      "ingredient": "salt",
+      "amount": 1,
+      "unit": "pinch"
+    },
+    {
+      "ingredient": "walnuts",
+      "amount": 50,
+      "unit": "g",
+      "note": "roughly chopped",
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "text": "Heat the oven and line a loaf tin with baking paper.",
+      "temperature_c": 180
+    },
+    {
+      "text": "Mix the mashed banana, melted butter and sugar in a large bowl, then beat in the eggs."
+    },
+    {
+      "text": "Add the flour, baking powder, cinnamon and salt and fold together until just combined. Stir in the walnuts."
+    },
+    {
+      "text": "Pour into the tin and level the top."
+    },
+    {
+      "text": "Bake until risen and golden, and a skewer pushed into the middle comes out clean.",
+      "timer_minutes": 55
+    },
+    {
+      "text": "Cool in the tin for ten minutes, then turn out onto a rack."
+    }
+  ],
+  "tips": [
+    "The blacker the bananas, the better the loaf.",
+    "Stop mixing as soon as the flour disappears, or the loaf turns tough."
+  ],
+  "storage": "Keeps in an airtight tin for four days and freezes well in slices."
+}

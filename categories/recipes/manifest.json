@@ -3,7 +3,7 @@
   "generated_by": "scripts/build_index.py",
   "counts": {
     "ingredients": 97,
-    "recipes": 34,
+    "recipes": 35,
     "aisles": 12,
     "allergens": 14,
     "courses": 9,
@@ -149,6 +149,17 @@
         "equipment": 2,
         "ingredients": 7,
         "steps": 5,
+        "tips": 2
+      }
+    },
+    {
+      "path": "data/recipes/banana-bread.json",
+      "collections": {
+        "diets": 2,
+        "allergens": 4,
+        "equipment": 3,
+        "ingredients": 9,
+        "steps": 6,
         "tips": 2
       }
     },
