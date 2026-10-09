@@ -1,0 +1,81 @@
+{
+  "id": "flapjacks",
+  "name": "Flapjacks",
+  "description": "Chewy baked oat bars made with butter, sugar and golden syrup.",
+  "course": "baking",
+  "cuisine": "british",
+  "servings": 12,
+  "prep_minutes": 10,
+  "cook_minutes": 25,
+  "difficulty": "easy",
+  "diets": [
+    "vegetarian",
+    "pescatarian",
+    "egg-free",
+    "nut-free"
+  ],
+  "allergens": [
+    "gluten",
+    "milk"
+  ],
+  "equipment": [
+    "oven",
+    "hob",
+    "saucepan",
+    "roasting-tin"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "butter",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "ingredient": "brown-sugar",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "ingredient": "golden-syrup",
+      "amount": 3,
+      "unit": "tbsp"
+    },
+    {
+      "ingredient": "rolled-oats",
+      "amount": 300,
+      "unit": "g"
+    },
+    {
+      "ingredient": "salt",
+      "amount": 1,
+      "unit": "pinch"
+    }
+  ],
+  "steps": [
+    {
+      "text": "Heat the oven and line a 20 cm square tin with baking paper.",
+      "temperature_c": 180
+    },
+    {
+      "text": "Melt the butter, sugar and syrup together in a saucepan over a low heat, stirring until smooth."
+    },
+    {
+      "text": "Take off the heat and stir in the oats and salt until every oat is coated."
+    },
+    {
+      "text": "Press the mixture firmly and evenly into the tin."
+    },
+    {
+      "text": "Bake until golden at the edges.",
+      "timer_minutes": 22
+    },
+    {
+      "text": "Mark into twelve bars while warm, then leave to cool completely in the tin before lifting out."
+    }
+  ],
+  "tips": [
+    "They firm up as they cool, so do not overbake.",
+    "Press down hard with the back of a spoon so the bars hold together."
+  ],
+  "storage": "Keeps in an airtight tin for a week."
+}

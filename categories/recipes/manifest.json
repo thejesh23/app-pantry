@@ -3,7 +3,7 @@
   "generated_by": "scripts/build_index.py",
   "counts": {
     "ingredients": 97,
-    "recipes": 37,
+    "recipes": 38,
     "aisles": 12,
     "allergens": 14,
     "courses": 9,
@@ -292,6 +292,17 @@
         "equipment": 2,
         "ingredients": 9,
         "steps": 5,
+        "tips": 2
+      }
+    },
+    {
+      "path": "data/recipes/flapjacks.json",
+      "collections": {
+        "diets": 4,
+        "allergens": 2,
+        "equipment": 4,
+        "ingredients": 5,
+        "steps": 6,
         "tips": 2
       }
     },
