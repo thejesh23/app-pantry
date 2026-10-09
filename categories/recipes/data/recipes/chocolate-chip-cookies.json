@@ -1,0 +1,106 @@
+{
+  "id": "chocolate-chip-cookies",
+  "name": "Chocolate chip cookies",
+  "description": "Cookies with crisp edges, soft middles and chunks of dark chocolate.",
+  "course": "baking",
+  "cuisine": "american",
+  "servings": 16,
+  "prep_minutes": 15,
+  "cook_minutes": 12,
+  "difficulty": "easy",
+  "diets": [
+    "vegetarian",
+    "pescatarian",
+    "nut-free"
+  ],
+  "allergens": [
+    "gluten",
+    "eggs",
+    "soy",
+    "milk"
+  ],
+  "equipment": [
+    "oven",
+    "baking-tray",
+    "mixing-bowl"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "butter",
+      "amount": 120,
+      "unit": "g",
+      "note": "softened"
+    },
+    {
+      "ingredient": "brown-sugar",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "ingredient": "sugar",
+      "amount": 60,
+      "unit": "g"
+    },
+    {
+      "ingredient": "egg",
+      "amount": 1,
+      "unit": "piece"
+    },
+    {
+      "ingredient": "vanilla-extract",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "ingredient": "plain-flour",
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "ingredient": "bicarbonate-of-soda",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "ingredient": "salt",
+      "amount": 1,
+      "unit": "pinch"
+    },
+    {
+      "ingredient": "dark-chocolate",
+      "amount": 150,
+      "unit": "g",
+      "note": "chopped into chunks"
+    }
+  ],
+  "steps": [
+    {
+      "text": "Heat the oven and line two baking trays with baking paper.",
+      "temperature_c": 180
+    },
+    {
+      "text": "Beat the butter and both sugars in a bowl until pale and creamy."
+    },
+    {
+      "text": "Beat in the egg and vanilla."
+    },
+    {
+      "text": "Stir in the flour, bicarbonate of soda and salt until just combined, then fold in the chocolate."
+    },
+    {
+      "text": "Roll into sixteen balls and space them well apart on the trays."
+    },
+    {
+      "text": "Bake until golden at the edges but still pale in the middle.",
+      "timer_minutes": 11
+    },
+    {
+      "text": "Leave on the tray for five minutes to firm up, then move to a rack."
+    }
+  ],
+  "tips": [
+    "They look underdone when they come out: that is what keeps the middles soft.",
+    "Chill the dough for thirty minutes for thicker cookies."
+  ],
+  "storage": "Keeps in an airtight tin for five days. The raw dough balls freeze well."
+}

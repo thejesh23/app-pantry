@@ -3,7 +3,7 @@
   "generated_by": "scripts/build_index.py",
   "counts": {
     "ingredients": 97,
-    "recipes": 35,
+    "recipes": 36,
     "aisles": 12,
     "allergens": 14,
     "courses": 9,
@@ -260,6 +260,17 @@
         "ingredients": 14,
         "steps": 6,
         "tips": 1
+      }
+    },
+    {
+      "path": "data/recipes/chocolate-chip-cookies.json",
+      "collections": {
+        "diets": 3,
+        "allergens": 4,
+        "equipment": 3,
+        "ingredients": 9,
+        "steps": 7,
+        "tips": 2
       }
     },
     {
