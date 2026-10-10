@@ -3,7 +3,7 @@
   "generated_by": "scripts/build_index.py",
   "counts": {
     "ingredients": 97,
-    "recipes": 41,
+    "recipes": 42,
     "aisles": 12,
     "allergens": 14,
     "courses": 9,
@@ -314,6 +314,17 @@
         "equipment": 4,
         "ingredients": 7,
         "steps": 5,
+        "tips": 1
+      }
+    },
+    {
+      "path": "data/recipes/fruit-smoothie.json",
+      "collections": {
+        "diets": 5,
+        "allergens": 1,
+        "equipment": 1,
+        "ingredients": 5,
+        "steps": 4,
         "tips": 1
       }
     },

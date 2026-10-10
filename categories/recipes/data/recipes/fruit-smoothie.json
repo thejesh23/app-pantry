@@ -1,0 +1,69 @@
+{
+  "id": "fruit-smoothie",
+  "name": "Berry and banana smoothie",
+  "description": "A thick smoothie of berries, banana and yogurt.",
+  "course": "drink",
+  "cuisine": "international",
+  "servings": 2,
+  "prep_minutes": 5,
+  "cook_minutes": 0,
+  "difficulty": "easy",
+  "diets": [
+    "vegetarian",
+    "pescatarian",
+    "gluten-free",
+    "egg-free",
+    "nut-free"
+  ],
+  "allergens": [
+    "milk"
+  ],
+  "equipment": [
+    "blender"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "banana",
+      "amount": 1,
+      "unit": "piece"
+    },
+    {
+      "ingredient": "mixed-berries",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "ingredient": "yogurt",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "ingredient": "orange-juice",
+      "amount": 200,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "honey",
+      "amount": 1,
+      "unit": "tbsp",
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "text": "Put the banana, berries, yogurt and orange juice in a blender."
+    },
+    {
+      "text": "Blend until completely smooth."
+    },
+    {
+      "text": "Taste, add the honey if it needs sweetening, and blend again briefly."
+    },
+    {
+      "text": "Pour into two glasses and drink straight away."
+    }
+  ],
+  "tips": [
+    "Frozen berries make it cold and thick without ice."
+  ]
+}
