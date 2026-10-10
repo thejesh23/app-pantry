@@ -2,7 +2,7 @@
   "category": "recipes",
   "generated_by": "scripts/build_index.py",
   "counts": {
-    "collections": 4,
+    "collections": 5,
     "ingredients": 97,
     "recipes": 42,
     "aisles": 12,
@@ -33,6 +33,12 @@
       "path": "data/collections/batch-cooking.json",
       "collections": {
         "recipes": 6
+      }
+    },
+    {
+      "path": "data/collections/first-recipes.json",
+      "collections": {
+        "recipes": 7
       }
     },
     {

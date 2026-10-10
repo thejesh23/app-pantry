@@ -1,0 +1,14 @@
+{
+  "id": "first-recipes",
+  "name": "First recipes",
+  "description": "Where to start if you have never cooked: simple methods that teach the basics.",
+  "recipes": [
+    "scrambled-eggs-on-toast",
+    "overnight-oats",
+    "tomato-basil-pasta",
+    "steamed-rice",
+    "roasted-vegetables",
+    "chicken-tray-bake",
+    "banana-bread"
+  ]
+}
