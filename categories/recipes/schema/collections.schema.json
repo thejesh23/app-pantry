@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Collection",
+  "description": "A curated set of recipes, one file per collection in data/collections/. A collection may promise a diet or a time limit, and every recipe in it is checked against that promise.",
+  "type": "object",
+  "required": ["id", "name", "description", "recipes"],
+  "additionalProperties": false,
+  "properties": {
+    "id": {"$ref": "#/$defs/id"},
+    "name": {"type": "string", "minLength": 1, "maxLength": 40},
+    "description": {"type": "string", "minLength": 10, "maxLength": 160},
+    "diet": {"$ref": "#/$defs/id"},
+    "max_total_minutes": {"type": "integer", "minimum": 1},
+    "recipes": {"type": "array", "minItems": 2, "uniqueItems": true, "items": {"$ref": "#/$defs/id"}}
+  },
+  "$defs": {
+    "id": {"type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"}
+  }
+}
