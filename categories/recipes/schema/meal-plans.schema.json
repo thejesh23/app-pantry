@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Meal plan",
+  "description": "A plan of meals by day, one file per plan in data/meal-plans/. A plan may promise a diet, and every recipe in it is checked against that promise.",
+  "type": "object",
+  "required": ["id", "name", "description", "days"],
+  "additionalProperties": false,
+  "properties": {
+    "id": {"$ref": "#/$defs/id"},
+    "name": {"type": "string", "minLength": 1, "maxLength": 40},
+    "description": {"type": "string", "minLength": 10, "maxLength": 160},
+    "diet": {"$ref": "#/$defs/id"},
+    "days": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["day", "meals"],
+        "additionalProperties": false,
+        "properties": {
+          "day": {"type": "integer", "minimum": 1},
+          "meals": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": ["meal", "recipe"],
+              "additionalProperties": false,
+              "properties": {
+                "meal": {"enum": ["breakfast", "lunch", "dinner", "snack"]},
+                "recipe": {"$ref": "#/$defs/id"}
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "id": {"type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"}
+  }
+}
