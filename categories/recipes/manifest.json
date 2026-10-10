@@ -2,7 +2,7 @@
   "category": "recipes",
   "generated_by": "scripts/build_index.py",
   "counts": {
-    "collections": 5,
+    "collections": 6,
     "ingredients": 97,
     "recipes": 42,
     "aisles": 12,
@@ -27,6 +27,12 @@
       "path": "data/allergens.json",
       "collections": {
         "allergens": 14
+      }
+    },
+    {
+      "path": "data/collections/baking-basics.json",
+      "collections": {
+        "recipes": 5
       }
     },
     {

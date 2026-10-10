@@ -1,0 +1,12 @@
+{
+  "id": "baking-basics",
+  "name": "Baking basics",
+  "description": "Five bakes that need no special equipment or skill.",
+  "recipes": [
+    "banana-bread",
+    "chocolate-chip-cookies",
+    "flapjacks",
+    "soda-bread",
+    "apple-crumble"
+  ]
+}
