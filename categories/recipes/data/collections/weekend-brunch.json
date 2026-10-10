@@ -1,0 +1,12 @@
+{
+  "id": "weekend-brunch",
+  "name": "Weekend brunch",
+  "description": "Slow-morning dishes for when there is time to sit down.",
+  "recipes": [
+    "banana-pancakes",
+    "french-toast",
+    "shakshuka",
+    "avocado-toast-with-egg",
+    "fruit-smoothie"
+  ]
+}

@@ -2,7 +2,7 @@
   "category": "recipes",
   "generated_by": "scripts/build_index.py",
   "counts": {
-    "collections": 6,
+    "collections": 7,
     "ingredients": 97,
     "recipes": 42,
     "aisles": 12,
@@ -63,6 +63,12 @@
       "path": "data/collections/vegetarian-favourites.json",
       "collections": {
         "recipes": 7
+      }
+    },
+    {
+      "path": "data/collections/weekend-brunch.json",
+      "collections": {
+        "recipes": 5
       }
     },
     {
