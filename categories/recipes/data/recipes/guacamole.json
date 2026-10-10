@@ -1,0 +1,85 @@
+{
+  "id": "guacamole",
+  "name": "Guacamole",
+  "description": "Crushed avocado with lime, onion, tomato and coriander.",
+  "course": "snack",
+  "cuisine": "mexican",
+  "servings": 4,
+  "prep_minutes": 10,
+  "cook_minutes": 0,
+  "difficulty": "easy",
+  "diets": [
+    "vegetarian",
+    "vegan",
+    "pescatarian",
+    "gluten-free",
+    "dairy-free",
+    "egg-free",
+    "nut-free"
+  ],
+  "allergens": [],
+  "equipment": [
+    "mixing-bowl"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "avocado",
+      "amount": 2,
+      "unit": "piece",
+      "note": "ripe"
+    },
+    {
+      "ingredient": "lime",
+      "amount": 1,
+      "unit": "piece",
+      "note": "juice only"
+    },
+    {
+      "ingredient": "red-onion",
+      "amount": 0.5,
+      "unit": "piece",
+      "note": "finely chopped"
+    },
+    {
+      "ingredient": "tomato",
+      "amount": 1,
+      "unit": "piece",
+      "note": "deseeded and diced"
+    },
+    {
+      "ingredient": "coriander",
+      "amount": 1,
+      "unit": "handful",
+      "note": "chopped"
+    },
+    {
+      "ingredient": "chilli",
+      "amount": 1,
+      "unit": "piece",
+      "note": "deseeded and finely chopped",
+      "optional": true
+    },
+    {
+      "ingredient": "salt",
+      "note": "to taste"
+    }
+  ],
+  "steps": [
+    {
+      "text": "Halve the avocados, scoop the flesh into a bowl and crush it with a fork, leaving some texture."
+    },
+    {
+      "text": "Stir in the lime juice straight away to stop it browning."
+    },
+    {
+      "text": "Fold in the onion, tomato, coriander and chilli."
+    },
+    {
+      "text": "Season with salt and taste."
+    }
+  ],
+  "tips": [
+    "Press cling film onto the surface if you are not eating it at once."
+  ],
+  "storage": "Best eaten within a few hours."
+}
