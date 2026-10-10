@@ -1,0 +1,82 @@
+{
+  "id": "hummus",
+  "name": "Hummus",
+  "description": "A smooth chickpea and tahini dip with lemon and garlic.",
+  "course": "snack",
+  "cuisine": "middle-eastern",
+  "servings": 6,
+  "prep_minutes": 10,
+  "cook_minutes": 0,
+  "difficulty": "easy",
+  "diets": [
+    "vegetarian",
+    "vegan",
+    "pescatarian",
+    "gluten-free",
+    "dairy-free",
+    "egg-free",
+    "nut-free"
+  ],
+  "allergens": [
+    "sesame"
+  ],
+  "equipment": [
+    "blender"
+  ],
+  "ingredients": [
+    {
+      "ingredient": "chickpeas",
+      "amount": 1,
+      "unit": "tin",
+      "note": "drained and rinsed"
+    },
+    {
+      "ingredient": "tahini",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "ingredient": "garlic",
+      "amount": 1,
+      "unit": "clove"
+    },
+    {
+      "ingredient": "lemon",
+      "amount": 1,
+      "unit": "piece",
+      "note": "juice only"
+    },
+    {
+      "ingredient": "olive-oil",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "ingredient": "ground-cumin",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "ingredient": "salt",
+      "note": "to taste"
+    }
+  ],
+  "steps": [
+    {
+      "text": "Put the chickpeas, tahini, garlic, lemon juice, oil and cumin in a blender with three tablespoons of cold water."
+    },
+    {
+      "text": "Blend until completely smooth, scraping down the sides now and then. Add a little more water if it is too thick."
+    },
+    {
+      "text": "Season with salt, taste, and add more lemon juice if it needs it."
+    },
+    {
+      "text": "Spoon into a bowl and finish with a little olive oil."
+    }
+  ],
+  "tips": [
+    "Blend for longer than seems necessary: two full minutes gives the smoothest result."
+  ],
+  "storage": "Keeps in the fridge for four days."
+}
