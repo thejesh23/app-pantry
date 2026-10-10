@@ -1,0 +1,127 @@
+{
+  "id": "vegetarian-week",
+  "name": "A vegetarian week",
+  "description": "Seven meat-free days of breakfasts, lunches and dinners.",
+  "diet": "vegetarian",
+  "days": [
+    {
+      "day": 1,
+      "meals": [
+        {
+          "meal": "breakfast",
+          "recipe": "overnight-oats"
+        },
+        {
+          "meal": "lunch",
+          "recipe": "chickpea-salad"
+        },
+        {
+          "meal": "dinner",
+          "recipe": "tomato-basil-pasta"
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "meals": [
+        {
+          "meal": "breakfast",
+          "recipe": "porridge-with-berries"
+        },
+        {
+          "meal": "lunch",
+          "recipe": "tomato-soup"
+        },
+        {
+          "meal": "dinner",
+          "recipe": "chickpea-spinach-curry"
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "meals": [
+        {
+          "meal": "breakfast",
+          "recipe": "scrambled-eggs-on-toast"
+        },
+        {
+          "meal": "lunch",
+          "recipe": "greek-salad"
+        },
+        {
+          "meal": "dinner",
+          "recipe": "three-bean-chilli"
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "meals": [
+        {
+          "meal": "breakfast",
+          "recipe": "overnight-oats"
+        },
+        {
+          "meal": "lunch",
+          "recipe": "lentil-soup"
+        },
+        {
+          "meal": "dinner",
+          "recipe": "mushroom-risotto"
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "meals": [
+        {
+          "meal": "breakfast",
+          "recipe": "avocado-toast-with-egg"
+        },
+        {
+          "meal": "lunch",
+          "recipe": "roasted-vegetable-couscous"
+        },
+        {
+          "meal": "dinner",
+          "recipe": "tofu-vegetable-stir-fry"
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "meals": [
+        {
+          "meal": "breakfast",
+          "recipe": "banana-pancakes"
+        },
+        {
+          "meal": "lunch",
+          "recipe": "shakshuka"
+        },
+        {
+          "meal": "dinner",
+          "recipe": "macaroni-cheese"
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "meals": [
+        {
+          "meal": "breakfast",
+          "recipe": "vegetable-omelette"
+        },
+        {
+          "meal": "lunch",
+          "recipe": "egg-fried-rice"
+        },
+        {
+          "meal": "dinner",
+          "recipe": "lentil-dal"
+        }
+      ]
+    }
+  ]
+}

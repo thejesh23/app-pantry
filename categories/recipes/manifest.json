@@ -4,7 +4,7 @@
   "counts": {
     "collections": 7,
     "ingredients": 97,
-    "meal_plans": 1,
+    "meal_plans": 2,
     "recipes": 42,
     "aisles": 12,
     "allergens": 14,
@@ -176,6 +176,12 @@
     },
     {
       "path": "data/meal-plans/simple-week.json",
+      "collections": {
+        "days": 7
+      }
+    },
+    {
+      "path": "data/meal-plans/vegetarian-week.json",
       "collections": {
         "days": 7
       }
