@@ -4,6 +4,7 @@
   "counts": {
     "collections": 7,
     "ingredients": 97,
+    "meal_plans": 1,
     "recipes": 42,
     "aisles": 12,
     "allergens": 14,
@@ -171,6 +172,12 @@
       "path": "data/ingredients/tins-jars.json",
       "collections": {
         "ingredients": 10
+      }
+    },
+    {
+      "path": "data/meal-plans/simple-week.json",
+      "collections": {
+        "days": 7
       }
     },
     {

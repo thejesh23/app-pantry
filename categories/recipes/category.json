@@ -104,6 +104,18 @@
       "to": [
         "diets.json:diets[].id"
       ]
+    },
+    {
+      "from": "meal-plans/*.json:days[].meals[].recipe",
+      "to": [
+        "recipes/*.json:id"
+      ]
+    },
+    {
+      "from": "meal-plans/*.json:diet",
+      "to": [
+        "diets.json:diets[].id"
+      ]
     }
   ]
 }

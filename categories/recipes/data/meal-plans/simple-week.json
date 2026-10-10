@@ -1,0 +1,126 @@
+{
+  "id": "simple-week",
+  "name": "A simple week",
+  "description": "Seven days of breakfasts, lunches and dinners with a mix of meat, fish and meat-free days.",
+  "days": [
+    {
+      "day": 1,
+      "meals": [
+        {
+          "meal": "breakfast",
+          "recipe": "overnight-oats"
+        },
+        {
+          "meal": "lunch",
+          "recipe": "chickpea-salad"
+        },
+        {
+          "meal": "dinner",
+          "recipe": "spaghetti-bolognese"
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "meals": [
+        {
+          "meal": "breakfast",
+          "recipe": "scrambled-eggs-on-toast"
+        },
+        {
+          "meal": "lunch",
+          "recipe": "tomato-soup"
+        },
+        {
+          "meal": "dinner",
+          "recipe": "chicken-stir-fry"
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "meals": [
+        {
+          "meal": "breakfast",
+          "recipe": "porridge-with-berries"
+        },
+        {
+          "meal": "lunch",
+          "recipe": "greek-salad"
+        },
+        {
+          "meal": "dinner",
+          "recipe": "chilli-con-carne"
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "meals": [
+        {
+          "meal": "breakfast",
+          "recipe": "overnight-oats"
+        },
+        {
+          "meal": "lunch",
+          "recipe": "roasted-vegetable-couscous"
+        },
+        {
+          "meal": "dinner",
+          "recipe": "baked-salmon"
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "meals": [
+        {
+          "meal": "breakfast",
+          "recipe": "avocado-toast-with-egg"
+        },
+        {
+          "meal": "lunch",
+          "recipe": "lentil-soup"
+        },
+        {
+          "meal": "dinner",
+          "recipe": "chicken-curry"
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "meals": [
+        {
+          "meal": "breakfast",
+          "recipe": "banana-pancakes"
+        },
+        {
+          "meal": "lunch",
+          "recipe": "chicken-noodle-soup"
+        },
+        {
+          "meal": "dinner",
+          "recipe": "beef-tacos"
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "meals": [
+        {
+          "meal": "breakfast",
+          "recipe": "french-toast"
+        },
+        {
+          "meal": "lunch",
+          "recipe": "shakshuka"
+        },
+        {
+          "meal": "dinner",
+          "recipe": "chicken-tray-bake"
+        }
+      ]
+    }
+  ]
+}
