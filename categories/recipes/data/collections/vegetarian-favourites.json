@@ -1,0 +1,15 @@
+{
+  "id": "vegetarian-favourites",
+  "name": "Vegetarian favourites",
+  "description": "Filling meat-free mains that nobody will miss the meat in.",
+  "diet": "vegetarian",
+  "recipes": [
+    "mushroom-risotto",
+    "macaroni-cheese",
+    "shakshuka",
+    "chickpea-spinach-curry",
+    "three-bean-chilli",
+    "lentil-dal",
+    "roasted-vegetable-couscous"
+  ]
+}
