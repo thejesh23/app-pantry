@@ -1,0 +1,13 @@
+{
+  "id": "thirty-minute-dinners",
+  "name": "Thirty-minute dinners",
+  "description": "Main courses on the table in half an hour or less, start to finish.",
+  "max_total_minutes": 30,
+  "recipes": [
+    "tomato-basil-pasta",
+    "chicken-stir-fry",
+    "tofu-vegetable-stir-fry",
+    "egg-fried-rice",
+    "baked-salmon"
+  ]
+}

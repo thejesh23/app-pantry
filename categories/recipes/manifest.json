@@ -2,6 +2,7 @@
   "category": "recipes",
   "generated_by": "scripts/build_index.py",
   "counts": {
+    "collections": 1,
     "ingredients": 97,
     "recipes": 42,
     "aisles": 12,
@@ -26,6 +27,12 @@
       "path": "data/allergens.json",
       "collections": {
         "allergens": 14
+      }
+    },
+    {
+      "path": "data/collections/thirty-minute-dinners.json",
+      "collections": {
+        "recipes": 5
       }
     },
     {

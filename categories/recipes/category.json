@@ -92,6 +92,18 @@
       "to": [
         "units.json:units[].id"
       ]
+    },
+    {
+      "from": "collections/*.json:recipes[]",
+      "to": [
+        "recipes/*.json:id"
+      ]
+    },
+    {
+      "from": "collections/*.json:diet",
+      "to": [
+        "diets.json:diets[].id"
+      ]
     }
   ]
 }
