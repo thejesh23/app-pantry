@@ -1,0 +1,15 @@
+{
+  "id": "vegan-staples",
+  "name": "Vegan staples",
+  "description": "Plant-only dishes built on beans, lentils, tofu and vegetables.",
+  "diet": "vegan",
+  "recipes": [
+    "chickpea-spinach-curry",
+    "three-bean-chilli",
+    "lentil-dal",
+    "tofu-vegetable-stir-fry",
+    "lentil-soup",
+    "chickpea-salad",
+    "hummus"
+  ]
+}

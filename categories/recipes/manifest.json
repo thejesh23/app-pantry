@@ -2,7 +2,7 @@
   "category": "recipes",
   "generated_by": "scripts/build_index.py",
   "counts": {
-    "collections": 2,
+    "collections": 3,
     "ingredients": 97,
     "recipes": 42,
     "aisles": 12,
@@ -33,6 +33,12 @@
       "path": "data/collections/thirty-minute-dinners.json",
       "collections": {
         "recipes": 5
+      }
+    },
+    {
+      "path": "data/collections/vegan-staples.json",
+      "collections": {
+        "recipes": 7
       }
     },
     {
