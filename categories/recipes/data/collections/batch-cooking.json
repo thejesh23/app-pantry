@@ -1,0 +1,13 @@
+{
+  "id": "batch-cooking",
+  "name": "Batch cooking",
+  "description": "Dishes worth making double: they keep well and freeze well.",
+  "recipes": [
+    "spaghetti-bolognese",
+    "chilli-con-carne",
+    "chicken-curry",
+    "three-bean-chilli",
+    "lentil-soup",
+    "tomato-soup"
+  ]
+}
