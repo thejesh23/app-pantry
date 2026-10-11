@@ -1,0 +1,77 @@
+{
+  "note": "Ovens vary. Treat these as starting points and go by how the food looks.",
+  "temperatures": [
+    {
+      "id": "gas-1",
+      "gas_mark": 1,
+      "celsius": 140,
+      "fan_celsius": 120,
+      "fahrenheit": 275,
+      "description": "Very cool"
+    },
+    {
+      "id": "gas-2",
+      "gas_mark": 2,
+      "celsius": 150,
+      "fan_celsius": 130,
+      "fahrenheit": 300,
+      "description": "Cool"
+    },
+    {
+      "id": "gas-3",
+      "gas_mark": 3,
+      "celsius": 170,
+      "fan_celsius": 150,
+      "fahrenheit": 325,
+      "description": "Warm"
+    },
+    {
+      "id": "gas-4",
+      "gas_mark": 4,
+      "celsius": 180,
+      "fan_celsius": 160,
+      "fahrenheit": 350,
+      "description": "Moderate"
+    },
+    {
+      "id": "gas-5",
+      "gas_mark": 5,
+      "celsius": 190,
+      "fan_celsius": 170,
+      "fahrenheit": 375,
+      "description": "Moderately hot"
+    },
+    {
+      "id": "gas-6",
+      "gas_mark": 6,
+      "celsius": 200,
+      "fan_celsius": 180,
+      "fahrenheit": 400,
+      "description": "Hot"
+    },
+    {
+      "id": "gas-7",
+      "gas_mark": 7,
+      "celsius": 220,
+      "fan_celsius": 200,
+      "fahrenheit": 425,
+      "description": "Hot"
+    },
+    {
+      "id": "gas-8",
+      "gas_mark": 8,
+      "celsius": 230,
+      "fan_celsius": 210,
+      "fahrenheit": 450,
+      "description": "Very hot"
+    },
+    {
+      "id": "gas-9",
+      "gas_mark": 9,
+      "celsius": 240,
+      "fan_celsius": 220,
+      "fahrenheit": 475,
+      "description": "Very hot"
+    }
+  ]
+}

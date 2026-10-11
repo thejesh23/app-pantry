@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Oven temperatures",
+  "description": "Equivalent oven settings. Recipes give the conventional temperature in Celsius; a fan oven runs about 20 degrees lower.",
+  "type": "object",
+  "required": [
+    "temperatures",
+    "note"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "temperatures": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "gas_mark",
+          "celsius",
+          "fan_celsius",
+          "fahrenheit",
+          "description"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "$ref": "#/$defs/id"
+          },
+          "gas_mark": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "celsius": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "fan_celsius": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "fahrenheit": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "description": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "note": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "$defs": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    }
+  }
+}

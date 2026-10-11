@@ -187,6 +187,12 @@
       }
     },
     {
+      "path": "data/oven-temperatures.json",
+      "collections": {
+        "temperatures": 9
+      }
+    },
+    {
       "path": "data/recipes/apple-crumble.json",
       "collections": {
         "diets": 4,
