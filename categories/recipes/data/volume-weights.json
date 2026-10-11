@@ -1,0 +1,61 @@
+{
+  "note": "Approximate. A cup of flour varies by 20 percent depending on how it is filled, which is why recipes here use weights.",
+  "cup_ml": 240,
+  "ingredients": [
+    {
+      "id": "plain-flour",
+      "name": "Plain or self-raising flour",
+      "grams_per_cup": 125
+    },
+    {
+      "id": "caster-sugar",
+      "name": "Caster or granulated sugar",
+      "grams_per_cup": 200
+    },
+    {
+      "id": "brown-sugar",
+      "name": "Soft brown sugar, packed",
+      "grams_per_cup": 220
+    },
+    {
+      "id": "icing-sugar",
+      "name": "Icing sugar",
+      "grams_per_cup": 120
+    },
+    {
+      "id": "butter",
+      "name": "Butter",
+      "grams_per_cup": 227
+    },
+    {
+      "id": "rolled-oats",
+      "name": "Rolled oats",
+      "grams_per_cup": 90
+    },
+    {
+      "id": "rice",
+      "name": "Uncooked long-grain rice",
+      "grams_per_cup": 185
+    },
+    {
+      "id": "honey-syrup",
+      "name": "Honey or golden syrup",
+      "grams_per_cup": 340
+    },
+    {
+      "id": "milk-water",
+      "name": "Milk or water",
+      "grams_per_cup": 240
+    },
+    {
+      "id": "grated-cheese",
+      "name": "Grated hard cheese",
+      "grams_per_cup": 115
+    },
+    {
+      "id": "chopped-nuts",
+      "name": "Chopped nuts",
+      "grams_per_cup": 120
+    }
+  ]
+}

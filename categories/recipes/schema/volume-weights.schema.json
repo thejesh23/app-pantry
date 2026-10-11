@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Volume to weight",
+  "description": "Approximate weight of one US cup (240 ml) of common ingredients, for converting recipes written in cups.",
+  "type": "object",
+  "required": [
+    "ingredients",
+    "note",
+    "cup_ml"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "ingredients": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "grams_per_cup"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "$ref": "#/$defs/id"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "grams_per_cup": {
+            "type": "integer",
+            "minimum": 0
+          }
+        }
+      }
+    },
+    "note": {
+      "type": "string",
+      "minLength": 1
+    },
+    "cup_ml": {
+      "type": "integer",
+      "minimum": 0
+    }
+  },
+  "$defs": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    }
+  }
+}

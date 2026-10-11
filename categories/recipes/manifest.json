@@ -679,6 +679,12 @@
         "kinds": 3,
         "units": 17
       }
+    },
+    {
+      "path": "data/volume-weights.json",
+      "collections": {
+        "ingredients": 11
+      }
     }
   ],
   "visuals": []
