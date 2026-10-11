@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Safe cooking temperatures",
+  "description": "Minimum internal temperatures at which food is safe to eat, measured with a thermometer in the thickest part.",
+  "type": "object",
+  "required": [
+    "temperatures",
+    "source",
+    "note"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "temperatures": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "celsius",
+          "fahrenheit",
+          "rest_minutes"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "$ref": "#/$defs/id"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "celsius": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "fahrenheit": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "rest_minutes": {
+            "type": "integer",
+            "minimum": 0
+          }
+        }
+      }
+    },
+    "source": {
+      "type": "string",
+      "minLength": 1
+    },
+    "note": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "$defs": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    }
+  }
+}

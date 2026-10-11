@@ -655,6 +655,12 @@
       }
     },
     {
+      "path": "data/safe-temperatures.json",
+      "collections": {
+        "temperatures": 6
+      }
+    },
+    {
       "path": "data/sources.json",
       "collections": {
         "sources": 9

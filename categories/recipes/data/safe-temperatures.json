@@ -1,0 +1,48 @@
+{
+  "source": "United States Department of Agriculture, safe minimum internal temperature chart.",
+  "note": "Guidance differs between countries. The UK Food Standards Agency, for example, advises 70 degrees Celsius held for two minutes. Follow your local food-safety authority.",
+  "temperatures": [
+    {
+      "id": "poultry",
+      "name": "Chicken, turkey and other poultry, whole or in pieces",
+      "celsius": 74,
+      "fahrenheit": 165,
+      "rest_minutes": 0
+    },
+    {
+      "id": "minced-meat",
+      "name": "Minced beef, pork, lamb and veal",
+      "celsius": 71,
+      "fahrenheit": 160,
+      "rest_minutes": 0
+    },
+    {
+      "id": "whole-cuts",
+      "name": "Steaks, chops and roasts of beef, pork, lamb and veal",
+      "celsius": 63,
+      "fahrenheit": 145,
+      "rest_minutes": 3
+    },
+    {
+      "id": "fish",
+      "name": "Fish with fins",
+      "celsius": 63,
+      "fahrenheit": 145,
+      "rest_minutes": 0
+    },
+    {
+      "id": "egg-dishes",
+      "name": "Dishes made with egg, such as quiche",
+      "celsius": 71,
+      "fahrenheit": 160,
+      "rest_minutes": 0
+    },
+    {
+      "id": "leftovers",
+      "name": "Leftovers and anything being reheated",
+      "celsius": 74,
+      "fahrenheit": 165,
+      "rest_minutes": 0
+    }
+  ]
+}
