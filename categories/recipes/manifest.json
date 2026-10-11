@@ -6,6 +6,7 @@
     "ingredients": 97,
     "meal_plans": 2,
     "recipes": 42,
+    "achievements": 22,
     "aisles": 12,
     "allergens": 14,
     "courses": 9,
@@ -16,9 +17,19 @@
     "sources": 9,
     "substitutions": 12,
     "units": 17,
-    "visuals": {}
+    "visuals": {
+      "badges": 22
+    }
   },
   "data_files": [
+    {
+      "path": "data/achievements.json",
+      "collections": {
+        "tiers": 4,
+        "metrics": 8,
+        "achievements": 22
+      }
+    },
     {
       "path": "data/aisles.json",
       "collections": {
@@ -687,5 +698,138 @@
       }
     }
   ],
-  "visuals": []
+  "visuals": [
+    {
+      "path": "visuals/badges/bakes-10.svg",
+      "kind": "badges",
+      "name": "bakes-10",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/collection-1.svg",
+      "kind": "badges",
+      "name": "collection-1",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/collections-3.svg",
+      "kind": "badges",
+      "name": "collections-3",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/cooking-weeks-12.svg",
+      "kind": "badges",
+      "name": "cooking-weeks-12",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/cooking-weeks-4.svg",
+      "kind": "badges",
+      "name": "cooking-weeks-4",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/cooking-weeks-52.svg",
+      "kind": "badges",
+      "name": "cooking-weeks-52",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/cuisines-10.svg",
+      "kind": "badges",
+      "name": "cuisines-10",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/cuisines-3.svg",
+      "kind": "badges",
+      "name": "cuisines-3",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/cuisines-6.svg",
+      "kind": "badges",
+      "name": "cuisines-6",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/first-bake.svg",
+      "kind": "badges",
+      "name": "first-bake",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/first-meal.svg",
+      "kind": "badges",
+      "name": "first-meal",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/meals-10.svg",
+      "kind": "badges",
+      "name": "meals-10",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/meals-100.svg",
+      "kind": "badges",
+      "name": "meals-100",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/meals-50.svg",
+      "kind": "badges",
+      "name": "meals-50",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/meals-500.svg",
+      "kind": "badges",
+      "name": "meals-500",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/meat-free-10.svg",
+      "kind": "badges",
+      "name": "meat-free-10",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/meat-free-50.svg",
+      "kind": "badges",
+      "name": "meat-free-50",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/recipes-20.svg",
+      "kind": "badges",
+      "name": "recipes-20",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/recipes-40.svg",
+      "kind": "badges",
+      "name": "recipes-40",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/recipes-5.svg",
+      "kind": "badges",
+      "name": "recipes-5",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/week-planned.svg",
+      "kind": "badges",
+      "name": "week-planned",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/weeks-planned-10.svg",
+      "kind": "badges",
+      "name": "weeks-planned-10",
+      "view_box": "0 0 96 96"
+    }
+  ]
 }

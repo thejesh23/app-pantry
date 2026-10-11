@@ -2,6 +2,9 @@
   "id": "recipes",
   "name": "Recipes",
   "summary": "Cookbooks, meal planners and shopping-list apps",
+  "features": [
+    "badges"
+  ],
   "references": [
     {
       "from": "units.json:units[].kind",
@@ -115,6 +118,26 @@
       "from": "meal-plans/*.json:diet",
       "to": [
         "diets.json:diets[].id"
+      ]
+    },
+    {
+      "from": "achievements.json:achievements[].tier",
+      "to": [
+        "achievements.json:tiers[].id"
+      ]
+    },
+    {
+      "from": "achievements.json:achievements[].metric",
+      "to": [
+        "achievements.json:metrics[].id"
+      ]
+    }
+  ],
+  "named_after": [
+    {
+      "files": "visuals/badges/*.svg",
+      "ids": [
+        "achievements.json:achievements[].id"
       ]
     }
   ]

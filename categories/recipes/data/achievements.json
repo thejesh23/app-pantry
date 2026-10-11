@@ -1,0 +1,266 @@
+{
+  "tiers": [
+    {
+      "id": "bronze",
+      "name": "Bronze",
+      "color": "#B4733A"
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "color": "#8A94A3"
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "#D4A017"
+    },
+    {
+      "id": "platinum",
+      "name": "Platinum",
+      "color": "#3B82C4"
+    }
+  ],
+  "metrics": [
+    {
+      "id": "meals-cooked",
+      "name": "Meals cooked",
+      "description": "Total number of times any recipe was marked as cooked."
+    },
+    {
+      "id": "recipes-tried",
+      "name": "Recipes tried",
+      "description": "Number of different recipes cooked at least once."
+    },
+    {
+      "id": "cuisines-tried",
+      "name": "Cuisines tried",
+      "description": "Number of different cuisines cooked from."
+    },
+    {
+      "id": "bakes",
+      "name": "Bakes",
+      "description": "Recipes from the baking and dessert courses cooked."
+    },
+    {
+      "id": "meat-free-meals",
+      "name": "Meat-free meals",
+      "description": "Vegetarian recipes cooked."
+    },
+    {
+      "id": "weeks-planned",
+      "name": "Weeks planned",
+      "description": "Weeks with a meal plan filled in for at least five days."
+    },
+    {
+      "id": "collections-finished",
+      "name": "Collections finished",
+      "description": "Collections in which every recipe has been cooked."
+    },
+    {
+      "id": "cooking-weeks",
+      "name": "Cooking weeks",
+      "description": "Weeks in a row with at least three meals cooked."
+    }
+  ],
+  "achievements": [
+    {
+      "id": "first-meal",
+      "name": "First Dish",
+      "description": "Cook your first recipe.",
+      "tier": "bronze",
+      "metric": "meals-cooked",
+      "threshold": 1,
+      "label": "1"
+    },
+    {
+      "id": "meals-10",
+      "name": "Getting Going",
+      "description": "Cook 10 meals.",
+      "tier": "bronze",
+      "metric": "meals-cooked",
+      "threshold": 10,
+      "label": "10"
+    },
+    {
+      "id": "meals-50",
+      "name": "Home Cook",
+      "description": "Cook 50 meals.",
+      "tier": "silver",
+      "metric": "meals-cooked",
+      "threshold": 50,
+      "label": "50"
+    },
+    {
+      "id": "meals-100",
+      "name": "Hundred Meals",
+      "description": "Cook 100 meals.",
+      "tier": "gold",
+      "metric": "meals-cooked",
+      "threshold": 100,
+      "label": "100"
+    },
+    {
+      "id": "meals-500",
+      "name": "Five Hundred Meals",
+      "description": "Cook 500 meals.",
+      "tier": "platinum",
+      "metric": "meals-cooked",
+      "threshold": 500,
+      "label": "500"
+    },
+    {
+      "id": "recipes-5",
+      "name": "Five New Dishes",
+      "description": "Cook 5 different recipes.",
+      "tier": "bronze",
+      "metric": "recipes-tried",
+      "threshold": 5,
+      "label": "5"
+    },
+    {
+      "id": "recipes-20",
+      "name": "Twenty Dishes",
+      "description": "Cook 20 different recipes.",
+      "tier": "silver",
+      "metric": "recipes-tried",
+      "threshold": 20,
+      "label": "20"
+    },
+    {
+      "id": "recipes-40",
+      "name": "The Whole Book",
+      "description": "Cook 40 different recipes.",
+      "tier": "gold",
+      "metric": "recipes-tried",
+      "threshold": 40,
+      "label": "40"
+    },
+    {
+      "id": "cuisines-3",
+      "name": "Three Kitchens",
+      "description": "Cook from 3 different cuisines.",
+      "tier": "bronze",
+      "metric": "cuisines-tried",
+      "threshold": 3,
+      "label": "3"
+    },
+    {
+      "id": "cuisines-6",
+      "name": "Six Kitchens",
+      "description": "Cook from 6 different cuisines.",
+      "tier": "silver",
+      "metric": "cuisines-tried",
+      "threshold": 6,
+      "label": "6"
+    },
+    {
+      "id": "cuisines-10",
+      "name": "World Tour",
+      "description": "Cook from 10 different cuisines.",
+      "tier": "gold",
+      "metric": "cuisines-tried",
+      "threshold": 10,
+      "label": "10"
+    },
+    {
+      "id": "first-bake",
+      "name": "First Bake",
+      "description": "Bake something for the first time.",
+      "tier": "bronze",
+      "metric": "bakes",
+      "threshold": 1,
+      "label": "1"
+    },
+    {
+      "id": "bakes-10",
+      "name": "Baker",
+      "description": "Bake 10 times.",
+      "tier": "silver",
+      "metric": "bakes",
+      "threshold": 10,
+      "label": "10"
+    },
+    {
+      "id": "meat-free-10",
+      "name": "Ten Meat-Free Meals",
+      "description": "Cook 10 vegetarian meals.",
+      "tier": "bronze",
+      "metric": "meat-free-meals",
+      "threshold": 10,
+      "label": "10"
+    },
+    {
+      "id": "meat-free-50",
+      "name": "Fifty Meat-Free Meals",
+      "description": "Cook 50 vegetarian meals.",
+      "tier": "gold",
+      "metric": "meat-free-meals",
+      "threshold": 50,
+      "label": "50"
+    },
+    {
+      "id": "week-planned",
+      "name": "Planned Ahead",
+      "description": "Plan a full week of meals.",
+      "tier": "bronze",
+      "metric": "weeks-planned",
+      "threshold": 1,
+      "label": "1W"
+    },
+    {
+      "id": "weeks-planned-10",
+      "name": "Ten Weeks Planned",
+      "description": "Plan 10 weeks of meals.",
+      "tier": "gold",
+      "metric": "weeks-planned",
+      "threshold": 10,
+      "label": "10W"
+    },
+    {
+      "id": "collection-1",
+      "name": "Set Complete",
+      "description": "Cook every recipe in a collection.",
+      "tier": "silver",
+      "metric": "collections-finished",
+      "threshold": 1,
+      "label": "1"
+    },
+    {
+      "id": "collections-3",
+      "name": "Three Sets",
+      "description": "Cook every recipe in 3 collections.",
+      "tier": "gold",
+      "metric": "collections-finished",
+      "threshold": 3,
+      "label": "3"
+    },
+    {
+      "id": "cooking-weeks-4",
+      "name": "A Month of Cooking",
+      "description": "Cook at least three meals a week for 4 weeks.",
+      "tier": "silver",
+      "metric": "cooking-weeks",
+      "threshold": 4,
+      "label": "4W"
+    },
+    {
+      "id": "cooking-weeks-12",
+      "name": "A Season of Cooking",
+      "description": "Cook at least three meals a week for 12 weeks.",
+      "tier": "gold",
+      "metric": "cooking-weeks",
+      "threshold": 12,
+      "label": "12W"
+    },
+    {
+      "id": "cooking-weeks-52",
+      "name": "A Year of Cooking",
+      "description": "Cook at least three meals a week for a year.",
+      "tier": "platinum",
+      "metric": "cooking-weeks",
+      "threshold": 52,
+      "label": "52W"
+    }
+  ]
+}
