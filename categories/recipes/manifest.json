@@ -14,6 +14,7 @@
     "difficulties": 3,
     "equipment": 17,
     "sources": 9,
+    "substitutions": 12,
     "units": 17,
     "visuals": {}
   },
@@ -664,6 +665,12 @@
       "path": "data/sources.json",
       "collections": {
         "sources": 9
+      }
+    },
+    {
+      "path": "data/substitutions.json",
+      "collections": {
+        "substitutions": 12
       }
     },
     {

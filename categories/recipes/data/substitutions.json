@@ -1,0 +1,88 @@
+{
+  "substitutions": [
+    {
+      "id": "buttermilk",
+      "name": "Buttermilk",
+      "amount": "240 ml",
+      "use": "240 ml milk stirred with 1 tbsp lemon juice or white wine vinegar, left for 5 minutes.",
+      "note": "Works in baking and pancakes."
+    },
+    {
+      "id": "self-raising-flour",
+      "name": "Self-raising flour",
+      "amount": "150 g",
+      "use": "150 g plain flour sifted with 2 tsp baking powder.",
+      "note": "Mix well so the raising agent is evenly spread."
+    },
+    {
+      "id": "fresh-herbs",
+      "name": "Fresh herbs",
+      "amount": "1 tbsp chopped",
+      "use": "1 tsp dried herbs.",
+      "note": "Add dried herbs earlier in cooking than fresh ones."
+    },
+    {
+      "id": "lemon-juice",
+      "name": "Lemon juice",
+      "amount": "1 tbsp",
+      "use": "1 tbsp lime juice, or 1.5 tsp white wine vinegar.",
+      "note": "Vinegar is sharper, so use half and taste."
+    },
+    {
+      "id": "caster-sugar",
+      "name": "Caster sugar",
+      "amount": "100 g",
+      "use": "100 g granulated sugar.",
+      "note": "Granulated sugar gives a slightly coarser crumb in fine cakes."
+    },
+    {
+      "id": "brown-sugar",
+      "name": "Soft brown sugar",
+      "amount": "200 g",
+      "use": "200 g caster sugar mixed with 1 tbsp golden syrup or treacle.",
+      "note": "The colour and flavour will be a little lighter."
+    },
+    {
+      "id": "honey",
+      "name": "Honey",
+      "amount": "1 tbsp",
+      "use": "1 tbsp golden syrup or maple syrup.",
+      "note": "Use syrup to make a recipe vegan."
+    },
+    {
+      "id": "egg-in-baking",
+      "name": "One egg, in baking",
+      "amount": "1 egg",
+      "use": "1 tbsp ground flaxseed stirred into 3 tbsp water, left for 5 minutes.",
+      "note": "Works in cookies and loaf cakes that use one or two eggs, not in recipes that depend on eggs to rise."
+    },
+    {
+      "id": "double-cream",
+      "name": "Double cream, in soups and sauces",
+      "amount": "50 ml",
+      "use": "50 g plain yogurt stirred in off the heat.",
+      "note": "Do not boil after adding yogurt or it will split."
+    },
+    {
+      "id": "fresh-chilli",
+      "name": "Fresh chilli",
+      "amount": "1 chilli",
+      "use": "Half a teaspoon of chilli flakes.",
+      "note": "Start with less: flakes vary a lot in heat."
+    },
+    {
+      "id": "soy-sauce",
+      "name": "Soy sauce",
+      "amount": "1 tbsp",
+      "use": "1 tbsp tamari.",
+      "note": "Tamari is usually made without wheat. Check the label if cooking gluten-free."
+    },
+    {
+      "id": "chicken-stock",
+      "name": "Chicken stock",
+      "amount": "500 ml",
+      "use": "500 ml vegetable stock.",
+      "note": "Makes a dish vegetarian if nothing else in it is meat."
+    }
+  ]
+}
