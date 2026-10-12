@@ -19,7 +19,7 @@
     "units": 17,
     "visuals": {
       "badges": 22,
-      "icons": 28
+      "icons": 34
     }
   },
   "data_files": [
@@ -998,6 +998,42 @@
       "path": "visuals/icons/diets/vegetarian.svg",
       "kind": "icons/diets",
       "name": "vegetarian",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/equipment/frying-pan.svg",
+      "kind": "icons/equipment",
+      "name": "frying-pan",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/equipment/hob.svg",
+      "kind": "icons/equipment",
+      "name": "hob",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/equipment/large-pot.svg",
+      "kind": "icons/equipment",
+      "name": "large-pot",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/equipment/oven.svg",
+      "kind": "icons/equipment",
+      "name": "oven",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/equipment/saucepan.svg",
+      "kind": "icons/equipment",
+      "name": "saucepan",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/equipment/wok.svg",
+      "kind": "icons/equipment",
+      "name": "wok",
       "view_box": "0 0 24 24"
     }
   ]

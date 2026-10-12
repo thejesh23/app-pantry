@@ -157,6 +157,12 @@
       "ids": [
         "diets.json:diets[].id"
       ]
+    },
+    {
+      "files": "visuals/icons/equipment/*.svg",
+      "ids": [
+        "equipment.json:equipment[].id"
+      ]
     }
   ],
   "one_each": [
