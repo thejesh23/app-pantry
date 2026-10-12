@@ -20,7 +20,7 @@
     "visuals": {
       "badges": 22,
       "icons": 54,
-      "illustrations": 1
+      "illustrations": 2
     }
   },
   "data_files": [
@@ -1161,6 +1161,12 @@
       "path": "visuals/illustrations/empty-cookbook.svg",
       "kind": "illustrations",
       "name": "empty-cookbook",
+      "view_box": "0 0 240 180"
+    },
+    {
+      "path": "visuals/illustrations/empty-shopping-list.svg",
+      "kind": "illustrations",
+      "name": "empty-shopping-list",
       "view_box": "0 0 240 180"
     }
   ]

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" role="img" aria-label="An empty shopping basket">
+  <title>Nothing on the shopping list</title>
+  <ellipse cx="120" cy="92" rx="98" ry="64" fill="#EBFBEE"/>
+  <ellipse cx="120" cy="156" rx="60" ry="6" fill="#B2F2BB"/>
+  <path d="M92 78l20-34M148 78l-20-34" fill="none" stroke="#2F9E44" stroke-width="6" stroke-linecap="round"/>
+  <path d="M66 78h108l-12 62a8 8 0 0 1-8 6H86a8 8 0 0 1-8-6z" fill="#51CF66"/>
+  <rect x="60" y="72" width="120" height="14" rx="7" fill="#2F9E44"/>
+  <path d="M100 100v30M120 100v30M140 100v30" fill="none" stroke="#EBFBEE" stroke-width="6" stroke-linecap="round"/>
+  <path d="M194 48v12M188 54h12M44 62v10M39 67h10" fill="none" stroke="#FAB005" stroke-width="3" stroke-linecap="round"/>
+</svg>
