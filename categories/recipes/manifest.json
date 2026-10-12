@@ -19,7 +19,7 @@
     "units": 17,
     "visuals": {
       "badges": 22,
-      "icons": 34
+      "icons": 40
     }
   },
   "data_files": [
@@ -1001,9 +1001,33 @@
       "view_box": "0 0 24 24"
     },
     {
+      "path": "visuals/icons/equipment/baking-tray.svg",
+      "kind": "icons/equipment",
+      "name": "baking-tray",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/equipment/blender.svg",
+      "kind": "icons/equipment",
+      "name": "blender",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/equipment/colander.svg",
+      "kind": "icons/equipment",
+      "name": "colander",
+      "view_box": "0 0 24 24"
+    },
+    {
       "path": "visuals/icons/equipment/frying-pan.svg",
       "kind": "icons/equipment",
       "name": "frying-pan",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/equipment/grater.svg",
+      "kind": "icons/equipment",
+      "name": "grater",
       "view_box": "0 0 24 24"
     },
     {
@@ -1019,6 +1043,12 @@
       "view_box": "0 0 24 24"
     },
     {
+      "path": "visuals/icons/equipment/mixing-bowl.svg",
+      "kind": "icons/equipment",
+      "name": "mixing-bowl",
+      "view_box": "0 0 24 24"
+    },
+    {
       "path": "visuals/icons/equipment/oven.svg",
       "kind": "icons/equipment",
       "name": "oven",
@@ -1028,6 +1058,12 @@
       "path": "visuals/icons/equipment/saucepan.svg",
       "kind": "icons/equipment",
       "name": "saucepan",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/equipment/whisk.svg",
+      "kind": "icons/equipment",
+      "name": "whisk",
       "view_box": "0 0 24 24"
     },
     {
