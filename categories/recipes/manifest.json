@@ -19,7 +19,7 @@
     "units": 17,
     "visuals": {
       "badges": 22,
-      "icons": 40
+      "icons": 47
     }
   },
   "data_files": [
@@ -1070,6 +1070,48 @@
       "path": "visuals/icons/equipment/wok.svg",
       "kind": "icons/equipment",
       "name": "wok",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/ui/chef-hat.svg",
+      "kind": "icons/ui",
+      "name": "chef-hat",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/ui/clock.svg",
+      "kind": "icons/ui",
+      "name": "clock",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/ui/convert.svg",
+      "kind": "icons/ui",
+      "name": "convert",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/ui/scale.svg",
+      "kind": "icons/ui",
+      "name": "scale",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/ui/servings.svg",
+      "kind": "icons/ui",
+      "name": "servings",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/ui/temperature.svg",
+      "kind": "icons/ui",
+      "name": "temperature",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/ui/timer.svg",
+      "kind": "icons/ui",
+      "name": "timer",
       "view_box": "0 0 24 24"
     }
   ]
