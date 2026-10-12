@@ -139,6 +139,20 @@
       "ids": [
         "achievements.json:achievements[].id"
       ]
+    },
+    {
+      "files": "visuals/icons/aisles/*.svg",
+      "ids": [
+        "aisles.json:aisles[].id"
+      ]
+    }
+  ],
+  "one_each": [
+    {
+      "ids": [
+        "aisles.json:aisles[].id"
+      ],
+      "file": "visuals/icons/aisles/{id}.svg"
     }
   ]
 }

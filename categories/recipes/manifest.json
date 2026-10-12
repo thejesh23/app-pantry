@@ -18,7 +18,8 @@
     "substitutions": 12,
     "units": 17,
     "visuals": {
-      "badges": 22
+      "badges": 22,
+      "icons": 12
     }
   },
   "data_files": [
@@ -830,6 +831,78 @@
       "kind": "badges",
       "name": "weeks-planned-10",
       "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/icons/aisles/bakery.svg",
+      "kind": "icons/aisles",
+      "name": "bakery",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/aisles/baking.svg",
+      "kind": "icons/aisles",
+      "name": "baking",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/aisles/dairy-eggs.svg",
+      "kind": "icons/aisles",
+      "name": "dairy-eggs",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/aisles/drinks.svg",
+      "kind": "icons/aisles",
+      "name": "drinks",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/aisles/fish-seafood.svg",
+      "kind": "icons/aisles",
+      "name": "fish-seafood",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/aisles/frozen.svg",
+      "kind": "icons/aisles",
+      "name": "frozen",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/aisles/meat-poultry.svg",
+      "kind": "icons/aisles",
+      "name": "meat-poultry",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/aisles/oils-condiments.svg",
+      "kind": "icons/aisles",
+      "name": "oils-condiments",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/aisles/pantry.svg",
+      "kind": "icons/aisles",
+      "name": "pantry",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/aisles/produce.svg",
+      "kind": "icons/aisles",
+      "name": "produce",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/aisles/spices.svg",
+      "kind": "icons/aisles",
+      "name": "spices",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/aisles/tins-jars.svg",
+      "kind": "icons/aisles",
+      "name": "tins-jars",
+      "view_box": "0 0 24 24"
     }
   ]
 }
