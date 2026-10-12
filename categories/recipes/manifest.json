@@ -20,7 +20,7 @@
     "visuals": {
       "badges": 22,
       "icons": 54,
-      "illustrations": 4
+      "illustrations": 5
     }
   },
   "data_files": [
@@ -1173,6 +1173,12 @@
       "path": "visuals/illustrations/empty-meal-plan.svg",
       "kind": "illustrations",
       "name": "empty-meal-plan",
+      "view_box": "0 0 240 180"
+    },
+    {
+      "path": "visuals/illustrations/empty-pantry.svg",
+      "kind": "illustrations",
+      "name": "empty-pantry",
       "view_box": "0 0 240 180"
     },
     {

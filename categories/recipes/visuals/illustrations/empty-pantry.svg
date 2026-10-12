@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" role="img" aria-label="Kitchen shelves with a couple of jars on them">
+  <title>Your pantry is empty</title>
+  <ellipse cx="120" cy="92" rx="98" ry="64" fill="#F3F0FF"/>
+  <ellipse cx="120" cy="156" rx="64" ry="6" fill="#D0BFFF"/>
+  <rect x="56" y="34" width="128" height="114" rx="10" fill="#FFFFFF" stroke="#B197FC" stroke-width="3"/>
+  <path d="M56 72h128M56 110h128" fill="none" stroke="#B197FC" stroke-width="3"/>
+  <rect x="70" y="46" width="20" height="26" rx="4" fill="#E5DBFF"/>
+  <rect x="72" y="42" width="16" height="6" rx="2" fill="#9775FA"/>
+  <rect x="150" y="84" width="20" height="26" rx="4" fill="#E5DBFF"/>
+  <rect x="152" y="80" width="16" height="6" rx="2" fill="#9775FA"/>
+  <rect x="96" y="124" width="26" height="24" rx="4" fill="#E5DBFF"/>
+  <path d="M132 60h36M70 98h44M134 136h34" fill="none" stroke="#DEE2E6" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 8"/>
+</svg>
