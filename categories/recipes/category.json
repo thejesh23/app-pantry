@@ -145,6 +145,12 @@
       "ids": [
         "aisles.json:aisles[].id"
       ]
+    },
+    {
+      "files": "visuals/icons/courses/*.svg",
+      "ids": [
+        "courses.json:courses[].id"
+      ]
     }
   ],
   "one_each": [
@@ -153,6 +159,12 @@
         "aisles.json:aisles[].id"
       ],
       "file": "visuals/icons/aisles/{id}.svg"
+    },
+    {
+      "ids": [
+        "courses.json:courses[].id"
+      ],
+      "file": "visuals/icons/courses/{id}.svg"
     }
   ]
 }

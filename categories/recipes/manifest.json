@@ -19,7 +19,7 @@
     "units": 17,
     "visuals": {
       "badges": 22,
-      "icons": 12
+      "icons": 21
     }
   },
   "data_files": [
@@ -902,6 +902,60 @@
       "path": "visuals/icons/aisles/tins-jars.svg",
       "kind": "icons/aisles",
       "name": "tins-jars",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/courses/baking.svg",
+      "kind": "icons/courses",
+      "name": "baking",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/courses/breakfast.svg",
+      "kind": "icons/courses",
+      "name": "breakfast",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/courses/dessert.svg",
+      "kind": "icons/courses",
+      "name": "dessert",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/courses/drink.svg",
+      "kind": "icons/courses",
+      "name": "drink",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/courses/main.svg",
+      "kind": "icons/courses",
+      "name": "main",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/courses/salad.svg",
+      "kind": "icons/courses",
+      "name": "salad",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/courses/side.svg",
+      "kind": "icons/courses",
+      "name": "side",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/courses/snack.svg",
+      "kind": "icons/courses",
+      "name": "snack",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/courses/soup.svg",
+      "kind": "icons/courses",
+      "name": "soup",
       "view_box": "0 0 24 24"
     }
   ]
