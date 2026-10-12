@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-label="App icon: plate with a fork and knife">
+  <title>App icon: plate</title>
+  <defs>
+    <linearGradient id="bg-plate" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8CE99A"/>
+      <stop offset="1" stop-color="#2B8A3E"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#bg-plate)"/>
+  <circle cx="512" cy="512" r="230" fill="#FFFFFF"/>
+  <circle cx="512" cy="512" r="140" fill="none" stroke="#B2F2BB" stroke-width="28"/>
+  <path d="M190 300v130a50 50 0 0 0 100 0V300M240 300v424" fill="none" stroke="#FFFFFF" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M800 300c-50 40-70 130-70 220h70zM800 300v424" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
