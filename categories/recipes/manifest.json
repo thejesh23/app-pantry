@@ -19,7 +19,7 @@
     "units": 17,
     "visuals": {
       "badges": 22,
-      "icons": 21
+      "icons": 28
     }
   },
   "data_files": [
@@ -956,6 +956,48 @@
       "path": "visuals/icons/courses/soup.svg",
       "kind": "icons/courses",
       "name": "soup",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/diets/dairy-free.svg",
+      "kind": "icons/diets",
+      "name": "dairy-free",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/diets/egg-free.svg",
+      "kind": "icons/diets",
+      "name": "egg-free",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/diets/gluten-free.svg",
+      "kind": "icons/diets",
+      "name": "gluten-free",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/diets/nut-free.svg",
+      "kind": "icons/diets",
+      "name": "nut-free",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/diets/pescatarian.svg",
+      "kind": "icons/diets",
+      "name": "pescatarian",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/diets/vegan.svg",
+      "kind": "icons/diets",
+      "name": "vegan",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/diets/vegetarian.svg",
+      "kind": "icons/diets",
+      "name": "vegetarian",
       "view_box": "0 0 24 24"
     }
   ]

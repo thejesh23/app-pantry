@@ -151,6 +151,12 @@
       "ids": [
         "courses.json:courses[].id"
       ]
+    },
+    {
+      "files": "visuals/icons/diets/*.svg",
+      "ids": [
+        "diets.json:diets[].id"
+      ]
     }
   ],
   "one_each": [
@@ -165,6 +171,12 @@
         "courses.json:courses[].id"
       ],
       "file": "visuals/icons/courses/{id}.svg"
+    },
+    {
+      "ids": [
+        "diets.json:diets[].id"
+      ],
+      "file": "visuals/icons/diets/{id}.svg"
     }
   ]
 }
