@@ -18,7 +18,7 @@
     "substitutions": 12,
     "units": 17,
     "visuals": {
-      "app-icon": 2,
+      "app-icon": 3,
       "badges": 22,
       "icons": 54,
       "illustrations": 5
@@ -702,6 +702,12 @@
     }
   ],
   "visuals": [
+    {
+      "path": "visuals/app-icon/chef-hat.svg",
+      "kind": "app-icon",
+      "name": "chef-hat",
+      "view_box": "0 0 1024 1024"
+    },
     {
       "path": "visuals/app-icon/plate.svg",
       "kind": "app-icon",
