@@ -19,7 +19,8 @@
     "units": 17,
     "visuals": {
       "badges": 22,
-      "icons": 54
+      "icons": 54,
+      "illustrations": 1
     }
   },
   "data_files": [
@@ -1155,6 +1156,12 @@
       "kind": "icons/ui",
       "name": "timer",
       "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/illustrations/empty-cookbook.svg",
+      "kind": "illustrations",
+      "name": "empty-cookbook",
+      "view_box": "0 0 240 180"
     }
   ]
 }

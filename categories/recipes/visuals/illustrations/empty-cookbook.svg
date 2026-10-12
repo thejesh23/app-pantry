@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" role="img" aria-label="An open cookbook with blank pages">
+  <title>No recipes saved yet</title>
+  <ellipse cx="120" cy="92" rx="98" ry="64" fill="#FFF4E6"/>
+  <ellipse cx="120" cy="156" rx="66" ry="6" fill="#FFD8A8"/>
+  <path d="M120 54c-16-10-38-12-58-8v84c20-4 42-2 58 8z" fill="#FFFFFF" stroke="#FFA94D" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M120 54c16-10 38-12 58-8v84c-20-4-42-2-58 8z" fill="#FFFFFF" stroke="#FFA94D" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M74 70c12-2 24-1 34 3M74 86c12-2 24-1 34 3M74 102c12-2 24-1 34 3M132 73c10-4 22-5 34-3M132 89c10-4 22-5 34-3" fill="none" stroke="#DEE2E6" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="176" cy="140" r="20" fill="#E8590C"/>
+  <path d="M176 130v20M166 140h20" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+</svg>
