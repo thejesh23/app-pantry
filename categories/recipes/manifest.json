@@ -20,7 +20,7 @@
     "visuals": {
       "badges": 22,
       "icons": 54,
-      "illustrations": 3
+      "illustrations": 4
     }
   },
   "data_files": [
@@ -1156,6 +1156,12 @@
       "kind": "icons/ui",
       "name": "timer",
       "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/illustrations/cooked-it.svg",
+      "kind": "illustrations",
+      "name": "cooked-it",
+      "view_box": "0 0 240 180"
     },
     {
       "path": "visuals/illustrations/empty-cookbook.svg",

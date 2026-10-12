@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" role="img" aria-label="A steaming pot with sparkles around it">
+  <title>You cooked it</title>
+  <ellipse cx="120" cy="92" rx="98" ry="64" fill="#FFF4E6"/>
+  <ellipse cx="120" cy="156" rx="60" ry="6" fill="#FFD8A8"/>
+  <path d="M100 52c0-8 8-8 8-16M120 56c0-8 8-8 8-16M140 52c0-8 8-8 8-16" fill="none" stroke="#ADB5BD" stroke-width="4" stroke-linecap="round"/>
+  <rect x="62" y="76" width="116" height="12" rx="6" fill="#D9480F"/>
+  <path d="M70 88h100v40a18 18 0 0 1-18 18H88a18 18 0 0 1-18-18z" fill="#F76707"/>
+  <rect x="48" y="96" width="24" height="10" rx="5" fill="#D9480F"/>
+  <rect x="168" y="96" width="24" height="10" rx="5" fill="#D9480F"/>
+  <path d="M40 50v12M34 56h12M200 60v12M194 66h12" fill="none" stroke="#FAB005" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="58" cy="32" r="4" fill="#FFD43B"/>
+  <circle cx="190" cy="36" r="4" fill="#FFD43B"/>
+</svg>
