@@ -19,7 +19,7 @@
     "units": 17,
     "visuals": {
       "badges": 22,
-      "icons": 47
+      "icons": 54
     }
   },
   "data_files": [
@@ -1091,6 +1091,36 @@
       "view_box": "0 0 24 24"
     },
     {
+      "path": "visuals/icons/ui/cooked.svg",
+      "kind": "icons/ui",
+      "name": "cooked",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/ui/favourite.svg",
+      "kind": "icons/ui",
+      "name": "favourite",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/ui/meal-plan.svg",
+      "kind": "icons/ui",
+      "name": "meal-plan",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/ui/note.svg",
+      "kind": "icons/ui",
+      "name": "note",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/ui/pantry.svg",
+      "kind": "icons/ui",
+      "name": "pantry",
+      "view_box": "0 0 24 24"
+    },
+    {
       "path": "visuals/icons/ui/scale.svg",
       "kind": "icons/ui",
       "name": "scale",
@@ -1100,6 +1130,18 @@
       "path": "visuals/icons/ui/servings.svg",
       "kind": "icons/ui",
       "name": "servings",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/ui/share.svg",
+      "kind": "icons/ui",
+      "name": "share",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/ui/shopping-list.svg",
+      "kind": "icons/ui",
+      "name": "shopping-list",
       "view_box": "0 0 24 24"
     },
     {
