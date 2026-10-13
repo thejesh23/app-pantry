@@ -701,6 +701,907 @@
       }
     }
   ],
+  "recipes": [
+    {
+      "id": "apple-crumble",
+      "name": "Apple crumble",
+      "course": "dessert",
+      "cuisine": "british",
+      "servings": 6,
+      "difficulty": "easy",
+      "diets": [
+        "vegetarian",
+        "pescatarian",
+        "egg-free",
+        "nut-free"
+      ],
+      "allergens": [
+        "gluten",
+        "milk"
+      ],
+      "total_minutes": 55,
+      "ingredients": 7
+    },
+    {
+      "id": "avocado-toast-with-egg",
+      "name": "Avocado toast with egg",
+      "course": "breakfast",
+      "cuisine": "international",
+      "servings": 2,
+      "difficulty": "easy",
+      "diets": [
+        "vegetarian",
+        "pescatarian",
+        "dairy-free",
+        "nut-free"
+      ],
+      "allergens": [
+        "gluten",
+        "eggs"
+      ],
+      "total_minutes": 10,
+      "ingredients": 8
+    },
+    {
+      "id": "baked-salmon",
+      "name": "Baked salmon with lemon",
+      "course": "main",
+      "cuisine": "mediterranean",
+      "servings": 4,
+      "difficulty": "easy",
+      "diets": [
+        "pescatarian",
+        "gluten-free",
+        "dairy-free",
+        "egg-free",
+        "nut-free"
+      ],
+      "allergens": [
+        "fish"
+      ],
+      "total_minutes": 20,
+      "ingredients": 7
+    },
+    {
+      "id": "banana-bread",
+      "name": "Banana bread",
+      "course": "baking",
+      "cuisine": "american",
+      "servings": 10,
+      "difficulty": "easy",
+      "diets": [
+        "vegetarian",
+        "pescatarian"
+      ],
+      "allergens": [
+        "gluten",
+        "eggs",
+        "milk",
+        "tree-nuts"
+      ],
+      "total_minutes": 70,
+      "ingredients": 9
+    },
+    {
+      "id": "banana-pancakes",
+      "name": "Banana pancakes",
+      "course": "breakfast",
+      "cuisine": "american",
+      "servings": 4,
+      "difficulty": "easy",
+      "diets": [
+        "vegetarian",
+        "pescatarian",
+        "nut-free"
+      ],
+      "allergens": [
+        "gluten",
+        "eggs",
+        "milk"
+      ],
+      "total_minutes": 25,
+      "ingredients": 8
+    },
+    {
+      "id": "beef-tacos",
+      "name": "Beef tacos",
+      "course": "main",
+      "cuisine": "mexican",
+      "servings": 4,
+      "difficulty": "easy",
+      "diets": [
+        "gluten-free",
+        "egg-free",
+        "nut-free"
+      ],
+      "allergens": [
+        "milk"
+      ],
+      "total_minutes": 35,
+      "ingredients": 15
+    },
+    {
+      "id": "chicken-curry",
+      "name": "Chicken curry",
+      "course": "main",
+      "cuisine": "indian",
+      "servings": 4,
+      "difficulty": "easy",
+      "diets": [
+        "gluten-free",
+        "dairy-free",
+        "egg-free",
+        "nut-free"
+      ],
+      "allergens": [
+        "celery",
+        "mustard"
+      ],
+      "total_minutes": 50,
+      "ingredients": 10
+    },
+    {
+      "id": "chicken-noodle-soup",
+      "name": "Chicken noodle soup",
+      "course": "soup",
+      "cuisine": "american",
+      "servings": 4,
+      "difficulty": "easy",
+      "diets": [
+        "dairy-free",
+        "nut-free"
+      ],
+      "allergens": [
+        "gluten",
+        "eggs",
+        "celery"
+      ],
+      "total_minutes": 35,
+      "ingredients": 11
+    },
+    {
+      "id": "chicken-stir-fry",
+      "name": "Chicken stir-fry",
+      "course": "main",
+      "cuisine": "chinese",
+      "servings": 4,
+      "difficulty": "easy",
+      "diets": [
+        "dairy-free",
+        "egg-free",
+        "nut-free"
+      ],
+      "allergens": [
+        "gluten",
+        "soy",
+        "sesame"
+      ],
+      "total_minutes": 27,
+      "ingredients": 10
+    },
+    {
+      "id": "chicken-tray-bake",
+      "name": "Chicken and vegetable tray bake",
+      "course": "main",
+      "cuisine": "mediterranean",
+      "servings": 4,
+      "difficulty": "easy",
+      "diets": [
+        "gluten-free",
+        "dairy-free",
+        "egg-free",
+        "nut-free"
+      ],
+      "allergens": [],
+      "total_minutes": 60,
+      "ingredients": 11
+    },
+    {
+      "id": "chickpea-salad",
+      "name": "Chickpea salad",
+      "course": "salad",
+      "cuisine": "middle-eastern",
+      "servings": 4,
+      "difficulty": "easy",
+      "diets": [
+        "vegetarian",
+        "vegan",
+        "pescatarian",
+        "gluten-free",
+        "dairy-free",
+        "egg-free",
+        "nut-free"
+      ],
+      "allergens": [],
+      "total_minutes": 10,
+      "ingredients": 10
+    },
+    {
+      "id": "chickpea-spinach-curry",
+      "name": "Chickpea and spinach curry",
+      "course": "main",
+      "cuisine": "indian",
+      "servings": 4,
+      "difficulty": "easy",
+      "diets": [
+        "vegetarian",
+        "vegan",
+        "pescatarian",
+        "gluten-free",
+        "dairy-free",
+        "egg-free",
+        "nut-free"
+      ],
+      "allergens": [
+        "celery",
+        "mustard"
+      ],
+      "total_minutes": 35,
+      "ingredients": 12
+    },
+    {
+      "id": "chilli-con-carne",
+      "name": "Chilli con carne",
+      "course": "main",
+      "cuisine": "mexican",
+      "servings": 4,
+      "difficulty": "easy",
+      "diets": [
+        "gluten-free",
+        "dairy-free",
+        "egg-free",
+        "nut-free"
+      ],
+      "allergens": [
+        "celery"
+      ],
+      "total_minutes": 65,
+      "ingredients": 14
+    },
+    {
+      "id": "chocolate-chip-cookies",
+      "name": "Chocolate chip cookies",
+      "course": "baking",
+      "cuisine": "american",
+      "servings": 16,
+      "difficulty": "easy",
+      "diets": [
+        "vegetarian",
+        "pescatarian",
+        "nut-free"
+      ],
+      "allergens": [
+        "gluten",
+        "eggs",
+        "soy",
+        "milk"
+      ],
+      "total_minutes": 27,
+      "ingredients": 9
+    },
+    {
+      "id": "egg-fried-rice",
+      "name": "Egg fried rice",
+      "course": "main",
+      "cuisine": "chinese",
+      "servings": 4,
+      "difficulty": "easy",
+      "diets": [
+        "vegetarian",
+        "pescatarian",
+        "dairy-free",
+        "nut-free"
+      ],
+      "allergens": [
+        "gluten",
+        "eggs",
+        "soy",
+        "sesame"
+      ],
+      "total_minutes": 20,
+      "ingredients": 9
+    },
+    {
+      "id": "flapjacks",
+      "name": "Flapjacks",
+      "course": "baking",
+      "cuisine": "british",
+      "servings": 12,
+      "difficulty": "easy",
+      "diets": [
+        "vegetarian",
+        "pescatarian",
+        "egg-free",
+        "nut-free"
+      ],
+      "allergens": [
+        "gluten",
+        "milk"
+      ],
+      "total_minutes": 35,
+      "ingredients": 5
+    },
+    {
+      "id": "french-toast",
+      "name": "French toast",
+      "course": "breakfast",
+      "cuisine": "french",
+      "servings": 2,
+      "difficulty": "easy",
+      "diets": [
+        "vegetarian",
+        "pescatarian",
+        "nut-free"
+      ],
+      "allergens": [
+        "gluten",
+        "eggs",
+        "milk"
+      ],
+      "total_minutes": 15,
+      "ingredients": 7
+    },
+    {
+      "id": "fruit-smoothie",
+      "name": "Berry and banana smoothie",
+      "course": "drink",
+      "cuisine": "international",
+      "servings": 2,
+      "difficulty": "easy",
+      "diets": [
+        "vegetarian",
+        "pescatarian",
+        "gluten-free",
+        "egg-free",
+        "nut-free"
+      ],
+      "allergens": [
+        "milk"
+      ],
+      "total_minutes": 5,
+      "ingredients": 5
+    },
+    {
+      "id": "garlic-green-beans",
+      "name": "Garlic green beans",
+      "course": "side",
+      "cuisine": "french",
+      "servings": 4,
+      "difficulty": "easy",
+      "diets": [
+        "vegetarian",
+        "vegan",
+        "pescatarian",
+        "gluten-free",
+        "dairy-free",
+        "egg-free",
+        "nut-free"
+      ],
+      "allergens": [],
+      "total_minutes": 13,
+      "ingredients": 6
+    },
+    {
+      "id": "greek-salad",
+      "name": "Greek salad",
+      "course": "salad",
+      "cuisine": "mediterranean",
+      "servings": 4,
+      "difficulty": "easy",
+      "diets": [
+        "vegetarian",
+        "pescatarian",
+        "gluten-free",
+        "egg-free",
+        "nut-free"
+      ],
+      "allergens": [
+        "milk",
+        "sulphites"
+      ],
+      "total_minutes": 15,
+      "ingredients": 10
+    },
+    {
+      "id": "guacamole",
+      "name": "Guacamole",
+      "course": "snack",
+      "cuisine": "mexican",
+      "servings": 4,
+      "difficulty": "easy",
+      "diets": [
+        "vegetarian",
+        "vegan",
+        "pescatarian",
+        "gluten-free",
+        "dairy-free",
+        "egg-free",
+        "nut-free"
+      ],
+      "allergens": [],
+      "total_minutes": 10,
+      "ingredients": 7
+    },
+    {
+      "id": "hummus",
+      "name": "Hummus",
+      "course": "snack",
+      "cuisine": "middle-eastern",
+      "servings": 6,
+      "difficulty": "easy",
+      "diets": [
+        "vegetarian",
+        "vegan",
+        "pescatarian",
+        "gluten-free",
+        "dairy-free",
+        "egg-free",
+        "nut-free"
+      ],
+      "allergens": [
+        "sesame"
+      ],
+      "total_minutes": 10,
+      "ingredients": 7
+    },
+    {
+      "id": "lentil-dal",
+      "name": "Lentil dal",
+      "course": "main",
+      "cuisine": "indian",
+      "servings": 4,
+      "difficulty": "easy",
+      "diets": [
+        "vegetarian",
+        "vegan",
+        "pescatarian",
+        "gluten-free",
+        "dairy-free",
+        "egg-free",
+        "nut-free"
+      ],
+      "allergens": [],
+      "total_minutes": 40,
+      "ingredients": 12
+    },
+    {
+      "id": "lentil-soup",
+      "name": "Red lentil soup",
+      "course": "soup",
+      "cuisine": "middle-eastern",
+      "servings": 4,
+      "difficulty": "easy",
+      "diets": [
+        "vegetarian",
+        "vegan",
+        "pescatarian",
+        "gluten-free",
+        "dairy-free",
+        "egg-free",
+        "nut-free"
+      ],
+      "allergens": [
+        "celery"
+      ],
+      "total_minutes": 40,
+      "ingredients": 11
+    },
+    {
+      "id": "macaroni-cheese",
+      "name": "Macaroni cheese",
+      "course": "main",
+      "cuisine": "british",
+      "servings": 4,
+      "difficulty": "medium",
+      "diets": [
+        "vegetarian",
+        "pescatarian",
+        "egg-free",
+        "nut-free"
+      ],
+      "allergens": [
+        "gluten",
+        "milk",
+        "mustard"
+      ],
+      "total_minutes": 40,
+      "ingredients": 8
+    },
+    {
+      "id": "mashed-potato",
+      "name": "Mashed potato",
+      "course": "side",
+      "cuisine": "british",
+      "servings": 4,
+      "difficulty": "easy",
+      "diets": [
+        "vegetarian",
+        "pescatarian",
+        "gluten-free",
+        "egg-free",
+        "nut-free"
+      ],
+      "allergens": [
+        "milk"
+      ],
+      "total_minutes": 30,
+      "ingredients": 5
+    },
+    {
+      "id": "mushroom-risotto",
+      "name": "Mushroom risotto",
+      "course": "main",
+      "cuisine": "italian",
+      "servings": 4,
+      "difficulty": "medium",
+      "diets": [
+        "vegetarian",
+        "pescatarian",
+        "gluten-free",
+        "egg-free",
+        "nut-free"
+      ],
+      "allergens": [
+        "milk",
+        "celery"
+      ],
+      "total_minutes": 45,
+      "ingredients": 11
+    },
+    {
+      "id": "overnight-oats",
+      "name": "Overnight oats",
+      "course": "breakfast",
+      "cuisine": "international",
+      "servings": 2,
+      "difficulty": "easy",
+      "diets": [
+        "vegetarian",
+        "pescatarian",
+        "egg-free",
+        "nut-free"
+      ],
+      "allergens": [
+        "gluten",
+        "milk"
+      ],
+      "total_minutes": 5,
+      "ingredients": 6
+    },
+    {
+      "id": "porridge-with-berries",
+      "name": "Porridge with berries",
+      "course": "breakfast",
+      "cuisine": "british",
+      "servings": 2,
+      "difficulty": "easy",
+      "diets": [
+        "vegetarian",
+        "pescatarian",
+        "egg-free",
+        "nut-free"
+      ],
+      "allergens": [
+        "gluten",
+        "milk"
+      ],
+      "total_minutes": 10,
+      "ingredients": 5
+    },
+    {
+      "id": "roast-potatoes",
+      "name": "Roast potatoes",
+      "course": "side",
+      "cuisine": "british",
+      "servings": 4,
+      "difficulty": "medium",
+      "diets": [
+        "vegetarian",
+        "vegan",
+        "pescatarian",
+        "gluten-free",
+        "dairy-free",
+        "egg-free",
+        "nut-free"
+      ],
+      "allergens": [],
+      "total_minutes": 70,
+      "ingredients": 3
+    },
+    {
+      "id": "roasted-vegetable-couscous",
+      "name": "Roasted vegetable couscous",
+      "course": "salad",
+      "cuisine": "mediterranean",
+      "servings": 4,
+      "difficulty": "easy",
+      "diets": [
+        "vegetarian",
+        "pescatarian",
+        "egg-free",
+        "nut-free"
+      ],
+      "allergens": [
+        "gluten",
+        "milk",
+        "celery"
+      ],
+      "total_minutes": 45,
+      "ingredients": 11
+    },
+    {
+      "id": "roasted-vegetables",
+      "name": "Roasted vegetables",
+      "course": "side",
+      "cuisine": "mediterranean",
+      "servings": 4,
+      "difficulty": "easy",
+      "diets": [
+        "vegetarian",
+        "vegan",
+        "pescatarian",
+        "gluten-free",
+        "dairy-free",
+        "egg-free",
+        "nut-free"
+      ],
+      "allergens": [],
+      "total_minutes": 45,
+      "ingredients": 9
+    },
+    {
+      "id": "scrambled-eggs-on-toast",
+      "name": "Scrambled eggs on toast",
+      "course": "breakfast",
+      "cuisine": "british",
+      "servings": 2,
+      "difficulty": "easy",
+      "diets": [
+        "vegetarian",
+        "pescatarian",
+        "nut-free"
+      ],
+      "allergens": [
+        "gluten",
+        "eggs",
+        "milk"
+      ],
+      "total_minutes": 8,
+      "ingredients": 6
+    },
+    {
+      "id": "shakshuka",
+      "name": "Shakshuka",
+      "course": "main",
+      "cuisine": "middle-eastern",
+      "servings": 4,
+      "difficulty": "easy",
+      "diets": [
+        "vegetarian",
+        "pescatarian",
+        "nut-free"
+      ],
+      "allergens": [
+        "gluten",
+        "eggs",
+        "milk"
+      ],
+      "total_minutes": 35,
+      "ingredients": 14
+    },
+    {
+      "id": "soda-bread",
+      "name": "Soda bread",
+      "course": "baking",
+      "cuisine": "british",
+      "servings": 8,
+      "difficulty": "easy",
+      "diets": [
+        "vegetarian",
+        "pescatarian",
+        "egg-free",
+        "nut-free"
+      ],
+      "allergens": [
+        "gluten",
+        "milk"
+      ],
+      "total_minutes": 45,
+      "ingredients": 5
+    },
+    {
+      "id": "spaghetti-bolognese",
+      "name": "Spaghetti bolognese",
+      "course": "main",
+      "cuisine": "italian",
+      "servings": 4,
+      "difficulty": "easy",
+      "diets": [
+        "egg-free",
+        "nut-free"
+      ],
+      "allergens": [
+        "gluten",
+        "milk",
+        "celery"
+      ],
+      "total_minutes": 65,
+      "ingredients": 13
+    },
+    {
+      "id": "steamed-rice",
+      "name": "Steamed rice",
+      "course": "side",
+      "cuisine": "international",
+      "servings": 4,
+      "difficulty": "easy",
+      "diets": [
+        "vegetarian",
+        "vegan",
+        "pescatarian",
+        "gluten-free",
+        "dairy-free",
+        "egg-free",
+        "nut-free"
+      ],
+      "allergens": [],
+      "total_minutes": 19,
+      "ingredients": 2
+    },
+    {
+      "id": "three-bean-chilli",
+      "name": "Three-bean chilli",
+      "course": "main",
+      "cuisine": "mexican",
+      "servings": 4,
+      "difficulty": "easy",
+      "diets": [
+        "vegetarian",
+        "vegan",
+        "pescatarian",
+        "gluten-free",
+        "dairy-free",
+        "egg-free",
+        "nut-free"
+      ],
+      "allergens": [],
+      "total_minutes": 45,
+      "ingredients": 16
+    },
+    {
+      "id": "tofu-vegetable-stir-fry",
+      "name": "Tofu and vegetable stir-fry",
+      "course": "main",
+      "cuisine": "chinese",
+      "servings": 4,
+      "difficulty": "easy",
+      "diets": [
+        "vegetarian",
+        "vegan",
+        "pescatarian",
+        "dairy-free",
+        "egg-free",
+        "nut-free"
+      ],
+      "allergens": [
+        "gluten",
+        "soy",
+        "sesame"
+      ],
+      "total_minutes": 30,
+      "ingredients": 10
+    },
+    {
+      "id": "tomato-basil-pasta",
+      "name": "Tomato and basil pasta",
+      "course": "main",
+      "cuisine": "italian",
+      "servings": 4,
+      "difficulty": "easy",
+      "diets": [
+        "vegetarian",
+        "pescatarian",
+        "egg-free",
+        "nut-free"
+      ],
+      "allergens": [
+        "gluten",
+        "milk"
+      ],
+      "total_minutes": 25,
+      "ingredients": 9
+    },
+    {
+      "id": "tomato-soup",
+      "name": "Tomato soup",
+      "course": "soup",
+      "cuisine": "international",
+      "servings": 4,
+      "difficulty": "easy",
+      "diets": [
+        "vegetarian",
+        "pescatarian",
+        "gluten-free",
+        "egg-free",
+        "nut-free"
+      ],
+      "allergens": [
+        "milk",
+        "celery"
+      ],
+      "total_minutes": 35,
+      "ingredients": 10
+    },
+    {
+      "id": "vegetable-omelette",
+      "name": "Vegetable omelette",
+      "course": "breakfast",
+      "cuisine": "french",
+      "servings": 1,
+      "difficulty": "easy",
+      "diets": [
+        "vegetarian",
+        "pescatarian",
+        "gluten-free",
+        "nut-free"
+      ],
+      "allergens": [
+        "eggs",
+        "milk"
+      ],
+      "total_minutes": 13,
+      "ingredients": 8
+    }
+  ],
+  "collections": [
+    {
+      "id": "baking-basics",
+      "name": "Baking basics",
+      "recipes": 5
+    },
+    {
+      "id": "batch-cooking",
+      "name": "Batch cooking",
+      "recipes": 6
+    },
+    {
+      "id": "first-recipes",
+      "name": "First recipes",
+      "recipes": 7
+    },
+    {
+      "id": "thirty-minute-dinners",
+      "name": "Thirty-minute dinners",
+      "recipes": 5
+    },
+    {
+      "id": "vegan-staples",
+      "name": "Vegan staples",
+      "recipes": 7
+    },
+    {
+      "id": "vegetarian-favourites",
+      "name": "Vegetarian favourites",
+      "recipes": 7
+    },
+    {
+      "id": "weekend-brunch",
+      "name": "Weekend brunch",
+      "recipes": 5
+    }
+  ],
+  "meal_plans": [
+    {
+      "id": "simple-week",
+      "name": "A simple week",
+      "days": 7
+    },
+    {
+      "id": "vegetarian-week",
+      "name": "A vegetarian week",
+      "days": 7
+    }
+  ],
   "visuals": [
     {
       "path": "visuals/app-icon/chef-hat.svg",
