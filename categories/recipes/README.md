@@ -1,8 +1,8 @@
 # Recipes
 
-Assets for cookbooks, meal planners and shopping-list apps: a set of tested-
-by-reading home recipes, the ingredient and unit data needed to scale them
-and build shopping lists, cooking reference tables, and matching artwork.
+Assets for cookbooks, meal planners and shopping-list apps: a set of home
+recipes, the ingredient and unit data needed to scale them and build shopping
+lists, cooking reference tables, and matching artwork.
 
 - [catalog/](catalog/) is a readable view of every recipe, collection and
   meal plan.
@@ -116,7 +116,7 @@ promise a `diet`.
 Icons are 24x24 and drawn with `currentColor`, so they take the colour of the
 surrounding text. There are no food photographs: see the caveats.
 
-## Recipes
+## How to
 
 **Show an ingredient line.** See "Showing an amount" in the
 [blueprint](BLUEPRINT.md). The [catalogue](catalog/) is built with the same
