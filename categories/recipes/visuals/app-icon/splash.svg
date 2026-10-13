@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1290 2796" role="img" aria-label="Splash screen: chef's hat on an orange background">
+  <title>Splash screen</title>
+  <defs>
+    <linearGradient id="bg-splash" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FF922B"/>
+      <stop offset="1" stop-color="#D9480F"/>
+    </linearGradient>
+  </defs>
+  <rect width="1290" height="2796" fill="url(#bg-splash)"/>
+  <path d="M525 1430a100 100 0 0 1 27-196 114 114 0 0 1 186 0 100 100 0 0 1 27 196v146H525z" fill="#FFFFFF"/>
+</svg>

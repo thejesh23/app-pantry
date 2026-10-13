@@ -18,7 +18,7 @@
     "substitutions": 12,
     "units": 17,
     "visuals": {
-      "app-icon": 3,
+      "app-icon": 4,
       "badges": 22,
       "icons": 54,
       "illustrations": 5
@@ -719,6 +719,12 @@
       "kind": "app-icon",
       "name": "pot",
       "view_box": "0 0 1024 1024"
+    },
+    {
+      "path": "visuals/app-icon/splash.svg",
+      "kind": "app-icon",
+      "name": "splash",
+      "view_box": "0 0 1290 2796"
     },
     {
       "path": "visuals/badges/bakes-10.svg",
