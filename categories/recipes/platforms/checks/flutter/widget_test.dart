@@ -21,6 +21,7 @@ void main() {
     expect(lines(pasta), containsAll(['400 g spaghetti', '3 cloves garlic, thinly sliced', '2 tins chopped tomatoes', '40 g parmesan, finely grated (optional)', 'salt, to taste']));
     expect(lines(pasta, servings: 2), containsAll(['200 g spaghetti', '1 tin chopped tomatoes', '1½ cloves garlic, thinly sliced']));
     expect(lines(recipe('chickpea-salad')), contains('½ cucumber, diced'));
+    expect(lines(recipe('chicken-tray-bake')), contains('600 g potatoes, in chunks'));
     expect([2, 0.25, 1.5, 0.3].map(amountText).toList(), ['2', '¼', '1½', '0.3']);
     expect(pasta['allergens'], ['gluten', 'milk']);
 

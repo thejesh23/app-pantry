@@ -48,7 +48,7 @@ String ingredientLine(Map<String, dynamic> data, Map<String, dynamic> recipe, Ma
     final amount = (item['amount'] as num) * (servings ?? recipe['servings'] as int) / (recipe['servings'] as int);
     final many = amount > 1;
     if (unit['kind'] != 'count') {
-      text = '${amountText(amount)} ${unit['symbol']} ${ingredient['name']}';
+      text = '${amountText(amount)} ${unit['symbol']} ${ingredient['plural']}'; // 600 g potatoes
     } else if ((unit['name'] as String).isEmpty) {
       text = '${amountText(amount)} ${many ? ingredient['plural'] : ingredient['name']}'; // a plain count: 2 onions
     } else {
