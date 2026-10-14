@@ -20,6 +20,18 @@
       "to": [
         "palette.json:colors[].id"
       ]
+    },
+    {
+      "from": "categories/*.json:categories[].group",
+      "to": [
+        "groups.json:groups[].id"
+      ]
+    },
+    {
+      "from": "categories/*.json:categories[].kind",
+      "to": [
+        "options.json:kinds[].id"
+      ]
     }
   ]
 }

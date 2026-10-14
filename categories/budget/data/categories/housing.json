@@ -1,0 +1,95 @@
+{
+  "categories": [
+    {
+      "id": "rent",
+      "name": "Rent",
+      "description": "Rent paid to a landlord or agency.",
+      "group": "housing",
+      "kind": "expense",
+      "icon": "key",
+      "keywords": [
+        "rent",
+        "landlord",
+        "tenancy",
+        "letting agent"
+      ]
+    },
+    {
+      "id": "mortgage",
+      "name": "Mortgage",
+      "description": "Repayments on a home loan.",
+      "group": "housing",
+      "kind": "expense",
+      "icon": "house",
+      "keywords": [
+        "mortgage",
+        "home loan"
+      ]
+    },
+    {
+      "id": "property-tax",
+      "name": "Property tax",
+      "description": "Local taxes on a home, such as council tax or rates.",
+      "group": "housing",
+      "kind": "expense",
+      "icon": "tax",
+      "keywords": [
+        "council tax",
+        "property tax",
+        "rates",
+        "municipal tax"
+      ]
+    },
+    {
+      "id": "home-repairs",
+      "name": "Repairs and maintenance",
+      "description": "Fixing and looking after the home.",
+      "group": "housing",
+      "kind": "expense",
+      "icon": "wrench",
+      "keywords": [
+        "plumber",
+        "electrician",
+        "repair",
+        "repairs",
+        "handyman",
+        "decorator",
+        "diy",
+        "hardware"
+      ]
+    },
+    {
+      "id": "furniture-appliances",
+      "name": "Furniture and appliances",
+      "description": "Furniture, white goods and other big things for the home.",
+      "group": "housing",
+      "kind": "expense",
+      "icon": "sofa",
+      "keywords": [
+        "furniture",
+        "sofa",
+        "mattress",
+        "fridge",
+        "washing machine",
+        "appliance",
+        "wardrobe"
+      ]
+    },
+    {
+      "id": "household-supplies",
+      "name": "Household supplies",
+      "description": "Cleaning products, light bulbs and other everyday things for the home.",
+      "group": "housing",
+      "kind": "expense",
+      "icon": "spray",
+      "keywords": [
+        "cleaning products",
+        "detergent",
+        "bin bags",
+        "light bulbs",
+        "batteries",
+        "toilet paper"
+      ]
+    }
+  ]
+}
