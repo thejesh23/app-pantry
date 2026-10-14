@@ -36,6 +36,8 @@ def collection_counts(category):
     data = category / "data"
     counts = {}
     for folder in sorted(p for p in data.iterdir() if p.is_dir()):
+        if not any(folder.glob("*.json")):
+            continue  # an empty folder is not a collection yet, and git does not keep it
         total = 0
         for path in sorted(folder.glob("*.json")):
             inner = load_json(path).get(folder.name)

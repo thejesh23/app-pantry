@@ -20,6 +20,8 @@ def build_bundle(category):
     for path in sorted(data.glob("*.json")):
         bundle[path.stem.replace("-", "_")] = load_json(path)
     for folder in sorted(p for p in data.iterdir() if p.is_dir()):
+        if not any(folder.glob("*.json")):
+            continue  # an empty folder is not a collection yet, and git does not keep it
         items = []
         for path in sorted(folder.glob("*.json")):
             content = load_json(path)
