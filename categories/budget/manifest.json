@@ -11,6 +11,12 @@
         "kinds": 3,
         "buckets": 3
       }
+    },
+    {
+      "path": "data/palette.json",
+      "collections": {
+        "colors": 12
+      }
     }
   ],
   "visuals": []
