@@ -47,7 +47,7 @@ export function ingredientLine(recipe: Recipe, item: RecipeLine, servings: numbe
   if (item.amount !== undefined && unit) {
     const amount = (item.amount * servings) / recipe.servings;
     const many = amount > 1;
-    if (unit.kind !== 'count') text = `${amountText(amount)} ${unit.symbol} ${ingredient.name}`;
+    if (unit.kind !== 'count') text = `${amountText(amount)} ${unit.symbol} ${ingredient.plural}`; // 600 g potatoes
     else if (unit.name === '') text = `${amountText(amount)} ${many ? ingredient.plural : ingredient.name}`; // a plain count: 2 onions
     else text = `${amountText(amount)} ${many ? unit.plural : unit.name} ${ingredient.name}`;
   }
