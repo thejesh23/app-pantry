@@ -22,14 +22,16 @@ The output lands in `build/<platform>/`, which git ignores.
 | [android.md](android.md) | `res/drawable/` vector drawables, `assets/` | [android/](../categories/fitness/platforms/android/), Kotlin models and a Compose muscle map | Built into an APK with Gradle; models and drawing tested off-device |
 | [hybrid.md](hybrid.md) | Flutter: `assets/` and a pubspec snippet. React Native: `data/`, `svg/`, `icons.json` | [flutter/](../categories/fitness/platforms/flutter/), [react-native/](../categories/fitness/platforms/react-native/) | Flutter: analysed and run in a widget test. React Native: **type-checked only**, not run |
 
-The table links to the fitness code. The habits category has the same set:
-[models, icon helpers, harnesses and a web example](../categories/habits/platforms/),
-checked the same way. Export it with `make export PLATFORM=ios CATEGORY=habits`.
+The table links to the fitness code. The other categories have the same set,
+checked the same way: [habits](../categories/habits/platforms/) and
+[recipes](../categories/recipes/platforms/). Export one with, for example,
+`make export PLATFORM=ios CATEGORY=recipes`.
 
 Before writing screens, read the category's blueprint, which says what a
 complete app needs beyond these assets:
 [fitness blueprint](../categories/fitness/BLUEPRINT.md),
-[habits blueprint](../categories/habits/BLUEPRINT.md).
+[habits blueprint](../categories/habits/BLUEPRINT.md),
+[recipes blueprint](../categories/recipes/BLUEPRINT.md).
 
 `make check-platforms` repeats all of those checks: it exports the assets,
 drops the reference code into the small harness projects in
