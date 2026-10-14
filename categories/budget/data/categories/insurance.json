@@ -1,0 +1,58 @@
+{
+  "categories": [
+    {
+      "id": "health-insurance",
+      "name": "Health insurance",
+      "description": "Medical and dental cover.",
+      "group": "insurance",
+      "kind": "expense",
+      "icon": "shield-plus",
+      "keywords": [
+        "health insurance",
+        "medical insurance",
+        "dental plan"
+      ]
+    },
+    {
+      "id": "home-insurance",
+      "name": "Home insurance",
+      "description": "Buildings and contents cover.",
+      "group": "insurance",
+      "kind": "expense",
+      "icon": "shield-home",
+      "keywords": [
+        "home insurance",
+        "contents insurance",
+        "buildings insurance",
+        "renters insurance"
+      ]
+    },
+    {
+      "id": "car-insurance",
+      "name": "Vehicle insurance",
+      "description": "Cover for a car, motorbike or other vehicle, and breakdown cover.",
+      "group": "insurance",
+      "kind": "expense",
+      "icon": "shield-wheel",
+      "keywords": [
+        "car insurance",
+        "motor insurance",
+        "vehicle insurance",
+        "breakdown cover"
+      ]
+    },
+    {
+      "id": "life-insurance",
+      "name": "Life insurance",
+      "description": "Life, income protection and critical illness cover.",
+      "group": "insurance",
+      "kind": "expense",
+      "icon": "shield-heart",
+      "keywords": [
+        "life insurance",
+        "income protection",
+        "critical illness"
+      ]
+    }
+  ]
+}
