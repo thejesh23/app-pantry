@@ -1,0 +1,118 @@
+{
+  "categories": [
+    {
+      "id": "streaming",
+      "name": "Streaming and TV",
+      "description": "Video and music subscriptions and TV licences.",
+      "group": "entertainment",
+      "kind": "expense",
+      "icon": "play",
+      "keywords": [
+        "streaming",
+        "tv licence",
+        "music subscription",
+        "video subscription",
+        "tv subscription"
+      ]
+    },
+    {
+      "id": "events",
+      "name": "Cinema and events",
+      "description": "Cinema, concerts, theatre, museums and sport.",
+      "group": "entertainment",
+      "kind": "expense",
+      "icon": "ticket",
+      "keywords": [
+        "cinema",
+        "concert",
+        "theatre",
+        "tickets",
+        "museum",
+        "gig",
+        "festival",
+        "match",
+        "show"
+      ]
+    },
+    {
+      "id": "games",
+      "name": "Games",
+      "description": "Video games, consoles and in-app purchases.",
+      "group": "entertainment",
+      "kind": "expense",
+      "icon": "gamepad",
+      "keywords": [
+        "game",
+        "games",
+        "console",
+        "in app purchase"
+      ]
+    },
+    {
+      "id": "books",
+      "name": "Books and magazines",
+      "description": "Books, e-books, audiobooks, newspapers and magazines.",
+      "group": "entertainment",
+      "kind": "expense",
+      "icon": "book",
+      "keywords": [
+        "book",
+        "books",
+        "ebook",
+        "audiobook",
+        "magazine",
+        "newspaper"
+      ]
+    },
+    {
+      "id": "hobbies",
+      "name": "Hobbies",
+      "description": "Materials, kit and fees for hobbies.",
+      "group": "entertainment",
+      "kind": "expense",
+      "icon": "palette",
+      "keywords": [
+        "hobby",
+        "craft",
+        "art supplies",
+        "photography",
+        "gardening",
+        "fishing",
+        "knitting"
+      ]
+    },
+    {
+      "id": "gym",
+      "name": "Gym and sport",
+      "description": "Gym membership, classes and sports fees.",
+      "group": "entertainment",
+      "kind": "expense",
+      "icon": "dumbbell",
+      "keywords": [
+        "gym",
+        "fitness",
+        "yoga",
+        "pilates",
+        "swimming",
+        "sports club",
+        "membership"
+      ]
+    },
+    {
+      "id": "apps-software",
+      "name": "Apps and software",
+      "description": "App subscriptions, cloud storage and software licences.",
+      "group": "entertainment",
+      "kind": "expense",
+      "icon": "cloud",
+      "keywords": [
+        "app subscription",
+        "cloud storage",
+        "software",
+        "licence",
+        "domain",
+        "hosting"
+      ]
+    }
+  ]
+}

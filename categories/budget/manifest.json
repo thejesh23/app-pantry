@@ -2,7 +2,7 @@
   "category": "budget",
   "generated_by": "scripts/build_index.py",
   "counts": {
-    "categories": 42,
+    "categories": 49,
     "groups": 20,
     "visuals": {}
   },
@@ -17,6 +17,12 @@
       "path": "data/categories/education.json",
       "collections": {
         "categories": 3
+      }
+    },
+    {
+      "path": "data/categories/entertainment.json",
+      "collections": {
+        "categories": 7
       }
     },
     {
