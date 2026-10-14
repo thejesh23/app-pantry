@@ -1,0 +1,75 @@
+{
+  "categories": [
+    {
+      "id": "electricity",
+      "name": "Electricity",
+      "description": "Electricity for the home.",
+      "group": "utilities",
+      "kind": "expense",
+      "icon": "bolt",
+      "keywords": [
+        "electricity",
+        "electric bill",
+        "power bill",
+        "energy bill"
+      ]
+    },
+    {
+      "id": "heating-gas",
+      "name": "Gas and heating",
+      "description": "Gas, heating oil or district heating.",
+      "group": "utilities",
+      "kind": "expense",
+      "icon": "flame",
+      "keywords": [
+        "gas bill",
+        "heating",
+        "heating oil",
+        "boiler"
+      ]
+    },
+    {
+      "id": "water",
+      "name": "Water",
+      "description": "Water supply and sewerage.",
+      "group": "utilities",
+      "kind": "expense",
+      "icon": "droplet",
+      "keywords": [
+        "water bill",
+        "sewerage",
+        "water rates"
+      ]
+    },
+    {
+      "id": "internet",
+      "name": "Internet",
+      "description": "Home broadband.",
+      "group": "utilities",
+      "kind": "expense",
+      "icon": "wifi",
+      "keywords": [
+        "internet",
+        "broadband",
+        "wifi",
+        "fibre"
+      ]
+    },
+    {
+      "id": "mobile-phone",
+      "name": "Mobile phone",
+      "description": "Phone contract, top-ups and data.",
+      "group": "utilities",
+      "kind": "expense",
+      "icon": "phone",
+      "keywords": [
+        "phone bill",
+        "mobile",
+        "sim",
+        "top up",
+        "phone contract",
+        "data plan"
+      ]
+    }
+  ]
+}
