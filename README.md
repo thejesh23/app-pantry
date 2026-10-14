@@ -4,8 +4,9 @@ Ready-made assets for building apps, organised by app category. Pick a
 category, copy what you need, and start from real data and artwork instead of
 placeholders.
 
-There are two categories so far: **fitness** (workout and exercise apps) and
-**habits** (habit trackers and routine builders).
+There are three categories so far: **fitness** (workout and exercise apps),
+**habits** (habit trackers and routine builders) and **recipes** (cookbooks,
+meal planners and shopping lists).
 
 ## What's inside
 
@@ -13,10 +14,11 @@ There are two categories so far: **fitness** (workout and exercise apps) and
 |----------|------|---------|
 | [fitness](categories/fitness/) | 142 exercises, 18 workouts, 8 programs, 27 achievements, plus muscles, equipment, units, MET values, heart-rate zones and barbell loading tables | 51 icons, front and back muscle maps, 5 illustrations, 27 badges, 3 app icon templates and a splash template |
 | [habits](categories/habits/) | 80 habits in 10 life areas, 10 routines, 8 challenges, 26 achievements, plus streak rules, reminder messages, units and a colour palette | 72 icons, 5 illustrations, 26 badges, 3 app icon templates and a splash template |
+| [recipes](categories/recipes/) | 42 recipes, 97 ingredients, 7 collections, 2 meal plans, 22 achievements, plus units with conversions, diets, allergens, shop aisles and cooking tables | 54 icons, 5 illustrations, 22 badges, 3 app icon templates and a splash template |
 
 Browse them without opening any JSON in the
-[fitness catalogue](categories/fitness/catalog/) and the
-[habits catalogue](categories/habits/catalog/).
+[fitness](categories/fitness/catalog/), [habits](categories/habits/catalog/)
+and [recipes](categories/recipes/catalog/) catalogues.
 
 ## Built on other open projects
 
