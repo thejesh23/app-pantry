@@ -2,11 +2,17 @@
   "category": "budget",
   "generated_by": "scripts/build_index.py",
   "counts": {
-    "categories": 11,
+    "categories": 13,
     "groups": 20,
     "visuals": {}
   },
   "data_files": [
+    {
+      "path": "data/categories/groceries.json",
+      "collections": {
+        "categories": 2
+      }
+    },
     {
       "path": "data/categories/housing.json",
       "collections": {

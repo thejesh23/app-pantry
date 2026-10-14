@@ -1,0 +1,36 @@
+{
+  "categories": [
+    {
+      "id": "supermarket",
+      "name": "Supermarket",
+      "description": "The regular food shop.",
+      "group": "groceries",
+      "kind": "expense",
+      "icon": "cart",
+      "keywords": [
+        "supermarket",
+        "groceries",
+        "grocery",
+        "food shop",
+        "weekly shop"
+      ]
+    },
+    {
+      "id": "fresh-food",
+      "name": "Markets and specialist shops",
+      "description": "Bakery, butcher, greengrocer and market stalls.",
+      "group": "groceries",
+      "kind": "expense",
+      "icon": "basket",
+      "keywords": [
+        "bakery",
+        "butcher",
+        "greengrocer",
+        "market",
+        "fishmonger",
+        "farm shop",
+        "deli"
+      ]
+    }
+  ]
+}
