@@ -51,10 +51,11 @@ Unlocked       achievement_id, unlocked_at
 ## Rules
 
 **Showing an amount.** A recipe line has an `amount` and a `unit`, or neither
-("salt, to taste"). Weights and volumes show the unit's `symbol`: "400 g".
-Count units show the unit's name: "3 cloves garlic". The unit `piece` has an
-empty name and pluralises the ingredient instead: "2 onions". Show halves and
-quarters as fractions.
+("salt, to taste"). Weights and volumes show the unit's `symbol` and the
+ingredient's `plural`: "600 g potatoes". Count units show the unit's name and
+the ingredient's `name`: "3 cloves garlic". The unit `piece` has an empty name
+and pluralises the ingredient instead: "2 onions". Show halves and quarters
+as fractions.
 
 **Scaling servings.** Multiply every amount by `wanted / recipe.servings`.
 Then round to something a cook can measure: weights to the nearest 5 g,
