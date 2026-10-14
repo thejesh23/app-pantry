@@ -1,0 +1,54 @@
+{
+  "categories": [
+    {
+      "id": "clothing",
+      "name": "Clothing and shoes",
+      "description": "Clothes, shoes and accessories.",
+      "group": "shopping",
+      "kind": "expense",
+      "icon": "shirt",
+      "keywords": [
+        "clothes",
+        "clothing",
+        "shoes",
+        "jacket",
+        "dress",
+        "trainers",
+        "jeans",
+        "coat"
+      ]
+    },
+    {
+      "id": "electronics",
+      "name": "Electronics",
+      "description": "Phones, computers, headphones and accessories.",
+      "group": "shopping",
+      "kind": "expense",
+      "icon": "laptop",
+      "keywords": [
+        "laptop",
+        "headphones",
+        "charger",
+        "tablet",
+        "computer",
+        "camera",
+        "electronics",
+        "phone case"
+      ]
+    },
+    {
+      "id": "general-shopping",
+      "name": "General shopping",
+      "description": "Online orders and anything bought for yourself that has no better home.",
+      "group": "shopping",
+      "kind": "expense",
+      "icon": "bag",
+      "keywords": [
+        "shopping",
+        "online order",
+        "department store",
+        "marketplace"
+      ]
+    }
+  ]
+}
