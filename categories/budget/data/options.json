@@ -1,0 +1,36 @@
+{
+  "kinds": [
+    {
+      "id": "expense",
+      "name": "Expense",
+      "description": "Money going out."
+    },
+    {
+      "id": "income",
+      "name": "Income",
+      "description": "Money coming in."
+    },
+    {
+      "id": "transfer",
+      "name": "Transfer",
+      "description": "Money moved between the user's own accounts. It is neither spending nor income."
+    }
+  ],
+  "buckets": [
+    {
+      "id": "needs",
+      "name": "Needs",
+      "description": "What has to be paid to live and work: a home, food, bills, transport, health."
+    },
+    {
+      "id": "wants",
+      "name": "Wants",
+      "description": "What makes life better but could be cut back: eating out, entertainment, holidays."
+    },
+    {
+      "id": "savings",
+      "name": "Savings and debt",
+      "description": "Money set aside for later and repayments on borrowing. Strictly, a minimum repayment is a need and only the extra belongs here; keeping debt payments together is simpler, and is what the groups in this category do."
+    }
+  ]
+}
