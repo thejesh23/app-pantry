@@ -1,0 +1,69 @@
+{
+  "categories": [
+    {
+      "id": "childcare",
+      "name": "Childcare",
+      "description": "Nursery, childminder, babysitter and after-school care.",
+      "group": "family",
+      "kind": "expense",
+      "icon": "pram",
+      "keywords": [
+        "nursery",
+        "childminder",
+        "babysitter",
+        "daycare",
+        "nanny",
+        "after school club"
+      ]
+    },
+    {
+      "id": "kids-activities",
+      "name": "Children's activities",
+      "description": "Clubs, lessons, toys and pocket money.",
+      "group": "family",
+      "kind": "expense",
+      "icon": "ball",
+      "keywords": [
+        "swimming lessons",
+        "toys",
+        "pocket money",
+        "school trip",
+        "kids club",
+        "scouts"
+      ]
+    },
+    {
+      "id": "pet-care",
+      "name": "Pets",
+      "description": "Food, vet bills, insurance and grooming.",
+      "group": "family",
+      "kind": "expense",
+      "icon": "paw",
+      "keywords": [
+        "vet",
+        "pet food",
+        "pet",
+        "dog",
+        "cat",
+        "grooming",
+        "kennel",
+        "pet insurance"
+      ]
+    },
+    {
+      "id": "family-support",
+      "name": "Family support",
+      "description": "Money given regularly to relatives, including money sent abroad.",
+      "group": "family",
+      "kind": "expense",
+      "icon": "hand-heart",
+      "keywords": [
+        "remittance",
+        "allowance",
+        "maintenance",
+        "child support",
+        "money to family"
+      ]
+    }
+  ]
+}
