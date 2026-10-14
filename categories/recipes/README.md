@@ -11,7 +11,10 @@ lists, cooking reference tables, and matching artwork.
 - [BLUEPRINT.md](BLUEPRINT.md) describes the app around the assets: screens,
   the data your app stores, scaling, shopping lists and food safety.
 - [platforms/](../../platforms/) has a guide and an export for web, iOS,
-  Android, Flutter and React Native.
+  Android, Flutter and React Native. The recipes code those steps use is in
+  [platforms/](platforms/) here: typed models, ingredient-line formatting
+  with servings scaling, icon helpers and a runnable
+  [web example](platforms/web/example/).
 
 Ids are stable kebab-case strings. Store ids in your app, not names, so you
 can localise names later.
