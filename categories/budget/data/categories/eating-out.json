@@ -1,0 +1,68 @@
+{
+  "categories": [
+    {
+      "id": "restaurants",
+      "name": "Restaurants",
+      "description": "Meals eaten out.",
+      "group": "eating-out",
+      "kind": "expense",
+      "icon": "fork-knife",
+      "keywords": [
+        "restaurant",
+        "dinner",
+        "lunch",
+        "brunch",
+        "meal out"
+      ]
+    },
+    {
+      "id": "takeaway",
+      "name": "Takeaway and delivery",
+      "description": "Food ordered to eat at home or on the go.",
+      "group": "eating-out",
+      "kind": "expense",
+      "icon": "takeaway",
+      "keywords": [
+        "takeaway",
+        "takeout",
+        "delivery",
+        "pizza",
+        "burger",
+        "kebab",
+        "curry"
+      ]
+    },
+    {
+      "id": "coffee",
+      "name": "Coffee and snacks",
+      "description": "Coffee, tea and snacks on the go.",
+      "group": "eating-out",
+      "kind": "expense",
+      "icon": "cup",
+      "keywords": [
+        "coffee",
+        "cafe",
+        "latte",
+        "tea",
+        "snack",
+        "sandwich"
+      ]
+    },
+    {
+      "id": "bars",
+      "name": "Bars and drinks",
+      "description": "Drinks out.",
+      "group": "eating-out",
+      "kind": "expense",
+      "icon": "glass",
+      "keywords": [
+        "pub",
+        "bar",
+        "drinks",
+        "beer",
+        "wine",
+        "cocktail"
+      ]
+    }
+  ]
+}
