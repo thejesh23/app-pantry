@@ -28,6 +28,8 @@ CLAIMS = [
     ("categories/recipes/README.md", "{illustrations} empty-state and celebration illustrations"),
     ("categories/recipes/README.md", "{badges} achievement badges"),
     ("categories/recipes/BLUEPRINT.md", "recompute the {metrics} metrics"),
+    ("README.md", "{recipes} recipes, {ingredients} ingredients, {collections} collections, {plans} meal plans, {achievements} achievements"),
+    ("README.md", "{icons} icons, {illustrations} illustrations, {badges} badges"),
 ]
 WORDS = {8: "eight"}
 
@@ -49,6 +51,7 @@ def facts(category):
         "substitutions": size("substitutions", "substitutions"),
         "achievements": size("achievements", "achievements"),
         "metrics": size("achievements", "metrics"),
+        "icons": len(list((visuals / "icons").rglob("*.svg"))),
         "aisle_icons": icons("aisles"),
         "course_icons": icons("courses"),
         "diet_icons": icons("diets"),
