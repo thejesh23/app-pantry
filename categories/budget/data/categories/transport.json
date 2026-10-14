@@ -1,0 +1,97 @@
+{
+  "categories": [
+    {
+      "id": "fuel",
+      "name": "Fuel",
+      "description": "Petrol, diesel or charging for a vehicle.",
+      "group": "transport",
+      "kind": "expense",
+      "icon": "fuel",
+      "keywords": [
+        "petrol",
+        "diesel",
+        "fuel",
+        "filling station",
+        "ev charging"
+      ]
+    },
+    {
+      "id": "public-transport",
+      "name": "Public transport",
+      "description": "Bus, train, tram and metro fares and passes.",
+      "group": "transport",
+      "kind": "expense",
+      "icon": "bus",
+      "keywords": [
+        "bus",
+        "train",
+        "metro",
+        "tram",
+        "underground",
+        "subway",
+        "travel card",
+        "rail",
+        "ferry"
+      ]
+    },
+    {
+      "id": "taxi",
+      "name": "Taxis and ride-hailing",
+      "description": "Taxis, ride-hailing and car sharing.",
+      "group": "transport",
+      "kind": "expense",
+      "icon": "taxi",
+      "keywords": [
+        "taxi",
+        "cab",
+        "ride",
+        "car share"
+      ]
+    },
+    {
+      "id": "car-maintenance",
+      "name": "Vehicle maintenance",
+      "description": "Servicing, repairs, tyres and cleaning.",
+      "group": "transport",
+      "kind": "expense",
+      "icon": "car",
+      "keywords": [
+        "car service",
+        "mot",
+        "tyres",
+        "garage",
+        "car wash",
+        "mechanic",
+        "oil change"
+      ]
+    },
+    {
+      "id": "parking-tolls",
+      "name": "Parking and tolls",
+      "description": "Parking, road tolls and congestion charges.",
+      "group": "transport",
+      "kind": "expense",
+      "icon": "parking",
+      "keywords": [
+        "parking",
+        "toll",
+        "congestion charge",
+        "car park"
+      ]
+    },
+    {
+      "id": "vehicle-tax",
+      "name": "Vehicle tax and registration",
+      "description": "Road tax, registration and licence fees.",
+      "group": "transport",
+      "kind": "expense",
+      "icon": "tax",
+      "keywords": [
+        "road tax",
+        "vehicle tax",
+        "registration",
+        "driving licence"
+      ]
+    }
+  ]
+}

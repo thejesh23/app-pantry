@@ -2,7 +2,7 @@
   "category": "budget",
   "generated_by": "scripts/build_index.py",
   "counts": {
-    "categories": 13,
+    "categories": 19,
     "groups": 20,
     "visuals": {}
   },
@@ -15,6 +15,12 @@
     },
     {
       "path": "data/categories/housing.json",
+      "collections": {
+        "categories": 6
+      }
+    },
+    {
+      "path": "data/categories/transport.json",
       "collections": {
         "categories": 6
       }
