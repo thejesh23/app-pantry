@@ -18,7 +18,7 @@ def amount_text(amount):
 
 
 def ingredient_line(item, ingredients, units):
-    """'400 g spaghetti', '2 onions, chopped', '½ lemon, juice only', 'salt, to taste'."""
+    """'400 g spaghetti', '600 g potatoes', '2 onions, chopped', '½ lemon, juice only', 'salt, to taste'."""
     ingredient = ingredients[item["ingredient"]]
     if "amount" not in item:
         text = ingredient["name"]
@@ -26,7 +26,7 @@ def ingredient_line(item, ingredients, units):
         unit, amount = units[item["unit"]], item["amount"]
         many = amount > 1
         if unit["kind"] != "count":
-            text = f"{amount_text(amount)} {unit['symbol']} {ingredient['name']}"
+            text = f"{amount_text(amount)} {unit['symbol']} {ingredient['plural']}"  # 600 g potatoes
         elif not unit["name"]:  # a plain count: 2 onions
             text = f"{amount_text(amount)} {ingredient['plural'] if many else ingredient['name']}"
         else:

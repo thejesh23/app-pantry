@@ -27,7 +27,7 @@ Chickpeas, tomato and cucumber in a lemon and cumin dressing.
 
 - 2 tins chickpeas, drained and rinsed
 - ½ cucumber, diced
-- 200 g cherry tomato, halved
+- 200 g cherry tomatoes, halved
 - ½ red onion, finely chopped
 - 1 handful fresh parsley, chopped
 - 3 tbsp olive oil

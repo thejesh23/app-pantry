@@ -193,7 +193,7 @@ Chicken thighs roasted on one tray with potatoes, carrots and lemon.
 **Ingredients**
 
 - 8 chicken thighs, bone in, skin on
-- 600 g potato, in chunks
+- 600 g potatoes, in chunks
 - 2 carrots, in thick slices
 - 1 red onion, in wedges
 - 4 cloves garlic, left whole
@@ -435,7 +435,7 @@ Creamy risotto with mushrooms, finished with butter and parmesan.
 - 30 g butter
 - 1 onion, finely chopped
 - 2 cloves garlic, chopped
-- 300 g mushroom, sliced
+- 300 g mushrooms, sliced
 - 300 g risotto rice
 - 1000 ml vegetable stock, kept hot in a saucepan
 - 50 g parmesan, finely grated
@@ -601,7 +601,7 @@ Golden tofu with broccoli, pepper and mushrooms in ginger and soy.
 - 2 tbsp vegetable oil
 - 1 red pepper, sliced
 - 200 g broccoli, in small florets
-- 150 g mushroom, sliced
+- 150 g mushrooms, sliced
 - 2 cloves garlic, chopped
 - 15 g fresh ginger, grated
 - 3 tbsp soy sauce

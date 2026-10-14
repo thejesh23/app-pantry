@@ -227,7 +227,7 @@ A quick omelette filled with mushrooms, pepper, spinach and cheese.
 **Ingredients**
 
 - 3 eggs
-- 50 g mushroom, sliced
+- 50 g mushrooms, sliced
 - ½ red pepper, diced
 - 30 g spinach
 - 30 g cheddar, grated

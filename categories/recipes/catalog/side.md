@@ -58,7 +58,7 @@ Smooth, buttery mashed potato.
 
 **Ingredients**
 
-- 1000 g potato, peeled, in even chunks
+- 1000 g potatoes, peeled, in even chunks
 - 50 g butter
 - 100 ml milk, warmed
 - salt, to taste
@@ -89,7 +89,7 @@ Potatoes boiled, roughed up and roasted until crisp outside and fluffy inside.
 
 **Ingredients**
 
-- 1000 g potato, peeled, in large chunks
+- 1000 g potatoes, peeled, in large chunks
 - 3 tbsp vegetable oil
 - salt, to taste
 
