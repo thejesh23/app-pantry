@@ -1,0 +1,64 @@
+{
+  "categories": [
+    {
+      "id": "bank-fees",
+      "name": "Bank fees and interest",
+      "description": "Account fees, card fees and interest charged.",
+      "group": "fees-taxes",
+      "kind": "expense",
+      "icon": "percent",
+      "keywords": [
+        "bank fee",
+        "bank charge",
+        "atm fee",
+        "interest charged",
+        "late fee",
+        "foreign transaction fee"
+      ]
+    },
+    {
+      "id": "taxes",
+      "name": "Taxes",
+      "description": "Income tax and other taxes paid directly.",
+      "group": "fees-taxes",
+      "kind": "expense",
+      "icon": "tax",
+      "keywords": [
+        "income tax",
+        "tax bill",
+        "tax payment",
+        "self assessment",
+        "tax return"
+      ]
+    },
+    {
+      "id": "professional-fees",
+      "name": "Professional fees",
+      "description": "Accountants, lawyers and other paid advice.",
+      "group": "fees-taxes",
+      "kind": "expense",
+      "icon": "briefcase",
+      "keywords": [
+        "accountant",
+        "solicitor",
+        "lawyer",
+        "notary",
+        "legal fee"
+      ]
+    },
+    {
+      "id": "fines",
+      "name": "Fines",
+      "description": "Parking tickets, penalties and late-return charges.",
+      "group": "fees-taxes",
+      "kind": "expense",
+      "icon": "alert",
+      "keywords": [
+        "fine",
+        "penalty",
+        "parking ticket",
+        "speeding"
+      ]
+    }
+  ]
+}

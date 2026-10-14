@@ -2,7 +2,7 @@
   "category": "budget",
   "generated_by": "scripts/build_index.py",
   "counts": {
-    "categories": 34,
+    "categories": 38,
     "groups": 20,
     "visuals": {}
   },
@@ -15,6 +15,12 @@
     },
     {
       "path": "data/categories/family.json",
+      "collections": {
+        "categories": 4
+      }
+    },
+    {
+      "path": "data/categories/fees-taxes.json",
       "collections": {
         "categories": 4
       }
