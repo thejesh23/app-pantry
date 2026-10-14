@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Recipe book</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Recipe book</h1>
+    <nav id="tabs" aria-label="Sections">
+      <button type="button" data-tab="recipes" aria-pressed="true">Recipes</button>
+      <button type="button" data-tab="plans" aria-pressed="false">Meal plans</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="recipes">
+      <div class="filters">
+        <input id="search" type="search" placeholder="Search recipes" aria-label="Search recipes">
+        <label>Diet
+          <select id="diet"><option value="">Any</option></select>
+        </label>
+        <label><input id="quick-only" type="checkbox"> 30 minutes or less</label>
+        <div id="courses" class="chips" role="group" aria-label="Course"></div>
+      </div>
+      <div class="columns">
+        <ul id="recipe-list" class="list"></ul>
+        <article id="recipe-detail" class="detail" aria-live="polite"></article>
+      </div>
+    </section>
+
+    <section id="plans" hidden>
+      <div class="columns">
+        <ul id="plan-list" class="list"></ul>
+        <article id="plan-detail" class="detail" aria-live="polite"></article>
+      </div>
+    </section>
+  </main>
+
+  <p id="error" hidden></p>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
