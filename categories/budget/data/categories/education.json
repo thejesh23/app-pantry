@@ -1,0 +1,52 @@
+{
+  "categories": [
+    {
+      "id": "tuition",
+      "name": "Tuition and fees",
+      "description": "School, college or university fees.",
+      "group": "education",
+      "kind": "expense",
+      "icon": "graduation-cap",
+      "keywords": [
+        "tuition",
+        "school fees",
+        "university fees",
+        "college fees",
+        "exam fee"
+      ]
+    },
+    {
+      "id": "courses",
+      "name": "Courses and classes",
+      "description": "Evening classes, online courses and training.",
+      "group": "education",
+      "kind": "expense",
+      "icon": "blackboard",
+      "keywords": [
+        "course",
+        "class",
+        "lesson",
+        "training",
+        "workshop",
+        "tutor",
+        "tutoring"
+      ]
+    },
+    {
+      "id": "study-materials",
+      "name": "Books and supplies",
+      "description": "Textbooks, stationery and equipment for study.",
+      "group": "education",
+      "kind": "expense",
+      "icon": "pencil",
+      "keywords": [
+        "textbook",
+        "textbooks",
+        "stationery",
+        "school supplies",
+        "uniform",
+        "calculator"
+      ]
+    }
+  ]
+}
