@@ -2,9 +2,16 @@
   "category": "budget",
   "generated_by": "scripts/build_index.py",
   "counts": {
+    "groups": 20,
     "visuals": {}
   },
   "data_files": [
+    {
+      "path": "data/groups.json",
+      "collections": {
+        "groups": 20
+      }
+    },
     {
       "path": "data/options.json",
       "collections": {

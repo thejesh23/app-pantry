@@ -1,0 +1,182 @@
+{
+  "groups": [
+    {
+      "id": "housing",
+      "name": "Housing",
+      "description": "Rent or mortgage and the cost of keeping a home.",
+      "kind": "expense",
+      "bucket": "needs",
+      "color": "blue",
+      "order": 1
+    },
+    {
+      "id": "utilities",
+      "name": "Bills and utilities",
+      "description": "Energy, water, internet and phone.",
+      "kind": "expense",
+      "bucket": "needs",
+      "color": "amber",
+      "order": 2
+    },
+    {
+      "id": "groceries",
+      "name": "Groceries",
+      "description": "Food bought to eat at home.",
+      "kind": "expense",
+      "bucket": "needs",
+      "color": "green",
+      "order": 3
+    },
+    {
+      "id": "transport",
+      "name": "Transport",
+      "description": "Getting around: fuel, fares and running a vehicle.",
+      "kind": "expense",
+      "bucket": "needs",
+      "color": "cyan",
+      "order": 4
+    },
+    {
+      "id": "health",
+      "name": "Health",
+      "description": "Doctors, dentists, medicine and eye care.",
+      "kind": "expense",
+      "bucket": "needs",
+      "color": "red",
+      "order": 5
+    },
+    {
+      "id": "insurance",
+      "name": "Insurance",
+      "description": "Premiums for health, home, vehicle and life cover.",
+      "kind": "expense",
+      "bucket": "needs",
+      "color": "indigo",
+      "order": 6
+    },
+    {
+      "id": "education",
+      "name": "Education",
+      "description": "Tuition, courses and study materials.",
+      "kind": "expense",
+      "bucket": "needs",
+      "color": "violet",
+      "order": 7
+    },
+    {
+      "id": "family",
+      "name": "Family",
+      "description": "Childcare, children's activities, pets and support for relatives.",
+      "kind": "expense",
+      "bucket": "needs",
+      "color": "pink",
+      "order": 8
+    },
+    {
+      "id": "fees-taxes",
+      "name": "Fees and taxes",
+      "description": "Bank charges, taxes, professional fees and fines.",
+      "kind": "expense",
+      "bucket": "needs",
+      "color": "slate",
+      "order": 9
+    },
+    {
+      "id": "eating-out",
+      "name": "Eating out",
+      "description": "Restaurants, takeaways, coffee and drinks.",
+      "kind": "expense",
+      "bucket": "wants",
+      "color": "orange",
+      "order": 10
+    },
+    {
+      "id": "entertainment",
+      "name": "Entertainment",
+      "description": "Streaming, events, games, hobbies and the gym.",
+      "kind": "expense",
+      "bucket": "wants",
+      "color": "violet",
+      "order": 11
+    },
+    {
+      "id": "shopping",
+      "name": "Shopping",
+      "description": "Clothes, electronics and other things bought for yourself.",
+      "kind": "expense",
+      "bucket": "wants",
+      "color": "pink",
+      "order": 12
+    },
+    {
+      "id": "personal-care",
+      "name": "Personal care",
+      "description": "Haircuts, toiletries and laundry.",
+      "kind": "expense",
+      "bucket": "wants",
+      "color": "teal",
+      "order": 13
+    },
+    {
+      "id": "travel",
+      "name": "Travel",
+      "description": "Holidays and trips: getting there, somewhere to stay and spending while away.",
+      "kind": "expense",
+      "bucket": "wants",
+      "color": "cyan",
+      "order": 14
+    },
+    {
+      "id": "giving",
+      "name": "Gifts and giving",
+      "description": "Presents, donations and celebrations.",
+      "kind": "expense",
+      "bucket": "wants",
+      "color": "red",
+      "order": 15
+    },
+    {
+      "id": "other",
+      "name": "Other",
+      "description": "Anything that fits nowhere else. Counted as a want until it is given a better category.",
+      "kind": "expense",
+      "bucket": "wants",
+      "color": "slate",
+      "order": 16
+    },
+    {
+      "id": "savings",
+      "name": "Savings",
+      "description": "Money set aside for emergencies, goals and retirement.",
+      "kind": "expense",
+      "bucket": "savings",
+      "color": "lime",
+      "order": 17
+    },
+    {
+      "id": "debt",
+      "name": "Debt payments",
+      "description": "Repayments on cards and loans.",
+      "kind": "expense",
+      "bucket": "savings",
+      "color": "indigo",
+      "order": 18
+    },
+    {
+      "id": "income",
+      "name": "Income",
+      "description": "Money earned from work.",
+      "kind": "income",
+      "color": "green",
+      "order": 19
+    },
+    {
+      "id": "other-income",
+      "name": "Other income",
+      "description": "Interest, benefits, refunds and other money coming in.",
+      "kind": "income",
+      "color": "teal",
+      "order": 20
+    }
+  ]
+}

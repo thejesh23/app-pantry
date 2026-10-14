@@ -2,5 +2,24 @@
   "id": "budget",
   "name": "Budget",
   "summary": "Expense trackers, budget planners and savings-goal apps",
-  "references": []
+  "references": [
+    {
+      "from": "groups.json:groups[].kind",
+      "to": [
+        "options.json:kinds[].id"
+      ]
+    },
+    {
+      "from": "groups.json:groups[].bucket",
+      "to": [
+        "options.json:buckets[].id"
+      ]
+    },
+    {
+      "from": "groups.json:groups[].color",
+      "to": [
+        "palette.json:colors[].id"
+      ]
+    }
+  ]
 }
