@@ -21,6 +21,8 @@ let scaled = pasta.ingredients.map { data.line($0, in: pasta, servings: 2) }
 precondition(scaled.contains("200 g spaghetti") && scaled.contains("1 tin chopped tomatoes") && scaled.contains("1½ cloves garlic, thinly sliced"))
 let salad = recipe("chickpea-salad")
 precondition(salad.ingredients.map { data.line($0, in: salad) }.contains("½ cucumber, diced"))
+let trayBake = recipe("chicken-tray-bake")
+precondition(trayBake.ingredients.map { data.line($0, in: trayBake) }.contains("600 g potatoes, in chunks"))
 precondition(RecipesData.amountText(2) == "2" && RecipesData.amountText(0.25) == "¼" && RecipesData.amountText(0.3) == "0.3")
 
 let bake = recipe("banana-bread").steps.first { $0.temperatureC != nil }!

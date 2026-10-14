@@ -40,7 +40,7 @@ struct RecipesData: Decodable {
             let amount = base * Double(servings ?? recipe.servings) / Double(recipe.servings)
             let many = amount > 1
             if unit.kind != "count" {
-                text = "\(RecipesData.amountText(amount)) \(unit.symbol) \(ingredient.name)"
+                text = "\(RecipesData.amountText(amount)) \(unit.symbol) \(ingredient.plural)"  // 600 g potatoes
             } else if unit.name.isEmpty {  // a plain count: 2 onions
                 text = "\(RecipesData.amountText(amount)) \(many ? ingredient.plural : ingredient.name)"
             } else {
