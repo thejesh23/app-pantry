@@ -32,6 +32,8 @@ class DecodeTest {
         assertTrue(lines.containsAll(listOf("400 g spaghetti", "3 cloves garlic, thinly sliced", "2 tins chopped tomatoes", "40 g parmesan, finely grated (optional)", "salt, to taste")))
         val salad = recipe("chickpea-salad")
         assertTrue("½ cucumber, diced" in salad.ingredients.map { data.line(it, salad) })
+        val trayBake = recipe("chicken-tray-bake")
+        assertTrue("600 g potatoes, in chunks" in trayBake.ingredients.map { data.line(it, trayBake) })
         assertEquals(listOf("2", "¼", "1½", "0.3"), listOf(2.0, 0.25, 1.5, 0.3).map { RecipesData.amountText(it) })
     }
 

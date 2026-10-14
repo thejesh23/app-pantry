@@ -41,7 +41,7 @@ data class RecipesData(
             val amount = item.amount * servings / recipe.servings
             val many = amount > 1
             text = when {
-                unit.kind != "count" -> "${amountText(amount)} ${unit.symbol} ${ingredient.name}"
+                unit.kind != "count" -> "${amountText(amount)} ${unit.symbol} ${ingredient.plural}"  // 600 g potatoes
                 unit.name.isEmpty() -> "${amountText(amount)} ${if (many) ingredient.plural else ingredient.name}"  // a plain count: 2 onions
                 else -> "${amountText(amount)} ${if (many) unit.plural else unit.name} ${ingredient.name}"
             }
