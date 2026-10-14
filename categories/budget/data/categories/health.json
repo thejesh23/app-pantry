@@ -1,0 +1,64 @@
+{
+  "categories": [
+    {
+      "id": "doctor",
+      "name": "Doctor and hospital",
+      "description": "Appointments, treatment and hospital bills.",
+      "group": "health",
+      "kind": "expense",
+      "icon": "medical-cross",
+      "keywords": [
+        "doctor",
+        "gp",
+        "clinic",
+        "hospital",
+        "consultation",
+        "physio",
+        "physiotherapy"
+      ]
+    },
+    {
+      "id": "pharmacy",
+      "name": "Pharmacy",
+      "description": "Medicine and prescriptions.",
+      "group": "health",
+      "kind": "expense",
+      "icon": "pill",
+      "keywords": [
+        "pharmacy",
+        "chemist",
+        "prescription",
+        "medicine",
+        "vitamins"
+      ]
+    },
+    {
+      "id": "dentist",
+      "name": "Dentist",
+      "description": "Check-ups and dental treatment.",
+      "group": "health",
+      "kind": "expense",
+      "icon": "tooth",
+      "keywords": [
+        "dentist",
+        "dental",
+        "orthodontist",
+        "hygienist"
+      ]
+    },
+    {
+      "id": "eye-care",
+      "name": "Eye care",
+      "description": "Eye tests, glasses and contact lenses.",
+      "group": "health",
+      "kind": "expense",
+      "icon": "glasses",
+      "keywords": [
+        "optician",
+        "glasses",
+        "contact lenses",
+        "eye test"
+      ]
+    }
+  ]
+}
