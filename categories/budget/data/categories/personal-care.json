@@ -1,0 +1,53 @@
+{
+  "categories": [
+    {
+      "id": "hair-beauty",
+      "name": "Hair and beauty",
+      "description": "Haircuts and beauty treatments.",
+      "group": "personal-care",
+      "kind": "expense",
+      "icon": "scissors",
+      "keywords": [
+        "haircut",
+        "barber",
+        "hairdresser",
+        "salon",
+        "nails",
+        "beauty",
+        "waxing"
+      ]
+    },
+    {
+      "id": "toiletries",
+      "name": "Toiletries and cosmetics",
+      "description": "Everyday washing, grooming and make-up products.",
+      "group": "personal-care",
+      "kind": "expense",
+      "icon": "bottle",
+      "keywords": [
+        "toiletries",
+        "shampoo",
+        "toothpaste",
+        "deodorant",
+        "cosmetics",
+        "makeup",
+        "skincare",
+        "razor"
+      ]
+    },
+    {
+      "id": "laundry",
+      "name": "Laundry and dry cleaning",
+      "description": "Launderette, dry cleaning and ironing services.",
+      "group": "personal-care",
+      "kind": "expense",
+      "icon": "hanger",
+      "keywords": [
+        "laundry",
+        "dry cleaning",
+        "launderette",
+        "ironing"
+      ]
+    }
+  ]
+}
