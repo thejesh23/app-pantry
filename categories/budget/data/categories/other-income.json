@@ -1,0 +1,128 @@
+{
+  "categories": [
+    {
+      "id": "interest",
+      "name": "Interest",
+      "description": "Interest earned on savings.",
+      "group": "other-income",
+      "kind": "income",
+      "icon": "percent",
+      "keywords": [
+        "interest",
+        "interest earned",
+        "savings interest"
+      ]
+    },
+    {
+      "id": "dividends",
+      "name": "Dividends and investment income",
+      "description": "Dividends and gains from investments.",
+      "group": "other-income",
+      "kind": "income",
+      "icon": "chart-up",
+      "keywords": [
+        "dividend",
+        "dividends",
+        "capital gain"
+      ]
+    },
+    {
+      "id": "rental-income",
+      "name": "Rental income",
+      "description": "Rent received from a tenant or lodger.",
+      "group": "other-income",
+      "kind": "income",
+      "icon": "building",
+      "keywords": [
+        "rental income",
+        "rent received",
+        "lodger",
+        "tenant"
+      ]
+    },
+    {
+      "id": "gifts-received",
+      "name": "Gifts received",
+      "description": "Money given to you.",
+      "group": "other-income",
+      "kind": "income",
+      "icon": "gift",
+      "keywords": [
+        "gift received",
+        "birthday money",
+        "gift money"
+      ]
+    },
+    {
+      "id": "refunds",
+      "name": "Refunds and repayments",
+      "description": "Refunds, cashback and money paid back by others.",
+      "group": "other-income",
+      "kind": "income",
+      "icon": "refund",
+      "keywords": [
+        "refund",
+        "cashback",
+        "reimbursement",
+        "expenses claim",
+        "repayment received"
+      ]
+    },
+    {
+      "id": "benefits",
+      "name": "Benefits and grants",
+      "description": "Government payments, grants and scholarships.",
+      "group": "other-income",
+      "kind": "income",
+      "icon": "landmark",
+      "keywords": [
+        "benefit",
+        "benefits",
+        "child benefit",
+        "grant",
+        "scholarship",
+        "tax credit",
+        "stipend"
+      ]
+    },
+    {
+      "id": "pension",
+      "name": "Pension",
+      "description": "Pension and annuity income.",
+      "group": "other-income",
+      "kind": "income",
+      "icon": "sunrise",
+      "keywords": [
+        "pension",
+        "annuity",
+        "state pension"
+      ]
+    },
+    {
+      "id": "sold-items",
+      "name": "Selling things",
+      "description": "Money from selling belongings.",
+      "group": "other-income",
+      "kind": "income",
+      "icon": "tag",
+      "keywords": [
+        "sold",
+        "second hand sale",
+        "sale of"
+      ]
+    },
+    {
+      "id": "other-income",
+      "name": "Other income",
+      "description": "Any other money coming in.",
+      "group": "other-income",
+      "kind": "income",
+      "icon": "plus-circle",
+      "keywords": [
+        "other income",
+        "winnings",
+        "prize"
+      ]
+    }
+  ]
+}
