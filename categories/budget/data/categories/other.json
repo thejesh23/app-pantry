@@ -1,0 +1,27 @@
+{
+  "categories": [
+    {
+      "id": "uncategorised",
+      "name": "Uncategorised",
+      "description": "Not yet given a category.",
+      "group": "other",
+      "kind": "expense",
+      "icon": "question",
+      "keywords": []
+    },
+    {
+      "id": "cash-withdrawal",
+      "name": "Cash withdrawal",
+      "description": "Cash taken out, when what it was spent on is not tracked.",
+      "group": "other",
+      "kind": "expense",
+      "icon": "banknote",
+      "keywords": [
+        "atm",
+        "cash withdrawal",
+        "cash machine",
+        "withdrawal"
+      ]
+    }
+  ]
+}
