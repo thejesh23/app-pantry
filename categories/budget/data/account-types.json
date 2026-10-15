@@ -1,0 +1,58 @@
+{
+  "classes": [
+    {
+      "id": "asset",
+      "name": "Asset",
+      "description": "Money the user has. Its balance adds to net worth."
+    },
+    {
+      "id": "liability",
+      "name": "Liability",
+      "description": "Money the user owes. Its balance counts against net worth."
+    }
+  ],
+  "types": [
+    {
+      "id": "cash",
+      "name": "Cash",
+      "description": "Notes and coins.",
+      "class": "asset"
+    },
+    {
+      "id": "current-account",
+      "name": "Current account",
+      "description": "An everyday bank account for pay and bills, also called a checking account.",
+      "class": "asset"
+    },
+    {
+      "id": "savings-account",
+      "name": "Savings account",
+      "description": "A bank account for money that is being kept, usually paying interest.",
+      "class": "asset"
+    },
+    {
+      "id": "credit-card",
+      "name": "Credit card",
+      "description": "A card balance that is owed and has to be repaid.",
+      "class": "liability"
+    },
+    {
+      "id": "loan",
+      "name": "Loan",
+      "description": "A loan or mortgage that is being repaid.",
+      "class": "liability"
+    },
+    {
+      "id": "investment",
+      "name": "Investment account",
+      "description": "Shares, funds or a pension held for the long term.",
+      "class": "asset"
+    },
+    {
+      "id": "digital-wallet",
+      "name": "Digital wallet",
+      "description": "A balance held in a payment app or on a prepaid card.",
+      "class": "asset"
+    }
+  ]
+}

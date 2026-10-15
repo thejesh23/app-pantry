@@ -32,6 +32,12 @@
       "to": [
         "options.json:kinds[].id"
       ]
+    },
+    {
+      "from": "account-types.json:types[].class",
+      "to": [
+        "account-types.json:classes[].id"
+      ]
     }
   ]
 }

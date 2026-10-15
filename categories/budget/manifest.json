@@ -8,6 +8,13 @@
   },
   "data_files": [
     {
+      "path": "data/account-types.json",
+      "collections": {
+        "classes": 2,
+        "types": 7
+      }
+    },
+    {
       "path": "data/categories/debt.json",
       "collections": {
         "categories": 4
