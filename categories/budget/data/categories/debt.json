@@ -1,0 +1,57 @@
+{
+  "categories": [
+    {
+      "id": "credit-card-payment",
+      "name": "Credit card payment",
+      "description": "Repayments on a credit card.",
+      "group": "debt",
+      "kind": "expense",
+      "icon": "card",
+      "keywords": [
+        "credit card",
+        "card payment",
+        "card repayment"
+      ]
+    },
+    {
+      "id": "loan-payment",
+      "name": "Loan repayment",
+      "description": "Personal loans, overdrafts and other borrowing.",
+      "group": "debt",
+      "kind": "expense",
+      "icon": "bank",
+      "keywords": [
+        "loan",
+        "loan repayment",
+        "overdraft",
+        "personal loan"
+      ]
+    },
+    {
+      "id": "student-loan",
+      "name": "Student loan",
+      "description": "Repayments on a loan taken out for study.",
+      "group": "debt",
+      "kind": "expense",
+      "icon": "graduation-cap",
+      "keywords": [
+        "student loan",
+        "student finance"
+      ]
+    },
+    {
+      "id": "car-loan",
+      "name": "Vehicle finance",
+      "description": "Car loan or lease payments.",
+      "group": "debt",
+      "kind": "expense",
+      "icon": "car",
+      "keywords": [
+        "car loan",
+        "car finance",
+        "car lease",
+        "lease payment"
+      ]
+    }
+  ]
+}

@@ -2,11 +2,17 @@
   "category": "budget",
   "generated_by": "scripts/build_index.py",
   "counts": {
-    "categories": 67,
+    "categories": 71,
     "groups": 20,
     "visuals": {}
   },
   "data_files": [
+    {
+      "path": "data/categories/debt.json",
+      "collections": {
+        "categories": 4
+      }
+    },
     {
       "path": "data/categories/eating-out.json",
       "collections": {
