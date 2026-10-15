@@ -1,0 +1,58 @@
+{
+  "categories": [
+    {
+      "id": "emergency-fund",
+      "name": "Emergency fund",
+      "description": "Money set aside for the unexpected.",
+      "group": "savings",
+      "kind": "expense",
+      "icon": "umbrella",
+      "keywords": [
+        "emergency fund",
+        "rainy day"
+      ]
+    },
+    {
+      "id": "goal-savings",
+      "name": "Saving for a goal",
+      "description": "Money put towards something specific.",
+      "group": "savings",
+      "kind": "expense",
+      "icon": "target",
+      "keywords": [
+        "savings",
+        "saving",
+        "savings transfer",
+        "deposit fund"
+      ]
+    },
+    {
+      "id": "retirement",
+      "name": "Retirement",
+      "description": "Pension and other retirement contributions.",
+      "group": "savings",
+      "kind": "expense",
+      "icon": "sunrise",
+      "keywords": [
+        "pension contribution",
+        "retirement",
+        "retirement savings"
+      ]
+    },
+    {
+      "id": "investments",
+      "name": "Investments",
+      "description": "Money moved into investment accounts.",
+      "group": "savings",
+      "kind": "expense",
+      "icon": "chart-up",
+      "keywords": [
+        "investment",
+        "investing",
+        "shares",
+        "index fund",
+        "brokerage"
+      ]
+    }
+  ]
+}

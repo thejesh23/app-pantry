@@ -2,7 +2,7 @@
   "category": "budget",
   "generated_by": "scripts/build_index.py",
   "counts": {
-    "categories": 63,
+    "categories": 67,
     "groups": 20,
     "visuals": {}
   },
@@ -77,6 +77,12 @@
       "path": "data/categories/personal-care.json",
       "collections": {
         "categories": 3
+      }
+    },
+    {
+      "path": "data/categories/savings.json",
+      "collections": {
+        "categories": 4
       }
     },
     {
