@@ -1,0 +1,65 @@
+{
+  "note": "A year is counted as 365 days and 52 weeks. Use `per_year` to compare and total costs. Work out due dates from the calendar instead.",
+  "frequencies": [
+    {
+      "id": "daily",
+      "name": "Daily",
+      "label": "every day",
+      "per_year": 365
+    },
+    {
+      "id": "weekly",
+      "name": "Weekly",
+      "label": "every week",
+      "per_year": 52
+    },
+    {
+      "id": "fortnightly",
+      "name": "Fortnightly",
+      "label": "every two weeks",
+      "per_year": 26
+    },
+    {
+      "id": "twice-monthly",
+      "name": "Twice a month",
+      "label": "twice a month",
+      "per_year": 24
+    },
+    {
+      "id": "every-four-weeks",
+      "name": "Every four weeks",
+      "label": "every four weeks",
+      "per_year": 13
+    },
+    {
+      "id": "monthly",
+      "name": "Monthly",
+      "label": "every month",
+      "per_year": 12
+    },
+    {
+      "id": "every-two-months",
+      "name": "Every two months",
+      "label": "every two months",
+      "per_year": 6
+    },
+    {
+      "id": "quarterly",
+      "name": "Quarterly",
+      "label": "every three months",
+      "per_year": 4
+    },
+    {
+      "id": "half-yearly",
+      "name": "Half-yearly",
+      "label": "every six months",
+      "per_year": 2
+    },
+    {
+      "id": "yearly",
+      "name": "Yearly",
+      "label": "every year",
+      "per_year": 1
+    }
+  ]
+}

@@ -3,6 +3,7 @@
   "generated_by": "scripts/build_index.py",
   "counts": {
     "categories": 84,
+    "frequencies": 10,
     "groups": 20,
     "visuals": {}
   },
@@ -132,6 +133,12 @@
       "path": "data/categories/utilities.json",
       "collections": {
         "categories": 5
+      }
+    },
+    {
+      "path": "data/frequencies.json",
+      "collections": {
+        "frequencies": 10
       }
     },
     {
