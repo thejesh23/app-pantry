@@ -1,0 +1,51 @@
+{
+  "categories": [
+    {
+      "id": "gifts",
+      "name": "Gifts",
+      "description": "Presents for birthdays, weddings and festivals.",
+      "group": "giving",
+      "kind": "expense",
+      "icon": "gift",
+      "keywords": [
+        "gift",
+        "present",
+        "birthday",
+        "wedding gift",
+        "flowers",
+        "card"
+      ]
+    },
+    {
+      "id": "donations",
+      "name": "Charity and donations",
+      "description": "Money given to charities, causes and places of worship.",
+      "group": "giving",
+      "kind": "expense",
+      "icon": "heart",
+      "keywords": [
+        "charity",
+        "donation",
+        "fundraiser",
+        "sponsorship",
+        "tithe",
+        "zakat"
+      ]
+    },
+    {
+      "id": "celebrations",
+      "name": "Celebrations",
+      "description": "Parties and family occasions.",
+      "group": "giving",
+      "kind": "expense",
+      "icon": "balloon",
+      "keywords": [
+        "party",
+        "celebration",
+        "anniversary",
+        "decorations",
+        "cake"
+      ]
+    }
+  ]
+}
