@@ -1,0 +1,62 @@
+{
+  "categories": [
+    {
+      "id": "salary",
+      "name": "Salary and wages",
+      "description": "Regular pay from an employer.",
+      "group": "income",
+      "kind": "income",
+      "icon": "briefcase",
+      "keywords": [
+        "salary",
+        "wages",
+        "payroll",
+        "pay",
+        "payslip"
+      ]
+    },
+    {
+      "id": "bonus",
+      "name": "Bonus and overtime",
+      "description": "Bonuses, overtime, commission and tips.",
+      "group": "income",
+      "kind": "income",
+      "icon": "star",
+      "keywords": [
+        "bonus",
+        "overtime",
+        "commission",
+        "tips"
+      ]
+    },
+    {
+      "id": "freelance",
+      "name": "Freelance and side work",
+      "description": "Money from clients and side jobs.",
+      "group": "income",
+      "kind": "income",
+      "icon": "laptop",
+      "keywords": [
+        "freelance",
+        "invoice",
+        "client",
+        "side job",
+        "gig work"
+      ]
+    },
+    {
+      "id": "business",
+      "name": "Business income",
+      "description": "Takings and drawings from your own business.",
+      "group": "income",
+      "kind": "income",
+      "icon": "store",
+      "keywords": [
+        "business income",
+        "sales",
+        "takings",
+        "drawings"
+      ]
+    }
+  ]
+}
