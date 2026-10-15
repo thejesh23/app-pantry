@@ -1,0 +1,52 @@
+{
+  "categories": [
+    {
+      "id": "flights",
+      "name": "Flights and long-distance travel",
+      "description": "Flights and other long-distance tickets for trips.",
+      "group": "travel",
+      "kind": "expense",
+      "icon": "plane",
+      "keywords": [
+        "flight",
+        "flights",
+        "airline",
+        "airport",
+        "baggage"
+      ]
+    },
+    {
+      "id": "accommodation",
+      "name": "Accommodation",
+      "description": "Hotels, hostels, rentals and campsites.",
+      "group": "travel",
+      "kind": "expense",
+      "icon": "bed",
+      "keywords": [
+        "hotel",
+        "hostel",
+        "campsite",
+        "holiday rental",
+        "bed and breakfast",
+        "guesthouse"
+      ]
+    },
+    {
+      "id": "holiday-spending",
+      "name": "Holiday spending",
+      "description": "Car hire, activities, souvenirs and travel insurance.",
+      "group": "travel",
+      "kind": "expense",
+      "icon": "suitcase",
+      "keywords": [
+        "holiday",
+        "car hire",
+        "souvenir",
+        "excursion",
+        "travel insurance",
+        "visa",
+        "tour"
+      ]
+    }
+  ]
+}
