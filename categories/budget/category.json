@@ -38,6 +38,12 @@
       "to": [
         "account-types.json:classes[].id"
       ]
+    },
+    {
+      "from": "methods.json:methods[].split[].buckets[]",
+      "to": [
+        "options.json:buckets[].id"
+      ]
     }
   ]
 }

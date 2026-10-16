@@ -6,6 +6,7 @@
     "currencies": 48,
     "frequencies": 10,
     "groups": 20,
+    "methods": 5,
     "visuals": {}
   },
   "data_files": [
@@ -152,6 +153,12 @@
       "path": "data/groups.json",
       "collections": {
         "groups": 20
+      }
+    },
+    {
+      "path": "data/methods.json",
+      "collections": {
+        "methods": 5
       }
     },
     {

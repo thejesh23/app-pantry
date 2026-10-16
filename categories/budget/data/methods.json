@@ -1,0 +1,102 @@
+{
+  "methods": [
+    {
+      "id": "fifty-thirty-twenty",
+      "name": "50/30/20",
+      "summary": "Half of take-home pay goes to needs, about a third to wants, and a fifth to savings and debt.",
+      "steps": [
+        "Work out take-home pay for the month.",
+        "Sort every expense into needs, wants, or savings and debt.",
+        "Aim for 50% on needs, 30% on wants and 20% on savings and debt.",
+        "If needs take more than half, trim wants first and treat the percentages as a direction to move in."
+      ],
+      "split": [
+        {
+          "buckets": [
+            "needs"
+          ],
+          "percent": 50
+        },
+        {
+          "buckets": [
+            "wants"
+          ],
+          "percent": 30
+        },
+        {
+          "buckets": [
+            "savings"
+          ],
+          "percent": 20
+        }
+      ],
+      "good_for": "A first budget, and a quick check on whether spending is in balance.",
+      "watch_out": "Where housing is expensive, needs often take more than half. The split is a guide, not a rule."
+    },
+    {
+      "id": "eighty-twenty",
+      "name": "80/20",
+      "summary": "Save a fifth first, then spend the rest however you like.",
+      "steps": [
+        "Decide the share to save: a fifth is the usual starting point.",
+        "Move it to savings or debt repayment as soon as income arrives.",
+        "Spend the rest without tracking categories."
+      ],
+      "split": [
+        {
+          "buckets": [
+            "savings"
+          ],
+          "percent": 20
+        },
+        {
+          "buckets": [
+            "needs",
+            "wants"
+          ],
+          "percent": 80
+        }
+      ],
+      "good_for": "People who will not keep up with category budgets.",
+      "watch_out": "It says nothing about how the 80% is spent, so it will not show where money leaks."
+    },
+    {
+      "id": "zero-based",
+      "name": "Zero-based budget",
+      "summary": "Give every unit of income a job, until income minus everything planned is zero.",
+      "steps": [
+        "Start with the income expected this period.",
+        "Assign amounts to categories, including savings and debt, until nothing is left unassigned.",
+        "When a category overspends, cover it by moving money from another one.",
+        "Plan each period afresh rather than copying the last one."
+      ],
+      "good_for": "Irregular incomes, and anyone who wants to decide where all of their money goes.",
+      "watch_out": "It takes time every period and needs a category for everything."
+    },
+    {
+      "id": "envelopes",
+      "name": "Envelopes",
+      "summary": "Set an amount for each category at the start of the period and stop spending from a category when it is empty.",
+      "steps": [
+        "Choose the categories that tend to overrun, such as groceries and eating out.",
+        "Put a fixed amount in each one at the start of the period.",
+        "Record spending against the envelope it belongs to.",
+        "When an envelope is empty, wait for the next period or knowingly move money from another."
+      ],
+      "good_for": "Keeping day-to-day spending in check, with a clear answer to 'can I afford this?'.",
+      "watch_out": "Moving money between envelopes too freely defeats the point."
+    },
+    {
+      "id": "pay-yourself-first",
+      "name": "Pay yourself first",
+      "summary": "Move a set amount to savings as soon as income arrives, and live on what is left.",
+      "steps": [
+        "Choose an amount or a percentage to save.",
+        "Set it to move automatically on pay day.",
+        "Raise it a little whenever income goes up."
+      ],
+      "good_for": "Building savings without needing willpower each month.",
+      "watch_out": "If the amount is too ambitious it gets borrowed back. Start small and increase it."
+    }
+  ]
+}

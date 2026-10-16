@@ -1,0 +1,90 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Budgeting methods",
+  "description": "Well-known ways of running a budget. A method with a `split` divides income between buckets by percentage.",
+  "type": "object",
+  "required": [
+    "methods"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "methods": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "summary",
+          "steps",
+          "good_for",
+          "watch_out"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "$ref": "#/$defs/id"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "summary": {
+            "type": "string",
+            "minLength": 5
+          },
+          "steps": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 1
+          },
+          "split": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "buckets",
+                "percent"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "buckets": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/$defs/id"
+                  },
+                  "uniqueItems": true,
+                  "minItems": 1
+                },
+                "percent": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 100
+                }
+              }
+            },
+            "minItems": 2
+          },
+          "good_for": {
+            "type": "string",
+            "minLength": 5
+          },
+          "watch_out": {
+            "type": "string",
+            "minLength": 5
+          }
+        }
+      },
+      "minItems": 1
+    }
+  },
+  "$defs": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    }
+  }
+}
