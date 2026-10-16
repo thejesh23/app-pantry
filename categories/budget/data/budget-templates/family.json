@@ -1,0 +1,85 @@
+{
+  "id": "family",
+  "name": "Family with children",
+  "description": "A household with children, with room for childcare and school costs.",
+  "allocations": [
+    {
+      "group": "housing",
+      "percent": 28
+    },
+    {
+      "group": "utilities",
+      "percent": 6
+    },
+    {
+      "group": "groceries",
+      "percent": 14
+    },
+    {
+      "group": "transport",
+      "percent": 8
+    },
+    {
+      "group": "health",
+      "percent": 2
+    },
+    {
+      "group": "insurance",
+      "percent": 4
+    },
+    {
+      "group": "education",
+      "percent": 2
+    },
+    {
+      "group": "family",
+      "percent": 10
+    },
+    {
+      "group": "eating-out",
+      "percent": 3
+    },
+    {
+      "group": "entertainment",
+      "percent": 3
+    },
+    {
+      "group": "shopping",
+      "percent": 4
+    },
+    {
+      "group": "personal-care",
+      "percent": 2
+    },
+    {
+      "group": "travel",
+      "percent": 3
+    },
+    {
+      "group": "giving",
+      "percent": 2
+    },
+    {
+      "group": "savings",
+      "percent": 6
+    },
+    {
+      "group": "debt",
+      "percent": 3
+    }
+  ],
+  "split": [
+    {
+      "bucket": "needs",
+      "percent": 74
+    },
+    {
+      "bucket": "wants",
+      "percent": 17
+    },
+    {
+      "bucket": "savings",
+      "percent": 9
+    }
+  ]
+}
