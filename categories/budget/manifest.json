@@ -3,6 +3,7 @@
   "generated_by": "scripts/build_index.py",
   "counts": {
     "categories": 84,
+    "currencies": 48,
     "frequencies": 10,
     "groups": 20,
     "visuals": {}
@@ -133,6 +134,12 @@
       "path": "data/categories/utilities.json",
       "collections": {
         "categories": 5
+      }
+    },
+    {
+      "path": "data/currencies.json",
+      "collections": {
+        "currencies": 48
       }
     },
     {

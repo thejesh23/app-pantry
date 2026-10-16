@@ -1,0 +1,341 @@
+{
+  "note": "`decimals` is the number of digits in the minor unit under ISO 4217, which is what amounts are stored in. `symbol` is a common short form, with a prefix where a bare symbol would be ambiguous. To show an amount, pass `code` to the platform's currency formatter so the symbol, its position and the separators follow the user's locale.",
+  "currencies": [
+    {
+      "id": "usd",
+      "code": "USD",
+      "name": "US dollar",
+      "symbol": "$",
+      "decimals": 2
+    },
+    {
+      "id": "eur",
+      "code": "EUR",
+      "name": "Euro",
+      "symbol": "€",
+      "decimals": 2
+    },
+    {
+      "id": "gbp",
+      "code": "GBP",
+      "name": "Pound sterling",
+      "symbol": "£",
+      "decimals": 2
+    },
+    {
+      "id": "jpy",
+      "code": "JPY",
+      "name": "Japanese yen",
+      "symbol": "¥",
+      "decimals": 0
+    },
+    {
+      "id": "cny",
+      "code": "CNY",
+      "name": "Chinese yuan",
+      "symbol": "CN¥",
+      "decimals": 2
+    },
+    {
+      "id": "inr",
+      "code": "INR",
+      "name": "Indian rupee",
+      "symbol": "₹",
+      "decimals": 2
+    },
+    {
+      "id": "aud",
+      "code": "AUD",
+      "name": "Australian dollar",
+      "symbol": "A$",
+      "decimals": 2
+    },
+    {
+      "id": "cad",
+      "code": "CAD",
+      "name": "Canadian dollar",
+      "symbol": "CA$",
+      "decimals": 2
+    },
+    {
+      "id": "chf",
+      "code": "CHF",
+      "name": "Swiss franc",
+      "symbol": "CHF",
+      "decimals": 2
+    },
+    {
+      "id": "sek",
+      "code": "SEK",
+      "name": "Swedish krona",
+      "symbol": "kr",
+      "decimals": 2
+    },
+    {
+      "id": "nok",
+      "code": "NOK",
+      "name": "Norwegian krone",
+      "symbol": "kr",
+      "decimals": 2
+    },
+    {
+      "id": "dkk",
+      "code": "DKK",
+      "name": "Danish krone",
+      "symbol": "kr",
+      "decimals": 2
+    },
+    {
+      "id": "isk",
+      "code": "ISK",
+      "name": "Icelandic króna",
+      "symbol": "kr",
+      "decimals": 0
+    },
+    {
+      "id": "nzd",
+      "code": "NZD",
+      "name": "New Zealand dollar",
+      "symbol": "NZ$",
+      "decimals": 2
+    },
+    {
+      "id": "sgd",
+      "code": "SGD",
+      "name": "Singapore dollar",
+      "symbol": "S$",
+      "decimals": 2
+    },
+    {
+      "id": "hkd",
+      "code": "HKD",
+      "name": "Hong Kong dollar",
+      "symbol": "HK$",
+      "decimals": 2
+    },
+    {
+      "id": "twd",
+      "code": "TWD",
+      "name": "New Taiwan dollar",
+      "symbol": "NT$",
+      "decimals": 2
+    },
+    {
+      "id": "krw",
+      "code": "KRW",
+      "name": "South Korean won",
+      "symbol": "₩",
+      "decimals": 0
+    },
+    {
+      "id": "mxn",
+      "code": "MXN",
+      "name": "Mexican peso",
+      "symbol": "MX$",
+      "decimals": 2
+    },
+    {
+      "id": "brl",
+      "code": "BRL",
+      "name": "Brazilian real",
+      "symbol": "R$",
+      "decimals": 2
+    },
+    {
+      "id": "ars",
+      "code": "ARS",
+      "name": "Argentine peso",
+      "symbol": "AR$",
+      "decimals": 2
+    },
+    {
+      "id": "clp",
+      "code": "CLP",
+      "name": "Chilean peso",
+      "symbol": "CL$",
+      "decimals": 0
+    },
+    {
+      "id": "cop",
+      "code": "COP",
+      "name": "Colombian peso",
+      "symbol": "CO$",
+      "decimals": 2
+    },
+    {
+      "id": "zar",
+      "code": "ZAR",
+      "name": "South African rand",
+      "symbol": "R",
+      "decimals": 2
+    },
+    {
+      "id": "ngn",
+      "code": "NGN",
+      "name": "Nigerian naira",
+      "symbol": "₦",
+      "decimals": 2
+    },
+    {
+      "id": "kes",
+      "code": "KES",
+      "name": "Kenyan shilling",
+      "symbol": "KSh",
+      "decimals": 2
+    },
+    {
+      "id": "ghs",
+      "code": "GHS",
+      "name": "Ghanaian cedi",
+      "symbol": "GH₵",
+      "decimals": 2
+    },
+    {
+      "id": "egp",
+      "code": "EGP",
+      "name": "Egyptian pound",
+      "symbol": "E£",
+      "decimals": 2
+    },
+    {
+      "id": "try",
+      "code": "TRY",
+      "name": "Turkish lira",
+      "symbol": "₺",
+      "decimals": 2
+    },
+    {
+      "id": "ils",
+      "code": "ILS",
+      "name": "Israeli new shekel",
+      "symbol": "₪",
+      "decimals": 2
+    },
+    {
+      "id": "aed",
+      "code": "AED",
+      "name": "UAE dirham",
+      "symbol": "AED",
+      "decimals": 2
+    },
+    {
+      "id": "sar",
+      "code": "SAR",
+      "name": "Saudi riyal",
+      "symbol": "SAR",
+      "decimals": 2
+    },
+    {
+      "id": "kwd",
+      "code": "KWD",
+      "name": "Kuwaiti dinar",
+      "symbol": "KD",
+      "decimals": 3
+    },
+    {
+      "id": "bhd",
+      "code": "BHD",
+      "name": "Bahraini dinar",
+      "symbol": "BD",
+      "decimals": 3
+    },
+    {
+      "id": "pln",
+      "code": "PLN",
+      "name": "Polish złoty",
+      "symbol": "zł",
+      "decimals": 2
+    },
+    {
+      "id": "czk",
+      "code": "CZK",
+      "name": "Czech koruna",
+      "symbol": "Kč",
+      "decimals": 2
+    },
+    {
+      "id": "huf",
+      "code": "HUF",
+      "name": "Hungarian forint",
+      "symbol": "Ft",
+      "decimals": 2
+    },
+    {
+      "id": "ron",
+      "code": "RON",
+      "name": "Romanian leu",
+      "symbol": "lei",
+      "decimals": 2
+    },
+    {
+      "id": "uah",
+      "code": "UAH",
+      "name": "Ukrainian hryvnia",
+      "symbol": "₴",
+      "decimals": 2
+    },
+    {
+      "id": "thb",
+      "code": "THB",
+      "name": "Thai baht",
+      "symbol": "฿",
+      "decimals": 2
+    },
+    {
+      "id": "idr",
+      "code": "IDR",
+      "name": "Indonesian rupiah",
+      "symbol": "Rp",
+      "decimals": 2
+    },
+    {
+      "id": "myr",
+      "code": "MYR",
+      "name": "Malaysian ringgit",
+      "symbol": "RM",
+      "decimals": 2
+    },
+    {
+      "id": "php",
+      "code": "PHP",
+      "name": "Philippine peso",
+      "symbol": "₱",
+      "decimals": 2
+    },
+    {
+      "id": "vnd",
+      "code": "VND",
+      "name": "Vietnamese dong",
+      "symbol": "₫",
+      "decimals": 0
+    },
+    {
+      "id": "pkr",
+      "code": "PKR",
+      "name": "Pakistani rupee",
+      "symbol": "Rs",
+      "decimals": 2
+    },
+    {
+      "id": "bdt",
+      "code": "BDT",
+      "name": "Bangladeshi taka",
+      "symbol": "৳",
+      "decimals": 2
+    },
+    {
+      "id": "lkr",
+      "code": "LKR",
+      "name": "Sri Lankan rupee",
+      "symbol": "Rs",
+      "decimals": 2
+    },
+    {
+      "id": "npr",
+      "code": "NPR",
+      "name": "Nepalese rupee",
+      "symbol": "Rs",
+      "decimals": 2
+    }
+  ]
+}
