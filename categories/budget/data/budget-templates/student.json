@@ -1,0 +1,69 @@
+{
+  "id": "student",
+  "name": "Student",
+  "description": "Living away from home on a small income, where rent and food take most of it.",
+  "allocations": [
+    {
+      "group": "housing",
+      "percent": 38
+    },
+    {
+      "group": "utilities",
+      "percent": 6
+    },
+    {
+      "group": "groceries",
+      "percent": 16
+    },
+    {
+      "group": "transport",
+      "percent": 6
+    },
+    {
+      "group": "health",
+      "percent": 1
+    },
+    {
+      "group": "education",
+      "percent": 8
+    },
+    {
+      "group": "eating-out",
+      "percent": 6
+    },
+    {
+      "group": "entertainment",
+      "percent": 5
+    },
+    {
+      "group": "shopping",
+      "percent": 4
+    },
+    {
+      "group": "personal-care",
+      "percent": 2
+    },
+    {
+      "group": "other",
+      "percent": 2
+    },
+    {
+      "group": "savings",
+      "percent": 6
+    }
+  ],
+  "split": [
+    {
+      "bucket": "needs",
+      "percent": 75
+    },
+    {
+      "bucket": "wants",
+      "percent": 19
+    },
+    {
+      "bucket": "savings",
+      "percent": 6
+    }
+  ]
+}
