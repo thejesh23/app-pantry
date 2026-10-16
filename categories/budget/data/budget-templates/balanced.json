@@ -1,0 +1,82 @@
+{
+  "id": "balanced",
+  "name": "Balanced",
+  "description": "A 50/30/20 budget for a single person or a couple with a steady income.",
+  "method": "fifty-thirty-twenty",
+  "allocations": [
+    {
+      "group": "housing",
+      "percent": 25
+    },
+    {
+      "group": "utilities",
+      "percent": 5
+    },
+    {
+      "group": "groceries",
+      "percent": 10
+    },
+    {
+      "group": "transport",
+      "percent": 6
+    },
+    {
+      "group": "health",
+      "percent": 2
+    },
+    {
+      "group": "insurance",
+      "percent": 2
+    },
+    {
+      "group": "eating-out",
+      "percent": 6
+    },
+    {
+      "group": "entertainment",
+      "percent": 5
+    },
+    {
+      "group": "shopping",
+      "percent": 6
+    },
+    {
+      "group": "personal-care",
+      "percent": 3
+    },
+    {
+      "group": "travel",
+      "percent": 5
+    },
+    {
+      "group": "giving",
+      "percent": 3
+    },
+    {
+      "group": "other",
+      "percent": 2
+    },
+    {
+      "group": "savings",
+      "percent": 15
+    },
+    {
+      "group": "debt",
+      "percent": 5
+    }
+  ],
+  "split": [
+    {
+      "bucket": "needs",
+      "percent": 50
+    },
+    {
+      "bucket": "wants",
+      "percent": 30
+    },
+    {
+      "bucket": "savings",
+      "percent": 20
+    }
+  ]
+}

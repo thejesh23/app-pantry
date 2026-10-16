@@ -44,6 +44,24 @@
       "to": [
         "options.json:buckets[].id"
       ]
+    },
+    {
+      "from": "budget-templates/*.json:allocations[].group",
+      "to": [
+        "groups.json:groups[].id"
+      ]
+    },
+    {
+      "from": "budget-templates/*.json:split[].bucket",
+      "to": [
+        "options.json:buckets[].id"
+      ]
+    },
+    {
+      "from": "budget-templates/*.json:method",
+      "to": [
+        "methods.json:methods[].id"
+      ]
     }
   ]
 }
