@@ -2,7 +2,7 @@
   "category": "budget",
   "generated_by": "scripts/build_index.py",
   "counts": {
-    "budget_templates": 4,
+    "budget_templates": 5,
     "categories": 84,
     "currencies": 48,
     "frequencies": 10,
@@ -22,6 +22,13 @@
       "path": "data/budget-templates/balanced.json",
       "collections": {
         "allocations": 15,
+        "split": 3
+      }
+    },
+    {
+      "path": "data/budget-templates/big-goal.json",
+      "collections": {
+        "allocations": 14,
         "split": 3
       }
     },

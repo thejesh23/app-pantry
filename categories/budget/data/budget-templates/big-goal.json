@@ -1,0 +1,77 @@
+{
+  "id": "big-goal",
+  "name": "Saving for a big goal",
+  "description": "Close to a third of income saved, for a home deposit or another large goal.",
+  "allocations": [
+    {
+      "group": "housing",
+      "percent": 25
+    },
+    {
+      "group": "utilities",
+      "percent": 5
+    },
+    {
+      "group": "groceries",
+      "percent": 11
+    },
+    {
+      "group": "transport",
+      "percent": 6
+    },
+    {
+      "group": "health",
+      "percent": 2
+    },
+    {
+      "group": "insurance",
+      "percent": 2
+    },
+    {
+      "group": "eating-out",
+      "percent": 4
+    },
+    {
+      "group": "entertainment",
+      "percent": 4
+    },
+    {
+      "group": "shopping",
+      "percent": 3
+    },
+    {
+      "group": "personal-care",
+      "percent": 2
+    },
+    {
+      "group": "travel",
+      "percent": 2
+    },
+    {
+      "group": "giving",
+      "percent": 2
+    },
+    {
+      "group": "other",
+      "percent": 2
+    },
+    {
+      "group": "savings",
+      "percent": 30
+    }
+  ],
+  "split": [
+    {
+      "bucket": "needs",
+      "percent": 51
+    },
+    {
+      "bucket": "wants",
+      "percent": 19
+    },
+    {
+      "bucket": "savings",
+      "percent": 30
+    }
+  ]
+}
