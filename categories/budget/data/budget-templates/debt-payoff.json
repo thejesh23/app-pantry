@@ -1,0 +1,73 @@
+{
+  "id": "debt-payoff",
+  "name": "Paying off debt",
+  "description": "Wants cut back for a while so that a quarter of income can go to clearing debt.",
+  "allocations": [
+    {
+      "group": "housing",
+      "percent": 28
+    },
+    {
+      "group": "utilities",
+      "percent": 6
+    },
+    {
+      "group": "groceries",
+      "percent": 12
+    },
+    {
+      "group": "transport",
+      "percent": 7
+    },
+    {
+      "group": "health",
+      "percent": 2
+    },
+    {
+      "group": "insurance",
+      "percent": 3
+    },
+    {
+      "group": "eating-out",
+      "percent": 3
+    },
+    {
+      "group": "entertainment",
+      "percent": 3
+    },
+    {
+      "group": "shopping",
+      "percent": 2
+    },
+    {
+      "group": "personal-care",
+      "percent": 2
+    },
+    {
+      "group": "other",
+      "percent": 2
+    },
+    {
+      "group": "savings",
+      "percent": 5
+    },
+    {
+      "group": "debt",
+      "percent": 25
+    }
+  ],
+  "split": [
+    {
+      "bucket": "needs",
+      "percent": 58
+    },
+    {
+      "bucket": "wants",
+      "percent": 12
+    },
+    {
+      "bucket": "savings",
+      "percent": 30
+    }
+  ]
+}
