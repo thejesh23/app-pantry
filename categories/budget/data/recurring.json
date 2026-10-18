@@ -1,0 +1,202 @@
+{
+  "recurring": [
+    {
+      "id": "rent",
+      "name": "Rent",
+      "category": "rent",
+      "frequency": "monthly"
+    },
+    {
+      "id": "mortgage",
+      "name": "Mortgage payment",
+      "category": "mortgage",
+      "frequency": "monthly"
+    },
+    {
+      "id": "property-tax",
+      "name": "Property tax",
+      "category": "property-tax",
+      "frequency": "yearly"
+    },
+    {
+      "id": "electricity",
+      "name": "Electricity bill",
+      "category": "electricity",
+      "frequency": "monthly"
+    },
+    {
+      "id": "heating-gas",
+      "name": "Gas or heating bill",
+      "category": "heating-gas",
+      "frequency": "monthly"
+    },
+    {
+      "id": "water",
+      "name": "Water bill",
+      "category": "water",
+      "frequency": "quarterly"
+    },
+    {
+      "id": "internet",
+      "name": "Internet",
+      "category": "internet",
+      "frequency": "monthly"
+    },
+    {
+      "id": "mobile-phone",
+      "name": "Mobile phone",
+      "category": "mobile-phone",
+      "frequency": "monthly"
+    },
+    {
+      "id": "video-streaming",
+      "name": "Video streaming",
+      "category": "streaming",
+      "frequency": "monthly"
+    },
+    {
+      "id": "music-streaming",
+      "name": "Music streaming",
+      "category": "streaming",
+      "frequency": "monthly"
+    },
+    {
+      "id": "cloud-storage",
+      "name": "Cloud storage",
+      "category": "apps-software",
+      "frequency": "monthly"
+    },
+    {
+      "id": "gym-membership",
+      "name": "Gym membership",
+      "category": "gym",
+      "frequency": "monthly"
+    },
+    {
+      "id": "travel-pass",
+      "name": "Travel pass",
+      "category": "public-transport",
+      "frequency": "monthly"
+    },
+    {
+      "id": "vehicle-tax",
+      "name": "Vehicle tax",
+      "category": "vehicle-tax",
+      "frequency": "yearly"
+    },
+    {
+      "id": "car-insurance",
+      "name": "Vehicle insurance",
+      "category": "car-insurance",
+      "frequency": "yearly"
+    },
+    {
+      "id": "home-insurance",
+      "name": "Home insurance",
+      "category": "home-insurance",
+      "frequency": "yearly"
+    },
+    {
+      "id": "health-insurance",
+      "name": "Health insurance",
+      "category": "health-insurance",
+      "frequency": "monthly"
+    },
+    {
+      "id": "life-insurance",
+      "name": "Life insurance",
+      "category": "life-insurance",
+      "frequency": "monthly"
+    },
+    {
+      "id": "pet-insurance",
+      "name": "Pet insurance",
+      "category": "pet-care",
+      "frequency": "monthly"
+    },
+    {
+      "id": "childcare",
+      "name": "Childcare",
+      "category": "childcare",
+      "frequency": "monthly"
+    },
+    {
+      "id": "tuition",
+      "name": "Tuition fees",
+      "category": "tuition",
+      "frequency": "half-yearly"
+    },
+    {
+      "id": "credit-card",
+      "name": "Credit card payment",
+      "category": "credit-card-payment",
+      "frequency": "monthly"
+    },
+    {
+      "id": "loan",
+      "name": "Loan repayment",
+      "category": "loan-payment",
+      "frequency": "monthly"
+    },
+    {
+      "id": "student-loan",
+      "name": "Student loan repayment",
+      "category": "student-loan",
+      "frequency": "monthly"
+    },
+    {
+      "id": "car-finance",
+      "name": "Vehicle finance",
+      "category": "car-loan",
+      "frequency": "monthly"
+    },
+    {
+      "id": "charity",
+      "name": "Charity donation",
+      "category": "donations",
+      "frequency": "monthly"
+    },
+    {
+      "id": "emergency-fund",
+      "name": "Emergency fund transfer",
+      "category": "emergency-fund",
+      "frequency": "monthly"
+    },
+    {
+      "id": "retirement",
+      "name": "Retirement contribution",
+      "category": "retirement",
+      "frequency": "monthly"
+    },
+    {
+      "id": "salary",
+      "name": "Salary",
+      "category": "salary",
+      "frequency": "monthly"
+    },
+    {
+      "id": "weekly-wages",
+      "name": "Weekly wages",
+      "category": "salary",
+      "frequency": "weekly"
+    },
+    {
+      "id": "pension",
+      "name": "Pension",
+      "category": "pension",
+      "frequency": "monthly"
+    },
+    {
+      "id": "benefits",
+      "name": "Benefit payment",
+      "category": "benefits",
+      "frequency": "every-four-weeks"
+    },
+    {
+      "id": "rental-income",
+      "name": "Rent received",
+      "category": "rental-income",
+      "frequency": "monthly"
+    }
+  ]
+}

@@ -62,6 +62,18 @@
       "to": [
         "methods.json:methods[].id"
       ]
+    },
+    {
+      "from": "recurring.json:recurring[].category",
+      "to": [
+        "categories/*.json:categories[].id"
+      ]
+    },
+    {
+      "from": "recurring.json:recurring[].frequency",
+      "to": [
+        "frequencies.json:frequencies[].id"
+      ]
     }
   ]
 }

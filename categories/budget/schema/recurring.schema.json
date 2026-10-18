@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Recurring items",
+  "description": "Common regular bills and income to offer when a user sets up a repeating transaction. `frequency` is the usual one and is only a default.",
+  "type": "object",
+  "required": [
+    "recurring"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "recurring": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "category",
+          "frequency"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "$ref": "#/$defs/id"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "category": {
+            "$ref": "#/$defs/id"
+          },
+          "frequency": {
+            "$ref": "#/$defs/id"
+          }
+        }
+      },
+      "minItems": 1
+    }
+  },
+  "$defs": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    }
+  }
+}

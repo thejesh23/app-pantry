@@ -8,6 +8,7 @@
     "frequencies": 10,
     "groups": 20,
     "methods": 5,
+    "recurring": 33,
     "visuals": {}
   },
   "data_files": [
@@ -222,6 +223,12 @@
       "path": "data/palette.json",
       "collections": {
         "colors": 12
+      }
+    },
+    {
+      "path": "data/recurring.json",
+      "collections": {
+        "recurring": 33
       }
     }
   ],
