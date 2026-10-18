@@ -1,0 +1,73 @@
+{
+  "id": "retired",
+  "name": "Retired",
+  "description": "Living on a pension, with more for health and leisure and little left to save.",
+  "allocations": [
+    {
+      "group": "housing",
+      "percent": 22
+    },
+    {
+      "group": "utilities",
+      "percent": 9
+    },
+    {
+      "group": "groceries",
+      "percent": 15
+    },
+    {
+      "group": "transport",
+      "percent": 7
+    },
+    {
+      "group": "health",
+      "percent": 8
+    },
+    {
+      "group": "insurance",
+      "percent": 5
+    },
+    {
+      "group": "eating-out",
+      "percent": 5
+    },
+    {
+      "group": "entertainment",
+      "percent": 6
+    },
+    {
+      "group": "shopping",
+      "percent": 4
+    },
+    {
+      "group": "personal-care",
+      "percent": 3
+    },
+    {
+      "group": "travel",
+      "percent": 7
+    },
+    {
+      "group": "giving",
+      "percent": 5
+    },
+    {
+      "group": "savings",
+      "percent": 4
+    }
+  ],
+  "split": [
+    {
+      "bucket": "needs",
+      "percent": 66
+    },
+    {
+      "bucket": "wants",
+      "percent": 30
+    },
+    {
+      "bucket": "savings",
+      "percent": 4
+    }
+  ]
+}
