@@ -2,7 +2,7 @@
   "category": "budget",
   "generated_by": "scripts/build_index.py",
   "counts": {
-    "budget_templates": 5,
+    "budget_templates": 6,
     "categories": 84,
     "currencies": 48,
     "frequencies": 10,
@@ -36,6 +36,13 @@
       "path": "data/budget-templates/debt-payoff.json",
       "collections": {
         "allocations": 13,
+        "split": 3
+      }
+    },
+    {
+      "path": "data/budget-templates/essentials-only.json",
+      "collections": {
+        "allocations": 11,
         "split": 3
       }
     },

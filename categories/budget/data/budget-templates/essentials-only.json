@@ -1,0 +1,65 @@
+{
+  "id": "essentials-only",
+  "name": "Essentials only",
+  "description": "A bare-bones budget for a tight month: needs, a little saving and debt payments, and almost nothing else.",
+  "allocations": [
+    {
+      "group": "housing",
+      "percent": 35
+    },
+    {
+      "group": "utilities",
+      "percent": 8
+    },
+    {
+      "group": "groceries",
+      "percent": 18
+    },
+    {
+      "group": "transport",
+      "percent": 9
+    },
+    {
+      "group": "health",
+      "percent": 3
+    },
+    {
+      "group": "insurance",
+      "percent": 4
+    },
+    {
+      "group": "fees-taxes",
+      "percent": 1
+    },
+    {
+      "group": "personal-care",
+      "percent": 2
+    },
+    {
+      "group": "other",
+      "percent": 2
+    },
+    {
+      "group": "savings",
+      "percent": 8
+    },
+    {
+      "group": "debt",
+      "percent": 10
+    }
+  ],
+  "split": [
+    {
+      "bucket": "needs",
+      "percent": 78
+    },
+    {
+      "bucket": "wants",
+      "percent": 4
+    },
+    {
+      "bucket": "savings",
+      "percent": 18
+    }
+  ]
+}
