@@ -6,6 +6,7 @@
     "categories": 84,
     "currencies": 48,
     "frequencies": 10,
+    "goals": 12,
     "groups": 20,
     "methods": 5,
     "recurring": 33,
@@ -198,6 +199,13 @@
       "path": "data/frequencies.json",
       "collections": {
         "frequencies": 10
+      }
+    },
+    {
+      "path": "data/goals.json",
+      "collections": {
+        "kinds": 2,
+        "goals": 12
       }
     },
     {

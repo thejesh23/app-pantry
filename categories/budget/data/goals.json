@@ -1,0 +1,100 @@
+{
+  "kinds": [
+    {
+      "id": "save",
+      "name": "Save up",
+      "description": "Build a balance up to a target amount."
+    },
+    {
+      "id": "pay-off",
+      "name": "Pay off",
+      "description": "Bring an amount owed down to nothing."
+    }
+  ],
+  "goals": [
+    {
+      "id": "emergency-fund",
+      "name": "Emergency fund",
+      "description": "Enough to cover essential costs for a while if income stops or something breaks.",
+      "kind": "save",
+      "tip": "Start with one month of essential spending, then build towards three to six."
+    },
+    {
+      "id": "holiday",
+      "name": "Holiday",
+      "description": "A trip, paid for before you go.",
+      "kind": "save",
+      "tip": "Divide the cost by the number of pay days until you leave."
+    },
+    {
+      "id": "new-device",
+      "name": "New phone or laptop",
+      "description": "Replacing a device without borrowing.",
+      "kind": "save",
+      "tip": "Start saving when the current one is two years old, not when it breaks."
+    },
+    {
+      "id": "car",
+      "name": "Car",
+      "description": "Buying a car, or the deposit for one.",
+      "kind": "save",
+      "tip": "Remember insurance, tax and servicing when deciding what you can afford."
+    },
+    {
+      "id": "home-deposit",
+      "name": "Home deposit",
+      "description": "The deposit and fees for buying a home.",
+      "kind": "save",
+      "tip": "Keep it apart from everyday money, somewhere it is not tempting to dip into."
+    },
+    {
+      "id": "wedding",
+      "name": "Wedding",
+      "description": "The day itself and what goes with it.",
+      "kind": "save",
+      "tip": "Agree the total first, then divide it up, rather than adding up wishes."
+    },
+    {
+      "id": "education",
+      "name": "Education",
+      "description": "Course fees, or a child's future studies.",
+      "kind": "save",
+      "tip": "Small amounts started early beat large ones started late."
+    },
+    {
+      "id": "retirement",
+      "name": "Retirement",
+      "description": "Extra put aside for later life, on top of any workplace pension.",
+      "kind": "save",
+      "tip": "Raise the amount a little each time income goes up."
+    },
+    {
+      "id": "home-improvement",
+      "name": "Home improvement",
+      "description": "Repairs, a new kitchen or other work on the home.",
+      "kind": "save",
+      "tip": "Add a tenth to any quote for the things nobody spotted."
+    },
+    {
+      "id": "big-purchase",
+      "name": "Big purchase",
+      "description": "Furniture, an appliance or anything else worth saving up for.",
+      "kind": "save",
+      "tip": "Saving first costs less than paying in instalments with interest."
+    },
+    {
+      "id": "new-baby",
+      "name": "New baby",
+      "description": "The first year's costs and a cushion for time off work.",
+      "kind": "save",
+      "tip": "List the one-off things and the monthly ones separately."
+    },
+    {
+      "id": "debt-free",
+      "name": "Debt-free",
+      "description": "Clearing a card, a loan or everything owed.",
+      "kind": "pay-off",
+      "tip": "Pick one debt to attack while paying the minimum on the others."
+    }
+  ]
+}

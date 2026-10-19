@@ -74,6 +74,12 @@
       "to": [
         "frequencies.json:frequencies[].id"
       ]
+    },
+    {
+      "from": "goals.json:goals[].kind",
+      "to": [
+        "goals.json:kinds[].id"
+      ]
     }
   ]
 }
