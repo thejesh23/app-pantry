@@ -196,6 +196,12 @@
       }
     },
     {
+      "path": "data/debt-strategies.json",
+      "collections": {
+        "strategies": 2
+      }
+    },
+    {
       "path": "data/frequencies.json",
       "collections": {
         "frequencies": 10

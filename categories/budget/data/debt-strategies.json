@@ -1,0 +1,22 @@
+{
+  "strategies": [
+    {
+      "id": "snowball",
+      "name": "Snowball",
+      "description": "Pay the minimum on every debt, and put everything extra towards the smallest balance. When it is cleared, roll its payment onto the next smallest.",
+      "order_by": "balance",
+      "direction": "ascending",
+      "good_for": "Motivation: the first debt disappears quickly, and each one cleared frees up more money.",
+      "watch_out": "It can cost more in interest than paying the most expensive debt first."
+    },
+    {
+      "id": "avalanche",
+      "name": "Avalanche",
+      "description": "Pay the minimum on every debt, and put everything extra towards the one with the highest interest rate. When it is cleared, move to the next highest.",
+      "order_by": "interest-rate",
+      "direction": "descending",
+      "good_for": "Paying the least interest overall.",
+      "watch_out": "If the most expensive debt is also a large one, the first win can be a long time coming."
+    }
+  ]
+}
