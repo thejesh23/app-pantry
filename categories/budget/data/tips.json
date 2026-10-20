@@ -1,0 +1,187 @@
+{
+  "note": "General money habits, not advice for anyone's particular situation.",
+  "topics": [
+    {
+      "id": "budgeting",
+      "name": "Budgeting",
+      "description": "Making a plan and keeping it realistic."
+    },
+    {
+      "id": "spending",
+      "name": "Spending",
+      "description": "Everyday choices at the till."
+    },
+    {
+      "id": "saving",
+      "name": "Saving",
+      "description": "Building money up for later."
+    },
+    {
+      "id": "debt",
+      "name": "Debt",
+      "description": "Paying down what is owed."
+    },
+    {
+      "id": "bills",
+      "name": "Bills",
+      "description": "Regular payments and subscriptions."
+    },
+    {
+      "id": "mindset",
+      "name": "Mindset",
+      "description": "Staying with it."
+    }
+  ],
+  "tips": [
+    {
+      "id": "budgeting-1",
+      "topic": "budgeting",
+      "text": "Budget from take-home pay, not from pay before tax."
+    },
+    {
+      "id": "budgeting-2",
+      "topic": "budgeting",
+      "text": "Track for a month before setting limits. Real numbers beat guesses."
+    },
+    {
+      "id": "budgeting-3",
+      "topic": "budgeting",
+      "text": "Give yearly costs a monthly line: divide the bill by twelve and set that much aside each month."
+    },
+    {
+      "id": "budgeting-4",
+      "topic": "budgeting",
+      "text": "Review the budget whenever income or rent changes. A budget that never changes stops matching real life."
+    },
+    {
+      "id": "budgeting-5",
+      "topic": "budgeting",
+      "text": "Keep a small buffer for the things you forgot. There is always something."
+    },
+    {
+      "id": "spending-1",
+      "topic": "spending",
+      "text": "Wait a day before buying something you had not planned to. Most urges pass."
+    },
+    {
+      "id": "spending-2",
+      "topic": "spending",
+      "text": "Compare unit prices, not pack prices."
+    },
+    {
+      "id": "spending-3",
+      "topic": "spending",
+      "text": "Write a shopping list, and eat before you go."
+    },
+    {
+      "id": "spending-4",
+      "topic": "spending",
+      "text": "Small daily costs add up. Multiply one by the days in a year to see what it really costs."
+    },
+    {
+      "id": "spending-5",
+      "topic": "spending",
+      "text": "Unsubscribe from sale emails. An offer you never see cannot tempt you."
+    },
+    {
+      "id": "saving-1",
+      "topic": "saving",
+      "text": "Move savings on pay day, before there is a chance to spend them."
+    },
+    {
+      "id": "saving-2",
+      "topic": "saving",
+      "text": "A common target for an emergency fund is three to six months of essential costs. One month is a good first milestone."
+    },
+    {
+      "id": "saving-3",
+      "topic": "saving",
+      "text": "Give each goal a name and a date. 'Holiday in August' is easier to save for than 'savings'."
+    },
+    {
+      "id": "saving-4",
+      "topic": "saving",
+      "text": "When a debt is cleared, send its old payment to savings instead of letting it vanish into spending."
+    },
+    {
+      "id": "saving-5",
+      "topic": "saving",
+      "text": "Save part of a pay rise before you get used to spending it."
+    },
+    {
+      "id": "debt-1",
+      "topic": "debt",
+      "text": "Pay at least the minimum on every debt, on time, every time."
+    },
+    {
+      "id": "debt-2",
+      "topic": "debt",
+      "text": "Paying more than the minimum, even a little, shortens the debt and cuts the interest."
+    },
+    {
+      "id": "debt-3",
+      "topic": "debt",
+      "text": "List every debt with its balance and interest rate. You cannot plan around numbers you have not looked at."
+    },
+    {
+      "id": "debt-4",
+      "topic": "debt",
+      "text": "Extra money sent to the debt with the highest interest rate saves the most."
+    },
+    {
+      "id": "debt-5",
+      "topic": "debt",
+      "text": "If repayments become unmanageable, talk to the lender or a free debt-advice service early. Options narrow with time."
+    },
+    {
+      "id": "bills-1",
+      "topic": "bills",
+      "text": "Check for subscriptions you no longer use every few months."
+    },
+    {
+      "id": "bills-2",
+      "topic": "bills",
+      "text": "Put due dates in a calendar or pay automatically, so a late fee never happens by accident."
+    },
+    {
+      "id": "bills-3",
+      "topic": "bills",
+      "text": "Compare prices before a contract renews. Loyalty is rarely rewarded."
+    },
+    {
+      "id": "bills-4",
+      "topic": "bills",
+      "text": "Where a provider allows it, move bill dates to just after pay day."
+    },
+    {
+      "id": "bills-5",
+      "topic": "bills",
+      "text": "Read the meter yourself when you can, so bills are not based on estimates."
+    },
+    {
+      "id": "mindset-1",
+      "topic": "mindset",
+      "text": "A bad month is information, not failure. Look at what happened and adjust."
+    },
+    {
+      "id": "mindset-2",
+      "topic": "mindset",
+      "text": "Leave some money for fun. A plan with no room in it gets abandoned."
+    },
+    {
+      "id": "mindset-3",
+      "topic": "mindset",
+      "text": "Talk about money with the people you share it with, before it becomes a problem."
+    },
+    {
+      "id": "mindset-4",
+      "topic": "mindset",
+      "text": "Compare yourself with last month, not with other people."
+    },
+    {
+      "id": "mindset-5",
+      "topic": "mindset",
+      "text": "Know what the money is for. A goal makes it easier to say no."
+    }
+  ]
+}

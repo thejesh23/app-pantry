@@ -10,6 +10,7 @@
     "groups": 20,
     "methods": 5,
     "recurring": 33,
+    "tips": 30,
     "visuals": {}
   },
   "data_files": [
@@ -257,6 +258,13 @@
       "path": "data/savings-challenges.json",
       "collections": {
         "challenges": 6
+      }
+    },
+    {
+      "path": "data/tips.json",
+      "collections": {
+        "topics": 6,
+        "tips": 30
       }
     }
   ],
