@@ -121,6 +121,12 @@
       "ids": [
         "achievements.json:achievements[].id"
       ]
+    },
+    {
+      "files": "visuals/icons/groups/*.svg",
+      "ids": [
+        "groups.json:groups[].id"
+      ]
     }
   ]
 }

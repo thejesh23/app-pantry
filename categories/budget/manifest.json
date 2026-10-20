@@ -13,7 +13,8 @@
     "recurring": 33,
     "tips": 30,
     "visuals": {
-      "badges": 24
+      "badges": 24,
+      "icons": 5
     }
   },
   "data_files": [
@@ -429,6 +430,36 @@
       "kind": "badges",
       "name": "streak-7",
       "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/icons/groups/groceries.svg",
+      "kind": "icons/groups",
+      "name": "groceries",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/groups/health.svg",
+      "kind": "icons/groups",
+      "name": "health",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/groups/housing.svg",
+      "kind": "icons/groups",
+      "name": "housing",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/groups/transport.svg",
+      "kind": "icons/groups",
+      "name": "transport",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/groups/utilities.svg",
+      "kind": "icons/groups",
+      "name": "utilities",
+      "view_box": "0 0 24 24"
     }
   ]
 }
