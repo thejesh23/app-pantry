@@ -128,5 +128,13 @@
         "groups.json:groups[].id"
       ]
     }
+  ],
+  "one_each": [
+    {
+      "ids": [
+        "groups.json:groups[].id"
+      ],
+      "file": "visuals/icons/groups/{id}.svg"
+    }
   ]
 }
