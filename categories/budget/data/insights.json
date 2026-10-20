@@ -1,0 +1,236 @@
+{
+  "contexts": [
+    {
+      "id": "log-reminder",
+      "name": "Logging reminder",
+      "description": "A nudge to record the day's spending."
+    },
+    {
+      "id": "over-budget",
+      "name": "Over budget",
+      "description": "A category has gone past its budget."
+    },
+    {
+      "id": "near-limit",
+      "name": "Near the limit",
+      "description": "A category has used most of its budget."
+    },
+    {
+      "id": "under-budget",
+      "name": "Under budget",
+      "description": "A period ended with money left in a category."
+    },
+    {
+      "id": "bill-due",
+      "name": "Bill due",
+      "description": "A recurring bill is coming up."
+    },
+    {
+      "id": "goal-progress",
+      "name": "Goal progress",
+      "description": "A goal passed a milestone."
+    },
+    {
+      "id": "goal-reached",
+      "name": "Goal reached",
+      "description": "A goal is fully funded or a debt is cleared."
+    },
+    {
+      "id": "month-summary",
+      "name": "Month summary",
+      "description": "A look back when a month ends."
+    },
+    {
+      "id": "no-spend-day",
+      "name": "No-spend day",
+      "description": "A day with no spending recorded."
+    },
+    {
+      "id": "large-expense",
+      "name": "Large expense",
+      "description": "An expense much bigger than usual for its category."
+    }
+  ],
+  "placeholders": [
+    {
+      "id": "category",
+      "description": "The category's name."
+    },
+    {
+      "id": "amount",
+      "description": "A formatted amount of money."
+    },
+    {
+      "id": "percent",
+      "description": "A whole number of percent."
+    },
+    {
+      "id": "days",
+      "description": "A number of days."
+    },
+    {
+      "id": "goal",
+      "description": "The goal's name."
+    },
+    {
+      "id": "month",
+      "description": "The month's name."
+    },
+    {
+      "id": "bill",
+      "description": "The bill's name."
+    }
+  ],
+  "messages": [
+    {
+      "id": "log-reminder-1",
+      "context": "log-reminder",
+      "text": "Anything to add from today?"
+    },
+    {
+      "id": "log-reminder-2",
+      "context": "log-reminder",
+      "text": "Two minutes now saves guessing at the end of the month."
+    },
+    {
+      "id": "log-reminder-3",
+      "context": "log-reminder",
+      "text": "Nothing spent today? Mark it as a no-spend day."
+    },
+    {
+      "id": "over-budget-1",
+      "context": "over-budget",
+      "text": "{category} is {amount} over budget this month."
+    },
+    {
+      "id": "over-budget-2",
+      "context": "over-budget",
+      "text": "{category} has gone past its budget by {amount}. Cover it from another category?"
+    },
+    {
+      "id": "over-budget-3",
+      "context": "over-budget",
+      "text": "{category} has used {percent}% of its budget."
+    },
+    {
+      "id": "near-limit-1",
+      "context": "near-limit",
+      "text": "{category} has {amount} left for the rest of the month."
+    },
+    {
+      "id": "near-limit-2",
+      "context": "near-limit",
+      "text": "{percent}% of the {category} budget is used, with {days} days to go."
+    },
+    {
+      "id": "near-limit-3",
+      "context": "near-limit",
+      "text": "{category} is close to its limit."
+    },
+    {
+      "id": "under-budget-1",
+      "context": "under-budget",
+      "text": "{category} came in {amount} under budget."
+    },
+    {
+      "id": "under-budget-2",
+      "context": "under-budget",
+      "text": "{category} used {percent}% of its budget this month."
+    },
+    {
+      "id": "under-budget-3",
+      "context": "under-budget",
+      "text": "{amount} left over in {category}. Move it to a goal?"
+    },
+    {
+      "id": "bill-due-1",
+      "context": "bill-due",
+      "text": "{bill} is due in {days} days."
+    },
+    {
+      "id": "bill-due-2",
+      "context": "bill-due",
+      "text": "{bill} is due tomorrow: {amount}."
+    },
+    {
+      "id": "bill-due-3",
+      "context": "bill-due",
+      "text": "{bill} is due today."
+    },
+    {
+      "id": "goal-progress-1",
+      "context": "goal-progress",
+      "text": "{goal} is {percent}% funded."
+    },
+    {
+      "id": "goal-progress-2",
+      "context": "goal-progress",
+      "text": "{amount} to go for {goal}."
+    },
+    {
+      "id": "goal-progress-3",
+      "context": "goal-progress",
+      "text": "Halfway to {goal}."
+    },
+    {
+      "id": "goal-reached-1",
+      "context": "goal-reached",
+      "text": "{goal} is fully funded."
+    },
+    {
+      "id": "goal-reached-2",
+      "context": "goal-reached",
+      "text": "You reached {goal}. That took patience."
+    },
+    {
+      "id": "goal-reached-3",
+      "context": "goal-reached",
+      "text": "Goal reached: {goal}."
+    },
+    {
+      "id": "month-summary-1",
+      "context": "month-summary",
+      "text": "In {month} you spent {amount}."
+    },
+    {
+      "id": "month-summary-2",
+      "context": "month-summary",
+      "text": "{month}: {percent}% of income saved."
+    },
+    {
+      "id": "month-summary-3",
+      "context": "month-summary",
+      "text": "Your biggest category in {month} was {category}."
+    },
+    {
+      "id": "no-spend-day-1",
+      "context": "no-spend-day",
+      "text": "Nothing spent today."
+    },
+    {
+      "id": "no-spend-day-2",
+      "context": "no-spend-day",
+      "text": "A no-spend day."
+    },
+    {
+      "id": "no-spend-day-3",
+      "context": "no-spend-day",
+      "text": "{days} no-spend days this month."
+    },
+    {
+      "id": "large-expense-1",
+      "context": "large-expense",
+      "text": "{amount} on {category} is more than usual."
+    },
+    {
+      "id": "large-expense-2",
+      "context": "large-expense",
+      "text": "That was your largest {category} expense this month."
+    },
+    {
+      "id": "large-expense-3",
+      "context": "large-expense",
+      "text": "A large expense: {amount}. Was it planned?"
+    }
+  ]
+}

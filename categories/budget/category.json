@@ -80,6 +80,12 @@
       "to": [
         "goals.json:kinds[].id"
       ]
+    },
+    {
+      "from": "insights.json:messages[].context",
+      "to": [
+        "insights.json:contexts[].id"
+      ]
     }
   ]
 }

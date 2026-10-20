@@ -221,6 +221,14 @@
       }
     },
     {
+      "path": "data/insights.json",
+      "collections": {
+        "contexts": 10,
+        "placeholders": 7,
+        "messages": 30
+      }
+    },
+    {
       "path": "data/methods.json",
       "collections": {
         "methods": 5
