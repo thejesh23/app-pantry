@@ -127,6 +127,12 @@
       "ids": [
         "groups.json:groups[].id"
       ]
+    },
+    {
+      "files": "visuals/icons/categories/*.svg",
+      "ids": [
+        "categories/*.json:categories[].icon"
+      ]
     }
   ],
   "one_each": [

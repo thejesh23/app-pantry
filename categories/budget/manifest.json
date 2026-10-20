@@ -14,7 +14,7 @@
     "tips": 30,
     "visuals": {
       "badges": 24,
-      "icons": 20
+      "icons": 26
     }
   },
   "data_files": [
@@ -430,6 +430,42 @@
       "kind": "badges",
       "name": "streak-7",
       "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/icons/categories/house.svg",
+      "kind": "icons/categories",
+      "name": "house",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/categories/key.svg",
+      "kind": "icons/categories",
+      "name": "key",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/categories/sofa.svg",
+      "kind": "icons/categories",
+      "name": "sofa",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/categories/spray.svg",
+      "kind": "icons/categories",
+      "name": "spray",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/categories/tax.svg",
+      "kind": "icons/categories",
+      "name": "tax",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/categories/wrench.svg",
+      "kind": "icons/categories",
+      "name": "wrench",
+      "view_box": "0 0 24 24"
     },
     {
       "path": "visuals/icons/groups/debt.svg",
