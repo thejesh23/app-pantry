@@ -1,0 +1,77 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Savings challenges",
+  "description": "Schedules for saving a little at a time. `rising` saves 1, 2, 3... units, `falling` the reverse, `fixed` one unit every period.",
+  "type": "object",
+  "required": [
+    "note",
+    "challenges"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "note": {
+      "type": "string",
+      "minLength": 1
+    },
+    "challenges": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "description",
+          "period",
+          "periods",
+          "pattern",
+          "total_units"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "$ref": "#/$defs/id"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": {
+            "type": "string",
+            "minLength": 5
+          },
+          "period": {
+            "type": "string",
+            "enum": [
+              "day",
+              "week",
+              "month"
+            ]
+          },
+          "periods": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "pattern": {
+            "type": "string",
+            "enum": [
+              "rising",
+              "falling",
+              "fixed"
+            ]
+          },
+          "total_units": {
+            "type": "integer",
+            "minimum": 1
+          }
+        }
+      },
+      "minItems": 1
+    }
+  },
+  "$defs": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    }
+  }
+}

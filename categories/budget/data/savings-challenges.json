@@ -1,0 +1,59 @@
+{
+  "note": "A unit is whatever the user chooses: 1, 5 or 10 of their currency. Multiply `total_units` by it for the amount saved at the end.",
+  "challenges": [
+    {
+      "id": "fifty-two-week",
+      "name": "52-week challenge",
+      "description": "Save one unit in the first week, two in the second, and one more each week for a year.",
+      "period": "week",
+      "periods": 52,
+      "pattern": "rising",
+      "total_units": 1378
+    },
+    {
+      "id": "reverse-fifty-two-week",
+      "name": "Reverse 52-week challenge",
+      "description": "Start at 52 units and save one less each week, so the hardest weeks come first.",
+      "period": "week",
+      "periods": 52,
+      "pattern": "falling",
+      "total_units": 1378
+    },
+    {
+      "id": "thirty-day",
+      "name": "30-day challenge",
+      "description": "Save one unit on day one, two on day two, and so on for a month.",
+      "period": "day",
+      "periods": 30,
+      "pattern": "rising",
+      "total_units": 465
+    },
+    {
+      "id": "twelve-month-step-up",
+      "name": "Twelve-month step-up",
+      "description": "Save one unit in the first month and one more each month for a year.",
+      "period": "month",
+      "periods": 12,
+      "pattern": "rising",
+      "total_units": 78
+    },
+    {
+      "id": "a-unit-a-day",
+      "name": "A unit a day",
+      "description": "Save the same small amount every day for a year.",
+      "period": "day",
+      "periods": 365,
+      "pattern": "fixed",
+      "total_units": 365
+    },
+    {
+      "id": "weekly-fixed",
+      "name": "Same every week",
+      "description": "Save the same amount every week for a year.",
+      "period": "week",
+      "periods": 52,
+      "pattern": "fixed",
+      "total_units": 52
+    }
+  ]
+}

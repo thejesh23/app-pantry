@@ -244,6 +244,12 @@
       "collections": {
         "recurring": 33
       }
+    },
+    {
+      "path": "data/savings-challenges.json",
+      "collections": {
+        "challenges": 6
+      }
     }
   ],
   "visuals": []
