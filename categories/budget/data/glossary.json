@@ -1,0 +1,278 @@
+{
+  "terms": [
+    {
+      "id": "budget",
+      "term": "Budget",
+      "definition": "A plan for how money coming in will be spent and saved over a period.",
+      "see_also": [
+        "envelope",
+        "zero-based-budget"
+      ]
+    },
+    {
+      "id": "income",
+      "term": "Income",
+      "definition": "Money coming in: pay, benefits, interest and anything else received.",
+      "see_also": [
+        "gross-income",
+        "net-income"
+      ]
+    },
+    {
+      "id": "gross-income",
+      "term": "Gross income",
+      "definition": "Pay before tax and other deductions are taken off.",
+      "see_also": [
+        "net-income"
+      ]
+    },
+    {
+      "id": "net-income",
+      "term": "Net income",
+      "definition": "Pay after tax and deductions: what actually arrives. Also called take-home pay. Budgets are built on this figure.",
+      "see_also": [
+        "gross-income"
+      ]
+    },
+    {
+      "id": "expense",
+      "term": "Expense",
+      "definition": "Money going out to pay for something.",
+      "see_also": [
+        "fixed-expense",
+        "variable-expense"
+      ]
+    },
+    {
+      "id": "fixed-expense",
+      "term": "Fixed expense",
+      "definition": "A cost that is the same each period, such as rent or a phone contract.",
+      "see_also": [
+        "variable-expense"
+      ]
+    },
+    {
+      "id": "variable-expense",
+      "term": "Variable expense",
+      "definition": "A cost that changes from period to period, such as food or fuel.",
+      "see_also": [
+        "fixed-expense"
+      ]
+    },
+    {
+      "id": "cash-flow",
+      "term": "Cash flow",
+      "definition": "Money in minus money out over a period. Positive means more came in than went out.",
+      "see_also": [
+        "savings-rate"
+      ]
+    },
+    {
+      "id": "savings-rate",
+      "term": "Savings rate",
+      "definition": "The share of income that was not spent, as a percentage.",
+      "see_also": [
+        "cash-flow"
+      ]
+    },
+    {
+      "id": "balance",
+      "term": "Balance",
+      "definition": "How much is in an account, or how much is owed on it, at a given moment.",
+      "see_also": [
+        "statement"
+      ]
+    },
+    {
+      "id": "net-worth",
+      "term": "Net worth",
+      "definition": "Everything owned minus everything owed.",
+      "see_also": [
+        "asset",
+        "liability"
+      ]
+    },
+    {
+      "id": "asset",
+      "term": "Asset",
+      "definition": "Something owned that has value: cash, savings, investments, property.",
+      "see_also": [
+        "liability",
+        "net-worth"
+      ]
+    },
+    {
+      "id": "liability",
+      "term": "Liability",
+      "definition": "Something owed: a card balance, a loan, a mortgage.",
+      "see_also": [
+        "asset",
+        "net-worth"
+      ]
+    },
+    {
+      "id": "emergency-fund",
+      "term": "Emergency fund",
+      "definition": "Savings kept for the unexpected, such as losing a job or a large repair.",
+      "see_also": [
+        "sinking-fund"
+      ]
+    },
+    {
+      "id": "sinking-fund",
+      "term": "Sinking fund",
+      "definition": "Money set aside a little at a time for a known future cost, such as a yearly insurance bill.",
+      "see_also": [
+        "emergency-fund"
+      ]
+    },
+    {
+      "id": "envelope",
+      "term": "Envelope",
+      "definition": "An amount set aside for one category for one period. When it is empty, spending in that category stops.",
+      "see_also": [
+        "budget",
+        "rollover"
+      ]
+    },
+    {
+      "id": "zero-based-budget",
+      "term": "Zero-based budget",
+      "definition": "A budget in which every unit of income is assigned to a category, leaving nothing unplanned.",
+      "see_also": [
+        "budget"
+      ]
+    },
+    {
+      "id": "rollover",
+      "term": "Rollover",
+      "definition": "Carrying what is left, or overspent, in a category into the next period.",
+      "see_also": [
+        "envelope"
+      ]
+    },
+    {
+      "id": "interest",
+      "term": "Interest",
+      "definition": "What a lender charges for borrowing, or what a bank pays on savings, as a percentage of the amount.",
+      "see_also": [
+        "apr",
+        "compound-interest"
+      ]
+    },
+    {
+      "id": "compound-interest",
+      "term": "Compound interest",
+      "definition": "Interest earned or charged on earlier interest as well as on the original amount.",
+      "see_also": [
+        "interest"
+      ]
+    },
+    {
+      "id": "apr",
+      "term": "APR",
+      "definition": "Annual percentage rate: the yearly cost of borrowing including fees, used to compare loans and cards.",
+      "see_also": [
+        "interest"
+      ]
+    },
+    {
+      "id": "principal",
+      "term": "Principal",
+      "definition": "The amount borrowed or still owed, not counting interest.",
+      "see_also": [
+        "interest"
+      ]
+    },
+    {
+      "id": "minimum-payment",
+      "term": "Minimum payment",
+      "definition": "The least that must be paid on a credit card or loan each month to keep the account in good standing.",
+      "see_also": [
+        "credit-limit"
+      ]
+    },
+    {
+      "id": "credit-limit",
+      "term": "Credit limit",
+      "definition": "The most that can be owed on a credit card or overdraft.",
+      "see_also": [
+        "overdraft"
+      ]
+    },
+    {
+      "id": "overdraft",
+      "term": "Overdraft",
+      "definition": "Spending more than is in a bank account, by arrangement or not. Usually charged for.",
+      "see_also": [
+        "credit-limit"
+      ]
+    },
+    {
+      "id": "statement",
+      "term": "Statement",
+      "definition": "A list of everything that happened on an account over a period, with opening and closing balances.",
+      "see_also": [
+        "balance",
+        "reconcile"
+      ]
+    },
+    {
+      "id": "reconcile",
+      "term": "Reconcile",
+      "definition": "To compare recorded transactions with a statement and fix any differences.",
+      "see_also": [
+        "statement"
+      ]
+    },
+    {
+      "id": "transfer",
+      "term": "Transfer",
+      "definition": "Moving money between two of your own accounts. It changes where money is, not how much there is.",
+      "see_also": []
+    },
+    {
+      "id": "recurring-transaction",
+      "term": "Recurring transaction",
+      "definition": "A transaction that repeats on a schedule, such as rent, a subscription or a salary.",
+      "see_also": [
+        "direct-debit",
+        "standing-order"
+      ]
+    },
+    {
+      "id": "direct-debit",
+      "term": "Direct debit",
+      "definition": "Permission for a company to collect payments from a bank account when they fall due. The amount can vary.",
+      "see_also": [
+        "standing-order"
+      ]
+    },
+    {
+      "id": "standing-order",
+      "term": "Standing order",
+      "definition": "An instruction to a bank to pay a fixed amount to someone on a regular schedule.",
+      "see_also": [
+        "direct-debit"
+      ]
+    },
+    {
+      "id": "split-transaction",
+      "term": "Split transaction",
+      "definition": "One payment divided between several categories, such as a supermarket shop that included clothes.",
+      "see_also": []
+    },
+    {
+      "id": "refund",
+      "term": "Refund",
+      "definition": "Money returned for something bought. It reduces spending in the original category; it is not income.",
+      "see_also": []
+    },
+    {
+      "id": "inflation",
+      "term": "Inflation",
+      "definition": "The rise in prices over time, which means the same money buys less.",
+      "see_also": []
+    }
+  ]
+}

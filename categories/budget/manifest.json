@@ -209,6 +209,12 @@
       }
     },
     {
+      "path": "data/glossary.json",
+      "collections": {
+        "terms": 34
+      }
+    },
+    {
       "path": "data/goals.json",
       "collections": {
         "kinds": 2,

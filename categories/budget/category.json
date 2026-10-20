@@ -92,6 +92,12 @@
       "to": [
         "tips.json:topics[].id"
       ]
+    },
+    {
+      "from": "glossary.json:terms[].see_also[]",
+      "to": [
+        "glossary.json:terms[].id"
+      ]
     }
   ]
 }
