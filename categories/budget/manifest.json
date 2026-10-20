@@ -14,7 +14,7 @@
     "tips": 30,
     "visuals": {
       "badges": 24,
-      "icons": 68
+      "icons": 74
     }
   },
   "data_files": [
@@ -450,6 +450,12 @@
       "view_box": "0 0 24 24"
     },
     {
+      "path": "visuals/icons/categories/bed.svg",
+      "kind": "icons/categories",
+      "name": "bed",
+      "view_box": "0 0 24 24"
+    },
+    {
       "path": "visuals/icons/categories/blackboard.svg",
       "kind": "icons/categories",
       "name": "blackboard",
@@ -465,6 +471,12 @@
       "path": "visuals/icons/categories/book.svg",
       "kind": "icons/categories",
       "name": "book",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/categories/bottle.svg",
+      "kind": "icons/categories",
+      "name": "bottle",
       "view_box": "0 0 24 24"
     },
     {
@@ -534,6 +546,12 @@
       "view_box": "0 0 24 24"
     },
     {
+      "path": "visuals/icons/categories/gift.svg",
+      "kind": "icons/categories",
+      "name": "gift",
+      "view_box": "0 0 24 24"
+    },
+    {
       "path": "visuals/icons/categories/glass.svg",
       "kind": "icons/categories",
       "name": "glass",
@@ -555,6 +573,12 @@
       "path": "visuals/icons/categories/hand-heart.svg",
       "kind": "icons/categories",
       "name": "hand-heart",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/categories/hanger.svg",
+      "kind": "icons/categories",
+      "name": "hanger",
       "view_box": "0 0 24 24"
     },
     {
@@ -618,6 +642,12 @@
       "view_box": "0 0 24 24"
     },
     {
+      "path": "visuals/icons/categories/plane.svg",
+      "kind": "icons/categories",
+      "name": "plane",
+      "view_box": "0 0 24 24"
+    },
+    {
       "path": "visuals/icons/categories/play.svg",
       "kind": "icons/categories",
       "name": "play",
@@ -675,6 +705,12 @@
       "path": "visuals/icons/categories/spray.svg",
       "kind": "icons/categories",
       "name": "spray",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/categories/suitcase.svg",
+      "kind": "icons/categories",
+      "name": "suitcase",
       "view_box": "0 0 24 24"
     },
     {
