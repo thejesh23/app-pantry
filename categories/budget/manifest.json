@@ -14,7 +14,7 @@
     "tips": 30,
     "visuals": {
       "badges": 24,
-      "icons": 32
+      "icons": 38
     }
   },
   "data_files": [
@@ -432,9 +432,27 @@
       "view_box": "0 0 96 96"
     },
     {
+      "path": "visuals/icons/categories/basket.svg",
+      "kind": "icons/categories",
+      "name": "basket",
+      "view_box": "0 0 24 24"
+    },
+    {
       "path": "visuals/icons/categories/bolt.svg",
       "kind": "icons/categories",
       "name": "bolt",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/categories/bus.svg",
+      "kind": "icons/categories",
+      "name": "bus",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/categories/car.svg",
+      "kind": "icons/categories",
+      "name": "car",
       "view_box": "0 0 24 24"
     },
     {
@@ -456,6 +474,12 @@
       "view_box": "0 0 24 24"
     },
     {
+      "path": "visuals/icons/categories/fuel.svg",
+      "kind": "icons/categories",
+      "name": "fuel",
+      "view_box": "0 0 24 24"
+    },
+    {
       "path": "visuals/icons/categories/house.svg",
       "kind": "icons/categories",
       "name": "house",
@@ -465,6 +489,12 @@
       "path": "visuals/icons/categories/key.svg",
       "kind": "icons/categories",
       "name": "key",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/categories/parking.svg",
+      "kind": "icons/categories",
+      "name": "parking",
       "view_box": "0 0 24 24"
     },
     {
@@ -489,6 +519,12 @@
       "path": "visuals/icons/categories/tax.svg",
       "kind": "icons/categories",
       "name": "tax",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/categories/taxi.svg",
+      "kind": "icons/categories",
+      "name": "taxi",
       "view_box": "0 0 24 24"
     },
     {
