@@ -14,7 +14,7 @@
     "tips": 30,
     "visuals": {
       "badges": 24,
-      "icons": 50
+      "icons": 56
     }
   },
   "data_files": [
@@ -432,6 +432,12 @@
       "view_box": "0 0 96 96"
     },
     {
+      "path": "visuals/icons/categories/ball.svg",
+      "kind": "icons/categories",
+      "name": "ball",
+      "view_box": "0 0 24 24"
+    },
+    {
       "path": "visuals/icons/categories/basket.svg",
       "kind": "icons/categories",
       "name": "basket",
@@ -468,6 +474,12 @@
       "view_box": "0 0 24 24"
     },
     {
+      "path": "visuals/icons/categories/cup.svg",
+      "kind": "icons/categories",
+      "name": "cup",
+      "view_box": "0 0 24 24"
+    },
+    {
       "path": "visuals/icons/categories/droplet.svg",
       "kind": "icons/categories",
       "name": "droplet",
@@ -477,6 +489,12 @@
       "path": "visuals/icons/categories/flame.svg",
       "kind": "icons/categories",
       "name": "flame",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/categories/fork-knife.svg",
+      "kind": "icons/categories",
+      "name": "fork-knife",
       "view_box": "0 0 24 24"
     },
     {
@@ -495,6 +513,12 @@
       "path": "visuals/icons/categories/graduation-cap.svg",
       "kind": "icons/categories",
       "name": "graduation-cap",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/categories/hand-heart.svg",
+      "kind": "icons/categories",
+      "name": "hand-heart",
       "view_box": "0 0 24 24"
     },
     {
@@ -519,6 +543,12 @@
       "path": "visuals/icons/categories/parking.svg",
       "kind": "icons/categories",
       "name": "parking",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/categories/paw.svg",
+      "kind": "icons/categories",
+      "name": "paw",
       "view_box": "0 0 24 24"
     },
     {
@@ -579,6 +609,12 @@
       "path": "visuals/icons/categories/spray.svg",
       "kind": "icons/categories",
       "name": "spray",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/categories/takeaway.svg",
+      "kind": "icons/categories",
+      "name": "takeaway",
       "view_box": "0 0 24 24"
     },
     {
