@@ -1,0 +1,279 @@
+{
+  "tiers": [
+    {
+      "id": "bronze",
+      "name": "Bronze",
+      "color": "#B4733A"
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "color": "#8A94A3"
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "#D4A017"
+    },
+    {
+      "id": "platinum",
+      "name": "Platinum",
+      "color": "#3B82C4"
+    }
+  ],
+  "metrics": [
+    {
+      "id": "transactions-logged",
+      "name": "Transactions logged",
+      "description": "Total number of transactions recorded."
+    },
+    {
+      "id": "logging-streak",
+      "name": "Logging streak",
+      "description": "Days in a row with at least one transaction recorded or the day marked as no-spend."
+    },
+    {
+      "id": "months-under-budget",
+      "name": "Months under budget",
+      "description": "Calendar months that ended with total spending within the total budget."
+    },
+    {
+      "id": "months-saved",
+      "name": "Months in the black",
+      "description": "Calendar months in which less was spent than came in."
+    },
+    {
+      "id": "no-spend-days",
+      "name": "No-spend days",
+      "description": "Days marked as having no spending apart from regular bills."
+    },
+    {
+      "id": "goals-reached",
+      "name": "Goals reached",
+      "description": "Savings goals fully funded and pay-off goals cleared."
+    },
+    {
+      "id": "challenges-finished",
+      "name": "Challenges finished",
+      "description": "Savings challenges completed to the last period."
+    }
+  ],
+  "achievements": [
+    {
+      "id": "first-entry",
+      "name": "First Entry",
+      "description": "Record your first transaction.",
+      "tier": "bronze",
+      "metric": "transactions-logged",
+      "threshold": 1,
+      "label": "1"
+    },
+    {
+      "id": "entries-50",
+      "name": "Getting the Habit",
+      "description": "Record 50 transactions.",
+      "tier": "bronze",
+      "metric": "transactions-logged",
+      "threshold": 50,
+      "label": "50"
+    },
+    {
+      "id": "entries-250",
+      "name": "Record Keeper",
+      "description": "Record 250 transactions.",
+      "tier": "silver",
+      "metric": "transactions-logged",
+      "threshold": 250,
+      "label": "250"
+    },
+    {
+      "id": "entries-1000",
+      "name": "Bookkeeper",
+      "description": "Record 1,000 transactions.",
+      "tier": "gold",
+      "metric": "transactions-logged",
+      "threshold": 1000,
+      "label": "1K"
+    },
+    {
+      "id": "entries-5000",
+      "name": "Archivist",
+      "description": "Record 5,000 transactions.",
+      "tier": "platinum",
+      "metric": "transactions-logged",
+      "threshold": 5000,
+      "label": "5K"
+    },
+    {
+      "id": "streak-7",
+      "name": "One Week In",
+      "description": "Keep your records up to date for 7 days in a row.",
+      "tier": "bronze",
+      "metric": "logging-streak",
+      "threshold": 7,
+      "label": "7"
+    },
+    {
+      "id": "streak-30",
+      "name": "A Month of Days",
+      "description": "Keep your records up to date for 30 days in a row.",
+      "tier": "silver",
+      "metric": "logging-streak",
+      "threshold": 30,
+      "label": "30"
+    },
+    {
+      "id": "streak-100",
+      "name": "Hundred-Day Log",
+      "description": "Keep your records up to date for 100 days in a row.",
+      "tier": "gold",
+      "metric": "logging-streak",
+      "threshold": 100,
+      "label": "100"
+    },
+    {
+      "id": "streak-365",
+      "name": "Year of Days",
+      "description": "Keep your records up to date for 365 days in a row.",
+      "tier": "platinum",
+      "metric": "logging-streak",
+      "threshold": 365,
+      "label": "365"
+    },
+    {
+      "id": "on-budget-1",
+      "name": "On Budget",
+      "description": "Finish a month within your budget.",
+      "tier": "bronze",
+      "metric": "months-under-budget",
+      "threshold": 1,
+      "label": "1"
+    },
+    {
+      "id": "on-budget-3",
+      "name": "Steady Quarter",
+      "description": "Finish 3 months within your budget.",
+      "tier": "silver",
+      "metric": "months-under-budget",
+      "threshold": 3,
+      "label": "3"
+    },
+    {
+      "id": "on-budget-6",
+      "name": "Half-Year Plan",
+      "description": "Finish 6 months within your budget.",
+      "tier": "gold",
+      "metric": "months-under-budget",
+      "threshold": 6,
+      "label": "6"
+    },
+    {
+      "id": "on-budget-12",
+      "name": "Year on Budget",
+      "description": "Finish 12 months within your budget.",
+      "tier": "platinum",
+      "metric": "months-under-budget",
+      "threshold": 12,
+      "label": "12"
+    },
+    {
+      "id": "in-the-black-1",
+      "name": "In the Black",
+      "description": "Spend less than you earn in a month.",
+      "tier": "bronze",
+      "metric": "months-saved",
+      "threshold": 1,
+      "label": "1"
+    },
+    {
+      "id": "in-the-black-6",
+      "name": "Six Months Ahead",
+      "description": "Spend less than you earn in 6 months.",
+      "tier": "silver",
+      "metric": "months-saved",
+      "threshold": 6,
+      "label": "6"
+    },
+    {
+      "id": "in-the-black-12",
+      "name": "A Year Ahead",
+      "description": "Spend less than you earn in 12 months.",
+      "tier": "gold",
+      "metric": "months-saved",
+      "threshold": 12,
+      "label": "12"
+    },
+    {
+      "id": "no-spend-1",
+      "name": "Day Off",
+      "description": "Have your first no-spend day.",
+      "tier": "bronze",
+      "metric": "no-spend-days",
+      "threshold": 1,
+      "label": "1"
+    },
+    {
+      "id": "no-spend-10",
+      "name": "Ten Quiet Days",
+      "description": "Have 10 no-spend days.",
+      "tier": "silver",
+      "metric": "no-spend-days",
+      "threshold": 10,
+      "label": "10"
+    },
+    {
+      "id": "no-spend-50",
+      "name": "Fifty Quiet Days",
+      "description": "Have 50 no-spend days.",
+      "tier": "gold",
+      "metric": "no-spend-days",
+      "threshold": 50,
+      "label": "50"
+    },
+    {
+      "id": "goal-1",
+      "name": "Goal Getter",
+      "description": "Reach your first goal.",
+      "tier": "silver",
+      "metric": "goals-reached",
+      "threshold": 1,
+      "label": "1"
+    },
+    {
+      "id": "goals-3",
+      "name": "Hat-Trick",
+      "description": "Reach 3 goals.",
+      "tier": "gold",
+      "metric": "goals-reached",
+      "threshold": 3,
+      "label": "3"
+    },
+    {
+      "id": "goals-5",
+      "name": "High Five",
+      "description": "Reach 5 goals.",
+      "tier": "platinum",
+      "metric": "goals-reached",
+      "threshold": 5,
+      "label": "5"
+    },
+    {
+      "id": "challenge-1",
+      "name": "Challenge Accepted",
+      "description": "Finish a savings challenge.",
+      "tier": "silver",
+      "metric": "challenges-finished",
+      "threshold": 1,
+      "label": "1"
+    },
+    {
+      "id": "challenges-3",
+      "name": "Triple Challenge",
+      "description": "Finish 3 savings challenges.",
+      "tier": "gold",
+      "metric": "challenges-finished",
+      "threshold": 3,
+      "label": "3"
+    }
+  ]
+}

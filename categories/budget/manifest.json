@@ -4,6 +4,7 @@
   "counts": {
     "budget_templates": 7,
     "categories": 84,
+    "achievements": 24,
     "currencies": 48,
     "frequencies": 10,
     "goals": 12,
@@ -11,7 +12,9 @@
     "methods": 5,
     "recurring": 33,
     "tips": 30,
-    "visuals": {}
+    "visuals": {
+      "badges": 24
+    }
   },
   "data_files": [
     {
@@ -19,6 +22,14 @@
       "collections": {
         "classes": 2,
         "types": 7
+      }
+    },
+    {
+      "path": "data/achievements.json",
+      "collections": {
+        "tiers": 4,
+        "metrics": 7,
+        "achievements": 24
       }
     },
     {
@@ -274,5 +285,150 @@
       }
     }
   ],
-  "visuals": []
+  "visuals": [
+    {
+      "path": "visuals/badges/challenge-1.svg",
+      "kind": "badges",
+      "name": "challenge-1",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/challenges-3.svg",
+      "kind": "badges",
+      "name": "challenges-3",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/entries-1000.svg",
+      "kind": "badges",
+      "name": "entries-1000",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/entries-250.svg",
+      "kind": "badges",
+      "name": "entries-250",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/entries-50.svg",
+      "kind": "badges",
+      "name": "entries-50",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/entries-5000.svg",
+      "kind": "badges",
+      "name": "entries-5000",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/first-entry.svg",
+      "kind": "badges",
+      "name": "first-entry",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/goal-1.svg",
+      "kind": "badges",
+      "name": "goal-1",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/goals-3.svg",
+      "kind": "badges",
+      "name": "goals-3",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/goals-5.svg",
+      "kind": "badges",
+      "name": "goals-5",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/in-the-black-1.svg",
+      "kind": "badges",
+      "name": "in-the-black-1",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/in-the-black-12.svg",
+      "kind": "badges",
+      "name": "in-the-black-12",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/in-the-black-6.svg",
+      "kind": "badges",
+      "name": "in-the-black-6",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/no-spend-1.svg",
+      "kind": "badges",
+      "name": "no-spend-1",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/no-spend-10.svg",
+      "kind": "badges",
+      "name": "no-spend-10",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/no-spend-50.svg",
+      "kind": "badges",
+      "name": "no-spend-50",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/on-budget-1.svg",
+      "kind": "badges",
+      "name": "on-budget-1",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/on-budget-12.svg",
+      "kind": "badges",
+      "name": "on-budget-12",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/on-budget-3.svg",
+      "kind": "badges",
+      "name": "on-budget-3",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/on-budget-6.svg",
+      "kind": "badges",
+      "name": "on-budget-6",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/streak-100.svg",
+      "kind": "badges",
+      "name": "streak-100",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/streak-30.svg",
+      "kind": "badges",
+      "name": "streak-30",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/streak-365.svg",
+      "kind": "badges",
+      "name": "streak-365",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/streak-7.svg",
+      "kind": "badges",
+      "name": "streak-7",
+      "view_box": "0 0 96 96"
+    }
+  ]
 }

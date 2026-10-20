@@ -2,6 +2,9 @@
   "id": "budget",
   "name": "Budget",
   "summary": "Expense trackers, budget planners and savings-goal apps",
+  "features": [
+    "badges"
+  ],
   "references": [
     {
       "from": "groups.json:groups[].kind",
@@ -97,6 +100,26 @@
       "from": "glossary.json:terms[].see_also[]",
       "to": [
         "glossary.json:terms[].id"
+      ]
+    },
+    {
+      "from": "achievements.json:achievements[].tier",
+      "to": [
+        "achievements.json:tiers[].id"
+      ]
+    },
+    {
+      "from": "achievements.json:achievements[].metric",
+      "to": [
+        "achievements.json:metrics[].id"
+      ]
+    }
+  ],
+  "named_after": [
+    {
+      "files": "visuals/badges/*.svg",
+      "ids": [
+        "achievements.json:achievements[].id"
       ]
     }
   ]
