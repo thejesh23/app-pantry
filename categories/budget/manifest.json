@@ -14,7 +14,7 @@
     "tips": 30,
     "visuals": {
       "badges": 24,
-      "icons": 10
+      "icons": 15
     }
   },
   "data_files": [
@@ -444,6 +444,12 @@
       "view_box": "0 0 24 24"
     },
     {
+      "path": "visuals/icons/groups/entertainment.svg",
+      "kind": "icons/groups",
+      "name": "entertainment",
+      "view_box": "0 0 24 24"
+    },
+    {
       "path": "visuals/icons/groups/family.svg",
       "kind": "icons/groups",
       "name": "family",
@@ -453,6 +459,12 @@
       "path": "visuals/icons/groups/fees-taxes.svg",
       "kind": "icons/groups",
       "name": "fees-taxes",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/groups/giving.svg",
+      "kind": "icons/groups",
+      "name": "giving",
       "view_box": "0 0 24 24"
     },
     {
@@ -480,9 +492,27 @@
       "view_box": "0 0 24 24"
     },
     {
+      "path": "visuals/icons/groups/personal-care.svg",
+      "kind": "icons/groups",
+      "name": "personal-care",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/groups/shopping.svg",
+      "kind": "icons/groups",
+      "name": "shopping",
+      "view_box": "0 0 24 24"
+    },
+    {
       "path": "visuals/icons/groups/transport.svg",
       "kind": "icons/groups",
       "name": "transport",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/groups/travel.svg",
+      "kind": "icons/groups",
+      "name": "travel",
       "view_box": "0 0 24 24"
     },
     {
