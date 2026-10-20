@@ -14,7 +14,7 @@
     "tips": 30,
     "visuals": {
       "badges": 24,
-      "icons": 62
+      "icons": 68
     }
   },
   "data_files": [
@@ -432,6 +432,12 @@
       "view_box": "0 0 96 96"
     },
     {
+      "path": "visuals/icons/categories/bag.svg",
+      "kind": "icons/categories",
+      "name": "bag",
+      "view_box": "0 0 24 24"
+    },
+    {
       "path": "visuals/icons/categories/ball.svg",
       "kind": "icons/categories",
       "name": "ball",
@@ -480,6 +486,12 @@
       "view_box": "0 0 24 24"
     },
     {
+      "path": "visuals/icons/categories/cloud.svg",
+      "kind": "icons/categories",
+      "name": "cloud",
+      "view_box": "0 0 24 24"
+    },
+    {
       "path": "visuals/icons/categories/cup.svg",
       "kind": "icons/categories",
       "name": "cup",
@@ -489,6 +501,12 @@
       "path": "visuals/icons/categories/droplet.svg",
       "kind": "icons/categories",
       "name": "droplet",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/categories/dumbbell.svg",
+      "kind": "icons/categories",
+      "name": "dumbbell",
       "view_box": "0 0 24 24"
     },
     {
@@ -552,6 +570,12 @@
       "view_box": "0 0 24 24"
     },
     {
+      "path": "visuals/icons/categories/laptop.svg",
+      "kind": "icons/categories",
+      "name": "laptop",
+      "view_box": "0 0 24 24"
+    },
+    {
       "path": "visuals/icons/categories/medical-cross.svg",
       "kind": "icons/categories",
       "name": "medical-cross",
@@ -606,6 +630,12 @@
       "view_box": "0 0 24 24"
     },
     {
+      "path": "visuals/icons/categories/scissors.svg",
+      "kind": "icons/categories",
+      "name": "scissors",
+      "view_box": "0 0 24 24"
+    },
+    {
       "path": "visuals/icons/categories/shield-heart.svg",
       "kind": "icons/categories",
       "name": "shield-heart",
@@ -627,6 +657,12 @@
       "path": "visuals/icons/categories/shield-wheel.svg",
       "kind": "icons/categories",
       "name": "shield-wheel",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/categories/shirt.svg",
+      "kind": "icons/categories",
+      "name": "shirt",
       "view_box": "0 0 24 24"
     },
     {
