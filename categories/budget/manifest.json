@@ -14,7 +14,7 @@
     "tips": 30,
     "visuals": {
       "badges": 24,
-      "icons": 44
+      "icons": 50
     }
   },
   "data_files": [
@@ -438,6 +438,12 @@
       "view_box": "0 0 24 24"
     },
     {
+      "path": "visuals/icons/categories/blackboard.svg",
+      "kind": "icons/categories",
+      "name": "blackboard",
+      "view_box": "0 0 24 24"
+    },
+    {
       "path": "visuals/icons/categories/bolt.svg",
       "kind": "icons/categories",
       "name": "bolt",
@@ -486,6 +492,12 @@
       "view_box": "0 0 24 24"
     },
     {
+      "path": "visuals/icons/categories/graduation-cap.svg",
+      "kind": "icons/categories",
+      "name": "graduation-cap",
+      "view_box": "0 0 24 24"
+    },
+    {
       "path": "visuals/icons/categories/house.svg",
       "kind": "icons/categories",
       "name": "house",
@@ -510,6 +522,12 @@
       "view_box": "0 0 24 24"
     },
     {
+      "path": "visuals/icons/categories/pencil.svg",
+      "kind": "icons/categories",
+      "name": "pencil",
+      "view_box": "0 0 24 24"
+    },
+    {
       "path": "visuals/icons/categories/phone.svg",
       "kind": "icons/categories",
       "name": "phone",
@@ -522,6 +540,18 @@
       "view_box": "0 0 24 24"
     },
     {
+      "path": "visuals/icons/categories/pram.svg",
+      "kind": "icons/categories",
+      "name": "pram",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/categories/shield-heart.svg",
+      "kind": "icons/categories",
+      "name": "shield-heart",
+      "view_box": "0 0 24 24"
+    },
+    {
       "path": "visuals/icons/categories/shield-home.svg",
       "kind": "icons/categories",
       "name": "shield-home",
@@ -531,6 +561,12 @@
       "path": "visuals/icons/categories/shield-plus.svg",
       "kind": "icons/categories",
       "name": "shield-plus",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/categories/shield-wheel.svg",
+      "kind": "icons/categories",
+      "name": "shield-wheel",
       "view_box": "0 0 24 24"
     },
     {
