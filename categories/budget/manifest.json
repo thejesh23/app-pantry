@@ -14,7 +14,7 @@
     "tips": 30,
     "visuals": {
       "badges": 24,
-      "icons": 38
+      "icons": 44
     }
   },
   "data_files": [
@@ -480,6 +480,12 @@
       "view_box": "0 0 24 24"
     },
     {
+      "path": "visuals/icons/categories/glasses.svg",
+      "kind": "icons/categories",
+      "name": "glasses",
+      "view_box": "0 0 24 24"
+    },
+    {
       "path": "visuals/icons/categories/house.svg",
       "kind": "icons/categories",
       "name": "house",
@@ -492,6 +498,12 @@
       "view_box": "0 0 24 24"
     },
     {
+      "path": "visuals/icons/categories/medical-cross.svg",
+      "kind": "icons/categories",
+      "name": "medical-cross",
+      "view_box": "0 0 24 24"
+    },
+    {
       "path": "visuals/icons/categories/parking.svg",
       "kind": "icons/categories",
       "name": "parking",
@@ -501,6 +513,24 @@
       "path": "visuals/icons/categories/phone.svg",
       "kind": "icons/categories",
       "name": "phone",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/categories/pill.svg",
+      "kind": "icons/categories",
+      "name": "pill",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/categories/shield-home.svg",
+      "kind": "icons/categories",
+      "name": "shield-home",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/categories/shield-plus.svg",
+      "kind": "icons/categories",
+      "name": "shield-plus",
       "view_box": "0 0 24 24"
     },
     {
@@ -525,6 +555,12 @@
       "path": "visuals/icons/categories/taxi.svg",
       "kind": "icons/categories",
       "name": "taxi",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/categories/tooth.svg",
+      "kind": "icons/categories",
+      "name": "tooth",
       "view_box": "0 0 24 24"
     },
     {
