@@ -14,7 +14,7 @@
     "tips": 30,
     "visuals": {
       "badges": 24,
-      "icons": 56
+      "icons": 62
     }
   },
   "data_files": [
@@ -456,6 +456,12 @@
       "view_box": "0 0 24 24"
     },
     {
+      "path": "visuals/icons/categories/book.svg",
+      "kind": "icons/categories",
+      "name": "book",
+      "view_box": "0 0 24 24"
+    },
+    {
       "path": "visuals/icons/categories/bus.svg",
       "kind": "icons/categories",
       "name": "bus",
@@ -504,6 +510,18 @@
       "view_box": "0 0 24 24"
     },
     {
+      "path": "visuals/icons/categories/gamepad.svg",
+      "kind": "icons/categories",
+      "name": "gamepad",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/categories/glass.svg",
+      "kind": "icons/categories",
+      "name": "glass",
+      "view_box": "0 0 24 24"
+    },
+    {
       "path": "visuals/icons/categories/glasses.svg",
       "kind": "icons/categories",
       "name": "glasses",
@@ -540,6 +558,12 @@
       "view_box": "0 0 24 24"
     },
     {
+      "path": "visuals/icons/categories/palette.svg",
+      "kind": "icons/categories",
+      "name": "palette",
+      "view_box": "0 0 24 24"
+    },
+    {
       "path": "visuals/icons/categories/parking.svg",
       "kind": "icons/categories",
       "name": "parking",
@@ -567,6 +591,12 @@
       "path": "visuals/icons/categories/pill.svg",
       "kind": "icons/categories",
       "name": "pill",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/categories/play.svg",
+      "kind": "icons/categories",
+      "name": "play",
       "view_box": "0 0 24 24"
     },
     {
@@ -627,6 +657,12 @@
       "path": "visuals/icons/categories/taxi.svg",
       "kind": "icons/categories",
       "name": "taxi",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/categories/ticket.svg",
+      "kind": "icons/categories",
+      "name": "ticket",
       "view_box": "0 0 24 24"
     },
     {
