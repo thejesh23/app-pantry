@@ -14,7 +14,7 @@
     "tips": 30,
     "visuals": {
       "badges": 24,
-      "icons": 26
+      "icons": 32
     }
   },
   "data_files": [
@@ -432,6 +432,30 @@
       "view_box": "0 0 96 96"
     },
     {
+      "path": "visuals/icons/categories/bolt.svg",
+      "kind": "icons/categories",
+      "name": "bolt",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/categories/cart.svg",
+      "kind": "icons/categories",
+      "name": "cart",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/categories/droplet.svg",
+      "kind": "icons/categories",
+      "name": "droplet",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/categories/flame.svg",
+      "kind": "icons/categories",
+      "name": "flame",
+      "view_box": "0 0 24 24"
+    },
+    {
       "path": "visuals/icons/categories/house.svg",
       "kind": "icons/categories",
       "name": "house",
@@ -441,6 +465,12 @@
       "path": "visuals/icons/categories/key.svg",
       "kind": "icons/categories",
       "name": "key",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/categories/phone.svg",
+      "kind": "icons/categories",
+      "name": "phone",
       "view_box": "0 0 24 24"
     },
     {
@@ -459,6 +489,12 @@
       "path": "visuals/icons/categories/tax.svg",
       "kind": "icons/categories",
       "name": "tax",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/categories/wifi.svg",
+      "kind": "icons/categories",
+      "name": "wifi",
       "view_box": "0 0 24 24"
     },
     {
