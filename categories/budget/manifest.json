@@ -14,7 +14,7 @@
     "tips": 30,
     "visuals": {
       "badges": 24,
-      "icons": 86
+      "icons": 92
     }
   },
   "data_files": [
@@ -462,6 +462,12 @@
       "view_box": "0 0 24 24"
     },
     {
+      "path": "visuals/icons/categories/banknote.svg",
+      "kind": "icons/categories",
+      "name": "banknote",
+      "view_box": "0 0 24 24"
+    },
+    {
       "path": "visuals/icons/categories/basket.svg",
       "kind": "icons/categories",
       "name": "basket",
@@ -501,6 +507,12 @@
       "path": "visuals/icons/categories/briefcase.svg",
       "kind": "icons/categories",
       "name": "briefcase",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/categories/building.svg",
+      "kind": "icons/categories",
+      "name": "building",
       "view_box": "0 0 24 24"
     },
     {
@@ -636,6 +648,12 @@
       "view_box": "0 0 24 24"
     },
     {
+      "path": "visuals/icons/categories/landmark.svg",
+      "kind": "icons/categories",
+      "name": "landmark",
+      "view_box": "0 0 24 24"
+    },
+    {
       "path": "visuals/icons/categories/laptop.svg",
       "kind": "icons/categories",
       "name": "laptop",
@@ -714,6 +732,12 @@
       "view_box": "0 0 24 24"
     },
     {
+      "path": "visuals/icons/categories/refund.svg",
+      "kind": "icons/categories",
+      "name": "refund",
+      "view_box": "0 0 24 24"
+    },
+    {
       "path": "visuals/icons/categories/scissors.svg",
       "kind": "icons/categories",
       "name": "scissors",
@@ -759,6 +783,18 @@
       "path": "visuals/icons/categories/spray.svg",
       "kind": "icons/categories",
       "name": "spray",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/categories/star.svg",
+      "kind": "icons/categories",
+      "name": "star",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/categories/store.svg",
+      "kind": "icons/categories",
+      "name": "store",
       "view_box": "0 0 24 24"
     },
     {
