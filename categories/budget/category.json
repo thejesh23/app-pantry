@@ -139,6 +139,12 @@
       "ids": [
         "account-types.json:types[].id"
       ]
+    },
+    {
+      "files": "visuals/icons/goals/*.svg",
+      "ids": [
+        "goals.json:goals[].id"
+      ]
     }
   ],
   "one_each": [

@@ -14,7 +14,7 @@
     "tips": 30,
     "visuals": {
       "badges": 24,
-      "icons": 101
+      "icons": 107
     }
   },
   "data_files": [
@@ -915,6 +915,42 @@
       "path": "visuals/icons/categories/wrench.svg",
       "kind": "icons/categories",
       "name": "wrench",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/goals/car.svg",
+      "kind": "icons/goals",
+      "name": "car",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/goals/emergency-fund.svg",
+      "kind": "icons/goals",
+      "name": "emergency-fund",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/goals/holiday.svg",
+      "kind": "icons/goals",
+      "name": "holiday",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/goals/home-deposit.svg",
+      "kind": "icons/goals",
+      "name": "home-deposit",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/goals/new-device.svg",
+      "kind": "icons/goals",
+      "name": "new-device",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/goals/wedding.svg",
+      "kind": "icons/goals",
+      "name": "wedding",
       "view_box": "0 0 24 24"
     },
     {
