@@ -14,7 +14,7 @@
     "tips": 30,
     "visuals": {
       "badges": 24,
-      "icons": 92
+      "icons": 94
     }
   },
   "data_files": [
@@ -720,6 +720,12 @@
       "view_box": "0 0 24 24"
     },
     {
+      "path": "visuals/icons/categories/plus-circle.svg",
+      "kind": "icons/categories",
+      "name": "plus-circle",
+      "view_box": "0 0 24 24"
+    },
+    {
       "path": "visuals/icons/categories/pram.svg",
       "kind": "icons/categories",
       "name": "pram",
@@ -807,6 +813,12 @@
       "path": "visuals/icons/categories/sunrise.svg",
       "kind": "icons/categories",
       "name": "sunrise",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/categories/tag.svg",
+      "kind": "icons/categories",
+      "name": "tag",
       "view_box": "0 0 24 24"
     },
     {
