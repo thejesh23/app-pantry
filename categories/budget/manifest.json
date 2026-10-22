@@ -14,7 +14,7 @@
     "tips": 30,
     "visuals": {
       "badges": 24,
-      "icons": 94
+      "icons": 101
     }
   },
   "data_files": [
@@ -430,6 +430,48 @@
       "kind": "badges",
       "name": "streak-7",
       "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/icons/accounts/cash.svg",
+      "kind": "icons/accounts",
+      "name": "cash",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/accounts/credit-card.svg",
+      "kind": "icons/accounts",
+      "name": "credit-card",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/accounts/current-account.svg",
+      "kind": "icons/accounts",
+      "name": "current-account",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/accounts/digital-wallet.svg",
+      "kind": "icons/accounts",
+      "name": "digital-wallet",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/accounts/investment.svg",
+      "kind": "icons/accounts",
+      "name": "investment",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/accounts/loan.svg",
+      "kind": "icons/accounts",
+      "name": "loan",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/accounts/savings-account.svg",
+      "kind": "icons/accounts",
+      "name": "savings-account",
+      "view_box": "0 0 24 24"
     },
     {
       "path": "visuals/icons/categories/alert.svg",

@@ -133,6 +133,12 @@
       "ids": [
         "categories/*.json:categories[].icon"
       ]
+    },
+    {
+      "files": "visuals/icons/accounts/*.svg",
+      "ids": [
+        "account-types.json:types[].id"
+      ]
     }
   ],
   "one_each": [
@@ -147,6 +153,12 @@
         "categories/*.json:categories[].icon"
       ],
       "file": "visuals/icons/categories/{id}.svg"
+    },
+    {
+      "ids": [
+        "account-types.json:types[].id"
+      ],
+      "file": "visuals/icons/accounts/{id}.svg"
     }
   ]
 }
