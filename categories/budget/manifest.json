@@ -14,7 +14,7 @@
     "tips": 30,
     "visuals": {
       "badges": 24,
-      "icons": 121
+      "icons": 129
     }
   },
   "data_files": [
@@ -1134,9 +1134,39 @@
       "view_box": "0 0 24 24"
     },
     {
+      "path": "visuals/icons/ui/export.svg",
+      "kind": "icons/ui",
+      "name": "export",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/ui/filter.svg",
+      "kind": "icons/ui",
+      "name": "filter",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/ui/goal.svg",
+      "kind": "icons/ui",
+      "name": "goal",
+      "view_box": "0 0 24 24"
+    },
+    {
       "path": "visuals/icons/ui/income.svg",
       "kind": "icons/ui",
       "name": "income",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/ui/lock.svg",
+      "kind": "icons/ui",
+      "name": "lock",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/ui/receipt.svg",
+      "kind": "icons/ui",
+      "name": "receipt",
       "view_box": "0 0 24 24"
     },
     {
@@ -1146,9 +1176,27 @@
       "view_box": "0 0 24 24"
     },
     {
+      "path": "visuals/icons/ui/reminder.svg",
+      "kind": "icons/ui",
+      "name": "reminder",
+      "view_box": "0 0 24 24"
+    },
+    {
       "path": "visuals/icons/ui/report.svg",
       "kind": "icons/ui",
       "name": "report",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/ui/search.svg",
+      "kind": "icons/ui",
+      "name": "search",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/ui/split.svg",
+      "kind": "icons/ui",
+      "name": "split",
       "view_box": "0 0 24 24"
     },
     {
