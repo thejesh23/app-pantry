@@ -14,7 +14,7 @@
     "tips": 30,
     "visuals": {
       "badges": 24,
-      "icons": 113
+      "icons": 121
     }
   },
   "data_files": [
@@ -1107,6 +1107,54 @@
       "path": "visuals/icons/groups/utilities.svg",
       "kind": "icons/groups",
       "name": "utilities",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/ui/add.svg",
+      "kind": "icons/ui",
+      "name": "add",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/ui/budget.svg",
+      "kind": "icons/ui",
+      "name": "budget",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/ui/calendar.svg",
+      "kind": "icons/ui",
+      "name": "calendar",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/ui/expense.svg",
+      "kind": "icons/ui",
+      "name": "expense",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/ui/income.svg",
+      "kind": "icons/ui",
+      "name": "income",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/ui/recurring.svg",
+      "kind": "icons/ui",
+      "name": "recurring",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/ui/report.svg",
+      "kind": "icons/ui",
+      "name": "report",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/ui/transfer.svg",
+      "kind": "icons/ui",
+      "name": "transfer",
       "view_box": "0 0 24 24"
     }
   ]
