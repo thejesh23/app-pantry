@@ -14,7 +14,7 @@
     "tips": 30,
     "visuals": {
       "badges": 24,
-      "icons": 107
+      "icons": 113
     }
   },
   "data_files": [
@@ -918,9 +918,27 @@
       "view_box": "0 0 24 24"
     },
     {
+      "path": "visuals/icons/goals/big-purchase.svg",
+      "kind": "icons/goals",
+      "name": "big-purchase",
+      "view_box": "0 0 24 24"
+    },
+    {
       "path": "visuals/icons/goals/car.svg",
       "kind": "icons/goals",
       "name": "car",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/goals/debt-free.svg",
+      "kind": "icons/goals",
+      "name": "debt-free",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/goals/education.svg",
+      "kind": "icons/goals",
+      "name": "education",
       "view_box": "0 0 24 24"
     },
     {
@@ -942,9 +960,27 @@
       "view_box": "0 0 24 24"
     },
     {
+      "path": "visuals/icons/goals/home-improvement.svg",
+      "kind": "icons/goals",
+      "name": "home-improvement",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/goals/new-baby.svg",
+      "kind": "icons/goals",
+      "name": "new-baby",
+      "view_box": "0 0 24 24"
+    },
+    {
       "path": "visuals/icons/goals/new-device.svg",
       "kind": "icons/goals",
       "name": "new-device",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/goals/retirement.svg",
+      "kind": "icons/goals",
+      "name": "retirement",
       "view_box": "0 0 24 24"
     },
     {

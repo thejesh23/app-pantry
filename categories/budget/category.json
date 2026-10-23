@@ -165,6 +165,12 @@
         "account-types.json:types[].id"
       ],
       "file": "visuals/icons/accounts/{id}.svg"
+    },
+    {
+      "ids": [
+        "goals.json:goals[].id"
+      ],
+      "file": "visuals/icons/goals/{id}.svg"
     }
   ]
 }
