@@ -13,7 +13,7 @@
     "recurring": 33,
     "tips": 30,
     "visuals": {
-      "app-icon": 1,
+      "app-icon": 2,
       "badges": 24,
       "icons": 129,
       "illustrations": 5
@@ -289,6 +289,12 @@
     }
   ],
   "visuals": [
+    {
+      "path": "visuals/app-icon/chart.svg",
+      "kind": "app-icon",
+      "name": "chart",
+      "view_box": "0 0 1024 1024"
+    },
     {
       "path": "visuals/app-icon/wallet.svg",
       "kind": "app-icon",
