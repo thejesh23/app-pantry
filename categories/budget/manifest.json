@@ -288,6 +288,821 @@
       }
     }
   ],
+  "groups": [
+    {
+      "id": "housing",
+      "name": "Housing",
+      "kind": "expense",
+      "bucket": "needs",
+      "color": "blue",
+      "categories": 6
+    },
+    {
+      "id": "utilities",
+      "name": "Bills and utilities",
+      "kind": "expense",
+      "bucket": "needs",
+      "color": "amber",
+      "categories": 5
+    },
+    {
+      "id": "groceries",
+      "name": "Groceries",
+      "kind": "expense",
+      "bucket": "needs",
+      "color": "green",
+      "categories": 2
+    },
+    {
+      "id": "transport",
+      "name": "Transport",
+      "kind": "expense",
+      "bucket": "needs",
+      "color": "cyan",
+      "categories": 6
+    },
+    {
+      "id": "health",
+      "name": "Health",
+      "kind": "expense",
+      "bucket": "needs",
+      "color": "red",
+      "categories": 4
+    },
+    {
+      "id": "insurance",
+      "name": "Insurance",
+      "kind": "expense",
+      "bucket": "needs",
+      "color": "indigo",
+      "categories": 4
+    },
+    {
+      "id": "education",
+      "name": "Education",
+      "kind": "expense",
+      "bucket": "needs",
+      "color": "violet",
+      "categories": 3
+    },
+    {
+      "id": "family",
+      "name": "Family",
+      "kind": "expense",
+      "bucket": "needs",
+      "color": "pink",
+      "categories": 4
+    },
+    {
+      "id": "fees-taxes",
+      "name": "Fees and taxes",
+      "kind": "expense",
+      "bucket": "needs",
+      "color": "slate",
+      "categories": 4
+    },
+    {
+      "id": "eating-out",
+      "name": "Eating out",
+      "kind": "expense",
+      "bucket": "wants",
+      "color": "orange",
+      "categories": 4
+    },
+    {
+      "id": "entertainment",
+      "name": "Entertainment",
+      "kind": "expense",
+      "bucket": "wants",
+      "color": "violet",
+      "categories": 7
+    },
+    {
+      "id": "shopping",
+      "name": "Shopping",
+      "kind": "expense",
+      "bucket": "wants",
+      "color": "pink",
+      "categories": 3
+    },
+    {
+      "id": "personal-care",
+      "name": "Personal care",
+      "kind": "expense",
+      "bucket": "wants",
+      "color": "teal",
+      "categories": 3
+    },
+    {
+      "id": "travel",
+      "name": "Travel",
+      "kind": "expense",
+      "bucket": "wants",
+      "color": "cyan",
+      "categories": 3
+    },
+    {
+      "id": "giving",
+      "name": "Gifts and giving",
+      "kind": "expense",
+      "bucket": "wants",
+      "color": "red",
+      "categories": 3
+    },
+    {
+      "id": "other",
+      "name": "Other",
+      "kind": "expense",
+      "bucket": "wants",
+      "color": "slate",
+      "categories": 2
+    },
+    {
+      "id": "savings",
+      "name": "Savings",
+      "kind": "expense",
+      "bucket": "savings",
+      "color": "lime",
+      "categories": 4
+    },
+    {
+      "id": "debt",
+      "name": "Debt payments",
+      "kind": "expense",
+      "bucket": "savings",
+      "color": "indigo",
+      "categories": 4
+    },
+    {
+      "id": "income",
+      "name": "Income",
+      "kind": "income",
+      "color": "green",
+      "categories": 4
+    },
+    {
+      "id": "other-income",
+      "name": "Other income",
+      "kind": "income",
+      "color": "teal",
+      "categories": 9
+    }
+  ],
+  "categories": [
+    {
+      "id": "credit-card-payment",
+      "name": "Credit card payment",
+      "group": "debt",
+      "kind": "expense",
+      "icon": "card"
+    },
+    {
+      "id": "loan-payment",
+      "name": "Loan repayment",
+      "group": "debt",
+      "kind": "expense",
+      "icon": "bank"
+    },
+    {
+      "id": "student-loan",
+      "name": "Student loan",
+      "group": "debt",
+      "kind": "expense",
+      "icon": "graduation-cap"
+    },
+    {
+      "id": "car-loan",
+      "name": "Vehicle finance",
+      "group": "debt",
+      "kind": "expense",
+      "icon": "car"
+    },
+    {
+      "id": "restaurants",
+      "name": "Restaurants",
+      "group": "eating-out",
+      "kind": "expense",
+      "icon": "fork-knife"
+    },
+    {
+      "id": "takeaway",
+      "name": "Takeaway and delivery",
+      "group": "eating-out",
+      "kind": "expense",
+      "icon": "takeaway"
+    },
+    {
+      "id": "coffee",
+      "name": "Coffee and snacks",
+      "group": "eating-out",
+      "kind": "expense",
+      "icon": "cup"
+    },
+    {
+      "id": "bars",
+      "name": "Bars and drinks",
+      "group": "eating-out",
+      "kind": "expense",
+      "icon": "glass"
+    },
+    {
+      "id": "tuition",
+      "name": "Tuition and fees",
+      "group": "education",
+      "kind": "expense",
+      "icon": "graduation-cap"
+    },
+    {
+      "id": "courses",
+      "name": "Courses and classes",
+      "group": "education",
+      "kind": "expense",
+      "icon": "blackboard"
+    },
+    {
+      "id": "study-materials",
+      "name": "Books and supplies",
+      "group": "education",
+      "kind": "expense",
+      "icon": "pencil"
+    },
+    {
+      "id": "streaming",
+      "name": "Streaming and TV",
+      "group": "entertainment",
+      "kind": "expense",
+      "icon": "play"
+    },
+    {
+      "id": "events",
+      "name": "Cinema and events",
+      "group": "entertainment",
+      "kind": "expense",
+      "icon": "ticket"
+    },
+    {
+      "id": "games",
+      "name": "Games",
+      "group": "entertainment",
+      "kind": "expense",
+      "icon": "gamepad"
+    },
+    {
+      "id": "books",
+      "name": "Books and magazines",
+      "group": "entertainment",
+      "kind": "expense",
+      "icon": "book"
+    },
+    {
+      "id": "hobbies",
+      "name": "Hobbies",
+      "group": "entertainment",
+      "kind": "expense",
+      "icon": "palette"
+    },
+    {
+      "id": "gym",
+      "name": "Gym and sport",
+      "group": "entertainment",
+      "kind": "expense",
+      "icon": "dumbbell"
+    },
+    {
+      "id": "apps-software",
+      "name": "Apps and software",
+      "group": "entertainment",
+      "kind": "expense",
+      "icon": "cloud"
+    },
+    {
+      "id": "childcare",
+      "name": "Childcare",
+      "group": "family",
+      "kind": "expense",
+      "icon": "pram"
+    },
+    {
+      "id": "kids-activities",
+      "name": "Children's activities",
+      "group": "family",
+      "kind": "expense",
+      "icon": "ball"
+    },
+    {
+      "id": "pet-care",
+      "name": "Pets",
+      "group": "family",
+      "kind": "expense",
+      "icon": "paw"
+    },
+    {
+      "id": "family-support",
+      "name": "Family support",
+      "group": "family",
+      "kind": "expense",
+      "icon": "hand-heart"
+    },
+    {
+      "id": "bank-fees",
+      "name": "Bank fees and interest",
+      "group": "fees-taxes",
+      "kind": "expense",
+      "icon": "percent"
+    },
+    {
+      "id": "taxes",
+      "name": "Taxes",
+      "group": "fees-taxes",
+      "kind": "expense",
+      "icon": "tax"
+    },
+    {
+      "id": "professional-fees",
+      "name": "Professional fees",
+      "group": "fees-taxes",
+      "kind": "expense",
+      "icon": "briefcase"
+    },
+    {
+      "id": "fines",
+      "name": "Fines",
+      "group": "fees-taxes",
+      "kind": "expense",
+      "icon": "alert"
+    },
+    {
+      "id": "gifts",
+      "name": "Gifts",
+      "group": "giving",
+      "kind": "expense",
+      "icon": "gift"
+    },
+    {
+      "id": "donations",
+      "name": "Charity and donations",
+      "group": "giving",
+      "kind": "expense",
+      "icon": "heart"
+    },
+    {
+      "id": "celebrations",
+      "name": "Celebrations",
+      "group": "giving",
+      "kind": "expense",
+      "icon": "balloon"
+    },
+    {
+      "id": "supermarket",
+      "name": "Supermarket",
+      "group": "groceries",
+      "kind": "expense",
+      "icon": "cart"
+    },
+    {
+      "id": "fresh-food",
+      "name": "Markets and specialist shops",
+      "group": "groceries",
+      "kind": "expense",
+      "icon": "basket"
+    },
+    {
+      "id": "doctor",
+      "name": "Doctor and hospital",
+      "group": "health",
+      "kind": "expense",
+      "icon": "medical-cross"
+    },
+    {
+      "id": "pharmacy",
+      "name": "Pharmacy",
+      "group": "health",
+      "kind": "expense",
+      "icon": "pill"
+    },
+    {
+      "id": "dentist",
+      "name": "Dentist",
+      "group": "health",
+      "kind": "expense",
+      "icon": "tooth"
+    },
+    {
+      "id": "eye-care",
+      "name": "Eye care",
+      "group": "health",
+      "kind": "expense",
+      "icon": "glasses"
+    },
+    {
+      "id": "rent",
+      "name": "Rent",
+      "group": "housing",
+      "kind": "expense",
+      "icon": "key"
+    },
+    {
+      "id": "mortgage",
+      "name": "Mortgage",
+      "group": "housing",
+      "kind": "expense",
+      "icon": "house"
+    },
+    {
+      "id": "property-tax",
+      "name": "Property tax",
+      "group": "housing",
+      "kind": "expense",
+      "icon": "tax"
+    },
+    {
+      "id": "home-repairs",
+      "name": "Repairs and maintenance",
+      "group": "housing",
+      "kind": "expense",
+      "icon": "wrench"
+    },
+    {
+      "id": "furniture-appliances",
+      "name": "Furniture and appliances",
+      "group": "housing",
+      "kind": "expense",
+      "icon": "sofa"
+    },
+    {
+      "id": "household-supplies",
+      "name": "Household supplies",
+      "group": "housing",
+      "kind": "expense",
+      "icon": "spray"
+    },
+    {
+      "id": "salary",
+      "name": "Salary and wages",
+      "group": "income",
+      "kind": "income",
+      "icon": "briefcase"
+    },
+    {
+      "id": "bonus",
+      "name": "Bonus and overtime",
+      "group": "income",
+      "kind": "income",
+      "icon": "star"
+    },
+    {
+      "id": "freelance",
+      "name": "Freelance and side work",
+      "group": "income",
+      "kind": "income",
+      "icon": "laptop"
+    },
+    {
+      "id": "business",
+      "name": "Business income",
+      "group": "income",
+      "kind": "income",
+      "icon": "store"
+    },
+    {
+      "id": "health-insurance",
+      "name": "Health insurance",
+      "group": "insurance",
+      "kind": "expense",
+      "icon": "shield-plus"
+    },
+    {
+      "id": "home-insurance",
+      "name": "Home insurance",
+      "group": "insurance",
+      "kind": "expense",
+      "icon": "shield-home"
+    },
+    {
+      "id": "car-insurance",
+      "name": "Vehicle insurance",
+      "group": "insurance",
+      "kind": "expense",
+      "icon": "shield-wheel"
+    },
+    {
+      "id": "life-insurance",
+      "name": "Life insurance",
+      "group": "insurance",
+      "kind": "expense",
+      "icon": "shield-heart"
+    },
+    {
+      "id": "interest",
+      "name": "Interest",
+      "group": "other-income",
+      "kind": "income",
+      "icon": "percent"
+    },
+    {
+      "id": "dividends",
+      "name": "Dividends and investment income",
+      "group": "other-income",
+      "kind": "income",
+      "icon": "chart-up"
+    },
+    {
+      "id": "rental-income",
+      "name": "Rental income",
+      "group": "other-income",
+      "kind": "income",
+      "icon": "building"
+    },
+    {
+      "id": "gifts-received",
+      "name": "Gifts received",
+      "group": "other-income",
+      "kind": "income",
+      "icon": "gift"
+    },
+    {
+      "id": "refunds",
+      "name": "Refunds and repayments",
+      "group": "other-income",
+      "kind": "income",
+      "icon": "refund"
+    },
+    {
+      "id": "benefits",
+      "name": "Benefits and grants",
+      "group": "other-income",
+      "kind": "income",
+      "icon": "landmark"
+    },
+    {
+      "id": "pension",
+      "name": "Pension",
+      "group": "other-income",
+      "kind": "income",
+      "icon": "sunrise"
+    },
+    {
+      "id": "sold-items",
+      "name": "Selling things",
+      "group": "other-income",
+      "kind": "income",
+      "icon": "tag"
+    },
+    {
+      "id": "other-income",
+      "name": "Other income",
+      "group": "other-income",
+      "kind": "income",
+      "icon": "plus-circle"
+    },
+    {
+      "id": "uncategorised",
+      "name": "Uncategorised",
+      "group": "other",
+      "kind": "expense",
+      "icon": "question"
+    },
+    {
+      "id": "cash-withdrawal",
+      "name": "Cash withdrawal",
+      "group": "other",
+      "kind": "expense",
+      "icon": "banknote"
+    },
+    {
+      "id": "hair-beauty",
+      "name": "Hair and beauty",
+      "group": "personal-care",
+      "kind": "expense",
+      "icon": "scissors"
+    },
+    {
+      "id": "toiletries",
+      "name": "Toiletries and cosmetics",
+      "group": "personal-care",
+      "kind": "expense",
+      "icon": "bottle"
+    },
+    {
+      "id": "laundry",
+      "name": "Laundry and dry cleaning",
+      "group": "personal-care",
+      "kind": "expense",
+      "icon": "hanger"
+    },
+    {
+      "id": "emergency-fund",
+      "name": "Emergency fund",
+      "group": "savings",
+      "kind": "expense",
+      "icon": "umbrella"
+    },
+    {
+      "id": "goal-savings",
+      "name": "Saving for a goal",
+      "group": "savings",
+      "kind": "expense",
+      "icon": "target"
+    },
+    {
+      "id": "retirement",
+      "name": "Retirement",
+      "group": "savings",
+      "kind": "expense",
+      "icon": "sunrise"
+    },
+    {
+      "id": "investments",
+      "name": "Investments",
+      "group": "savings",
+      "kind": "expense",
+      "icon": "chart-up"
+    },
+    {
+      "id": "clothing",
+      "name": "Clothing and shoes",
+      "group": "shopping",
+      "kind": "expense",
+      "icon": "shirt"
+    },
+    {
+      "id": "electronics",
+      "name": "Electronics",
+      "group": "shopping",
+      "kind": "expense",
+      "icon": "laptop"
+    },
+    {
+      "id": "general-shopping",
+      "name": "General shopping",
+      "group": "shopping",
+      "kind": "expense",
+      "icon": "bag"
+    },
+    {
+      "id": "fuel",
+      "name": "Fuel",
+      "group": "transport",
+      "kind": "expense",
+      "icon": "fuel"
+    },
+    {
+      "id": "public-transport",
+      "name": "Public transport",
+      "group": "transport",
+      "kind": "expense",
+      "icon": "bus"
+    },
+    {
+      "id": "taxi",
+      "name": "Taxis and ride-hailing",
+      "group": "transport",
+      "kind": "expense",
+      "icon": "taxi"
+    },
+    {
+      "id": "car-maintenance",
+      "name": "Vehicle maintenance",
+      "group": "transport",
+      "kind": "expense",
+      "icon": "car"
+    },
+    {
+      "id": "parking-tolls",
+      "name": "Parking and tolls",
+      "group": "transport",
+      "kind": "expense",
+      "icon": "parking"
+    },
+    {
+      "id": "vehicle-tax",
+      "name": "Vehicle tax and registration",
+      "group": "transport",
+      "kind": "expense",
+      "icon": "tax"
+    },
+    {
+      "id": "flights",
+      "name": "Flights and long-distance travel",
+      "group": "travel",
+      "kind": "expense",
+      "icon": "plane"
+    },
+    {
+      "id": "accommodation",
+      "name": "Accommodation",
+      "group": "travel",
+      "kind": "expense",
+      "icon": "bed"
+    },
+    {
+      "id": "holiday-spending",
+      "name": "Holiday spending",
+      "group": "travel",
+      "kind": "expense",
+      "icon": "suitcase"
+    },
+    {
+      "id": "electricity",
+      "name": "Electricity",
+      "group": "utilities",
+      "kind": "expense",
+      "icon": "bolt"
+    },
+    {
+      "id": "heating-gas",
+      "name": "Gas and heating",
+      "group": "utilities",
+      "kind": "expense",
+      "icon": "flame"
+    },
+    {
+      "id": "water",
+      "name": "Water",
+      "group": "utilities",
+      "kind": "expense",
+      "icon": "droplet"
+    },
+    {
+      "id": "internet",
+      "name": "Internet",
+      "group": "utilities",
+      "kind": "expense",
+      "icon": "wifi"
+    },
+    {
+      "id": "mobile-phone",
+      "name": "Mobile phone",
+      "group": "utilities",
+      "kind": "expense",
+      "icon": "phone"
+    }
+  ],
+  "budget_templates": [
+    {
+      "id": "balanced",
+      "name": "Balanced",
+      "split": {
+        "needs": 50,
+        "wants": 30,
+        "savings": 20
+      }
+    },
+    {
+      "id": "big-goal",
+      "name": "Saving for a big goal",
+      "split": {
+        "needs": 51,
+        "wants": 19,
+        "savings": 30
+      }
+    },
+    {
+      "id": "debt-payoff",
+      "name": "Paying off debt",
+      "split": {
+        "needs": 58,
+        "wants": 12,
+        "savings": 30
+      }
+    },
+    {
+      "id": "essentials-only",
+      "name": "Essentials only",
+      "split": {
+        "needs": 78,
+        "wants": 4,
+        "savings": 18
+      }
+    },
+    {
+      "id": "family",
+      "name": "Family with children",
+      "split": {
+        "needs": 74,
+        "wants": 17,
+        "savings": 9
+      }
+    },
+    {
+      "id": "retired",
+      "name": "Retired",
+      "split": {
+        "needs": 66,
+        "wants": 30,
+        "savings": 4
+      }
+    },
+    {
+      "id": "student",
+      "name": "Student",
+      "split": {
+        "needs": 75,
+        "wants": 19,
+        "savings": 6
+      }
+    }
+  ],
   "visuals": [
     {
       "path": "visuals/app-icon/chart.svg",
