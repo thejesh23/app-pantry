@@ -15,7 +15,7 @@
     "visuals": {
       "badges": 24,
       "icons": 129,
-      "illustrations": 1
+      "illustrations": 2
     }
   },
   "data_files": [
@@ -1205,6 +1205,12 @@
       "kind": "icons/ui",
       "name": "transfer",
       "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/illustrations/empty-budget.svg",
+      "kind": "illustrations",
+      "name": "empty-budget",
+      "view_box": "0 0 240 180"
     },
     {
       "path": "visuals/illustrations/empty-transactions.svg",
