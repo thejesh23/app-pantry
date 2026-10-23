@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1290 2796" role="img" aria-label="Splash screen: wallet on a green background">
+  <title>Splash screen</title>
+  <defs>
+    <linearGradient id="bg-splash" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#20C997"/>
+      <stop offset="1" stop-color="#087F5B"/>
+    </linearGradient>
+  </defs>
+  <rect width="1290" height="2796" fill="url(#bg-splash)"/>
+  <rect x="520" y="1288" width="200" height="74" rx="20" fill="#FFFFFF" opacity="0.6"/>
+  <rect x="485" y="1320" width="320" height="205" rx="32" fill="#FFFFFF"/>
+  <rect x="700" y="1390" width="125" height="65" rx="32.5" fill="#0CA678"/>
+  <circle cx="735" cy="1422.5" r="14" fill="#FFFFFF"/>
+</svg>

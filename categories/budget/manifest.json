@@ -13,7 +13,7 @@
     "recurring": 33,
     "tips": 30,
     "visuals": {
-      "app-icon": 3,
+      "app-icon": 4,
       "badges": 24,
       "icons": 129,
       "illustrations": 5
@@ -300,6 +300,12 @@
       "kind": "app-icon",
       "name": "coins",
       "view_box": "0 0 1024 1024"
+    },
+    {
+      "path": "visuals/app-icon/splash.svg",
+      "kind": "app-icon",
+      "name": "splash",
+      "view_box": "0 0 1290 2796"
     },
     {
       "path": "visuals/app-icon/wallet.svg",
