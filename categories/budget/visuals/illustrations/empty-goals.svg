@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" role="img" aria-label="A target with an arrow in the centre">
+  <title>No goals yet</title>
+  <ellipse cx="120" cy="92" rx="98" ry="64" fill="#E6FCF5"/>
+  <ellipse cx="112" cy="158" rx="60" ry="6" fill="#C3FAE8"/>
+  <circle cx="112" cy="94" r="48" fill="#FFFFFF" stroke="#38D9A9" stroke-width="3"/>
+  <circle cx="112" cy="94" r="31" fill="none" stroke="#96F2D7" stroke-width="3"/>
+  <circle cx="112" cy="94" r="14" fill="#38D9A9"/>
+  <path d="M112 94l54-52" fill="none" stroke="#087F5B" stroke-width="4" stroke-linecap="round"/>
+  <path d="M166 42l3-15 13 13z" fill="#087F5B" stroke="#087F5B" stroke-width="3" stroke-linejoin="round"/>
+</svg>
