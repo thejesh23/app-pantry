@@ -15,7 +15,7 @@
     "visuals": {
       "badges": 24,
       "icons": 129,
-      "illustrations": 4
+      "illustrations": 5
     }
   },
   "data_files": [
@@ -1228,6 +1228,12 @@
       "path": "visuals/illustrations/empty-transactions.svg",
       "kind": "illustrations",
       "name": "empty-transactions",
+      "view_box": "0 0 240 180"
+    },
+    {
+      "path": "visuals/illustrations/goal-reached.svg",
+      "kind": "illustrations",
+      "name": "goal-reached",
       "view_box": "0 0 240 180"
     }
   ]
