@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-label="App icon: stack of coins">
+  <title>App icon: coins</title>
+  <defs>
+    <linearGradient id="bg-coins" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#63E6BE"/>
+      <stop offset="1" stop-color="#087F5B"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#bg-coins)"/>
+  <path d="M272 650v70a240 80 0 0 0 480 0v-70z" fill="#C3FAE8"/>
+  <ellipse cx="512" cy="650" rx="240" ry="80" fill="#FFFFFF"/>
+  <path d="M272 510v70a240 80 0 0 0 480 0v-70z" fill="#C3FAE8"/>
+  <ellipse cx="512" cy="510" rx="240" ry="80" fill="#FFFFFF"/>
+  <path d="M272 370v70a240 80 0 0 0 480 0v-70z" fill="#C3FAE8"/>
+  <ellipse cx="512" cy="370" rx="240" ry="80" fill="#FFFFFF"/>
+</svg>
