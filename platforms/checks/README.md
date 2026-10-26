@@ -22,7 +22,7 @@ downloads need `make fetch` to have been run once.
 | `ios/` | A command-line `main.swift` | Compiles the asset catalogue with `actool`, compiles all the Swift together, runs it with the export folder and a path for `render.png` |
 | `android/` | A Gradle project with one Compose activity and unit tests | Copies the export into `res/` and `assets/` and the Kotlin beside the activity, then builds a debug APK and runs the tests |
 | `flutter/` | A `main.dart` and `*_test.dart` files | `flutter create`, pastes the pubspec snippet, `flutter analyze`, `flutter test` |
-| `react-native/` | `.tsx` files and a `tsconfig.json` | `npm install` the types, then a strict `tsc` type-check. Nothing is rendered |
+| `react-native/` | `.tsx` and `.ts` files and a `tsconfig.json` | `npm install` the types, then a strict `tsc` type-check. Any `*.test.ts` file is then run with Node, so plain logic is executed. No component is rendered |
 
 The harness files use the snippets from the guides, so a guide that stops
 compiling shows up here. [The fitness harnesses](../../categories/fitness/platforms/checks/)

@@ -47,10 +47,16 @@ check_react_native() {
     have npm || return 2
     mkdir -p "$WORK/src"
     fresh_export react-native "$WORK/src/$CAT" || return 1
-    copy_all "$CODE"/react-native/*.tsx "$ROOT"/platforms/react-native/*.tsx "$CODE"/checks/react-native/*.tsx "$WORK/src"
+    copy_all "$CODE"/react-native/*.tsx "$CODE"/react-native/*.ts "$ROOT"/platforms/react-native/*.tsx "$CODE"/checks/react-native/*.tsx "$CODE"/checks/react-native/*.ts "$WORK/src"
     cp "$CODE/checks/react-native/tsconfig.json" "$WORK/" || return 1
     [ -f "$WORK/package.json" ] || printf '{"name":"platform-check","private":true,"version":"0.0.0"}\n' > "$WORK/package.json"
     (cd "$WORK" && npm install --no-audit --no-fund --ignore-scripts --silent typescript react react-native react-native-svg @types/react && npx tsc -p .) || return 1
+    # Components are only type-checked. Plain logic can be run: Node executes
+    # TypeScript directly, so every *.test.ts in the harness is run with it.
+    for test in "$CODE"/checks/react-native/*.test.ts; do
+        [ -e "$test" ] || continue
+        node "$WORK/src/$(basename "$test")" || return 1
+    done
 }
 
 check_flutter() {
