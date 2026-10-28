@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Budget planner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Budget planner</h1>
+    <nav id="tabs" aria-label="Sections">
+      <button type="button" data-tab="plan" aria-pressed="true">Plan</button>
+      <button type="button" data-tab="categories" aria-pressed="false">Categories</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="plan">
+      <div class="filters">
+        <label>Take-home pay each month
+          <input id="income" type="text" inputmode="decimal" value="3000" aria-describedby="income-note">
+        </label>
+        <label>Currency
+          <select id="currency"></select>
+        </label>
+        <label>Start from
+          <select id="template"></select>
+        </label>
+      </div>
+      <p id="income-note" class="meta"></p>
+      <div class="columns">
+        <article class="detail">
+          <h2 id="template-name"></h2>
+          <p id="template-about" class="meta"></p>
+          <div id="split-bar" class="bar" role="img"></div>
+          <ul id="split-legend" class="legend"></ul>
+          <table>
+            <thead><tr><th>Group</th><th class="num">Share</th><th class="num">Each month</th></tr></thead>
+            <tbody id="allocations"></tbody>
+            <tfoot><tr><th>Total</th><th class="num">100%</th><th id="total" class="num"></th></tr></tfoot>
+          </table>
+          <p class="meta">An example to start from and change, not a recommendation.</p>
+        </article>
+        <aside class="detail">
+          <h3 class="first">What does a bill cost a month?</h3>
+          <div class="filters">
+            <label>Amount
+              <input id="bill-amount" type="text" inputmode="decimal" value="45">
+            </label>
+            <label>Paid
+              <select id="bill-frequency"></select>
+            </label>
+          </div>
+          <p id="bill-result" aria-live="polite"></p>
+          <h3>Common recurring items</h3>
+          <ul id="recurring" class="plain"></ul>
+        </aside>
+      </div>
+    </section>
+
+    <section id="categories" hidden>
+      <div class="filters">
+        <input id="describe" type="search" placeholder="Describe a transaction, such as “coffee with Sam”" aria-label="Describe a transaction">
+        <div id="kinds" class="chips" role="group" aria-label="Kind"></div>
+      </div>
+      <p id="suggestion" class="suggestion" aria-live="polite"></p>
+      <div class="columns">
+        <ul id="group-list" class="list"></ul>
+        <article id="group-detail" class="detail" aria-live="polite"></article>
+      </div>
+    </section>
+  </main>
+
+  <p id="error" hidden></p>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
