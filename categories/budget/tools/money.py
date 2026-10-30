@@ -12,7 +12,12 @@ def allocate(total, weights):
     Each part is rounded down, then the units left over go one each to the
     parts that lost the most by rounding (earlier parts first on a tie).
     allocate(1000, [1, 1, 1]) -> [334, 333, 333]
+
+    A negative total, such as a refund, divides like the same amount paid:
+    allocate(-1000, [1, 1, 1]) -> [-334, -333, -333]
     """
+    if total < 0:
+        return [-part for part in allocate(-total, weights)]
     whole = sum(weights)
     if whole <= 0:
         return [0 for _ in weights]
@@ -25,7 +30,12 @@ def allocate(total, weights):
 
 
 def per_month(amount, per_year):
-    """What an amount paid `per_year` times a year comes to each month, rounded to the nearest unit (halves up)."""
+    """What an amount paid `per_year` times a year comes to each month, rounded to the nearest unit.
+
+    Halves round away from zero, so a refund comes to exactly minus the payment.
+    """
+    if amount < 0:
+        return -per_month(-amount, per_year)
     return (amount * per_year * 2 + 12) // 24
 
 
