@@ -66,6 +66,7 @@ enum Money {
     /// Each part is rounded down, then the units left over go one each to the
     /// parts that lost the most by rounding. `allocate(1000, weights: [1, 1, 1])` is `[334, 333, 333]`.
     static func allocate(_ total: Int, weights: [Int]) -> [Int] {
+        if total < 0 { return allocate(-total, weights: weights).map { -$0 } }  // a refund divides like a payment
         let whole = weights.reduce(0, +)
         guard whole > 0 else { return weights.map { _ in 0 } }
         var parts = weights.map { total * $0 / whole }
@@ -78,7 +79,7 @@ enum Money {
     /// What an amount paid `timesPerYear` times a year comes to each month,
     /// rounded to the nearest unit. An average, for comparing and totalling.
     static func perMonth(_ amount: Int, timesPerYear: Int) -> Int {
-        (amount * timesPerYear * 2 + 12) / 24
+        amount < 0 ? -perMonth(-amount, timesPerYear: timesPerYear) : (amount * timesPerYear * 2 + 12) / 24
     }
 
     /// 123450 with 2 decimals is "1234.50"; 500 with 0 is "500"; -5 with 2 is "-0.05".

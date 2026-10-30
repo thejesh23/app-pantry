@@ -12,6 +12,7 @@ print("categories", data.categories.count, "groups", data.groups.groups.count, "
 precondition(Money.allocate(100_000, weights: [50, 30, 20]) == [50_000, 30_000, 20_000])
 precondition(Money.allocate(1000, weights: [1, 1, 1]) == [334, 333, 333])
 precondition(Money.allocate(250_001, weights: [50, 30, 20]) == [125_001, 75_000, 50_000])
+precondition(Money.allocate(-1000, weights: [1, 1, 1]) == [-334, -333, -333] && Money.perMonth(-100, timesPerYear: 26) == -217)
 precondition(Money.allocate(0, weights: [1, 2]) == [0, 0] && Money.allocate(5, weights: [0, 0]) == [0, 0])
 precondition(Money.perMonth(5000, timesPerYear: 52) == 21_667 && Money.perMonth(120_000, timesPerYear: 1) == 10_000 && Money.perMonth(100, timesPerYear: 26) == 217)
 precondition([Money.decimalText(123_450, decimals: 2), Money.decimalText(500, decimals: 0), Money.decimalText(1234, decimals: 3), Money.decimalText(-5, decimals: 2)] == ["1234.50", "500", "1.234", "-0.05"])
