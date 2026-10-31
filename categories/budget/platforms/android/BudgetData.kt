@@ -78,6 +78,7 @@ object Money {
      * parts that lost the most by rounding. `allocate(1000, listOf(1, 1, 1))` is `[334, 333, 333]`.
      */
     fun allocate(total: Long, weights: List<Int>): List<Long> {
+        if (total < 0) return allocate(-total, weights).map { -it }  // a refund divides like a payment
         val whole = weights.sum()
         if (whole <= 0) return weights.map { 0L }
         val parts = weights.map { total * it / whole }.toMutableList()
@@ -91,7 +92,8 @@ object Money {
      * What an amount paid [timesPerYear] times a year comes to each month,
      * rounded to the nearest unit. An average, for comparing and totalling.
      */
-    fun perMonth(amount: Long, timesPerYear: Int): Long = (amount * timesPerYear * 2 + 12) / 24
+    fun perMonth(amount: Long, timesPerYear: Int): Long =
+        if (amount < 0) -perMonth(-amount, timesPerYear) else (amount * timesPerYear * 2 + 12) / 24
 
     /**
      * 123450 with 2 decimals is "1234.50"; 500 with 0 is "500"; -5 with 2 is "-0.05".

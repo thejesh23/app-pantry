@@ -29,6 +29,8 @@ class DecodeTest {
         assertEquals(listOf(50_000L, 30_000L, 20_000L), Money.allocate(100_000, listOf(50, 30, 20)))
         assertEquals(listOf(334L, 333L, 333L), Money.allocate(1000, listOf(1, 1, 1)))
         assertEquals(listOf(125_001L, 75_000L, 50_000L), Money.allocate(250_001, listOf(50, 30, 20)))
+        assertEquals(listOf(-334L, -333L, -333L), Money.allocate(-1000, listOf(1, 1, 1)))
+        assertEquals(-217L, Money.perMonth(-100, 26))
         assertEquals(listOf(0L, 0L), Money.allocate(0, listOf(1, 2)))
         assertEquals(listOf(0L, 0L), Money.allocate(5, listOf(0, 0)))
         assertEquals(listOf(21_667L, 10_000L, 217L), listOf(Money.perMonth(5000, 52), Money.perMonth(120_000, 1), Money.perMonth(100, 26)))
