@@ -2,7 +2,7 @@
 
 Assets for building apps, grouped by app category under `categories/`, with
 an export and a guide per platform under `platforms/`. Categories so far:
-`fitness`, `habits` and `recipes`.
+`fitness`, `habits`, `recipes` and `budget`.
 
 ## Rules
 
