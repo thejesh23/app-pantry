@@ -13,6 +13,7 @@
  * parts that lost the most by rounding. `allocate(1000, [1, 1, 1])` is `[334, 333, 333]`.
  */
 export function allocate(total: number, weights: number[]): number[] {
+  if (total < 0) return allocate(-total, weights).map((part) => -part); // a refund divides like a payment
   const whole = weights.reduce((sum, weight) => sum + weight, 0);
   if (whole <= 0) return weights.map(() => 0);
   const parts = weights.map((weight) => Math.floor((total * weight) / whole));
@@ -28,6 +29,7 @@ export function allocate(total: number, weights: number[]): number[] {
  * rounded to the nearest unit. An average, for comparing and totalling.
  */
 export function perMonth(amount: number, timesPerYear: number): number {
+  if (amount < 0) return -perMonth(-amount, timesPerYear);
   return Math.floor((amount * timesPerYear * 2 + 12) / 24);
 }
 

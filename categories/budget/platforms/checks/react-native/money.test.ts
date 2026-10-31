@@ -14,6 +14,8 @@ const sum = (numbers: number[]): number => numbers.reduce((total, value) => tota
 same(allocate(100000, [50, 30, 20]), [50000, 30000, 20000], 'allocate by percent');
 same(allocate(1000, [1, 1, 1]), [334, 333, 333], 'allocate thirds');
 same(allocate(250001, [50, 30, 20]), [125001, 75000, 50000], 'allocate with one unit left over');
+same(allocate(-1000, [1, 1, 1]), [-334, -333, -333], 'allocate a refund');
+same(perMonth(-100, 26), -217, 'perMonth of a refund');
 same(allocate(0, [1, 2]), [0, 0], 'allocate nothing');
 same(allocate(5, [0, 0]), [0, 0], 'allocate with no weights');
 same([perMonth(5000, 52), perMonth(120000, 1), perMonth(100, 26)], [21667, 10000, 217], 'perMonth');
