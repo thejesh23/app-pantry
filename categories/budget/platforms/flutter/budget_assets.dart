@@ -36,6 +36,7 @@ class BudgetIcon extends AssetIcon {
 /// Each part is rounded down, then the units left over go one each to the
 /// parts that lost the most by rounding. `allocate(1000, [1, 1, 1])` is `[334, 333, 333]`.
 List<int> allocate(int total, List<int> weights) {
+  if (total < 0) return [for (final part in allocate(-total, weights)) -part]; // a refund divides like a payment
   final whole = weights.fold<int>(0, (sum, weight) => sum + weight);
   if (whole <= 0) return List.filled(weights.length, 0);
   final parts = [for (final weight in weights) total * weight ~/ whole];
@@ -51,7 +52,8 @@ List<int> allocate(int total, List<int> weights) {
 
 /// What an amount paid [timesPerYear] times a year comes to each month,
 /// rounded to the nearest unit. An average, for comparing and totalling.
-int perMonth(int amount, int timesPerYear) => (amount * timesPerYear * 2 + 12) ~/ 24;
+int perMonth(int amount, int timesPerYear) =>
+    amount < 0 ? -perMonth(-amount, timesPerYear) : (amount * timesPerYear * 2 + 12) ~/ 24;
 
 /// 123450 with 2 decimals is "1234.50"; 500 with 0 is "500"; -5 with 2 is "-0.05".
 /// Plain digits for export files. To show money to a person, use

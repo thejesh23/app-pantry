@@ -20,6 +20,8 @@ void main() {
     expect(allocate(100000, [50, 30, 20]), [50000, 30000, 20000]);
     expect(allocate(1000, [1, 1, 1]), [334, 333, 333]);
     expect(allocate(250001, [50, 30, 20]), [125001, 75000, 50000]);
+    expect(allocate(-1000, [1, 1, 1]), [-334, -333, -333]);
+    expect(perMonth(-100, 26), -217);
     expect(allocate(0, [1, 2]), [0, 0]);
     expect(allocate(5, [0, 0]), [0, 0]);
     expect([perMonth(5000, 52), perMonth(120000, 1), perMonth(100, 26)], [21667, 10000, 217]);
