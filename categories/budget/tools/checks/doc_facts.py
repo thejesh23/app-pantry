@@ -34,6 +34,8 @@ CLAIMS = [
     ("categories/budget/README.md", "{illustrations} empty-state and celebration illustrations"),
     ("categories/budget/README.md", "{badges} achievement badges"),
     ("categories/budget/BLUEPRINT.md", "recompute the {metrics} metrics"),
+    ("README.md", "{categories} categories in {groups} groups, {templates} budget templates, {methods} budgeting methods, {currencies} currencies, {recurring} recurring items, {goals} goals, {achievements} achievements"),
+    ("README.md", "{icons} icons, {illustrations} illustrations, {badges} badges"),
 ]
 WORDS = {7: "seven"}
 
