@@ -11,6 +11,11 @@ money adding up.
 - [manifest.json](manifest.json) is a machine-readable index of everything.
 - [BLUEPRINT.md](BLUEPRINT.md) describes the app around the assets: screens,
   the data your app stores, the money rules and privacy.
+- [platforms/](../../platforms/) has a guide and an export for web, iOS,
+  Android, Flutter and React Native. The budget code those steps use is in
+  [platforms/](platforms/) here: typed models, the money arithmetic in each
+  language, category suggestions, icon helpers and a runnable
+  [web example](platforms/web/example/).
 
 Ids are stable kebab-case strings. Store ids in your app, not names, so you
 can localise names later.
@@ -79,7 +84,11 @@ cannot drift. A template that names a method with a split must match it.
 depends on: dividing an amount so the parts add up exactly, turning any
 frequency into a monthly amount, printing minor units as a decimal, and
 suggesting a category from a description. The checks and the catalogue use
-it, and the [blueprint](BLUEPRINT.md) explains each rule.
+it, and the [blueprint](BLUEPRINT.md) explains each rule. The Swift, Kotlin,
+Dart and TypeScript versions under [platforms/](platforms/) are tested
+against the same examples, which
+[tools/checks/money_examples.py](tools/checks/money_examples.py) holds this
+one to.
 
 ## Visuals
 
