@@ -1,0 +1,76 @@
+{
+  "colors": [
+    {
+      "id": "red",
+      "name": "Red",
+      "light": "#E03131",
+      "dark": "#FF8787"
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "light": "#E8590C",
+      "dark": "#FFA94D"
+    },
+    {
+      "id": "amber",
+      "name": "Amber",
+      "light": "#B8860B",
+      "dark": "#FFD43B"
+    },
+    {
+      "id": "lime",
+      "name": "Lime",
+      "light": "#5C940D",
+      "dark": "#A9E34B"
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "light": "#2B8A3E",
+      "dark": "#69DB7C"
+    },
+    {
+      "id": "teal",
+      "name": "Teal",
+      "light": "#087F5B",
+      "dark": "#38D9A9"
+    },
+    {
+      "id": "cyan",
+      "name": "Cyan",
+      "light": "#0B7285",
+      "dark": "#3BC9DB"
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "light": "#1971C2",
+      "dark": "#74C0FC"
+    },
+    {
+      "id": "indigo",
+      "name": "Indigo",
+      "light": "#3B5BDB",
+      "dark": "#91A7FF"
+    },
+    {
+      "id": "violet",
+      "name": "Violet",
+      "light": "#6741D9",
+      "dark": "#B197FC"
+    },
+    {
+      "id": "pink",
+      "name": "Pink",
+      "light": "#C2255C",
+      "dark": "#F783AC"
+    },
+    {
+      "id": "slate",
+      "name": "Slate",
+      "light": "#495057",
+      "dark": "#ADB5BD"
+    }
+  ]
+}
