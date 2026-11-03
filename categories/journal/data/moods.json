@@ -1,0 +1,56 @@
+{
+  "valences": [
+    {
+      "id": "unpleasant",
+      "name": "Unpleasant",
+      "description": "A feeling the person would rather not have."
+    },
+    {
+      "id": "neutral",
+      "name": "Neutral",
+      "description": "Neither good nor bad."
+    },
+    {
+      "id": "pleasant",
+      "name": "Pleasant",
+      "description": "A feeling the person is glad to have."
+    }
+  ],
+  "moods": [
+    {
+      "id": "awful",
+      "name": "Awful",
+      "score": 1,
+      "valence": "unpleasant",
+      "color": "red"
+    },
+    {
+      "id": "bad",
+      "name": "Bad",
+      "score": 2,
+      "valence": "unpleasant",
+      "color": "orange"
+    },
+    {
+      "id": "okay",
+      "name": "Okay",
+      "score": 3,
+      "valence": "neutral",
+      "color": "amber"
+    },
+    {
+      "id": "good",
+      "name": "Good",
+      "score": 4,
+      "valence": "pleasant",
+      "color": "lime"
+    },
+    {
+      "id": "great",
+      "name": "Great",
+      "score": 5,
+      "valence": "pleasant",
+      "color": "green"
+    }
+  ]
+}

@@ -2,5 +2,18 @@
   "id": "journal",
   "name": "Journal",
   "summary": "Journals, mood trackers and gratitude apps",
-  "references": []
+  "references": [
+    {
+      "from": "moods.json:moods[].valence",
+      "to": [
+        "moods.json:valences[].id"
+      ]
+    },
+    {
+      "from": "moods.json:moods[].color",
+      "to": [
+        "palette.json:colors[].id"
+      ]
+    }
+  ]
 }

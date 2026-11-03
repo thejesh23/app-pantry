@@ -2,9 +2,17 @@
   "category": "journal",
   "generated_by": "scripts/build_index.py",
   "counts": {
+    "moods": 5,
     "visuals": {}
   },
   "data_files": [
+    {
+      "path": "data/moods.json",
+      "collections": {
+        "valences": 3,
+        "moods": 5
+      }
+    },
     {
       "path": "data/palette.json",
       "collections": {
