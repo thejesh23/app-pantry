@@ -1,0 +1,84 @@
+{
+  "theme": {
+    "id": "gratitude",
+    "name": "Gratitude",
+    "description": "Noticing what is good, large and small."
+  },
+  "prompts": [
+    {
+      "id": "gratitude-01",
+      "text": "What is one small thing that went right today?",
+      "depth": "quick"
+    },
+    {
+      "id": "gratitude-02",
+      "text": "Who made your day a little easier, and how?",
+      "depth": "quick"
+    },
+    {
+      "id": "gratitude-03",
+      "text": "What do you use every day that you would miss if it were gone?",
+      "depth": "quick"
+    },
+    {
+      "id": "gratitude-04",
+      "text": "Name three things you can see right now that you are glad to have.",
+      "depth": "quick"
+    },
+    {
+      "id": "gratitude-05",
+      "text": "What part of your routine do you quietly enjoy?",
+      "depth": "quick"
+    },
+    {
+      "id": "gratitude-06",
+      "text": "Which person are you grateful to have known, and what did they give you?",
+      "depth": "deep"
+    },
+    {
+      "id": "gratitude-07",
+      "text": "What did your body let you do today?",
+      "depth": "quick"
+    },
+    {
+      "id": "gratitude-08",
+      "text": "What is something difficult that you are now thankful for?",
+      "depth": "deep"
+    },
+    {
+      "id": "gratitude-09",
+      "text": "What made you smile or laugh recently?",
+      "depth": "quick"
+    },
+    {
+      "id": "gratitude-10",
+      "text": "What place makes you feel at home, and why?",
+      "depth": "quick"
+    },
+    {
+      "id": "gratitude-11",
+      "text": "What were you looking forward to that has now happened?",
+      "depth": "quick"
+    },
+    {
+      "id": "gratitude-12",
+      "text": "What skill or ability are you glad you have?",
+      "depth": "quick"
+    },
+    {
+      "id": "gratitude-13",
+      "text": "What kindness did someone show you that they may not know mattered?",
+      "depth": "deep"
+    },
+    {
+      "id": "gratitude-14",
+      "text": "What food or drink did you really enjoy lately?",
+      "depth": "quick"
+    },
+    {
+      "id": "gratitude-15",
+      "text": "What about your life today would the you of five years ago be glad to see?",
+      "depth": "deep"
+    }
+  ]
+}
