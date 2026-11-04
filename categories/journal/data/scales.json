@@ -1,0 +1,116 @@
+{
+  "scales": [
+    {
+      "id": "energy",
+      "name": "Energy",
+      "question": "How much energy did you have?",
+      "higher_is_better": true,
+      "points": [
+        {
+          "score": 1,
+          "label": "Exhausted"
+        },
+        {
+          "score": 2,
+          "label": "Tired"
+        },
+        {
+          "score": 3,
+          "label": "Okay"
+        },
+        {
+          "score": 4,
+          "label": "Lively"
+        },
+        {
+          "score": 5,
+          "label": "Full of energy"
+        }
+      ]
+    },
+    {
+      "id": "stress",
+      "name": "Stress",
+      "question": "How stressed did you feel?",
+      "higher_is_better": false,
+      "points": [
+        {
+          "score": 1,
+          "label": "Calm"
+        },
+        {
+          "score": 2,
+          "label": "A little tense"
+        },
+        {
+          "score": 3,
+          "label": "Stressed"
+        },
+        {
+          "score": 4,
+          "label": "Very stressed"
+        },
+        {
+          "score": 5,
+          "label": "Overwhelmed"
+        }
+      ]
+    },
+    {
+      "id": "sleep-quality",
+      "name": "Sleep quality",
+      "question": "How well did you sleep?",
+      "higher_is_better": true,
+      "points": [
+        {
+          "score": 1,
+          "label": "Terrible"
+        },
+        {
+          "score": 2,
+          "label": "Poor"
+        },
+        {
+          "score": 3,
+          "label": "Okay"
+        },
+        {
+          "score": 4,
+          "label": "Good"
+        },
+        {
+          "score": 5,
+          "label": "Excellent"
+        }
+      ]
+    },
+    {
+      "id": "focus",
+      "name": "Focus",
+      "question": "How well could you concentrate?",
+      "higher_is_better": true,
+      "points": [
+        {
+          "score": 1,
+          "label": "Scattered"
+        },
+        {
+          "score": 2,
+          "label": "Distracted"
+        },
+        {
+          "score": 3,
+          "label": "Okay"
+        },
+        {
+          "score": 4,
+          "label": "Focused"
+        },
+        {
+          "score": 5,
+          "label": "Absorbed"
+        }
+      ]
+    }
+  ]
+}

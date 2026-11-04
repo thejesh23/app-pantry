@@ -5,6 +5,7 @@
     "activities": 52,
     "emotions": 56,
     "moods": 5,
+    "scales": 4,
     "visuals": {}
   },
   "data_files": [
@@ -33,6 +34,12 @@
       "path": "data/palette.json",
       "collections": {
         "colors": 12
+      }
+    },
+    {
+      "path": "data/scales.json",
+      "collections": {
+        "scales": 4
       }
     }
   ],
