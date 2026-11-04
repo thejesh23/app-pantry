@@ -1,0 +1,306 @@
+{
+  "groups": [
+    {
+      "id": "sleep",
+      "name": "Sleep",
+      "description": "How the night went."
+    },
+    {
+      "id": "body",
+      "name": "Body and health",
+      "description": "Movement, food and drink, and feeling unwell."
+    },
+    {
+      "id": "people",
+      "name": "People",
+      "description": "Who the day was spent with."
+    },
+    {
+      "id": "work",
+      "name": "Work and study",
+      "description": "Jobs, classes and getting things done."
+    },
+    {
+      "id": "leisure",
+      "name": "Leisure",
+      "description": "What the day held for fun."
+    },
+    {
+      "id": "home",
+      "name": "Home and chores",
+      "description": "Keeping life running."
+    },
+    {
+      "id": "self-care",
+      "name": "Self-care",
+      "description": "Time taken to look after yourself."
+    },
+    {
+      "id": "weather",
+      "name": "Weather",
+      "description": "What it was like outside."
+    }
+  ],
+  "activities": [
+    {
+      "id": "slept-well",
+      "name": "Slept well",
+      "group": "sleep"
+    },
+    {
+      "id": "slept-badly",
+      "name": "Slept badly",
+      "group": "sleep"
+    },
+    {
+      "id": "nap",
+      "name": "Nap",
+      "group": "sleep"
+    },
+    {
+      "id": "late-night",
+      "name": "Late night",
+      "group": "sleep"
+    },
+    {
+      "id": "exercise",
+      "name": "Exercise",
+      "group": "body"
+    },
+    {
+      "id": "walk",
+      "name": "Walk",
+      "group": "body"
+    },
+    {
+      "id": "sport",
+      "name": "Sport",
+      "group": "body"
+    },
+    {
+      "id": "ate-well",
+      "name": "Ate well",
+      "group": "body"
+    },
+    {
+      "id": "junk-food",
+      "name": "Junk food",
+      "group": "body"
+    },
+    {
+      "id": "alcohol",
+      "name": "Alcohol",
+      "group": "body"
+    },
+    {
+      "id": "caffeine",
+      "name": "Caffeine",
+      "group": "body"
+    },
+    {
+      "id": "unwell",
+      "name": "Unwell",
+      "group": "body"
+    },
+    {
+      "id": "medication",
+      "name": "Medication",
+      "group": "body"
+    },
+    {
+      "id": "pain",
+      "name": "Pain",
+      "group": "body"
+    },
+    {
+      "id": "family",
+      "name": "Family",
+      "group": "people"
+    },
+    {
+      "id": "friends",
+      "name": "Friends",
+      "group": "people"
+    },
+    {
+      "id": "partner",
+      "name": "Partner",
+      "group": "people"
+    },
+    {
+      "id": "alone-time",
+      "name": "Time alone",
+      "group": "people"
+    },
+    {
+      "id": "party",
+      "name": "Party",
+      "group": "people"
+    },
+    {
+      "id": "phone-call",
+      "name": "Phone call",
+      "group": "people"
+    },
+    {
+      "id": "argument",
+      "name": "Argument",
+      "group": "people"
+    },
+    {
+      "id": "work",
+      "name": "Work",
+      "group": "work"
+    },
+    {
+      "id": "study",
+      "name": "Study",
+      "group": "work"
+    },
+    {
+      "id": "meeting",
+      "name": "Meetings",
+      "group": "work"
+    },
+    {
+      "id": "deadline",
+      "name": "Deadline",
+      "group": "work"
+    },
+    {
+      "id": "day-off",
+      "name": "Day off",
+      "group": "work"
+    },
+    {
+      "id": "commute",
+      "name": "Commute",
+      "group": "work"
+    },
+    {
+      "id": "productive",
+      "name": "Productive day",
+      "group": "work"
+    },
+    {
+      "id": "reading",
+      "name": "Reading",
+      "group": "leisure"
+    },
+    {
+      "id": "gaming",
+      "name": "Gaming",
+      "group": "leisure"
+    },
+    {
+      "id": "music",
+      "name": "Music",
+      "group": "leisure"
+    },
+    {
+      "id": "tv",
+      "name": "TV and films",
+      "group": "leisure"
+    },
+    {
+      "id": "outdoors",
+      "name": "Outdoors",
+      "group": "leisure"
+    },
+    {
+      "id": "travel",
+      "name": "Travel",
+      "group": "leisure"
+    },
+    {
+      "id": "creative",
+      "name": "Making something",
+      "group": "leisure"
+    },
+    {
+      "id": "pet",
+      "name": "Time with a pet",
+      "group": "leisure"
+    },
+    {
+      "id": "cleaning",
+      "name": "Cleaning",
+      "group": "home"
+    },
+    {
+      "id": "cooking",
+      "name": "Cooking",
+      "group": "home"
+    },
+    {
+      "id": "shopping",
+      "name": "Shopping",
+      "group": "home"
+    },
+    {
+      "id": "errands",
+      "name": "Errands",
+      "group": "home"
+    },
+    {
+      "id": "laundry",
+      "name": "Laundry",
+      "group": "home"
+    },
+    {
+      "id": "meditation",
+      "name": "Meditation",
+      "group": "self-care"
+    },
+    {
+      "id": "journaling",
+      "name": "Journaling",
+      "group": "self-care"
+    },
+    {
+      "id": "therapy",
+      "name": "Therapy",
+      "group": "self-care"
+    },
+    {
+      "id": "bath",
+      "name": "Bath or shower",
+      "group": "self-care"
+    },
+    {
+      "id": "rest",
+      "name": "Rest",
+      "group": "self-care"
+    },
+    {
+      "id": "sunny",
+      "name": "Sunny",
+      "group": "weather"
+    },
+    {
+      "id": "cloudy",
+      "name": "Cloudy",
+      "group": "weather"
+    },
+    {
+      "id": "rainy",
+      "name": "Rainy",
+      "group": "weather"
+    },
+    {
+      "id": "snowy",
+      "name": "Snowy",
+      "group": "weather"
+    },
+    {
+      "id": "windy",
+      "name": "Windy",
+      "group": "weather"
+    },
+    {
+      "id": "stormy",
+      "name": "Stormy",
+      "group": "weather"
+    }
+  ]
+}

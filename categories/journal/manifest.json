@@ -2,11 +2,19 @@
   "category": "journal",
   "generated_by": "scripts/build_index.py",
   "counts": {
+    "activities": 52,
     "emotions": 56,
     "moods": 5,
     "visuals": {}
   },
   "data_files": [
+    {
+      "path": "data/activities.json",
+      "collections": {
+        "groups": 8,
+        "activities": 52
+      }
+    },
     {
       "path": "data/emotions.json",
       "collections": {

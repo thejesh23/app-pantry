@@ -32,6 +32,12 @@
       "to": [
         "emotions.json:families[].id"
       ]
+    },
+    {
+      "from": "activities.json:activities[].group",
+      "to": [
+        "activities.json:groups[].id"
+      ]
     }
   ]
 }
