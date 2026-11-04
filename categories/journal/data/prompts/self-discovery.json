@@ -1,0 +1,84 @@
+{
+  "theme": {
+    "id": "self-discovery",
+    "name": "Self-discovery",
+    "description": "Getting to know yourself better."
+  },
+  "prompts": [
+    {
+      "id": "self-discovery-01",
+      "text": "What three words describe you right now?",
+      "depth": "quick"
+    },
+    {
+      "id": "self-discovery-02",
+      "text": "What do you need more of in your life? What do you need less of?",
+      "depth": "quick"
+    },
+    {
+      "id": "self-discovery-03",
+      "text": "When do you lose track of time?",
+      "depth": "quick"
+    },
+    {
+      "id": "self-discovery-04",
+      "text": "What did you believe firmly five years ago that you have since changed your mind about?",
+      "depth": "deep"
+    },
+    {
+      "id": "self-discovery-05",
+      "text": "What do people often thank you for?",
+      "depth": "quick"
+    },
+    {
+      "id": "self-discovery-06",
+      "text": "What are you pretending not to know?",
+      "depth": "deep"
+    },
+    {
+      "id": "self-discovery-07",
+      "text": "Which of your values did you act on this week?",
+      "depth": "quick"
+    },
+    {
+      "id": "self-discovery-08",
+      "text": "What does a good day look like for you, from morning to night?",
+      "depth": "quick"
+    },
+    {
+      "id": "self-discovery-09",
+      "text": "What part of yourself do you rarely show, and who would you trust to see it?",
+      "depth": "deep"
+    },
+    {
+      "id": "self-discovery-10",
+      "text": "What would you do with a free day and no obligations?",
+      "depth": "quick"
+    },
+    {
+      "id": "self-discovery-11",
+      "text": "Which compliment do you find hard to accept, and why?",
+      "depth": "deep"
+    },
+    {
+      "id": "self-discovery-12",
+      "text": "What did you love doing as a child that you no longer do?",
+      "depth": "quick"
+    },
+    {
+      "id": "self-discovery-13",
+      "text": "What does rest mean to you? Is it different from doing nothing?",
+      "depth": "quick"
+    },
+    {
+      "id": "self-discovery-14",
+      "text": "Whose opinion matters too much to you?",
+      "depth": "deep"
+    },
+    {
+      "id": "self-discovery-15",
+      "text": "What are you proud of that nobody else knows about?",
+      "depth": "quick"
+    }
+  ]
+}
