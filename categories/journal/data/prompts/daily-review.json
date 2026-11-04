@@ -1,0 +1,84 @@
+{
+  "theme": {
+    "id": "daily-review",
+    "name": "Daily review",
+    "description": "Looking back over the day that just happened."
+  },
+  "prompts": [
+    {
+      "id": "daily-review-01",
+      "text": "What was the best part of today?",
+      "depth": "quick"
+    },
+    {
+      "id": "daily-review-02",
+      "text": "What was the hardest part of today, and how did you handle it?",
+      "depth": "quick"
+    },
+    {
+      "id": "daily-review-03",
+      "text": "What took more energy than you expected?",
+      "depth": "quick"
+    },
+    {
+      "id": "daily-review-04",
+      "text": "What gave you energy today?",
+      "depth": "quick"
+    },
+    {
+      "id": "daily-review-05",
+      "text": "What is one thing you finished today?",
+      "depth": "quick"
+    },
+    {
+      "id": "daily-review-06",
+      "text": "What would you do differently if you lived today again?",
+      "depth": "quick"
+    },
+    {
+      "id": "daily-review-07",
+      "text": "What surprised you today?",
+      "depth": "quick"
+    },
+    {
+      "id": "daily-review-08",
+      "text": "What did you learn today, however small?",
+      "depth": "quick"
+    },
+    {
+      "id": "daily-review-09",
+      "text": "When did you feel most like yourself today?",
+      "depth": "quick"
+    },
+    {
+      "id": "daily-review-10",
+      "text": "What did you put off, and what is the smallest next step?",
+      "depth": "quick"
+    },
+    {
+      "id": "daily-review-11",
+      "text": "How did you look after yourself today?",
+      "depth": "quick"
+    },
+    {
+      "id": "daily-review-12",
+      "text": "Which conversation is still on your mind?",
+      "depth": "deep"
+    },
+    {
+      "id": "daily-review-13",
+      "text": "What is one word for today, and why that word?",
+      "depth": "quick"
+    },
+    {
+      "id": "daily-review-14",
+      "text": "What do you want to remember about today?",
+      "depth": "quick"
+    },
+    {
+      "id": "daily-review-15",
+      "text": "What would make tomorrow a good day?",
+      "depth": "quick"
+    }
+  ]
+}
