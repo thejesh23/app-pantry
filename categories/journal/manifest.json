@@ -2,10 +2,18 @@
   "category": "journal",
   "generated_by": "scripts/build_index.py",
   "counts": {
+    "emotions": 56,
     "moods": 5,
     "visuals": {}
   },
   "data_files": [
+    {
+      "path": "data/emotions.json",
+      "collections": {
+        "families": 8,
+        "emotions": 56
+      }
+    },
     {
       "path": "data/moods.json",
       "collections": {

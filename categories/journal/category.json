@@ -14,6 +14,24 @@
       "to": [
         "palette.json:colors[].id"
       ]
+    },
+    {
+      "from": "emotions.json:families[].valence",
+      "to": [
+        "moods.json:valences[].id"
+      ]
+    },
+    {
+      "from": "emotions.json:families[].color",
+      "to": [
+        "palette.json:colors[].id"
+      ]
+    },
+    {
+      "from": "emotions.json:emotions[].family",
+      "to": [
+        "emotions.json:families[].id"
+      ]
     }
   ]
 }

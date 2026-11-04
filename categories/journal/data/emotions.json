@@ -1,0 +1,406 @@
+{
+  "families": [
+    {
+      "id": "joyful",
+      "name": "Joyful",
+      "description": "Bright, light feelings.",
+      "valence": "pleasant",
+      "energy": "high",
+      "color": "amber"
+    },
+    {
+      "id": "peaceful",
+      "name": "Peaceful",
+      "description": "Settled, quiet feelings.",
+      "valence": "pleasant",
+      "energy": "low",
+      "color": "teal"
+    },
+    {
+      "id": "connected",
+      "name": "Connected",
+      "description": "Warm feelings towards other people.",
+      "valence": "pleasant",
+      "energy": "low",
+      "color": "pink"
+    },
+    {
+      "id": "energised",
+      "name": "Energised",
+      "description": "Feelings that pull towards doing something.",
+      "valence": "pleasant",
+      "energy": "high",
+      "color": "orange"
+    },
+    {
+      "id": "sad",
+      "name": "Sad",
+      "description": "Heavy feelings of loss or disappointment.",
+      "valence": "unpleasant",
+      "energy": "low",
+      "color": "blue"
+    },
+    {
+      "id": "anxious",
+      "name": "Anxious",
+      "description": "Tense feelings about what might happen.",
+      "valence": "unpleasant",
+      "energy": "high",
+      "color": "violet"
+    },
+    {
+      "id": "angry",
+      "name": "Angry",
+      "description": "Hot feelings about something unfair or in the way.",
+      "valence": "unpleasant",
+      "energy": "high",
+      "color": "red"
+    },
+    {
+      "id": "drained",
+      "name": "Drained",
+      "description": "Flat feelings of having little left.",
+      "valence": "unpleasant",
+      "energy": "low",
+      "color": "slate"
+    }
+  ],
+  "emotions": [
+    {
+      "id": "amused",
+      "name": "Amused",
+      "family": "joyful",
+      "intensity": 1
+    },
+    {
+      "id": "cheerful",
+      "name": "Cheerful",
+      "family": "joyful",
+      "intensity": 1
+    },
+    {
+      "id": "playful",
+      "name": "Playful",
+      "family": "joyful",
+      "intensity": 1
+    },
+    {
+      "id": "happy",
+      "name": "Happy",
+      "family": "joyful",
+      "intensity": 2
+    },
+    {
+      "id": "proud",
+      "name": "Proud",
+      "family": "joyful",
+      "intensity": 2
+    },
+    {
+      "id": "excited",
+      "name": "Excited",
+      "family": "joyful",
+      "intensity": 3
+    },
+    {
+      "id": "delighted",
+      "name": "Delighted",
+      "family": "joyful",
+      "intensity": 3
+    },
+    {
+      "id": "comfortable",
+      "name": "Comfortable",
+      "family": "peaceful",
+      "intensity": 1
+    },
+    {
+      "id": "relaxed",
+      "name": "Relaxed",
+      "family": "peaceful",
+      "intensity": 1
+    },
+    {
+      "id": "calm",
+      "name": "Calm",
+      "family": "peaceful",
+      "intensity": 2
+    },
+    {
+      "id": "content",
+      "name": "Content",
+      "family": "peaceful",
+      "intensity": 2
+    },
+    {
+      "id": "relieved",
+      "name": "Relieved",
+      "family": "peaceful",
+      "intensity": 2
+    },
+    {
+      "id": "safe",
+      "name": "Safe",
+      "family": "peaceful",
+      "intensity": 2
+    },
+    {
+      "id": "serene",
+      "name": "Serene",
+      "family": "peaceful",
+      "intensity": 3
+    },
+    {
+      "id": "accepted",
+      "name": "Accepted",
+      "family": "connected",
+      "intensity": 1
+    },
+    {
+      "id": "appreciated",
+      "name": "Appreciated",
+      "family": "connected",
+      "intensity": 2
+    },
+    {
+      "id": "caring",
+      "name": "Caring",
+      "family": "connected",
+      "intensity": 2
+    },
+    {
+      "id": "close",
+      "name": "Close",
+      "family": "connected",
+      "intensity": 2
+    },
+    {
+      "id": "trusting",
+      "name": "Trusting",
+      "family": "connected",
+      "intensity": 2
+    },
+    {
+      "id": "grateful",
+      "name": "Grateful",
+      "family": "connected",
+      "intensity": 2
+    },
+    {
+      "id": "loved",
+      "name": "Loved",
+      "family": "connected",
+      "intensity": 3
+    },
+    {
+      "id": "curious",
+      "name": "Curious",
+      "family": "energised",
+      "intensity": 1
+    },
+    {
+      "id": "focused",
+      "name": "Focused",
+      "family": "energised",
+      "intensity": 2
+    },
+    {
+      "id": "hopeful",
+      "name": "Hopeful",
+      "family": "energised",
+      "intensity": 2
+    },
+    {
+      "id": "motivated",
+      "name": "Motivated",
+      "family": "energised",
+      "intensity": 2
+    },
+    {
+      "id": "confident",
+      "name": "Confident",
+      "family": "energised",
+      "intensity": 2
+    },
+    {
+      "id": "determined",
+      "name": "Determined",
+      "family": "energised",
+      "intensity": 3
+    },
+    {
+      "id": "inspired",
+      "name": "Inspired",
+      "family": "energised",
+      "intensity": 3
+    },
+    {
+      "id": "disappointed",
+      "name": "Disappointed",
+      "family": "sad",
+      "intensity": 1
+    },
+    {
+      "id": "homesick",
+      "name": "Homesick",
+      "family": "sad",
+      "intensity": 1
+    },
+    {
+      "id": "lonely",
+      "name": "Lonely",
+      "family": "sad",
+      "intensity": 2
+    },
+    {
+      "id": "sad",
+      "name": "Sad",
+      "family": "sad",
+      "intensity": 2
+    },
+    {
+      "id": "hurt",
+      "name": "Hurt",
+      "family": "sad",
+      "intensity": 2
+    },
+    {
+      "id": "hopeless",
+      "name": "Hopeless",
+      "family": "sad",
+      "intensity": 3
+    },
+    {
+      "id": "grieving",
+      "name": "Grieving",
+      "family": "sad",
+      "intensity": 3
+    },
+    {
+      "id": "nervous",
+      "name": "Nervous",
+      "family": "anxious",
+      "intensity": 1
+    },
+    {
+      "id": "insecure",
+      "name": "Insecure",
+      "family": "anxious",
+      "intensity": 1
+    },
+    {
+      "id": "worried",
+      "name": "Worried",
+      "family": "anxious",
+      "intensity": 2
+    },
+    {
+      "id": "stressed",
+      "name": "Stressed",
+      "family": "anxious",
+      "intensity": 2
+    },
+    {
+      "id": "anxious",
+      "name": "Anxious",
+      "family": "anxious",
+      "intensity": 2
+    },
+    {
+      "id": "overwhelmed",
+      "name": "Overwhelmed",
+      "family": "anxious",
+      "intensity": 3
+    },
+    {
+      "id": "scared",
+      "name": "Scared",
+      "family": "anxious",
+      "intensity": 3
+    },
+    {
+      "id": "annoyed",
+      "name": "Annoyed",
+      "family": "angry",
+      "intensity": 1
+    },
+    {
+      "id": "irritated",
+      "name": "Irritated",
+      "family": "angry",
+      "intensity": 1
+    },
+    {
+      "id": "frustrated",
+      "name": "Frustrated",
+      "family": "angry",
+      "intensity": 2
+    },
+    {
+      "id": "jealous",
+      "name": "Jealous",
+      "family": "angry",
+      "intensity": 2
+    },
+    {
+      "id": "resentful",
+      "name": "Resentful",
+      "family": "angry",
+      "intensity": 2
+    },
+    {
+      "id": "angry",
+      "name": "Angry",
+      "family": "angry",
+      "intensity": 3
+    },
+    {
+      "id": "furious",
+      "name": "Furious",
+      "family": "angry",
+      "intensity": 3
+    },
+    {
+      "id": "bored",
+      "name": "Bored",
+      "family": "drained",
+      "intensity": 1
+    },
+    {
+      "id": "tired",
+      "name": "Tired",
+      "family": "drained",
+      "intensity": 1
+    },
+    {
+      "id": "unmotivated",
+      "name": "Unmotivated",
+      "family": "drained",
+      "intensity": 2
+    },
+    {
+      "id": "flat",
+      "name": "Flat",
+      "family": "drained",
+      "intensity": 2
+    },
+    {
+      "id": "numb",
+      "name": "Numb",
+      "family": "drained",
+      "intensity": 2
+    },
+    {
+      "id": "empty",
+      "name": "Empty",
+      "family": "drained",
+      "intensity": 3
+    },
+    {
+      "id": "burnt-out",
+      "name": "Burnt out",
+      "family": "drained",
+      "intensity": 3
+    }
+  ]
+}

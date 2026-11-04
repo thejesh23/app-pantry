@@ -1,0 +1,92 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Emotions",
+  "description": "Words for feelings, grouped into families. A family is pleasant or unpleasant and high or low in energy. `intensity` runs from 1 (mild) to 3 (strong).",
+  "type": "object",
+  "required": [
+    "families",
+    "emotions"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "families": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "description",
+          "valence",
+          "energy",
+          "color"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "$ref": "#/$defs/id"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": {
+            "type": "string",
+            "minLength": 5
+          },
+          "valence": {
+            "$ref": "#/$defs/id"
+          },
+          "energy": {
+            "type": "string",
+            "enum": [
+              "high",
+              "low"
+            ]
+          },
+          "color": {
+            "$ref": "#/$defs/id"
+          }
+        }
+      },
+      "minItems": 1
+    },
+    "emotions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "family",
+          "intensity"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "$ref": "#/$defs/id"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "family": {
+            "$ref": "#/$defs/id"
+          },
+          "intensity": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 3
+          }
+        }
+      },
+      "minItems": 1
+    }
+  },
+  "$defs": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    }
+  }
+}
