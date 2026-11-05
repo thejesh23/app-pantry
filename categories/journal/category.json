@@ -79,6 +79,20 @@
       "ids": [
         "achievements.json:achievements[].id"
       ]
+    },
+    {
+      "files": "visuals/icons/moods/*.svg",
+      "ids": [
+        "moods.json:moods[].id"
+      ]
+    }
+  ],
+  "one_each": [
+    {
+      "ids": [
+        "moods.json:moods[].id"
+      ],
+      "file": "visuals/icons/moods/{id}.svg"
     }
   ]
 }

@@ -12,7 +12,8 @@
     "scales": 4,
     "tips": 20,
     "visuals": {
-      "badges": 25
+      "badges": 25,
+      "icons": 5
     }
   },
   "data_files": [
@@ -355,6 +356,36 @@
       "kind": "badges",
       "name": "words-50000",
       "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/icons/moods/awful.svg",
+      "kind": "icons/moods",
+      "name": "awful",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/moods/bad.svg",
+      "kind": "icons/moods",
+      "name": "bad",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/moods/good.svg",
+      "kind": "icons/moods",
+      "name": "good",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/moods/great.svg",
+      "kind": "icons/moods",
+      "name": "great",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/moods/okay.svg",
+      "kind": "icons/moods",
+      "name": "okay",
+      "view_box": "0 0 24 24"
     }
   ]
 }
