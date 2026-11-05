@@ -3,7 +3,7 @@
   "generated_by": "scripts/build_index.py",
   "counts": {
     "prompts": 150,
-    "templates": 2,
+    "templates": 3,
     "activities": 52,
     "emotions": 56,
     "moods": 5,
@@ -108,6 +108,12 @@
       "path": "data/templates/free-write.json",
       "collections": {
         "sections": 1
+      }
+    },
+    {
+      "path": "data/templates/morning-intentions.json",
+      "collections": {
+        "sections": 4
       }
     },
     {

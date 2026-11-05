@@ -1,0 +1,30 @@
+{
+  "id": "morning-intentions",
+  "name": "Morning intentions",
+  "description": "Set up the day before it starts.",
+  "minutes": 5,
+  "good_for": "Starting the day on purpose instead of in your inbox.",
+  "sections": [
+    {
+      "id": "feeling",
+      "label": "How I feel this morning",
+      "kind": "mood"
+    },
+    {
+      "id": "priority",
+      "label": "The one thing that matters today",
+      "hint": "If only this got done, the day would count.",
+      "kind": "text"
+    },
+    {
+      "id": "looking-forward",
+      "label": "Something I am looking forward to",
+      "kind": "text"
+    },
+    {
+      "id": "obstacle",
+      "label": "What might get in the way, and what I will do",
+      "kind": "text"
+    }
+  ]
+}
