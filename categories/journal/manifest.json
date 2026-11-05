@@ -3,7 +3,7 @@
   "generated_by": "scripts/build_index.py",
   "counts": {
     "prompts": 150,
-    "templates": 5,
+    "templates": 6,
     "activities": 52,
     "emotions": 56,
     "moods": 5,
@@ -120,6 +120,12 @@
       "path": "data/templates/morning-intentions.json",
       "collections": {
         "sections": 4
+      }
+    },
+    {
+      "path": "data/templates/thought-record.json",
+      "collections": {
+        "sections": 7
       }
     },
     {

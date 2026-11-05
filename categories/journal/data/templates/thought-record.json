@@ -1,0 +1,47 @@
+{
+  "id": "thought-record",
+  "name": "Thought record",
+  "description": "Take one upsetting thought and look at it from more than one side. A self-help format drawn from cognitive behavioural techniques.",
+  "minutes": 10,
+  "good_for": "A thought that keeps going round, when you have a few quiet minutes.",
+  "sections": [
+    {
+      "id": "situation",
+      "label": "What happened",
+      "hint": "Just the facts: where, when, who.",
+      "kind": "text"
+    },
+    {
+      "id": "before",
+      "label": "How I felt",
+      "kind": "mood"
+    },
+    {
+      "id": "thought",
+      "label": "The thought that went through my mind",
+      "hint": "Write it as a sentence.",
+      "kind": "text"
+    },
+    {
+      "id": "for",
+      "label": "What supports that thought",
+      "kind": "text"
+    },
+    {
+      "id": "against",
+      "label": "What does not fit with it",
+      "hint": "What would a friend point out?",
+      "kind": "text"
+    },
+    {
+      "id": "balanced",
+      "label": "A more balanced way to see it",
+      "kind": "text"
+    },
+    {
+      "id": "after",
+      "label": "How I feel now",
+      "kind": "mood"
+    }
+  ]
+}
