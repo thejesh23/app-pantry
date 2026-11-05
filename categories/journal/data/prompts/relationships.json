@@ -1,0 +1,84 @@
+{
+  "theme": {
+    "id": "relationships",
+    "name": "Relationships",
+    "description": "The people in your life and how you are with them."
+  },
+  "prompts": [
+    {
+      "id": "relationships-01",
+      "text": "Who have you been meaning to get in touch with?",
+      "depth": "quick"
+    },
+    {
+      "id": "relationships-02",
+      "text": "Who do you feel most yourself around, and what makes it easy?",
+      "depth": "quick"
+    },
+    {
+      "id": "relationships-03",
+      "text": "What do you appreciate about someone close to you that you have not said out loud?",
+      "depth": "quick"
+    },
+    {
+      "id": "relationships-04",
+      "text": "What do you need from the people around you right now?",
+      "depth": "quick"
+    },
+    {
+      "id": "relationships-05",
+      "text": "Describe a recent conversation that left you feeling good.",
+      "depth": "quick"
+    },
+    {
+      "id": "relationships-06",
+      "text": "Is there something you need to say to someone? What is stopping you?",
+      "depth": "deep"
+    },
+    {
+      "id": "relationships-07",
+      "text": "Who taught you something important about how to treat people?",
+      "depth": "deep"
+    },
+    {
+      "id": "relationships-08",
+      "text": "What kind of friend have you been lately?",
+      "depth": "quick"
+    },
+    {
+      "id": "relationships-09",
+      "text": "Where do you find it hard to say no?",
+      "depth": "deep"
+    },
+    {
+      "id": "relationships-10",
+      "text": "What is a boundary you are glad you set?",
+      "depth": "quick"
+    },
+    {
+      "id": "relationships-11",
+      "text": "Who would you like to know better?",
+      "depth": "quick"
+    },
+    {
+      "id": "relationships-12",
+      "text": "What small thing could you do for someone this week?",
+      "depth": "quick"
+    },
+    {
+      "id": "relationships-13",
+      "text": "What have you forgiven, and what are you still holding on to?",
+      "depth": "deep"
+    },
+    {
+      "id": "relationships-14",
+      "text": "Who believed in you before you did?",
+      "depth": "quick"
+    },
+    {
+      "id": "relationships-15",
+      "text": "What do you bring to your friendships?",
+      "depth": "quick"
+    }
+  ]
+}
