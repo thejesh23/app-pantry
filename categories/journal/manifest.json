@@ -105,6 +105,12 @@
       }
     },
     {
+      "path": "data/streaks.json",
+      "collections": {
+        "milestones": 8
+      }
+    },
+    {
       "path": "data/templates/evening-review.json",
       "collections": {
         "sections": 6
