@@ -97,6 +97,12 @@
       "ids": [
         "activities.json:groups[].id"
       ]
+    },
+    {
+      "files": "visuals/icons/activities/*.svg",
+      "ids": [
+        "activities.json:activities[].id"
+      ]
     }
   ],
   "one_each": [

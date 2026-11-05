@@ -13,7 +13,7 @@
     "tips": 20,
     "visuals": {
       "badges": 25,
-      "icons": 21
+      "icons": 28
     }
   },
   "data_files": [
@@ -356,6 +356,48 @@
       "kind": "badges",
       "name": "words-50000",
       "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/icons/activities/exercise.svg",
+      "kind": "icons/activities",
+      "name": "exercise",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/activities/late-night.svg",
+      "kind": "icons/activities",
+      "name": "late-night",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/activities/nap.svg",
+      "kind": "icons/activities",
+      "name": "nap",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/activities/slept-badly.svg",
+      "kind": "icons/activities",
+      "name": "slept-badly",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/activities/slept-well.svg",
+      "kind": "icons/activities",
+      "name": "slept-well",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/activities/sport.svg",
+      "kind": "icons/activities",
+      "name": "sport",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/activities/walk.svg",
+      "kind": "icons/activities",
+      "name": "walk",
+      "view_box": "0 0 24 24"
     },
     {
       "path": "visuals/icons/families/angry.svg",
