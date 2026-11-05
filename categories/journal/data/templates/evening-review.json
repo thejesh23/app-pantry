@@ -1,0 +1,41 @@
+{
+  "id": "evening-review",
+  "name": "Evening review",
+  "description": "Close the day: what went well, what was hard, what comes next.",
+  "minutes": 10,
+  "good_for": "Winding down and not taking the day to bed with you.",
+  "sections": [
+    {
+      "id": "feeling",
+      "label": "How today felt",
+      "kind": "mood"
+    },
+    {
+      "id": "highlights",
+      "label": "What went well",
+      "kind": "list",
+      "count": 3
+    },
+    {
+      "id": "hard",
+      "label": "What was hard",
+      "kind": "text"
+    },
+    {
+      "id": "learned",
+      "label": "What I learned",
+      "kind": "text"
+    },
+    {
+      "id": "tomorrow",
+      "label": "One thing for tomorrow",
+      "kind": "text"
+    },
+    {
+      "id": "energy",
+      "label": "Energy today",
+      "kind": "scale",
+      "scale": "energy"
+    }
+  ]
+}
