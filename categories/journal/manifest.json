@@ -13,7 +13,7 @@
     "tips": 20,
     "visuals": {
       "badges": 25,
-      "icons": 13
+      "icons": 21
     }
   },
   "data_files": [
@@ -403,6 +403,54 @@
       "path": "visuals/icons/families/sad.svg",
       "kind": "icons/families",
       "name": "sad",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/groups/body.svg",
+      "kind": "icons/groups",
+      "name": "body",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/groups/home.svg",
+      "kind": "icons/groups",
+      "name": "home",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/groups/leisure.svg",
+      "kind": "icons/groups",
+      "name": "leisure",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/groups/people.svg",
+      "kind": "icons/groups",
+      "name": "people",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/groups/self-care.svg",
+      "kind": "icons/groups",
+      "name": "self-care",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/groups/sleep.svg",
+      "kind": "icons/groups",
+      "name": "sleep",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/groups/weather.svg",
+      "kind": "icons/groups",
+      "name": "weather",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/groups/work.svg",
+      "kind": "icons/groups",
+      "name": "work",
       "view_box": "0 0 24 24"
     },
     {

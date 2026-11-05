@@ -91,6 +91,12 @@
       "ids": [
         "emotions.json:families[].id"
       ]
+    },
+    {
+      "files": "visuals/icons/groups/*.svg",
+      "ids": [
+        "activities.json:groups[].id"
+      ]
     }
   ],
   "one_each": [
@@ -105,6 +111,12 @@
         "emotions.json:families[].id"
       ],
       "file": "visuals/icons/families/{id}.svg"
+    },
+    {
+      "ids": [
+        "activities.json:groups[].id"
+      ],
+      "file": "visuals/icons/groups/{id}.svg"
     }
   ]
 }
