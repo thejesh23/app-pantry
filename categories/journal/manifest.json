@@ -13,7 +13,7 @@
     "tips": 20,
     "visuals": {
       "badges": 25,
-      "icons": 5
+      "icons": 13
     }
   },
   "data_files": [
@@ -356,6 +356,54 @@
       "kind": "badges",
       "name": "words-50000",
       "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/icons/families/angry.svg",
+      "kind": "icons/families",
+      "name": "angry",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/families/anxious.svg",
+      "kind": "icons/families",
+      "name": "anxious",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/families/connected.svg",
+      "kind": "icons/families",
+      "name": "connected",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/families/drained.svg",
+      "kind": "icons/families",
+      "name": "drained",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/families/energised.svg",
+      "kind": "icons/families",
+      "name": "energised",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/families/joyful.svg",
+      "kind": "icons/families",
+      "name": "joyful",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/families/peaceful.svg",
+      "kind": "icons/families",
+      "name": "peaceful",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/families/sad.svg",
+      "kind": "icons/families",
+      "name": "sad",
+      "view_box": "0 0 24 24"
     },
     {
       "path": "visuals/icons/moods/awful.svg",
