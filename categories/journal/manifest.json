@@ -3,7 +3,7 @@
   "generated_by": "scripts/build_index.py",
   "counts": {
     "prompts": 150,
-    "templates": 6,
+    "templates": 7,
     "activities": 52,
     "emotions": 56,
     "moods": 5,
@@ -138,6 +138,12 @@
       "path": "data/templates/weekly-review.json",
       "collections": {
         "sections": 6
+      }
+    },
+    {
+      "path": "data/templates/worry-time.json",
+      "collections": {
+        "sections": 4
       }
     }
   ],

@@ -1,0 +1,31 @@
+{
+  "id": "worry-time",
+  "name": "Worry time",
+  "description": "Give worries a fixed slot and a page, so they stop following you around.",
+  "minutes": 10,
+  "good_for": "Days when your head is crowded.",
+  "sections": [
+    {
+      "id": "worries",
+      "label": "Everything I am worried about",
+      "hint": "Get them all out, large and small.",
+      "kind": "list",
+      "count": 5
+    },
+    {
+      "id": "can-act",
+      "label": "Which of these can I do something about?",
+      "kind": "text"
+    },
+    {
+      "id": "next-step",
+      "label": "The next small step for one of them",
+      "kind": "text"
+    },
+    {
+      "id": "set-down",
+      "label": "What I will set down for today",
+      "kind": "text"
+    }
+  ]
+}
