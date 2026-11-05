@@ -13,7 +13,7 @@
     "tips": 20,
     "visuals": {
       "badges": 25,
-      "icons": 35
+      "icons": 42
     }
   },
   "data_files": [
@@ -364,6 +364,18 @@
       "view_box": "0 0 24 24"
     },
     {
+      "path": "visuals/icons/activities/alone-time.svg",
+      "kind": "icons/activities",
+      "name": "alone-time",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/activities/argument.svg",
+      "kind": "icons/activities",
+      "name": "argument",
+      "view_box": "0 0 24 24"
+    },
+    {
       "path": "visuals/icons/activities/ate-well.svg",
       "kind": "icons/activities",
       "name": "ate-well",
@@ -379,6 +391,18 @@
       "path": "visuals/icons/activities/exercise.svg",
       "kind": "icons/activities",
       "name": "exercise",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/activities/family.svg",
+      "kind": "icons/activities",
+      "name": "family",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/activities/friends.svg",
+      "kind": "icons/activities",
+      "name": "friends",
       "view_box": "0 0 24 24"
     },
     {
@@ -409,6 +433,24 @@
       "path": "visuals/icons/activities/pain.svg",
       "kind": "icons/activities",
       "name": "pain",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/activities/partner.svg",
+      "kind": "icons/activities",
+      "name": "partner",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/activities/party.svg",
+      "kind": "icons/activities",
+      "name": "party",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/activities/phone-call.svg",
+      "kind": "icons/activities",
+      "name": "phone-call",
       "view_box": "0 0 24 24"
     },
     {
