@@ -1,0 +1,15 @@
+{
+  "id": "one-line-a-day",
+  "name": "One line a day",
+  "description": "A single sentence about today.",
+  "minutes": 1,
+  "good_for": "Keeping a journal going when time or energy is short.",
+  "sections": [
+    {
+      "id": "line",
+      "label": "One line about today",
+      "hint": "A sentence is enough.",
+      "kind": "text"
+    }
+  ]
+}
