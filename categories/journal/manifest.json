@@ -4,15 +4,26 @@
   "counts": {
     "prompts": 150,
     "templates": 10,
+    "achievements": 25,
     "activities": 52,
     "emotions": 56,
     "messages": 23,
     "moods": 5,
     "scales": 4,
     "tips": 20,
-    "visuals": {}
+    "visuals": {
+      "badges": 25
+    }
   },
   "data_files": [
+    {
+      "path": "data/achievements.json",
+      "collections": {
+        "tiers": 4,
+        "metrics": 7,
+        "achievements": 25
+      }
+    },
     {
       "path": "data/activities.json",
       "collections": {
@@ -194,5 +205,156 @@
       }
     }
   ],
-  "visuals": []
+  "visuals": [
+    {
+      "path": "visuals/badges/days-100.svg",
+      "kind": "badges",
+      "name": "days-100",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/days-30.svg",
+      "kind": "badges",
+      "name": "days-30",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/days-365.svg",
+      "kind": "badges",
+      "name": "days-365",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/entries-10.svg",
+      "kind": "badges",
+      "name": "entries-10",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/entries-1000.svg",
+      "kind": "badges",
+      "name": "entries-1000",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/entries-200.svg",
+      "kind": "badges",
+      "name": "entries-200",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/entries-50.svg",
+      "kind": "badges",
+      "name": "entries-50",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/first-entry.svg",
+      "kind": "badges",
+      "name": "first-entry",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/moods-100.svg",
+      "kind": "badges",
+      "name": "moods-100",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/moods-30.svg",
+      "kind": "badges",
+      "name": "moods-30",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/moods-7.svg",
+      "kind": "badges",
+      "name": "moods-7",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/prompts-100.svg",
+      "kind": "badges",
+      "name": "prompts-100",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/prompts-25.svg",
+      "kind": "badges",
+      "name": "prompts-25",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/prompts-5.svg",
+      "kind": "badges",
+      "name": "prompts-5",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/streak-100.svg",
+      "kind": "badges",
+      "name": "streak-100",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/streak-3.svg",
+      "kind": "badges",
+      "name": "streak-3",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/streak-30.svg",
+      "kind": "badges",
+      "name": "streak-30",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/streak-365.svg",
+      "kind": "badges",
+      "name": "streak-365",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/streak-7.svg",
+      "kind": "badges",
+      "name": "streak-7",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/templates-10.svg",
+      "kind": "badges",
+      "name": "templates-10",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/templates-3.svg",
+      "kind": "badges",
+      "name": "templates-3",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/templates-5.svg",
+      "kind": "badges",
+      "name": "templates-5",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/words-1000.svg",
+      "kind": "badges",
+      "name": "words-1000",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/words-10000.svg",
+      "kind": "badges",
+      "name": "words-10000",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/words-50000.svg",
+      "kind": "badges",
+      "name": "words-50000",
+      "view_box": "0 0 96 96"
+    }
+  ]
 }

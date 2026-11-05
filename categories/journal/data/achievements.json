@@ -1,0 +1,288 @@
+{
+  "tiers": [
+    {
+      "id": "bronze",
+      "name": "Bronze",
+      "color": "#B4733A"
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "color": "#8A94A3"
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "#D4A017"
+    },
+    {
+      "id": "platinum",
+      "name": "Platinum",
+      "color": "#3B82C4"
+    }
+  ],
+  "metrics": [
+    {
+      "id": "entries-written",
+      "name": "Entries written",
+      "description": "Total number of entries saved."
+    },
+    {
+      "id": "journal-streak",
+      "name": "Journal streak",
+      "description": "Days in a row with at least one entry."
+    },
+    {
+      "id": "days-journaled",
+      "name": "Days journaled",
+      "description": "Number of different days with at least one entry."
+    },
+    {
+      "id": "prompts-answered",
+      "name": "Prompts answered",
+      "description": "Entries written in answer to a prompt."
+    },
+    {
+      "id": "templates-tried",
+      "name": "Templates tried",
+      "description": "Number of different entry templates used at least once."
+    },
+    {
+      "id": "moods-logged",
+      "name": "Moods logged",
+      "description": "Number of days with a mood recorded."
+    },
+    {
+      "id": "words-written",
+      "name": "Words written",
+      "description": "Total words across all entries."
+    }
+  ],
+  "achievements": [
+    {
+      "id": "first-entry",
+      "name": "First Page",
+      "description": "Write your first entry.",
+      "tier": "bronze",
+      "metric": "entries-written",
+      "threshold": 1,
+      "label": "1"
+    },
+    {
+      "id": "entries-10",
+      "name": "Ten Pages",
+      "description": "Write 10 entries.",
+      "tier": "bronze",
+      "metric": "entries-written",
+      "threshold": 10,
+      "label": "10"
+    },
+    {
+      "id": "entries-50",
+      "name": "Regular",
+      "description": "Write 50 entries.",
+      "tier": "silver",
+      "metric": "entries-written",
+      "threshold": 50,
+      "label": "50"
+    },
+    {
+      "id": "entries-200",
+      "name": "Well-Thumbed",
+      "description": "Write 200 entries.",
+      "tier": "gold",
+      "metric": "entries-written",
+      "threshold": 200,
+      "label": "200"
+    },
+    {
+      "id": "entries-1000",
+      "name": "A Thousand Pages",
+      "description": "Write 1,000 entries.",
+      "tier": "platinum",
+      "metric": "entries-written",
+      "threshold": 1000,
+      "label": "1K"
+    },
+    {
+      "id": "streak-3",
+      "name": "Three Days Running",
+      "description": "Write on 3 days in a row.",
+      "tier": "bronze",
+      "metric": "journal-streak",
+      "threshold": 3,
+      "label": "3"
+    },
+    {
+      "id": "streak-7",
+      "name": "A Full Week",
+      "description": "Write on 7 days in a row.",
+      "tier": "bronze",
+      "metric": "journal-streak",
+      "threshold": 7,
+      "label": "7"
+    },
+    {
+      "id": "streak-30",
+      "name": "Thirty Days Straight",
+      "description": "Write on 30 days in a row.",
+      "tier": "silver",
+      "metric": "journal-streak",
+      "threshold": 30,
+      "label": "30"
+    },
+    {
+      "id": "streak-100",
+      "name": "Hundred-Day Habit",
+      "description": "Write on 100 days in a row.",
+      "tier": "gold",
+      "metric": "journal-streak",
+      "threshold": 100,
+      "label": "100"
+    },
+    {
+      "id": "streak-365",
+      "name": "Every Day for a Year",
+      "description": "Write on 365 days in a row.",
+      "tier": "platinum",
+      "metric": "journal-streak",
+      "threshold": 365,
+      "label": "365"
+    },
+    {
+      "id": "days-30",
+      "name": "Thirty Days of Notes",
+      "description": "Write on 30 different days.",
+      "tier": "silver",
+      "metric": "days-journaled",
+      "threshold": 30,
+      "label": "30"
+    },
+    {
+      "id": "days-100",
+      "name": "A Hundred Days of Notes",
+      "description": "Write on 100 different days.",
+      "tier": "gold",
+      "metric": "days-journaled",
+      "threshold": 100,
+      "label": "100"
+    },
+    {
+      "id": "days-365",
+      "name": "A Year of Notes",
+      "description": "Write on 365 different days.",
+      "tier": "platinum",
+      "metric": "days-journaled",
+      "threshold": 365,
+      "label": "365"
+    },
+    {
+      "id": "prompts-5",
+      "name": "Prompted",
+      "description": "Answer 5 prompts.",
+      "tier": "bronze",
+      "metric": "prompts-answered",
+      "threshold": 5,
+      "label": "5"
+    },
+    {
+      "id": "prompts-25",
+      "name": "Good Questions",
+      "description": "Answer 25 prompts.",
+      "tier": "silver",
+      "metric": "prompts-answered",
+      "threshold": 25,
+      "label": "25"
+    },
+    {
+      "id": "prompts-100",
+      "name": "Deep Thinker",
+      "description": "Answer 100 prompts.",
+      "tier": "gold",
+      "metric": "prompts-answered",
+      "threshold": 100,
+      "label": "100"
+    },
+    {
+      "id": "templates-3",
+      "name": "Trying Things",
+      "description": "Use 3 different templates.",
+      "tier": "bronze",
+      "metric": "templates-tried",
+      "threshold": 3,
+      "label": "3"
+    },
+    {
+      "id": "templates-5",
+      "name": "Explorer",
+      "description": "Use 5 different templates.",
+      "tier": "silver",
+      "metric": "templates-tried",
+      "threshold": 5,
+      "label": "5"
+    },
+    {
+      "id": "templates-10",
+      "name": "Every Template",
+      "description": "Use 10 different templates.",
+      "tier": "gold",
+      "metric": "templates-tried",
+      "threshold": 10,
+      "label": "10"
+    },
+    {
+      "id": "moods-7",
+      "name": "Checking In",
+      "description": "Record your mood on 7 days.",
+      "tier": "bronze",
+      "metric": "moods-logged",
+      "threshold": 7,
+      "label": "7"
+    },
+    {
+      "id": "moods-30",
+      "name": "Mood Month",
+      "description": "Record your mood on 30 days.",
+      "tier": "silver",
+      "metric": "moods-logged",
+      "threshold": 30,
+      "label": "30"
+    },
+    {
+      "id": "moods-100",
+      "name": "A Hundred Check-ins",
+      "description": "Record your mood on 100 days.",
+      "tier": "gold",
+      "metric": "moods-logged",
+      "threshold": 100,
+      "label": "100"
+    },
+    {
+      "id": "words-1000",
+      "name": "First Thousand Words",
+      "description": "Write 1,000 words.",
+      "tier": "bronze",
+      "metric": "words-written",
+      "threshold": 1000,
+      "label": "1K"
+    },
+    {
+      "id": "words-10000",
+      "name": "Ten Thousand Words",
+      "description": "Write 10,000 words.",
+      "tier": "silver",
+      "metric": "words-written",
+      "threshold": 10000,
+      "label": "10K"
+    },
+    {
+      "id": "words-50000",
+      "name": "Novella",
+      "description": "Write 50,000 words.",
+      "tier": "gold",
+      "metric": "words-written",
+      "threshold": 50000,
+      "label": "50K"
+    }
+  ]
+}
