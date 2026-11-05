@@ -38,6 +38,12 @@
       "to": [
         "activities.json:groups[].id"
       ]
+    },
+    {
+      "from": "templates/*.json:sections[].scale",
+      "to": [
+        "scales.json:scales[].id"
+      ]
     }
   ]
 }

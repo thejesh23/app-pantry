@@ -1,0 +1,22 @@
+{
+  "id": "three-good-things",
+  "name": "Three good things",
+  "description": "Write down three things that went well and why. One of the most studied gratitude exercises.",
+  "minutes": 5,
+  "good_for": "Ending the day on what worked, especially in a hard week.",
+  "sections": [
+    {
+      "id": "good-things",
+      "label": "Three things that went well",
+      "hint": "Small things count. Be specific.",
+      "kind": "list",
+      "count": 3
+    },
+    {
+      "id": "why",
+      "label": "Why did they happen?",
+      "hint": "What part did you, or someone else, play?",
+      "kind": "text"
+    }
+  ]
+}
