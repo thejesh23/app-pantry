@@ -1,0 +1,15 @@
+{
+  "id": "free-write",
+  "name": "Free writing",
+  "description": "Write without stopping or editing for a set time.",
+  "minutes": 10,
+  "good_for": "Clearing your head when you do not know what you think yet.",
+  "sections": [
+    {
+      "id": "writing",
+      "label": "Write without stopping",
+      "hint": "Keep going. Do not edit or reread. If you run out, write \"nothing to say\" until something comes.",
+      "kind": "text"
+    }
+  ]
+}
