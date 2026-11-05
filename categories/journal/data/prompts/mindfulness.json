@@ -1,0 +1,84 @@
+{
+  "theme": {
+    "id": "mindfulness",
+    "name": "Mindfulness",
+    "description": "Paying attention to right now."
+  },
+  "prompts": [
+    {
+      "id": "mindfulness-01",
+      "text": "What can you hear right now? List every sound.",
+      "depth": "quick"
+    },
+    {
+      "id": "mindfulness-02",
+      "text": "Describe five things you can see, four you can feel and three you can hear.",
+      "depth": "quick"
+    },
+    {
+      "id": "mindfulness-03",
+      "text": "How does your body feel, from your feet to the top of your head?",
+      "depth": "quick"
+    },
+    {
+      "id": "mindfulness-04",
+      "text": "What are you feeling right now? Try to find the exact word.",
+      "depth": "quick"
+    },
+    {
+      "id": "mindfulness-05",
+      "text": "Describe your breathing for the next ten breaths.",
+      "depth": "quick"
+    },
+    {
+      "id": "mindfulness-06",
+      "text": "What did you eat last, and what did it taste like?",
+      "depth": "quick"
+    },
+    {
+      "id": "mindfulness-07",
+      "text": "What is the light like where you are?",
+      "depth": "quick"
+    },
+    {
+      "id": "mindfulness-08",
+      "text": "What have you been doing on autopilot today?",
+      "depth": "quick"
+    },
+    {
+      "id": "mindfulness-09",
+      "text": "Which thoughts keep coming back today? Write them down and let them be.",
+      "depth": "quick"
+    },
+    {
+      "id": "mindfulness-10",
+      "text": "What can you feel with your hands right now?",
+      "depth": "quick"
+    },
+    {
+      "id": "mindfulness-11",
+      "text": "What would it be like to do the next thing slowly?",
+      "depth": "quick"
+    },
+    {
+      "id": "mindfulness-12",
+      "text": "Where is your attention being pulled? Where would you like it to be?",
+      "depth": "quick"
+    },
+    {
+      "id": "mindfulness-13",
+      "text": "Describe the weather without judging it.",
+      "depth": "quick"
+    },
+    {
+      "id": "mindfulness-14",
+      "text": "What does being comfortable feel like in your body?",
+      "depth": "quick"
+    },
+    {
+      "id": "mindfulness-15",
+      "text": "What is here, right now, that you had not noticed?",
+      "depth": "quick"
+    }
+  ]
+}
