@@ -1,0 +1,43 @@
+{
+  "id": "weekly-review",
+  "name": "Weekly review",
+  "description": "Step back once a week and decide what matters next.",
+  "minutes": 15,
+  "good_for": "Seeing the week as a whole and choosing priorities.",
+  "sections": [
+    {
+      "id": "wins",
+      "label": "Three wins this week",
+      "kind": "list",
+      "count": 3
+    },
+    {
+      "id": "drained",
+      "label": "What drained me",
+      "kind": "text"
+    },
+    {
+      "id": "energised",
+      "label": "What gave me energy",
+      "kind": "text"
+    },
+    {
+      "id": "open",
+      "label": "What is still open",
+      "hint": "Unfinished things, undecided things.",
+      "kind": "text"
+    },
+    {
+      "id": "next-week",
+      "label": "Three priorities for next week",
+      "kind": "list",
+      "count": 3
+    },
+    {
+      "id": "stress",
+      "label": "Stress this week",
+      "kind": "scale",
+      "scale": "stress"
+    }
+  ]
+}
