@@ -13,7 +13,7 @@
     "tips": 20,
     "visuals": {
       "badges": 25,
-      "icons": 49
+      "icons": 56
     }
   },
   "data_files": [
@@ -394,6 +394,12 @@
       "view_box": "0 0 24 24"
     },
     {
+      "path": "visuals/icons/activities/creative.svg",
+      "kind": "icons/activities",
+      "name": "creative",
+      "view_box": "0 0 24 24"
+    },
+    {
       "path": "visuals/icons/activities/day-off.svg",
       "kind": "icons/activities",
       "name": "day-off",
@@ -424,6 +430,12 @@
       "view_box": "0 0 24 24"
     },
     {
+      "path": "visuals/icons/activities/gaming.svg",
+      "kind": "icons/activities",
+      "name": "gaming",
+      "view_box": "0 0 24 24"
+    },
+    {
       "path": "visuals/icons/activities/junk-food.svg",
       "kind": "icons/activities",
       "name": "junk-food",
@@ -448,9 +460,21 @@
       "view_box": "0 0 24 24"
     },
     {
+      "path": "visuals/icons/activities/music.svg",
+      "kind": "icons/activities",
+      "name": "music",
+      "view_box": "0 0 24 24"
+    },
+    {
       "path": "visuals/icons/activities/nap.svg",
       "kind": "icons/activities",
       "name": "nap",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/activities/outdoors.svg",
+      "kind": "icons/activities",
+      "name": "outdoors",
       "view_box": "0 0 24 24"
     },
     {
@@ -484,6 +508,12 @@
       "view_box": "0 0 24 24"
     },
     {
+      "path": "visuals/icons/activities/reading.svg",
+      "kind": "icons/activities",
+      "name": "reading",
+      "view_box": "0 0 24 24"
+    },
+    {
       "path": "visuals/icons/activities/slept-badly.svg",
       "kind": "icons/activities",
       "name": "slept-badly",
@@ -505,6 +535,18 @@
       "path": "visuals/icons/activities/study.svg",
       "kind": "icons/activities",
       "name": "study",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/activities/travel.svg",
+      "kind": "icons/activities",
+      "name": "travel",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/activities/tv.svg",
+      "kind": "icons/activities",
+      "name": "tv",
       "view_box": "0 0 24 24"
     },
     {
