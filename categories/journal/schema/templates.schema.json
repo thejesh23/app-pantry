@@ -1,0 +1,84 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Entry templates",
+  "description": "Ways of writing an entry, one per file. A template is an ordered list of sections to fill in. A `list` section has a `count` of lines, a `scale` section names a scale, and a `mood` section is the mood picker.",
+  "type": "object",
+  "required": [
+    "id",
+    "name",
+    "description",
+    "minutes",
+    "good_for",
+    "sections"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "$ref": "#/$defs/id"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "description": {
+      "type": "string",
+      "minLength": 5
+    },
+    "minutes": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "good_for": {
+      "type": "string",
+      "minLength": 5
+    },
+    "sections": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "label",
+          "kind"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "$ref": "#/$defs/id"
+          },
+          "label": {
+            "type": "string",
+            "minLength": 1
+          },
+          "hint": {
+            "type": "string",
+            "minLength": 5
+          },
+          "kind": {
+            "type": "string",
+            "enum": [
+              "text",
+              "list",
+              "mood",
+              "scale"
+            ]
+          },
+          "count": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "scale": {
+            "$ref": "#/$defs/id"
+          }
+        }
+      },
+      "minItems": 1
+    }
+  },
+  "$defs": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    }
+  }
+}
