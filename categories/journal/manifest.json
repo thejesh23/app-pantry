@@ -6,6 +6,7 @@
     "templates": 10,
     "activities": 52,
     "emotions": 56,
+    "messages": 23,
     "moods": 5,
     "scales": 4,
     "visuals": {}
@@ -23,6 +24,14 @@
       "collections": {
         "families": 8,
         "emotions": 56
+      }
+    },
+    {
+      "path": "data/messages.json",
+      "collections": {
+        "contexts": 7,
+        "placeholders": 6,
+        "messages": 23
       }
     },
     {

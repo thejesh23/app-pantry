@@ -1,0 +1,182 @@
+{
+  "contexts": [
+    {
+      "id": "reminder",
+      "name": "Reminder",
+      "description": "A nudge at the time the user chose."
+    },
+    {
+      "id": "after-entry",
+      "name": "After an entry",
+      "description": "Shown right after an entry is saved."
+    },
+    {
+      "id": "streak-milestone",
+      "name": "Streak milestone",
+      "description": "Shown when a streak reaches a milestone from streaks.json."
+    },
+    {
+      "id": "welcome-back",
+      "name": "Welcome back",
+      "description": "Shown on returning after a gap. Never scolds."
+    },
+    {
+      "id": "weekly-summary",
+      "name": "Weekly summary",
+      "description": "A look back at the last seven days."
+    },
+    {
+      "id": "pattern",
+      "name": "Pattern",
+      "description": "A link noticed between an activity and mood."
+    },
+    {
+      "id": "hard-days",
+      "name": "Hard days",
+      "description": "Shown after several low moods in a row. Supportive, never alarming."
+    }
+  ],
+  "placeholders": [
+    {
+      "id": "streak",
+      "description": "The current streak in days."
+    },
+    {
+      "id": "days",
+      "description": "A number of days."
+    },
+    {
+      "id": "count",
+      "description": "A number of entries."
+    },
+    {
+      "id": "mood",
+      "description": "A mood's name in lowercase."
+    },
+    {
+      "id": "activity",
+      "description": "An activity's name."
+    },
+    {
+      "id": "average",
+      "description": "An average mood score with one decimal."
+    }
+  ],
+  "messages": [
+    {
+      "id": "reminder-1",
+      "context": "reminder",
+      "text": "A few lines about today?"
+    },
+    {
+      "id": "reminder-2",
+      "context": "reminder",
+      "text": "How was today? One word is enough to start."
+    },
+    {
+      "id": "reminder-3",
+      "context": "reminder",
+      "text": "Your journal is here when you are ready."
+    },
+    {
+      "id": "reminder-4",
+      "context": "reminder",
+      "text": "Two minutes to write something down?"
+    },
+    {
+      "id": "after-entry-1",
+      "context": "after-entry",
+      "text": "Saved. Thank you for showing up."
+    },
+    {
+      "id": "after-entry-2",
+      "context": "after-entry",
+      "text": "Done for today."
+    },
+    {
+      "id": "after-entry-3",
+      "context": "after-entry",
+      "text": "That makes {count} entries so far."
+    },
+    {
+      "id": "after-entry-4",
+      "context": "after-entry",
+      "text": "Written down, and off your mind."
+    },
+    {
+      "id": "streak-milestone-1",
+      "context": "streak-milestone",
+      "text": "{streak} days in a row."
+    },
+    {
+      "id": "streak-milestone-2",
+      "context": "streak-milestone",
+      "text": "{streak} days. This is becoming a habit."
+    },
+    {
+      "id": "streak-milestone-3",
+      "context": "streak-milestone",
+      "text": "You have written for {streak} days running."
+    },
+    {
+      "id": "welcome-back-1",
+      "context": "welcome-back",
+      "text": "Good to see you. It has been {days} days, and there is no need to catch up."
+    },
+    {
+      "id": "welcome-back-2",
+      "context": "welcome-back",
+      "text": "Welcome back. Start with today."
+    },
+    {
+      "id": "welcome-back-3",
+      "context": "welcome-back",
+      "text": "Journals do not mind gaps. Pick up from here."
+    },
+    {
+      "id": "weekly-summary-1",
+      "context": "weekly-summary",
+      "text": "This week: {count} entries, average mood {average}."
+    },
+    {
+      "id": "weekly-summary-2",
+      "context": "weekly-summary",
+      "text": "You wrote on {days} days this week."
+    },
+    {
+      "id": "weekly-summary-3",
+      "context": "weekly-summary",
+      "text": "Your most common mood this week was {mood}."
+    },
+    {
+      "id": "pattern-1",
+      "context": "pattern",
+      "text": "You often feel {mood} on days with {activity}."
+    },
+    {
+      "id": "pattern-2",
+      "context": "pattern",
+      "text": "{activity} shows up on many of your better days."
+    },
+    {
+      "id": "pattern-3",
+      "context": "pattern",
+      "text": "Your mood tends to dip on days with {activity}."
+    },
+    {
+      "id": "hard-days-1",
+      "context": "hard-days",
+      "text": "A few hard days in a row. Be gentle with yourself."
+    },
+    {
+      "id": "hard-days-2",
+      "context": "hard-days",
+      "text": "It has been a rough stretch. Is there someone you could talk to?"
+    },
+    {
+      "id": "hard-days-3",
+      "context": "hard-days",
+      "text": "Hard days are part of life. If they keep coming, please reach out to someone you trust or to a professional."
+    }
+  ]
+}

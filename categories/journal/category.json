@@ -44,6 +44,12 @@
       "to": [
         "scales.json:scales[].id"
       ]
+    },
+    {
+      "from": "messages.json:messages[].context",
+      "to": [
+        "messages.json:contexts[].id"
+      ]
     }
   ]
 }
