@@ -1,0 +1,26 @@
+{
+  "id": "unsent-letter",
+  "name": "Unsent letter",
+  "description": "Write to someone with no intention of sending it.",
+  "minutes": 15,
+  "good_for": "Things you cannot or should not say directly.",
+  "sections": [
+    {
+      "id": "to",
+      "label": "Who this is to",
+      "hint": "A person, a past self, a place.",
+      "kind": "text"
+    },
+    {
+      "id": "letter",
+      "label": "What I want to say",
+      "hint": "Nobody will read it. Say all of it.",
+      "kind": "text"
+    },
+    {
+      "id": "after",
+      "label": "How it feels to have written it",
+      "kind": "text"
+    }
+  ]
+}

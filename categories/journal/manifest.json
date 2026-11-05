@@ -3,7 +3,7 @@
   "generated_by": "scripts/build_index.py",
   "counts": {
     "prompts": 150,
-    "templates": 7,
+    "templates": 8,
     "activities": 52,
     "emotions": 56,
     "moods": 5,
@@ -132,6 +132,12 @@
       "path": "data/templates/three-good-things.json",
       "collections": {
         "sections": 2
+      }
+    },
+    {
+      "path": "data/templates/unsent-letter.json",
+      "collections": {
+        "sections": 3
       }
     },
     {
