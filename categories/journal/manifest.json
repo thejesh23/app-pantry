@@ -9,6 +9,7 @@
     "messages": 23,
     "moods": 5,
     "scales": 4,
+    "tips": 20,
     "visuals": {}
   },
   "data_files": [
@@ -183,6 +184,13 @@
       "path": "data/templates/worry-time.json",
       "collections": {
         "sections": 4
+      }
+    },
+    {
+      "path": "data/tips.json",
+      "collections": {
+        "topics": 4,
+        "tips": 20
       }
     }
   ],

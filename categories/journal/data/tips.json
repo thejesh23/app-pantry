@@ -1,0 +1,126 @@
+{
+  "topics": [
+    {
+      "id": "starting",
+      "name": "Starting",
+      "description": "Getting the first entries written."
+    },
+    {
+      "id": "keeping-going",
+      "name": "Keeping going",
+      "description": "Staying with it after the first week."
+    },
+    {
+      "id": "going-deeper",
+      "name": "Going deeper",
+      "description": "Getting more out of what you write."
+    },
+    {
+      "id": "privacy",
+      "name": "Privacy",
+      "description": "Keeping your journal yours."
+    }
+  ],
+  "tips": [
+    {
+      "id": "starting-1",
+      "topic": "starting",
+      "text": "Start with one sentence. You can always write more."
+    },
+    {
+      "id": "starting-2",
+      "topic": "starting",
+      "text": "Pick a time that already exists in your day: with coffee, on the train, before bed."
+    },
+    {
+      "id": "starting-3",
+      "topic": "starting",
+      "text": "You do not need to write well. Nobody is marking this."
+    },
+    {
+      "id": "starting-4",
+      "topic": "starting",
+      "text": "If you do not know what to write, describe where you are and what you can see."
+    },
+    {
+      "id": "starting-5",
+      "topic": "starting",
+      "text": "Date every entry. Future you will want to know when."
+    },
+    {
+      "id": "keeping-going-1",
+      "topic": "keeping-going",
+      "text": "Missing a day does not matter. Deciding you have failed because you missed one is what ends a journal."
+    },
+    {
+      "id": "keeping-going-2",
+      "topic": "keeping-going",
+      "text": "On busy days, write one line instead of skipping."
+    },
+    {
+      "id": "keeping-going-3",
+      "topic": "keeping-going",
+      "text": "Reread an old entry once in a while. It shows how much changes."
+    },
+    {
+      "id": "keeping-going-4",
+      "topic": "keeping-going",
+      "text": "A prompt is a place to start, not a question you must answer."
+    },
+    {
+      "id": "keeping-going-5",
+      "topic": "keeping-going",
+      "text": "Tie writing to something you already do every day, so it needs no remembering."
+    },
+    {
+      "id": "going-deeper-1",
+      "topic": "going-deeper",
+      "text": "When you write 'fine' or 'bad', look for a more exact word."
+    },
+    {
+      "id": "going-deeper-2",
+      "topic": "going-deeper",
+      "text": "After your first answer, ask yourself why that matters."
+    },
+    {
+      "id": "going-deeper-3",
+      "topic": "going-deeper",
+      "text": "Write what happened, then what you felt, then what you want."
+    },
+    {
+      "id": "going-deeper-4",
+      "topic": "going-deeper",
+      "text": "Notice what you avoid writing about."
+    },
+    {
+      "id": "going-deeper-5",
+      "topic": "going-deeper",
+      "text": "Write to a specific person, even if they will never read it."
+    },
+    {
+      "id": "privacy-1",
+      "topic": "privacy",
+      "text": "Write as if nobody will read it. Then make sure nobody can."
+    },
+    {
+      "id": "privacy-2",
+      "topic": "privacy",
+      "text": "Use the app lock if anyone else picks up your phone."
+    },
+    {
+      "id": "privacy-3",
+      "topic": "privacy",
+      "text": "Leave out names if that makes it easier to be honest."
+    },
+    {
+      "id": "privacy-4",
+      "topic": "privacy",
+      "text": "Decide once where your journal is backed up, so you are not wondering later."
+    },
+    {
+      "id": "privacy-5",
+      "topic": "privacy",
+      "text": "You are allowed to delete an entry."
+    }
+  ]
+}
