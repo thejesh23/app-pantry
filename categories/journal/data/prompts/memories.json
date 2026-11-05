@@ -1,0 +1,84 @@
+{
+  "theme": {
+    "id": "memories",
+    "name": "Memories",
+    "description": "Stories from your own life, before they fade."
+  },
+  "prompts": [
+    {
+      "id": "memories-01",
+      "text": "Describe a meal you still remember. Who was there?",
+      "depth": "quick"
+    },
+    {
+      "id": "memories-02",
+      "text": "What is your earliest memory of feeling proud?",
+      "depth": "quick"
+    },
+    {
+      "id": "memories-03",
+      "text": "Which place from your childhood can you still picture clearly?",
+      "depth": "quick"
+    },
+    {
+      "id": "memories-04",
+      "text": "Which song takes you straight back to a particular time?",
+      "depth": "quick"
+    },
+    {
+      "id": "memories-05",
+      "text": "Describe a day you would happily live again.",
+      "depth": "quick"
+    },
+    {
+      "id": "memories-06",
+      "text": "Who was your favourite teacher, and what did they see in you?",
+      "depth": "quick"
+    },
+    {
+      "id": "memories-07",
+      "text": "What is the best present you ever gave someone?",
+      "depth": "quick"
+    },
+    {
+      "id": "memories-08",
+      "text": "What was a turning point you did not recognise at the time?",
+      "depth": "deep"
+    },
+    {
+      "id": "memories-09",
+      "text": "Which smell brings back a memory?",
+      "depth": "quick"
+    },
+    {
+      "id": "memories-10",
+      "text": "Describe a journey you remember well.",
+      "depth": "quick"
+    },
+    {
+      "id": "memories-11",
+      "text": "What did your family do together when you were young?",
+      "depth": "quick"
+    },
+    {
+      "id": "memories-12",
+      "text": "What moment do you wish you had a photograph of?",
+      "depth": "quick"
+    },
+    {
+      "id": "memories-13",
+      "text": "What were you sure about at eighteen?",
+      "depth": "deep"
+    },
+    {
+      "id": "memories-14",
+      "text": "Tell the story of how you met someone important to you.",
+      "depth": "quick"
+    },
+    {
+      "id": "memories-15",
+      "text": "What is the bravest thing you have done?",
+      "depth": "quick"
+    }
+  ]
+}
