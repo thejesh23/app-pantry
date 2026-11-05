@@ -120,6 +120,12 @@
       }
     },
     {
+      "path": "data/support.json",
+      "collections": {
+        "messages": 4
+      }
+    },
+    {
       "path": "data/templates/evening-review.json",
       "collections": {
         "sections": 6

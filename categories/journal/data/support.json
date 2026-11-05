@@ -1,0 +1,25 @@
+{
+  "note": "These messages contain no phone numbers on purpose. Crisis lines differ by country and change over time. An app must add current local contacts itself, keep them up to date, and make them reachable from every screen that shows one of these messages.",
+  "messages": [
+    {
+      "id": "urgent-help",
+      "when": "The user says they may harm themselves or are in immediate danger.",
+      "text": "If you are in danger or thinking about harming yourself, please contact your local emergency services or a crisis line now. You do not have to face this alone."
+    },
+    {
+      "id": "persistent-low",
+      "when": "Low moods have been recorded on most days for two weeks or more.",
+      "text": "You have had a lot of hard days lately. Talking to a doctor or a mental health professional can help, and it is a reasonable thing to do."
+    },
+    {
+      "id": "talk-to-someone",
+      "when": "Offered alongside any other support message.",
+      "text": "Telling one person you trust how you have been feeling is a good first step."
+    },
+    {
+      "id": "not-a-substitute",
+      "when": "Shown during onboarding and on the help screen.",
+      "text": "This journal is a tool for reflection. It is not a medical service and cannot replace professional care."
+    }
+  ]
+}
