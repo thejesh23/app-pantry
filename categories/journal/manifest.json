@@ -13,7 +13,7 @@
     "tips": 20,
     "visuals": {
       "badges": 25,
-      "icons": 42
+      "icons": 49
     }
   },
   "data_files": [
@@ -388,6 +388,24 @@
       "view_box": "0 0 24 24"
     },
     {
+      "path": "visuals/icons/activities/commute.svg",
+      "kind": "icons/activities",
+      "name": "commute",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/activities/day-off.svg",
+      "kind": "icons/activities",
+      "name": "day-off",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/activities/deadline.svg",
+      "kind": "icons/activities",
+      "name": "deadline",
+      "view_box": "0 0 24 24"
+    },
+    {
       "path": "visuals/icons/activities/exercise.svg",
       "kind": "icons/activities",
       "name": "exercise",
@@ -424,6 +442,12 @@
       "view_box": "0 0 24 24"
     },
     {
+      "path": "visuals/icons/activities/meeting.svg",
+      "kind": "icons/activities",
+      "name": "meeting",
+      "view_box": "0 0 24 24"
+    },
+    {
       "path": "visuals/icons/activities/nap.svg",
       "kind": "icons/activities",
       "name": "nap",
@@ -454,6 +478,12 @@
       "view_box": "0 0 24 24"
     },
     {
+      "path": "visuals/icons/activities/productive.svg",
+      "kind": "icons/activities",
+      "name": "productive",
+      "view_box": "0 0 24 24"
+    },
+    {
       "path": "visuals/icons/activities/slept-badly.svg",
       "kind": "icons/activities",
       "name": "slept-badly",
@@ -472,6 +502,12 @@
       "view_box": "0 0 24 24"
     },
     {
+      "path": "visuals/icons/activities/study.svg",
+      "kind": "icons/activities",
+      "name": "study",
+      "view_box": "0 0 24 24"
+    },
+    {
       "path": "visuals/icons/activities/unwell.svg",
       "kind": "icons/activities",
       "name": "unwell",
@@ -481,6 +517,12 @@
       "path": "visuals/icons/activities/walk.svg",
       "kind": "icons/activities",
       "name": "walk",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/activities/work.svg",
+      "kind": "icons/activities",
+      "name": "work",
       "view_box": "0 0 24 24"
     },
     {
