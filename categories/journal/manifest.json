@@ -2,7 +2,7 @@
   "category": "journal",
   "generated_by": "scripts/build_index.py",
   "counts": {
-    "prompts": 135,
+    "prompts": 150,
     "activities": 52,
     "emotions": 56,
     "moods": 5,
@@ -57,6 +57,12 @@
     },
     {
       "path": "data/prompts/gratitude.json",
+      "collections": {
+        "prompts": 15
+      }
+    },
+    {
+      "path": "data/prompts/growth.json",
       "collections": {
         "prompts": 15
       }
