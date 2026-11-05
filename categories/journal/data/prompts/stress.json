@@ -1,0 +1,84 @@
+{
+  "theme": {
+    "id": "stress",
+    "name": "Stress and worry",
+    "description": "Getting worries out of your head and onto the page."
+  },
+  "prompts": [
+    {
+      "id": "stress-01",
+      "text": "What is weighing on you most right now?",
+      "depth": "quick"
+    },
+    {
+      "id": "stress-02",
+      "text": "Which of your worries are about things you can change, and which are not?",
+      "depth": "quick"
+    },
+    {
+      "id": "stress-03",
+      "text": "What is the worst that could realistically happen, and how would you cope?",
+      "depth": "deep"
+    },
+    {
+      "id": "stress-04",
+      "text": "What would you say to a friend who was in your position?",
+      "depth": "quick"
+    },
+    {
+      "id": "stress-05",
+      "text": "What is one thing you can take off your list today?",
+      "depth": "quick"
+    },
+    {
+      "id": "stress-06",
+      "text": "Where do you feel stress in your body right now?",
+      "depth": "quick"
+    },
+    {
+      "id": "stress-07",
+      "text": "What has helped you get through a hard time before?",
+      "depth": "quick"
+    },
+    {
+      "id": "stress-08",
+      "text": "What is one thing that is going fine, even now?",
+      "depth": "quick"
+    },
+    {
+      "id": "stress-09",
+      "text": "What are you telling yourself about this situation? Is that the only way to see it?",
+      "depth": "deep"
+    },
+    {
+      "id": "stress-10",
+      "text": "What do you need to hear right now?",
+      "depth": "quick"
+    },
+    {
+      "id": "stress-11",
+      "text": "What can wait until tomorrow?",
+      "depth": "quick"
+    },
+    {
+      "id": "stress-12",
+      "text": "What would make the next hour a little easier?",
+      "depth": "quick"
+    },
+    {
+      "id": "stress-13",
+      "text": "Who could you ask for help, and what exactly would you ask for?",
+      "depth": "quick"
+    },
+    {
+      "id": "stress-14",
+      "text": "What is this worry trying to protect you from?",
+      "depth": "deep"
+    },
+    {
+      "id": "stress-15",
+      "text": "Write down everything on your mind, then mark the one thing to deal with first.",
+      "depth": "quick"
+    }
+  ]
+}
