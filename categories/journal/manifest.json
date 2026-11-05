@@ -13,7 +13,7 @@
     "tips": 20,
     "visuals": {
       "badges": 25,
-      "icons": 56
+      "icons": 63
     }
   },
   "data_files": [
@@ -388,9 +388,21 @@
       "view_box": "0 0 24 24"
     },
     {
+      "path": "visuals/icons/activities/cleaning.svg",
+      "kind": "icons/activities",
+      "name": "cleaning",
+      "view_box": "0 0 24 24"
+    },
+    {
       "path": "visuals/icons/activities/commute.svg",
       "kind": "icons/activities",
       "name": "commute",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/activities/cooking.svg",
+      "kind": "icons/activities",
+      "name": "cooking",
       "view_box": "0 0 24 24"
     },
     {
@@ -409,6 +421,12 @@
       "path": "visuals/icons/activities/deadline.svg",
       "kind": "icons/activities",
       "name": "deadline",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/activities/errands.svg",
+      "kind": "icons/activities",
+      "name": "errands",
       "view_box": "0 0 24 24"
     },
     {
@@ -448,9 +466,21 @@
       "view_box": "0 0 24 24"
     },
     {
+      "path": "visuals/icons/activities/laundry.svg",
+      "kind": "icons/activities",
+      "name": "laundry",
+      "view_box": "0 0 24 24"
+    },
+    {
       "path": "visuals/icons/activities/medication.svg",
       "kind": "icons/activities",
       "name": "medication",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/activities/meditation.svg",
+      "kind": "icons/activities",
+      "name": "meditation",
       "view_box": "0 0 24 24"
     },
     {
@@ -496,6 +526,12 @@
       "view_box": "0 0 24 24"
     },
     {
+      "path": "visuals/icons/activities/pet.svg",
+      "kind": "icons/activities",
+      "name": "pet",
+      "view_box": "0 0 24 24"
+    },
+    {
       "path": "visuals/icons/activities/phone-call.svg",
       "kind": "icons/activities",
       "name": "phone-call",
@@ -511,6 +547,12 @@
       "path": "visuals/icons/activities/reading.svg",
       "kind": "icons/activities",
       "name": "reading",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/activities/shopping.svg",
+      "kind": "icons/activities",
+      "name": "shopping",
       "view_box": "0 0 24 24"
     },
     {
