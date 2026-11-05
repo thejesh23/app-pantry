@@ -1,0 +1,30 @@
+{
+  "id": "values-check-in",
+  "name": "Values check-in",
+  "description": "Compare how you spent the week with what you say matters.",
+  "minutes": 10,
+  "good_for": "When you feel busy but not sure it is the right kind of busy.",
+  "sections": [
+    {
+      "id": "values",
+      "label": "Three things that matter most to me right now",
+      "kind": "list",
+      "count": 3
+    },
+    {
+      "id": "lived",
+      "label": "Where I acted on them this week",
+      "kind": "text"
+    },
+    {
+      "id": "missed",
+      "label": "Where I did not",
+      "kind": "text"
+    },
+    {
+      "id": "change",
+      "label": "One thing I will do differently",
+      "kind": "text"
+    }
+  ]
+}

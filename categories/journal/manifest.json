@@ -3,7 +3,7 @@
   "generated_by": "scripts/build_index.py",
   "counts": {
     "prompts": 150,
-    "templates": 9,
+    "templates": 10,
     "activities": 52,
     "emotions": 56,
     "moods": 5,
@@ -144,6 +144,12 @@
       "path": "data/templates/unsent-letter.json",
       "collections": {
         "sections": 3
+      }
+    },
+    {
+      "path": "data/templates/values-check-in.json",
+      "collections": {
+        "sections": 4
       }
     },
     {
