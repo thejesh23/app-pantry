@@ -13,7 +13,8 @@
     "tips": 20,
     "visuals": {
       "badges": 25,
-      "icons": 87
+      "icons": 87,
+      "illustrations": 1
     }
   },
   "data_files": [
@@ -878,6 +879,12 @@
       "kind": "icons/ui",
       "name": "voice",
       "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/illustrations/empty-journal.svg",
+      "kind": "illustrations",
+      "name": "empty-journal",
+      "view_box": "0 0 240 180"
     }
   ]
 }
