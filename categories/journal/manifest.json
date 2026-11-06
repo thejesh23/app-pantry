@@ -13,7 +13,7 @@
     "tips": 20,
     "visuals": {
       "badges": 25,
-      "icons": 73
+      "icons": 80
     }
   },
   "data_files": [
@@ -793,6 +793,48 @@
       "path": "visuals/icons/moods/okay.svg",
       "kind": "icons/moods",
       "name": "okay",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/ui/calendar.svg",
+      "kind": "icons/ui",
+      "name": "calendar",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/ui/lock.svg",
+      "kind": "icons/ui",
+      "name": "lock",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/ui/new-entry.svg",
+      "kind": "icons/ui",
+      "name": "new-entry",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/ui/reminder.svg",
+      "kind": "icons/ui",
+      "name": "reminder",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/ui/search.svg",
+      "kind": "icons/ui",
+      "name": "search",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/ui/streak.svg",
+      "kind": "icons/ui",
+      "name": "streak",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/ui/trends.svg",
+      "kind": "icons/ui",
+      "name": "trends",
       "view_box": "0 0 24 24"
     }
   ]
