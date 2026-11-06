@@ -13,7 +13,7 @@
     "tips": 20,
     "visuals": {
       "badges": 25,
-      "icons": 63
+      "icons": 70
     }
   },
   "data_files": [
@@ -382,6 +382,12 @@
       "view_box": "0 0 24 24"
     },
     {
+      "path": "visuals/icons/activities/bath.svg",
+      "kind": "icons/activities",
+      "name": "bath",
+      "view_box": "0 0 24 24"
+    },
+    {
       "path": "visuals/icons/activities/caffeine.svg",
       "kind": "icons/activities",
       "name": "caffeine",
@@ -391,6 +397,12 @@
       "path": "visuals/icons/activities/cleaning.svg",
       "kind": "icons/activities",
       "name": "cleaning",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/activities/cloudy.svg",
+      "kind": "icons/activities",
+      "name": "cloudy",
       "view_box": "0 0 24 24"
     },
     {
@@ -451,6 +463,12 @@
       "path": "visuals/icons/activities/gaming.svg",
       "kind": "icons/activities",
       "name": "gaming",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/activities/journaling.svg",
+      "kind": "icons/activities",
+      "name": "journaling",
       "view_box": "0 0 24 24"
     },
     {
@@ -544,9 +562,21 @@
       "view_box": "0 0 24 24"
     },
     {
+      "path": "visuals/icons/activities/rainy.svg",
+      "kind": "icons/activities",
+      "name": "rainy",
+      "view_box": "0 0 24 24"
+    },
+    {
       "path": "visuals/icons/activities/reading.svg",
       "kind": "icons/activities",
       "name": "reading",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/activities/rest.svg",
+      "kind": "icons/activities",
+      "name": "rest",
       "view_box": "0 0 24 24"
     },
     {
@@ -577,6 +607,18 @@
       "path": "visuals/icons/activities/study.svg",
       "kind": "icons/activities",
       "name": "study",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/activities/sunny.svg",
+      "kind": "icons/activities",
+      "name": "sunny",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/activities/therapy.svg",
+      "kind": "icons/activities",
+      "name": "therapy",
       "view_box": "0 0 24 24"
     },
     {
