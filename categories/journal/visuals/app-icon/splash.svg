@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1290 2796" role="img" aria-label="Splash screen: notebook on a violet background">
+  <title>Splash screen</title>
+  <defs>
+    <linearGradient id="bg-splash" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9775FA"/>
+      <stop offset="1" stop-color="#5F3DC4"/>
+    </linearGradient>
+  </defs>
+  <rect width="1290" height="2796" fill="url(#bg-splash)"/>
+  <rect x="530" y="1248" width="230" height="300" rx="28" fill="#FFFFFF"/>
+  <path d="M558 1248h22v300h-22a28 28 0 0 1-28-28v-244a28 28 0 0 1 28-28z" fill="#D0BFFF"/>
+  <rect x="610" y="1328" width="115" height="22" rx="11" fill="#D0BFFF"/>
+  <rect x="610" y="1373" width="80" height="22" rx="11" fill="#D0BFFF"/>
+</svg>
