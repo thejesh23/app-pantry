@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-label="App icon: pencil">
+  <title>App icon: pencil</title>
+  <defs>
+    <linearGradient id="bg-pencil" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#B197FC"/>
+      <stop offset="1" stop-color="#5F3DC4"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#bg-pencil)"/>
+  <path d="M650 236l138 138-366 366-178 40 40-178z" fill="#FFFFFF"/>
+  <path d="M430 800h330" fill="none" stroke="#FFFFFF" stroke-width="44" stroke-linecap="round" opacity="0.6"/>
+</svg>
