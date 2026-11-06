@@ -1,83 +1,93 @@
 {
-  "theme": {
-    "id": "self-discovery",
-    "name": "Self-discovery",
-    "description": "Getting to know yourself better."
-  },
   "prompts": [
     {
       "id": "self-discovery-01",
       "text": "What three words describe you right now?",
+      "theme": "self-discovery",
       "depth": "quick"
     },
     {
       "id": "self-discovery-02",
       "text": "What do you need more of in your life? What do you need less of?",
+      "theme": "self-discovery",
       "depth": "quick"
     },
     {
       "id": "self-discovery-03",
       "text": "When do you lose track of time?",
+      "theme": "self-discovery",
       "depth": "quick"
     },
     {
       "id": "self-discovery-04",
       "text": "What did you believe firmly five years ago that you have since changed your mind about?",
+      "theme": "self-discovery",
       "depth": "deep"
     },
     {
       "id": "self-discovery-05",
       "text": "What do people often thank you for?",
+      "theme": "self-discovery",
       "depth": "quick"
     },
     {
       "id": "self-discovery-06",
       "text": "What are you pretending not to know?",
+      "theme": "self-discovery",
       "depth": "deep"
     },
     {
       "id": "self-discovery-07",
       "text": "Which of your values did you act on this week?",
+      "theme": "self-discovery",
       "depth": "quick"
     },
     {
       "id": "self-discovery-08",
       "text": "What does a good day look like for you, from morning to night?",
+      "theme": "self-discovery",
       "depth": "quick"
     },
     {
       "id": "self-discovery-09",
       "text": "What part of yourself do you rarely show, and who would you trust to see it?",
+      "theme": "self-discovery",
       "depth": "deep"
     },
     {
       "id": "self-discovery-10",
       "text": "What would you do with a free day and no obligations?",
+      "theme": "self-discovery",
       "depth": "quick"
     },
     {
       "id": "self-discovery-11",
       "text": "Which compliment do you find hard to accept, and why?",
+      "theme": "self-discovery",
       "depth": "deep"
     },
     {
       "id": "self-discovery-12",
       "text": "What did you love doing as a child that you no longer do?",
+      "theme": "self-discovery",
       "depth": "quick"
     },
     {
       "id": "self-discovery-13",
       "text": "What does rest mean to you? Is it different from doing nothing?",
+      "theme": "self-discovery",
       "depth": "quick"
     },
     {
       "id": "self-discovery-14",
       "text": "Whose opinion matters too much to you?",
+      "theme": "self-discovery",
       "depth": "deep"
     },
     {
       "id": "self-discovery-15",
       "text": "What are you proud of that nobody else knows about?",
+      "theme": "self-discovery",
       "depth": "quick"
     }
   ]

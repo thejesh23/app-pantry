@@ -71,6 +71,12 @@
       "to": [
         "achievements.json:metrics[].id"
       ]
+    },
+    {
+      "from": "prompts/*.json:prompts[].theme",
+      "to": [
+        "themes.json:themes[].id"
+      ]
     }
   ],
   "named_after": [

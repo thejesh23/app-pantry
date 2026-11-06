@@ -1,83 +1,93 @@
 {
-  "theme": {
-    "id": "growth",
-    "name": "Growth",
-    "description": "Learning from what happens to you."
-  },
   "prompts": [
     {
       "id": "growth-01",
       "text": "What mistake did you make recently, and what did it teach you?",
+      "theme": "growth",
       "depth": "quick"
     },
     {
       "id": "growth-02",
       "text": "What feedback have you been avoiding?",
+      "theme": "growth",
       "depth": "deep"
     },
     {
       "id": "growth-03",
       "text": "What are you better at than you were a year ago?",
+      "theme": "growth",
       "depth": "quick"
     },
     {
       "id": "growth-04",
       "text": "What did you once find hard that is now easy?",
+      "theme": "growth",
       "depth": "quick"
     },
     {
       "id": "growth-05",
       "text": "What is uncomfortable at the moment, and what might it be teaching you?",
+      "theme": "growth",
       "depth": "deep"
     },
     {
       "id": "growth-06",
       "text": "What would you try if you were not afraid of being a beginner?",
+      "theme": "growth",
       "depth": "quick"
     },
     {
       "id": "growth-07",
       "text": "Describe a time you changed your mind.",
+      "theme": "growth",
       "depth": "quick"
     },
     {
       "id": "growth-08",
       "text": "What do you do when things do not go to plan? What would you like to do?",
+      "theme": "growth",
       "depth": "quick"
     },
     {
       "id": "growth-09",
       "text": "Which criticism turned out to be useful?",
+      "theme": "growth",
       "depth": "quick"
     },
     {
       "id": "growth-10",
       "text": "What are you curious about lately?",
+      "theme": "growth",
       "depth": "quick"
     },
     {
       "id": "growth-11",
       "text": "Which of your habits is no longer serving you?",
+      "theme": "growth",
       "depth": "deep"
     },
     {
       "id": "growth-12",
       "text": "What did you do recently that took courage?",
+      "theme": "growth",
       "depth": "quick"
     },
     {
       "id": "growth-13",
       "text": "Who do you admire, and which of their qualities could you practise?",
+      "theme": "growth",
       "depth": "quick"
     },
     {
       "id": "growth-14",
       "text": "What do you want to understand better about yourself?",
+      "theme": "growth",
       "depth": "deep"
     },
     {
       "id": "growth-15",
       "text": "What advice would you give yourself a year ago?",
+      "theme": "growth",
       "depth": "quick"
     }
   ]

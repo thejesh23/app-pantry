@@ -10,10 +10,9 @@ from lib import load_json
 def extra(category):
     data = category / "data"
     themes = []
-    for path in sorted((data / "prompts").glob("*.json")):
-        content = load_json(path)
-        deep = sum(1 for prompt in content["prompts"] if prompt["depth"] == "deep")
-        themes.append({"id": content["theme"]["id"], "name": content["theme"]["name"], "prompts": len(content["prompts"]), "deep": deep})
+    for theme in load_json(data / "themes.json")["themes"]:
+        prompts = load_json(data / "prompts" / f"{theme['id']}.json")["prompts"]
+        themes.append({"id": theme["id"], "name": theme["name"], "prompts": len(prompts), "deep": sum(1 for prompt in prompts if prompt["depth"] == "deep")})
     templates = []
     for path in sorted((data / "templates").glob("*.json")):
         template = load_json(path)

@@ -1,0 +1,54 @@
+{
+  "themes": [
+    {
+      "id": "gratitude",
+      "name": "Gratitude",
+      "description": "Noticing what is good, large and small."
+    },
+    {
+      "id": "daily-review",
+      "name": "Daily review",
+      "description": "Looking back over the day that just happened."
+    },
+    {
+      "id": "self-discovery",
+      "name": "Self-discovery",
+      "description": "Getting to know yourself better."
+    },
+    {
+      "id": "goals",
+      "name": "Goals",
+      "description": "Deciding what you want and what to do next."
+    },
+    {
+      "id": "relationships",
+      "name": "Relationships",
+      "description": "The people in your life and how you are with them."
+    },
+    {
+      "id": "stress",
+      "name": "Stress and worry",
+      "description": "Getting worries out of your head and onto the page."
+    },
+    {
+      "id": "memories",
+      "name": "Memories",
+      "description": "Stories from your own life, before they fade."
+    },
+    {
+      "id": "creativity",
+      "name": "Creativity",
+      "description": "Playful starts for when you want to write, not reflect."
+    },
+    {
+      "id": "mindfulness",
+      "name": "Mindfulness",
+      "description": "Paying attention to right now."
+    },
+    {
+      "id": "growth",
+      "name": "Growth",
+      "description": "Learning from what happens to you."
+    }
+  ]
+}

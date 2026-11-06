@@ -10,6 +10,7 @@
     "messages": 23,
     "moods": 5,
     "scales": 4,
+    "themes": 10,
     "tips": 20,
     "visuals": {
       "app-icon": 4,
@@ -201,6 +202,12 @@
       }
     },
     {
+      "path": "data/themes.json",
+      "collections": {
+        "themes": 10
+      }
+    },
+    {
       "path": "data/tips.json",
       "collections": {
         "topics": 4,
@@ -210,10 +217,10 @@
   ],
   "prompt_themes": [
     {
-      "id": "creativity",
-      "name": "Creativity",
+      "id": "gratitude",
+      "name": "Gratitude",
       "prompts": 15,
-      "deep": 0
+      "deep": 4
     },
     {
       "id": "daily-review",
@@ -222,34 +229,16 @@
       "deep": 1
     },
     {
+      "id": "self-discovery",
+      "name": "Self-discovery",
+      "prompts": 15,
+      "deep": 5
+    },
+    {
       "id": "goals",
       "name": "Goals",
       "prompts": 15,
       "deep": 3
-    },
-    {
-      "id": "gratitude",
-      "name": "Gratitude",
-      "prompts": 15,
-      "deep": 4
-    },
-    {
-      "id": "growth",
-      "name": "Growth",
-      "prompts": 15,
-      "deep": 4
-    },
-    {
-      "id": "memories",
-      "name": "Memories",
-      "prompts": 15,
-      "deep": 2
-    },
-    {
-      "id": "mindfulness",
-      "name": "Mindfulness",
-      "prompts": 15,
-      "deep": 0
     },
     {
       "id": "relationships",
@@ -258,16 +247,34 @@
       "deep": 4
     },
     {
-      "id": "self-discovery",
-      "name": "Self-discovery",
-      "prompts": 15,
-      "deep": 5
-    },
-    {
       "id": "stress",
       "name": "Stress and worry",
       "prompts": 15,
       "deep": 3
+    },
+    {
+      "id": "memories",
+      "name": "Memories",
+      "prompts": 15,
+      "deep": 2
+    },
+    {
+      "id": "creativity",
+      "name": "Creativity",
+      "prompts": 15,
+      "deep": 0
+    },
+    {
+      "id": "mindfulness",
+      "name": "Mindfulness",
+      "prompts": 15,
+      "deep": 0
+    },
+    {
+      "id": "growth",
+      "name": "Growth",
+      "prompts": 15,
+      "deep": 4
     }
   ],
   "templates": [

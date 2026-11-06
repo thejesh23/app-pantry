@@ -1,83 +1,93 @@
 {
-  "theme": {
-    "id": "creativity",
-    "name": "Creativity",
-    "description": "Playful starts for when you want to write, not reflect."
-  },
   "prompts": [
     {
       "id": "creativity-01",
       "text": "Describe the room you are in to someone who will never see it.",
+      "theme": "creativity",
       "depth": "quick"
     },
     {
       "id": "creativity-02",
       "text": "Write about the view from a window you know well.",
+      "theme": "creativity",
       "depth": "quick"
     },
     {
       "id": "creativity-03",
       "text": "Invent a holiday. What does it celebrate, and how?",
+      "theme": "creativity",
       "depth": "quick"
     },
     {
       "id": "creativity-04",
       "text": "Write a letter to an object you use every day.",
+      "theme": "creativity",
       "depth": "quick"
     },
     {
       "id": "creativity-05",
       "text": "Describe your day as a weather forecast.",
+      "theme": "creativity",
       "depth": "quick"
     },
     {
       "id": "creativity-06",
       "text": "If your week were a film, what would the title be?",
+      "theme": "creativity",
       "depth": "quick"
     },
     {
       "id": "creativity-07",
       "text": "Write six words that tell a story about today.",
+      "theme": "creativity",
       "depth": "quick"
     },
     {
       "id": "creativity-08",
       "text": "What would you put in a museum of your life? Pick five exhibits.",
+      "theme": "creativity",
       "depth": "quick"
     },
     {
       "id": "creativity-09",
       "text": "Describe a colour without naming it.",
+      "theme": "creativity",
       "depth": "quick"
     },
     {
       "id": "creativity-10",
       "text": "Write the first paragraph of a book you would like to read.",
+      "theme": "creativity",
       "depth": "quick"
     },
     {
       "id": "creativity-11",
       "text": "What would a pet you know say about your day?",
+      "theme": "creativity",
       "depth": "quick"
     },
     {
       "id": "creativity-12",
       "text": "Write instructions for something you do without thinking.",
+      "theme": "creativity",
       "depth": "quick"
     },
     {
       "id": "creativity-13",
       "text": "Imagine a door in your home that was never there before. What is behind it?",
+      "theme": "creativity",
       "depth": "quick"
     },
     {
       "id": "creativity-14",
       "text": "Describe someone you saw today whom you will never meet.",
+      "theme": "creativity",
       "depth": "quick"
     },
     {
       "id": "creativity-15",
       "text": "List ten things that are blue, or loud, or older than you.",
+      "theme": "creativity",
       "depth": "quick"
     }
   ]

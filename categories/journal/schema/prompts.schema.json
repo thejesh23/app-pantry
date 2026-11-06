@@ -1,36 +1,13 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "title": "Prompts",
-  "description": "Questions to write about, one file per theme. A `quick` prompt can be answered in a line or two; a `deep` one asks for more time and honesty. Ids are the theme followed by a number.",
+  "description": "Questions to write about, one file per theme, named after the theme. A `quick` prompt can be answered in a line or two; a `deep` one asks for more time and honesty. Ids are the theme followed by a number.",
   "type": "object",
   "required": [
-    "theme",
     "prompts"
   ],
   "additionalProperties": false,
   "properties": {
-    "theme": {
-      "type": "object",
-      "required": [
-        "id",
-        "name",
-        "description"
-      ],
-      "additionalProperties": false,
-      "properties": {
-        "id": {
-          "$ref": "#/$defs/id"
-        },
-        "name": {
-          "type": "string",
-          "minLength": 1
-        },
-        "description": {
-          "type": "string",
-          "minLength": 5
-        }
-      }
-    },
     "prompts": {
       "type": "array",
       "items": {
@@ -38,6 +15,7 @@
         "required": [
           "id",
           "text",
+          "theme",
           "depth"
         ],
         "additionalProperties": false,
@@ -49,6 +27,9 @@
             "type": "string",
             "minLength": 10,
             "maxLength": 160
+          },
+          "theme": {
+            "$ref": "#/$defs/id"
           },
           "depth": {
             "type": "string",

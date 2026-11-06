@@ -1,83 +1,93 @@
 {
-  "theme": {
-    "id": "goals",
-    "name": "Goals",
-    "description": "Deciding what you want and what to do next."
-  },
   "prompts": [
     {
       "id": "goals-01",
       "text": "What is one thing you want to be true a year from now?",
+      "theme": "goals",
       "depth": "quick"
     },
     {
       "id": "goals-02",
       "text": "What is the smallest step you could take this week towards something that matters?",
+      "theme": "goals",
       "depth": "quick"
     },
     {
       "id": "goals-03",
       "text": "Which goal have you been carrying that is no longer yours?",
+      "theme": "goals",
       "depth": "deep"
     },
     {
       "id": "goals-04",
       "text": "What is getting in the way, and which part of it is in your control?",
+      "theme": "goals",
       "depth": "quick"
     },
     {
       "id": "goals-05",
       "text": "What would you attempt if you knew nobody would judge the result?",
+      "theme": "goals",
       "depth": "quick"
     },
     {
       "id": "goals-06",
       "text": "What does enough look like for you: enough money, enough work, enough success?",
+      "theme": "goals",
       "depth": "deep"
     },
     {
       "id": "goals-07",
       "text": "Which habit would make the biggest difference if you kept it for a month?",
+      "theme": "goals",
       "depth": "quick"
     },
     {
       "id": "goals-08",
       "text": "What did you make progress on recently, even slightly?",
+      "theme": "goals",
       "depth": "quick"
     },
     {
       "id": "goals-09",
       "text": "What do you keep saying you will do one day? What would it take to pick a date?",
+      "theme": "goals",
       "depth": "quick"
     },
     {
       "id": "goals-10",
       "text": "Who is already doing what you want to do, and how did they start?",
+      "theme": "goals",
       "depth": "quick"
     },
     {
       "id": "goals-11",
       "text": "What are you willing to give up to get what you want?",
+      "theme": "goals",
       "depth": "deep"
     },
     {
       "id": "goals-12",
       "text": "What would you like to stop doing?",
+      "theme": "goals",
       "depth": "quick"
     },
     {
       "id": "goals-13",
       "text": "What is one thing you want to learn this year?",
+      "theme": "goals",
       "depth": "quick"
     },
     {
       "id": "goals-14",
       "text": "If this week had only one priority, what would it be?",
+      "theme": "goals",
       "depth": "quick"
     },
     {
       "id": "goals-15",
       "text": "What would future you thank you for doing today?",
+      "theme": "goals",
       "depth": "quick"
     }
   ]
