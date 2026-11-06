@@ -12,6 +12,7 @@
     "scales": 4,
     "tips": 20,
     "visuals": {
+      "app-icon": 1,
       "badges": 25,
       "icons": 87,
       "illustrations": 5
@@ -208,6 +209,12 @@
     }
   ],
   "visuals": [
+    {
+      "path": "visuals/app-icon/notebook.svg",
+      "kind": "app-icon",
+      "name": "notebook",
+      "view_box": "0 0 1024 1024"
+    },
     {
       "path": "visuals/badges/days-100.svg",
       "kind": "badges",
