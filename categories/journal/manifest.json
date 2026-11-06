@@ -13,7 +13,7 @@
     "tips": 20,
     "visuals": {
       "badges": 25,
-      "icons": 80
+      "icons": 87
     }
   },
   "data_files": [
@@ -802,6 +802,12 @@
       "view_box": "0 0 24 24"
     },
     {
+      "path": "visuals/icons/ui/export.svg",
+      "kind": "icons/ui",
+      "name": "export",
+      "view_box": "0 0 24 24"
+    },
+    {
       "path": "visuals/icons/ui/lock.svg",
       "kind": "icons/ui",
       "name": "lock",
@@ -811,6 +817,18 @@
       "path": "visuals/icons/ui/new-entry.svg",
       "kind": "icons/ui",
       "name": "new-entry",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/ui/photo.svg",
+      "kind": "icons/ui",
+      "name": "photo",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/ui/prompt.svg",
+      "kind": "icons/ui",
+      "name": "prompt",
       "view_box": "0 0 24 24"
     },
     {
@@ -826,15 +844,39 @@
       "view_box": "0 0 24 24"
     },
     {
+      "path": "visuals/icons/ui/shuffle.svg",
+      "kind": "icons/ui",
+      "name": "shuffle",
+      "view_box": "0 0 24 24"
+    },
+    {
       "path": "visuals/icons/ui/streak.svg",
       "kind": "icons/ui",
       "name": "streak",
       "view_box": "0 0 24 24"
     },
     {
+      "path": "visuals/icons/ui/tag.svg",
+      "kind": "icons/ui",
+      "name": "tag",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/ui/template.svg",
+      "kind": "icons/ui",
+      "name": "template",
+      "view_box": "0 0 24 24"
+    },
+    {
       "path": "visuals/icons/ui/trends.svg",
       "kind": "icons/ui",
       "name": "trends",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/ui/voice.svg",
+      "kind": "icons/ui",
+      "name": "voice",
       "view_box": "0 0 24 24"
     }
   ]
