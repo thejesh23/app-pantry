@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" role="img" aria-label="A warm cup with steam rising">
+  <title>Take a moment</title>
+  <ellipse cx="120" cy="92" rx="98" ry="64" fill="#F3F0FF"/>
+  <ellipse cx="120" cy="158" rx="60" ry="6" fill="#E5DBFF"/>
+  <ellipse cx="116" cy="146" rx="46" ry="7" fill="#D0BFFF"/>
+  <path d="M82 82h68v30a28 28 0 0 1-28 28h-12a28 28 0 0 1-28-28z" fill="#FFFFFF" stroke="#9775FA" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M150 92h8a12 12 0 0 1 0 24h-8" fill="none" stroke="#9775FA" stroke-width="3"/>
+  <path d="M102 68c0-10 8-10 8-20M124 68c0-10 8-10 8-20" fill="none" stroke="#B197FC" stroke-width="4" stroke-linecap="round"/>
+</svg>

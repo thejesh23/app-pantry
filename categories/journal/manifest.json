@@ -14,7 +14,7 @@
     "visuals": {
       "badges": 25,
       "icons": 87,
-      "illustrations": 4
+      "illustrations": 5
     }
   },
   "data_files": [
@@ -896,6 +896,12 @@
       "path": "visuals/illustrations/first-entry.svg",
       "kind": "illustrations",
       "name": "first-entry",
+      "view_box": "0 0 240 180"
+    },
+    {
+      "path": "visuals/illustrations/quiet-moment.svg",
+      "kind": "illustrations",
+      "name": "quiet-moment",
       "view_box": "0 0 240 180"
     },
     {
