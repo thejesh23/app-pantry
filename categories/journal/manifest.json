@@ -208,6 +208,232 @@
       }
     }
   ],
+  "prompt_themes": [
+    {
+      "id": "creativity",
+      "name": "Creativity",
+      "prompts": 15,
+      "deep": 0
+    },
+    {
+      "id": "daily-review",
+      "name": "Daily review",
+      "prompts": 15,
+      "deep": 1
+    },
+    {
+      "id": "goals",
+      "name": "Goals",
+      "prompts": 15,
+      "deep": 3
+    },
+    {
+      "id": "gratitude",
+      "name": "Gratitude",
+      "prompts": 15,
+      "deep": 4
+    },
+    {
+      "id": "growth",
+      "name": "Growth",
+      "prompts": 15,
+      "deep": 4
+    },
+    {
+      "id": "memories",
+      "name": "Memories",
+      "prompts": 15,
+      "deep": 2
+    },
+    {
+      "id": "mindfulness",
+      "name": "Mindfulness",
+      "prompts": 15,
+      "deep": 0
+    },
+    {
+      "id": "relationships",
+      "name": "Relationships",
+      "prompts": 15,
+      "deep": 4
+    },
+    {
+      "id": "self-discovery",
+      "name": "Self-discovery",
+      "prompts": 15,
+      "deep": 5
+    },
+    {
+      "id": "stress",
+      "name": "Stress and worry",
+      "prompts": 15,
+      "deep": 3
+    }
+  ],
+  "templates": [
+    {
+      "id": "evening-review",
+      "name": "Evening review",
+      "minutes": 10,
+      "sections": 6
+    },
+    {
+      "id": "free-write",
+      "name": "Free writing",
+      "minutes": 10,
+      "sections": 1
+    },
+    {
+      "id": "morning-intentions",
+      "name": "Morning intentions",
+      "minutes": 5,
+      "sections": 4
+    },
+    {
+      "id": "one-line-a-day",
+      "name": "One line a day",
+      "minutes": 1,
+      "sections": 1
+    },
+    {
+      "id": "thought-record",
+      "name": "Thought record",
+      "minutes": 10,
+      "sections": 7
+    },
+    {
+      "id": "three-good-things",
+      "name": "Three good things",
+      "minutes": 5,
+      "sections": 2
+    },
+    {
+      "id": "unsent-letter",
+      "name": "Unsent letter",
+      "minutes": 15,
+      "sections": 3
+    },
+    {
+      "id": "values-check-in",
+      "name": "Values check-in",
+      "minutes": 10,
+      "sections": 4
+    },
+    {
+      "id": "weekly-review",
+      "name": "Weekly review",
+      "minutes": 15,
+      "sections": 6
+    },
+    {
+      "id": "worry-time",
+      "name": "Worry time",
+      "minutes": 10,
+      "sections": 4
+    }
+  ],
+  "activity_groups": [
+    {
+      "id": "sleep",
+      "name": "Sleep",
+      "activities": [
+        "slept-well",
+        "slept-badly",
+        "nap",
+        "late-night"
+      ]
+    },
+    {
+      "id": "body",
+      "name": "Body and health",
+      "activities": [
+        "exercise",
+        "walk",
+        "sport",
+        "ate-well",
+        "junk-food",
+        "alcohol",
+        "caffeine",
+        "unwell",
+        "medication",
+        "pain"
+      ]
+    },
+    {
+      "id": "people",
+      "name": "People",
+      "activities": [
+        "family",
+        "friends",
+        "partner",
+        "alone-time",
+        "party",
+        "phone-call",
+        "argument"
+      ]
+    },
+    {
+      "id": "work",
+      "name": "Work and study",
+      "activities": [
+        "work",
+        "study",
+        "meeting",
+        "deadline",
+        "day-off",
+        "commute",
+        "productive"
+      ]
+    },
+    {
+      "id": "leisure",
+      "name": "Leisure",
+      "activities": [
+        "reading",
+        "gaming",
+        "music",
+        "tv",
+        "outdoors",
+        "travel",
+        "creative",
+        "pet"
+      ]
+    },
+    {
+      "id": "home",
+      "name": "Home and chores",
+      "activities": [
+        "cleaning",
+        "cooking",
+        "shopping",
+        "errands",
+        "laundry"
+      ]
+    },
+    {
+      "id": "self-care",
+      "name": "Self-care",
+      "activities": [
+        "meditation",
+        "journaling",
+        "therapy",
+        "bath",
+        "rest"
+      ]
+    },
+    {
+      "id": "weather",
+      "name": "Weather",
+      "activities": [
+        "sunny",
+        "cloudy",
+        "rainy",
+        "snowy",
+        "windy",
+        "stormy"
+      ]
+    }
+  ],
   "visuals": [
     {
       "path": "visuals/app-icon/face.svg",
