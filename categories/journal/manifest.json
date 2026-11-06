@@ -13,7 +13,7 @@
     "tips": 20,
     "visuals": {
       "badges": 25,
-      "icons": 70
+      "icons": 73
     }
   },
   "data_files": [
@@ -598,9 +598,21 @@
       "view_box": "0 0 24 24"
     },
     {
+      "path": "visuals/icons/activities/snowy.svg",
+      "kind": "icons/activities",
+      "name": "snowy",
+      "view_box": "0 0 24 24"
+    },
+    {
       "path": "visuals/icons/activities/sport.svg",
       "kind": "icons/activities",
       "name": "sport",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/activities/stormy.svg",
+      "kind": "icons/activities",
+      "name": "stormy",
       "view_box": "0 0 24 24"
     },
     {
@@ -643,6 +655,12 @@
       "path": "visuals/icons/activities/walk.svg",
       "kind": "icons/activities",
       "name": "walk",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/activities/windy.svg",
+      "kind": "icons/activities",
+      "name": "windy",
       "view_box": "0 0 24 24"
     },
     {
