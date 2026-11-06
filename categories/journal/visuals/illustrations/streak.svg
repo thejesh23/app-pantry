@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" role="img" aria-label="A steady flame">
+  <title>Writing streak</title>
+  <ellipse cx="120" cy="92" rx="98" ry="64" fill="#F3F0FF"/>
+  <ellipse cx="120" cy="158" rx="60" ry="6" fill="#E5DBFF"/>
+  <path d="M122 30c6 22 34 36 34 70a36 36 0 0 1-72 0c0-14 6-24 16-32 0 12 6 20 14 20 0-22-6-40 8-58z" fill="#FFA94D" stroke="#E8590C" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M120 98c6 8 13 13 13 23a13 13 0 0 1-26 0c0-9 7-14 13-23z" fill="#FFD43B"/>
+</svg>
