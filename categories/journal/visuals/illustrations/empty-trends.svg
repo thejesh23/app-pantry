@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" role="img" aria-label="An empty chart with a line just starting to rise">
+  <title>Not enough days to show a trend</title>
+  <ellipse cx="120" cy="92" rx="98" ry="64" fill="#F3F0FF"/>
+  <ellipse cx="120" cy="158" rx="60" ry="6" fill="#E5DBFF"/>
+  <path d="M68 44v92h108" fill="none" stroke="#DEE2E6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M82 116l22-16 22 8" fill="none" stroke="#9775FA" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M126 108l24-30 20-12" fill="none" stroke="#D0BFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 9"/>
+  <circle cx="82" cy="116" r="5" fill="#6741D9"/>
+  <circle cx="104" cy="100" r="5" fill="#6741D9"/>
+  <circle cx="126" cy="108" r="5" fill="#6741D9"/>
+</svg>
