@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" role="img" aria-label="A page with its first line written and a pencil">
+  <title>First entry written</title>
+  <ellipse cx="120" cy="92" rx="98" ry="64" fill="#F3F0FF"/>
+  <ellipse cx="120" cy="158" rx="60" ry="6" fill="#E5DBFF"/>
+  <rect x="66" y="38" width="96" height="108" rx="8" fill="#FFFFFF" stroke="#9775FA" stroke-width="3"/>
+  <path d="M82 62h40" fill="none" stroke="#6741D9" stroke-width="5" stroke-linecap="round"/>
+  <path d="M82 80h56M82 98h56M82 116h30" fill="none" stroke="#DEE2E6" stroke-width="5" stroke-linecap="round"/>
+  <path d="M168 50l16 16-50 50-20 4 4-20z" fill="#FFD43B" stroke="#F08C00" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M190 100v12M184 106h12M52 52v10M47 57h10" fill="none" stroke="#B197FC" stroke-width="3" stroke-linecap="round"/>
+</svg>

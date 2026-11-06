@@ -14,7 +14,7 @@
     "visuals": {
       "badges": 25,
       "icons": 87,
-      "illustrations": 2
+      "illustrations": 3
     }
   },
   "data_files": [
@@ -890,6 +890,12 @@
       "path": "visuals/illustrations/empty-trends.svg",
       "kind": "illustrations",
       "name": "empty-trends",
+      "view_box": "0 0 240 180"
+    },
+    {
+      "path": "visuals/illustrations/first-entry.svg",
+      "kind": "illustrations",
+      "name": "first-entry",
       "view_box": "0 0 240 180"
     }
   ]
