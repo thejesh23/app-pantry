@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Journal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Journal</h1>
+    <nav id="tabs" aria-label="Sections">
+      <button type="button" data-tab="today" aria-pressed="true">Today</button>
+      <button type="button" data-tab="prompts" aria-pressed="false">Prompts</button>
+      <button type="button" data-tab="templates" aria-pressed="false">Templates</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="today">
+      <div class="columns">
+        <article class="detail">
+          <div class="filters">
+            <label>Date
+              <input id="date" type="date">
+            </label>
+            <button id="another" type="button" class="plain-button">Another prompt</button>
+          </div>
+          <p id="prompt-theme" class="meta"></p>
+          <p id="prompt-text" class="prompt" aria-live="polite"></p>
+
+          <h3>How are you feeling?</h3>
+          <div id="moods" class="moods" role="group" aria-label="Mood"></div>
+          <div id="families" aria-live="polite"></div>
+
+          <h3>What was in your day?</h3>
+          <div id="activities"></div>
+        </article>
+        <aside class="detail">
+          <h3 class="first">Streak</h3>
+          <p class="meta">Tick the days with an entry. Today is on the right.</p>
+          <div id="days" class="days" role="group" aria-label="Days with an entry"></div>
+          <p id="streak" class="streak" aria-live="polite"></p>
+          <p id="milestone" class="meta"></p>
+          <h3>A tip</h3>
+          <p id="tip"></p>
+        </aside>
+      </div>
+    </section>
+
+    <section id="prompts" hidden>
+      <div class="columns side">
+        <ul id="theme-list" class="list"></ul>
+        <article id="theme-detail" class="detail" aria-live="polite"></article>
+      </div>
+    </section>
+
+    <section id="templates" hidden>
+      <div class="columns side">
+        <ul id="template-list" class="list"></ul>
+        <article id="template-detail" class="detail" aria-live="polite"></article>
+      </div>
+    </section>
+  </main>
+
+  <footer id="support"></footer>
+  <p id="error" hidden></p>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
