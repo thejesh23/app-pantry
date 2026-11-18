@@ -4,10 +4,11 @@ Ready-made assets for building apps, organised by app category. Pick a
 category, copy what you need, and start from real data and artwork instead of
 placeholders.
 
-There are four categories so far: **fitness** (workout and exercise apps),
+There are five categories so far: **fitness** (workout and exercise apps),
 **habits** (habit trackers and routine builders), **recipes** (cookbooks,
-meal planners and shopping lists) and **budget** (expense trackers, budget
-planners and savings goals).
+meal planners and shopping lists), **budget** (expense trackers, budget
+planners and savings goals) and **journal** (journals, mood trackers and
+gratitude apps).
 
 ## What's inside
 
@@ -17,11 +18,13 @@ planners and savings goals).
 | [habits](categories/habits/) | 80 habits in 10 life areas, 10 routines, 8 challenges, 26 achievements, plus streak rules, reminder messages, units and a colour palette | 72 icons, 5 illustrations, 26 badges, 3 app icon templates and a splash template |
 | [recipes](categories/recipes/) | 42 recipes, 97 ingredients, 7 collections, 2 meal plans, 22 achievements, plus units with conversions, diets, allergens, shop aisles and cooking tables | 54 icons, 5 illustrations, 22 badges, 3 app icon templates and a splash template |
 | [budget](categories/budget/) | 84 categories in 20 groups, 7 budget templates, 5 budgeting methods, 48 currencies, 33 recurring items, 12 goals, 24 achievements, plus frequencies, account types, savings challenges, insight messages, tips and a glossary | 129 icons, 5 illustrations, 24 badges, 3 app icon templates and a splash template |
+| [journal](categories/journal/) | 150 prompts in 10 themes, 10 entry templates, 56 emotions, 52 activities, 25 achievements, plus a mood scale, rating scales, streak milestones, messages, support wording and tips | 87 icons, 5 illustrations, 25 badges, 3 app icon templates and a splash template |
 
 Browse them without opening any JSON in the
 [fitness](categories/fitness/catalog/), [habits](categories/habits/catalog/),
-[recipes](categories/recipes/catalog/) and
-[budget](categories/budget/catalog/) catalogues.
+[recipes](categories/recipes/catalog/),
+[budget](categories/budget/catalog/) and
+[journal](categories/journal/catalog/) catalogues.
 
 ## Built on other open projects
 
