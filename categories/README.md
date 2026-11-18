@@ -10,6 +10,7 @@ outside it knows its name. The shared scripts treat every category the same.
 | [habits](habits/) | Habit trackers, routine builders and streak apps |
 | [recipes](recipes/) | Cookbooks, meal planners and shopping-list apps |
 | [budget](budget/) | Expense trackers, budget planners and savings-goal apps |
+| [journal](journal/) | Journals, mood trackers and gratitude apps |
 
 ## Starting a category
 
