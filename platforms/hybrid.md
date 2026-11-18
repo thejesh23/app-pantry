@@ -160,4 +160,6 @@ treat their output as unconfirmed until you see it on screen. Logic with no
 components in it can be run: a harness may hold `*.test.ts` files, which the
 check runs with Node after the type-check. The
 [budget arithmetic](../categories/budget/platforms/react-native/budgetMoney.ts)
-is tested that way.
+and the
+[journal arithmetic](../categories/journal/platforms/react-native/journalDays.ts)
+are tested that way.
