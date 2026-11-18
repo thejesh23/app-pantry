@@ -11,6 +11,11 @@ and the date arithmetic behind a daily prompt and a streak.
 - [BLUEPRINT.md](BLUEPRINT.md) describes the app around the assets: screens,
   the data your app stores, the rules, privacy, and what to do when someone
   needs more than a journal.
+- [platforms/](../../platforms/) has a guide and an export for web, iOS,
+  Android, Flutter and React Native. The journal code those steps use is in
+  [platforms/](platforms/) here: typed models, the date arithmetic in each
+  language, icon helpers and a runnable
+  [web example](platforms/web/example/).
 
 Ids are stable kebab-case strings. Store ids in your app, not names, so you
 can localise names later.
@@ -74,7 +79,11 @@ store answers by them.
 depends on: turning a date into a day number, choosing the prompt of the day
 so that every device agrees, counting current and longest streaks, and
 averaging moods without floating point. The checks and the catalogue use it,
-and the [blueprint](BLUEPRINT.md) explains each rule.
+and the [blueprint](BLUEPRINT.md) explains each rule. The Swift, Kotlin,
+Dart and TypeScript versions under [platforms/](platforms/) are tested
+against the same examples and against each platform's own calendar;
+[tools/checks/journal_examples.py](tools/checks/journal_examples.py) holds
+this one to them.
 
 ## Visuals
 
