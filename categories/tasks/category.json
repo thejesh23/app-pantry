@@ -1,17 +1,6 @@
 {
   "id": "tasks",
   "name": "Tasks",
-  "summary": "Replace this with one line on the kind of app this category is for",
-  "references": [
-    {
-      "from": "items/*.json:tags[]",
-      "to": ["tags.json:tags[].id"]
-    }
-  ],
-  "named_after": [
-    {
-      "files": "visuals/icons/tags/*.svg",
-      "ids": ["tags.json:tags[].id"]
-    }
-  ]
+  "summary": "To-do lists, checklists and planners",
+  "references": []
 }
