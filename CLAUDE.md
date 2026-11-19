@@ -2,7 +2,7 @@
 
 Assets for building apps, grouped by app category under `categories/`, with
 an export and a guide per platform under `platforms/`. Categories so far:
-`fitness`, `habits`, `recipes` and `budget`.
+`fitness`, `habits`, `recipes`, `budget` and `journal`.
 
 ## Rules
 
@@ -53,6 +53,12 @@ an export and a guide per platform under `platforms/`. Categories so far:
 - Generated files describe everything in the working tree, so have only one
   commit's worth of new data or visuals on disk when you regenerate and
   commit. Otherwise the commit's manifest lists files it does not contain.
+  The same goes for a category's `tools/manifest.py` and `tools/catalog.py`:
+  write and commit one before creating the other, or the first commit carries
+  pages only the second can explain.
+- A folder of list files drops everything in a file except its list when it
+  is bundled. Put what an app needs on each item (a prompt's `theme`), and
+  give shared details their own file (`themes.json`).
 
 ## Adding a category
 
