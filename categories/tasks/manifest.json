@@ -5,6 +5,7 @@
     "areas": 12,
     "contexts": 10,
     "priorities": 4,
+    "recurrences": 11,
     "statuses": 5,
     "visuals": {}
   },
@@ -37,6 +38,13 @@
       "path": "data/priorities.json",
       "collections": {
         "priorities": 4
+      }
+    },
+    {
+      "path": "data/recurrences.json",
+      "collections": {
+        "units": 4,
+        "recurrences": 11
       }
     },
     {

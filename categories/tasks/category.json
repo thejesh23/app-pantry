@@ -14,6 +14,12 @@
       "to": [
         "palette.json:colors[].id"
       ]
+    },
+    {
+      "from": "recurrences.json:recurrences[].rule.unit",
+      "to": [
+        "recurrences.json:units[].id"
+      ]
     }
   ]
 }

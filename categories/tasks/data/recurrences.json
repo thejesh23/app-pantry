@@ -1,0 +1,125 @@
+{
+  "units": [
+    {
+      "id": "day",
+      "name": "Day",
+      "plural": "days"
+    },
+    {
+      "id": "week",
+      "name": "Week",
+      "plural": "weeks"
+    },
+    {
+      "id": "month",
+      "name": "Month",
+      "plural": "months"
+    },
+    {
+      "id": "year",
+      "name": "Year",
+      "plural": "years"
+    }
+  ],
+  "recurrences": [
+    {
+      "id": "daily",
+      "name": "Every day",
+      "rule": {
+        "unit": "day",
+        "every": 1
+      }
+    },
+    {
+      "id": "every-other-day",
+      "name": "Every other day",
+      "rule": {
+        "unit": "day",
+        "every": 2
+      }
+    },
+    {
+      "id": "weekdays",
+      "name": "Every weekday",
+      "rule": {
+        "unit": "week",
+        "every": 1,
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    },
+    {
+      "id": "weekends",
+      "name": "Every weekend day",
+      "rule": {
+        "unit": "week",
+        "every": 1,
+        "weekdays": [
+          5,
+          6
+        ]
+      }
+    },
+    {
+      "id": "weekly",
+      "name": "Every week",
+      "rule": {
+        "unit": "week",
+        "every": 1
+      }
+    },
+    {
+      "id": "fortnightly",
+      "name": "Every two weeks",
+      "rule": {
+        "unit": "week",
+        "every": 2
+      }
+    },
+    {
+      "id": "monthly",
+      "name": "Every month",
+      "rule": {
+        "unit": "month",
+        "every": 1
+      }
+    },
+    {
+      "id": "every-two-months",
+      "name": "Every two months",
+      "rule": {
+        "unit": "month",
+        "every": 2
+      }
+    },
+    {
+      "id": "quarterly",
+      "name": "Every three months",
+      "rule": {
+        "unit": "month",
+        "every": 3
+      }
+    },
+    {
+      "id": "twice-a-year",
+      "name": "Every six months",
+      "rule": {
+        "unit": "month",
+        "every": 6
+      }
+    },
+    {
+      "id": "yearly",
+      "name": "Every year",
+      "rule": {
+        "unit": "year",
+        "every": 1
+      }
+    }
+  ]
+}
