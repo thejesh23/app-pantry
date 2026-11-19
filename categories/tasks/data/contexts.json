@@ -1,0 +1,54 @@
+{
+  "contexts": [
+    {
+      "id": "at-home",
+      "name": "At home",
+      "description": "Needs you to be at home."
+    },
+    {
+      "id": "at-work",
+      "name": "At work",
+      "description": "Needs you to be at your workplace."
+    },
+    {
+      "id": "at-computer",
+      "name": "At a computer",
+      "description": "Needs a proper keyboard and screen."
+    },
+    {
+      "id": "on-phone",
+      "name": "Phone call",
+      "description": "A call to make."
+    },
+    {
+      "id": "out-and-about",
+      "name": "Out and about",
+      "description": "Can be done while you are out."
+    },
+    {
+      "id": "online",
+      "name": "Online",
+      "description": "Needs a connection and nothing else."
+    },
+    {
+      "id": "quick-win",
+      "name": "Quick win",
+      "description": "Takes five minutes or less."
+    },
+    {
+      "id": "deep-focus",
+      "name": "Deep focus",
+      "description": "Needs an uninterrupted stretch."
+    },
+    {
+      "id": "low-energy",
+      "name": "Low energy",
+      "description": "Can be done when you are tired."
+    },
+    {
+      "id": "waiting-on-someone",
+      "name": "Waiting on someone",
+      "description": "Your move comes after theirs."
+    }
+  ]
+}

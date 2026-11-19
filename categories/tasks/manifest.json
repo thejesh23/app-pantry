@@ -3,6 +3,7 @@
   "generated_by": "scripts/build_index.py",
   "counts": {
     "areas": 12,
+    "contexts": 10,
     "priorities": 4,
     "statuses": 5,
     "visuals": {}
@@ -12,6 +13,12 @@
       "path": "data/areas.json",
       "collections": {
         "areas": 12
+      }
+    },
+    {
+      "path": "data/contexts.json",
+      "collections": {
+        "contexts": 10
       }
     },
     {
