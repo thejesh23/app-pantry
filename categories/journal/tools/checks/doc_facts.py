@@ -30,6 +30,8 @@ CLAIMS = [
     ("categories/journal/README.md", "{illustrations} empty-state and celebration illustrations"),
     ("categories/journal/README.md", "{badges} achievement badges"),
     ("categories/journal/BLUEPRINT.md", "recompute the {metrics} metrics"),
+    ("README.md", "{prompts} prompts in {themes} themes, {templates} entry templates, {emotions} emotions, {activities} activities, {achievements} achievements"),
+    ("README.md", "{icons} icons, {illustrations} illustrations, {badges} badges"),
 ]
 WORDS = {7: "seven"}
 
