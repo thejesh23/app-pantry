@@ -2,6 +2,7 @@
   "category": "tasks",
   "generated_by": "scripts/build_index.py",
   "counts": {
+    "priorities": 4,
     "visuals": {}
   },
   "data_files": [
@@ -9,6 +10,12 @@
       "path": "data/palette.json",
       "collections": {
         "colors": 12
+      }
+    },
+    {
+      "path": "data/priorities.json",
+      "collections": {
+        "priorities": 4
       }
     }
   ],

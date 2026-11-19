@@ -1,0 +1,32 @@
+{
+  "priorities": [
+    {
+      "id": "none",
+      "name": "None",
+      "rank": 0,
+      "color": "slate",
+      "description": "No priority set. The default for a new task."
+    },
+    {
+      "id": "low",
+      "name": "Low",
+      "rank": 1,
+      "color": "blue",
+      "description": "Worth doing, and nothing depends on it yet."
+    },
+    {
+      "id": "medium",
+      "name": "Medium",
+      "rank": 2,
+      "color": "amber",
+      "description": "Matters this week."
+    },
+    {
+      "id": "high",
+      "name": "High",
+      "rank": 3,
+      "color": "red",
+      "description": "Matters today, or something else is waiting on it."
+    }
+  ]
+}

@@ -2,5 +2,12 @@
   "id": "tasks",
   "name": "Tasks",
   "summary": "To-do lists, checklists and planners",
-  "references": []
+  "references": [
+    {
+      "from": "priorities.json:priorities[].color",
+      "to": [
+        "palette.json:colors[].id"
+      ]
+    }
+  ]
 }
