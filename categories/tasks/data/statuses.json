@@ -1,0 +1,39 @@
+{
+  "statuses": [
+    {
+      "id": "to-do",
+      "name": "To do",
+      "open": true,
+      "counts_as_done": false,
+      "description": "Not started."
+    },
+    {
+      "id": "in-progress",
+      "name": "In progress",
+      "open": true,
+      "counts_as_done": false,
+      "description": "Started and not finished."
+    },
+    {
+      "id": "waiting",
+      "name": "Waiting",
+      "open": true,
+      "counts_as_done": false,
+      "description": "Cannot move until someone else does something."
+    },
+    {
+      "id": "done",
+      "name": "Done",
+      "open": false,
+      "counts_as_done": true,
+      "description": "Finished."
+    },
+    {
+      "id": "cancelled",
+      "name": "Cancelled",
+      "open": false,
+      "counts_as_done": false,
+      "description": "Decided against. Kept for the record, and not counted as done."
+    }
+  ]
+}

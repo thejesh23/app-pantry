@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Statuses",
+  "description": "Where a task stands. An `open` status still needs attention; `counts_as_done` says whether it adds to progress and to completed counts. A simple app needs only to-do and done.",
+  "type": "object",
+  "required": [
+    "statuses"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "statuses": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "open",
+          "counts_as_done",
+          "description"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "$ref": "#/$defs/id"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "open": {
+            "type": "boolean"
+          },
+          "counts_as_done": {
+            "type": "boolean"
+          },
+          "description": {
+            "type": "string",
+            "minLength": 5
+          }
+        }
+      },
+      "minItems": 2
+    }
+  },
+  "$defs": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    }
+  }
+}

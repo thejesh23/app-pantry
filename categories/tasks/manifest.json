@@ -3,6 +3,7 @@
   "generated_by": "scripts/build_index.py",
   "counts": {
     "priorities": 4,
+    "statuses": 5,
     "visuals": {}
   },
   "data_files": [
@@ -16,6 +17,12 @@
       "path": "data/priorities.json",
       "collections": {
         "priorities": 4
+      }
+    },
+    {
+      "path": "data/statuses.json",
+      "collections": {
+        "statuses": 5
       }
     }
   ],
