@@ -1,0 +1,76 @@
+{
+  "areas": [
+    {
+      "id": "work",
+      "name": "Work",
+      "color": "blue",
+      "description": "Your job, clients and career."
+    },
+    {
+      "id": "home",
+      "name": "Home",
+      "color": "orange",
+      "description": "Cleaning, repairs and running the household."
+    },
+    {
+      "id": "family",
+      "name": "Family",
+      "color": "pink",
+      "description": "Partner, children, parents and relatives."
+    },
+    {
+      "id": "health",
+      "name": "Health",
+      "color": "green",
+      "description": "Appointments, exercise, sleep and looking after yourself."
+    },
+    {
+      "id": "money",
+      "name": "Money",
+      "color": "teal",
+      "description": "Bills, budgets, banking and paperwork."
+    },
+    {
+      "id": "errands",
+      "name": "Errands",
+      "color": "amber",
+      "description": "Shopping, collections, post and anything that needs a trip out."
+    },
+    {
+      "id": "learning",
+      "name": "Learning",
+      "color": "indigo",
+      "description": "Courses, reading and skills you are building."
+    },
+    {
+      "id": "friends",
+      "name": "Friends",
+      "color": "violet",
+      "description": "Keeping in touch, plans and favours."
+    },
+    {
+      "id": "travel",
+      "name": "Travel",
+      "color": "cyan",
+      "description": "Trips, bookings and packing."
+    },
+    {
+      "id": "hobbies",
+      "name": "Hobbies",
+      "color": "lime",
+      "description": "Projects you do for their own sake."
+    },
+    {
+      "id": "community",
+      "name": "Community",
+      "color": "red",
+      "description": "Volunteering, neighbours, school and local groups."
+    },
+    {
+      "id": "personal",
+      "name": "Personal",
+      "color": "slate",
+      "description": "Everything that is just for you."
+    }
+  ]
+}

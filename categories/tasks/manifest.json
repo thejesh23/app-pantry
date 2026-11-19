@@ -2,11 +2,18 @@
   "category": "tasks",
   "generated_by": "scripts/build_index.py",
   "counts": {
+    "areas": 12,
     "priorities": 4,
     "statuses": 5,
     "visuals": {}
   },
   "data_files": [
+    {
+      "path": "data/areas.json",
+      "collections": {
+        "areas": 12
+      }
+    },
     {
       "path": "data/palette.json",
       "collections": {
