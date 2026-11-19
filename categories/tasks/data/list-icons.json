@@ -1,0 +1,328 @@
+{
+  "icons": [
+    {
+      "id": "list",
+      "name": "List",
+      "keywords": [
+        "tasks",
+        "to-do",
+        "checklist"
+      ]
+    },
+    {
+      "id": "check",
+      "name": "Check",
+      "keywords": [
+        "done",
+        "complete",
+        "tick"
+      ]
+    },
+    {
+      "id": "star",
+      "name": "Star",
+      "keywords": [
+        "favourite",
+        "important",
+        "starred"
+      ]
+    },
+    {
+      "id": "heart",
+      "name": "Heart",
+      "keywords": [
+        "love",
+        "favourite",
+        "wishes"
+      ]
+    },
+    {
+      "id": "home",
+      "name": "Home",
+      "keywords": [
+        "house",
+        "household",
+        "chores"
+      ]
+    },
+    {
+      "id": "work",
+      "name": "Work",
+      "keywords": [
+        "job",
+        "office",
+        "briefcase"
+      ]
+    },
+    {
+      "id": "shopping",
+      "name": "Shopping",
+      "keywords": [
+        "bag",
+        "buy",
+        "shops"
+      ]
+    },
+    {
+      "id": "groceries",
+      "name": "Groceries",
+      "keywords": [
+        "food",
+        "basket",
+        "supermarket"
+      ]
+    },
+    {
+      "id": "books",
+      "name": "Books",
+      "keywords": [
+        "reading",
+        "library",
+        "read"
+      ]
+    },
+    {
+      "id": "travel",
+      "name": "Travel",
+      "keywords": [
+        "trip",
+        "flight",
+        "holiday"
+      ]
+    },
+    {
+      "id": "gifts",
+      "name": "Gifts",
+      "keywords": [
+        "presents",
+        "birthday",
+        "wish list"
+      ]
+    },
+    {
+      "id": "car",
+      "name": "Car",
+      "keywords": [
+        "driving",
+        "garage",
+        "vehicle"
+      ]
+    },
+    {
+      "id": "pets",
+      "name": "Pets",
+      "keywords": [
+        "dog",
+        "cat",
+        "animal"
+      ]
+    },
+    {
+      "id": "fitness",
+      "name": "Fitness",
+      "keywords": [
+        "gym",
+        "exercise",
+        "workout"
+      ]
+    },
+    {
+      "id": "music",
+      "name": "Music",
+      "keywords": [
+        "songs",
+        "practice",
+        "listen"
+      ]
+    },
+    {
+      "id": "art",
+      "name": "Art",
+      "keywords": [
+        "creative",
+        "painting",
+        "design"
+      ]
+    },
+    {
+      "id": "games",
+      "name": "Games",
+      "keywords": [
+        "play",
+        "gaming",
+        "fun"
+      ]
+    },
+    {
+      "id": "repairs",
+      "name": "Repairs",
+      "keywords": [
+        "fix",
+        "tools",
+        "maintenance"
+      ]
+    },
+    {
+      "id": "garden",
+      "name": "Garden",
+      "keywords": [
+        "plants",
+        "outdoors",
+        "grow"
+      ]
+    },
+    {
+      "id": "cooking",
+      "name": "Cooking",
+      "keywords": [
+        "recipes",
+        "meals",
+        "kitchen"
+      ]
+    },
+    {
+      "id": "study",
+      "name": "Study",
+      "keywords": [
+        "school",
+        "course",
+        "exams"
+      ]
+    },
+    {
+      "id": "money",
+      "name": "Money",
+      "keywords": [
+        "bills",
+        "budget",
+        "finance"
+      ]
+    },
+    {
+      "id": "health",
+      "name": "Health",
+      "keywords": [
+        "doctor",
+        "medical",
+        "appointments"
+      ]
+    },
+    {
+      "id": "people",
+      "name": "People",
+      "keywords": [
+        "family",
+        "friends",
+        "team"
+      ]
+    },
+    {
+      "id": "calls",
+      "name": "Calls",
+      "keywords": [
+        "phone",
+        "ring",
+        "contact"
+      ]
+    },
+    {
+      "id": "computer",
+      "name": "Computer",
+      "keywords": [
+        "laptop",
+        "online",
+        "digital"
+      ]
+    },
+    {
+      "id": "calendar",
+      "name": "Calendar",
+      "keywords": [
+        "dates",
+        "events",
+        "schedule"
+      ]
+    },
+    {
+      "id": "goals",
+      "name": "Goals",
+      "keywords": [
+        "target",
+        "aims",
+        "plans"
+      ]
+    },
+    {
+      "id": "ideas",
+      "name": "Ideas",
+      "keywords": [
+        "someday",
+        "thoughts",
+        "inspiration"
+      ]
+    },
+    {
+      "id": "packing",
+      "name": "Packing",
+      "keywords": [
+        "suitcase",
+        "luggage",
+        "trip"
+      ]
+    },
+    {
+      "id": "clothes",
+      "name": "Clothes",
+      "keywords": [
+        "laundry",
+        "wardrobe",
+        "wear"
+      ]
+    },
+    {
+      "id": "party",
+      "name": "Party",
+      "keywords": [
+        "celebration",
+        "event",
+        "birthday"
+      ]
+    },
+    {
+      "id": "outdoors",
+      "name": "Outdoors",
+      "keywords": [
+        "nature",
+        "hiking",
+        "camping"
+      ]
+    },
+    {
+      "id": "baby",
+      "name": "Baby",
+      "keywords": [
+        "children",
+        "kids",
+        "nursery"
+      ]
+    },
+    {
+      "id": "writing",
+      "name": "Writing",
+      "keywords": [
+        "notes",
+        "drafts",
+        "journal"
+      ]
+    },
+    {
+      "id": "watch",
+      "name": "Watch",
+      "keywords": [
+        "films",
+        "series",
+        "tv"
+      ]
+    }
+  ]
+}

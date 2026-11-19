@@ -22,6 +22,12 @@
       }
     },
     {
+      "path": "data/list-icons.json",
+      "collections": {
+        "icons": 36
+      }
+    },
+    {
       "path": "data/palette.json",
       "collections": {
         "colors": 12
