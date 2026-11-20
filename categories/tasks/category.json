@@ -20,6 +20,12 @@
       "to": [
         "recurrences.json:units[].id"
       ]
+    },
+    {
+      "from": "due-buckets.json:buckets[].color",
+      "to": [
+        "palette.json:colors[].id"
+      ]
     }
   ]
 }

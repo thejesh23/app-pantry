@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Due buckets",
+  "description": "How a task list is grouped by due date. `from` and `to` are days from today, both included: -1 is yesterday. A missing `from` or `to` means no limit on that side. The bucket with `dated` false holds tasks with no due date.",
+  "type": "object",
+  "required": [
+    "buckets"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "buckets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "color",
+          "dated"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "$ref": "#/$defs/id"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "color": {
+            "$ref": "#/$defs/id"
+          },
+          "dated": {
+            "type": "boolean"
+          },
+          "from": {
+            "type": "integer"
+          },
+          "to": {
+            "type": "integer"
+          }
+        }
+      },
+      "minItems": 2
+    }
+  },
+  "$defs": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    }
+  }
+}

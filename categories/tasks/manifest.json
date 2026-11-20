@@ -23,6 +23,12 @@
       }
     },
     {
+      "path": "data/due-buckets.json",
+      "collections": {
+        "buckets": 6
+      }
+    },
+    {
       "path": "data/list-icons.json",
       "collections": {
         "icons": 36

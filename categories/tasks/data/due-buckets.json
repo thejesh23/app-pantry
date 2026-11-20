@@ -1,0 +1,48 @@
+{
+  "buckets": [
+    {
+      "id": "overdue",
+      "name": "Overdue",
+      "color": "red",
+      "dated": true,
+      "to": -1
+    },
+    {
+      "id": "today",
+      "name": "Today",
+      "color": "blue",
+      "dated": true,
+      "from": 0,
+      "to": 0
+    },
+    {
+      "id": "tomorrow",
+      "name": "Tomorrow",
+      "color": "teal",
+      "dated": true,
+      "from": 1,
+      "to": 1
+    },
+    {
+      "id": "next-7-days",
+      "name": "Next 7 days",
+      "color": "indigo",
+      "dated": true,
+      "from": 2,
+      "to": 7
+    },
+    {
+      "id": "later",
+      "name": "Later",
+      "color": "slate",
+      "dated": true,
+      "from": 8
+    },
+    {
+      "id": "no-date",
+      "name": "No date",
+      "color": "slate",
+      "dated": false
+    }
+  ]
+}
