@@ -1,0 +1,86 @@
+{
+  "lists": [
+    {
+      "id": "inbox",
+      "name": "Inbox",
+      "description": "Open tasks not yet filed in a list.",
+      "filter": {
+        "done": false,
+        "in_list": false
+      }
+    },
+    {
+      "id": "today",
+      "name": "Today",
+      "description": "Open tasks due today, with anything overdue.",
+      "filter": {
+        "done": false,
+        "buckets": [
+          "overdue",
+          "today"
+        ]
+      }
+    },
+    {
+      "id": "upcoming",
+      "name": "Upcoming",
+      "description": "Open tasks due in the next week.",
+      "filter": {
+        "done": false,
+        "buckets": [
+          "tomorrow",
+          "next-7-days"
+        ]
+      }
+    },
+    {
+      "id": "overdue",
+      "name": "Overdue",
+      "description": "Open tasks past their due date.",
+      "filter": {
+        "done": false,
+        "buckets": [
+          "overdue"
+        ]
+      }
+    },
+    {
+      "id": "important",
+      "name": "Important",
+      "description": "Open high-priority tasks.",
+      "filter": {
+        "done": false,
+        "priorities": [
+          "high"
+        ]
+      }
+    },
+    {
+      "id": "someday",
+      "name": "Someday",
+      "description": "Open tasks with no due date.",
+      "filter": {
+        "done": false,
+        "buckets": [
+          "no-date"
+        ]
+      }
+    },
+    {
+      "id": "all",
+      "name": "All",
+      "description": "Every open task.",
+      "filter": {
+        "done": false
+      }
+    },
+    {
+      "id": "completed",
+      "name": "Completed",
+      "description": "Everything that has been done.",
+      "filter": {
+        "done": true
+      }
+    }
+  ]
+}

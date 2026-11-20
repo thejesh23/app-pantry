@@ -1,0 +1,76 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Smart lists",
+  "description": "Built-in lists that fill themselves. A task belongs to a smart list when it meets every condition in `filter`: `done` (is it finished), `buckets` (its due bucket is one of these), `priorities` (its priority is one of these), `in_list` (has it been filed in one of the user's lists). The icon for a smart list is visuals/icons/smart-lists/<id>.svg.",
+  "type": "object",
+  "required": [
+    "lists"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "lists": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "description",
+          "filter"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "$ref": "#/$defs/id"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": {
+            "type": "string",
+            "minLength": 5
+          },
+          "filter": {
+            "type": "object",
+            "required": [
+              "done"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "done": {
+                "type": "boolean"
+              },
+              "buckets": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/id"
+                },
+                "uniqueItems": true,
+                "minItems": 1
+              },
+              "priorities": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/id"
+                },
+                "uniqueItems": true,
+                "minItems": 1
+              },
+              "in_list": {
+                "type": "boolean"
+              }
+            }
+          }
+        }
+      },
+      "minItems": 1
+    }
+  },
+  "$defs": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    }
+  }
+}

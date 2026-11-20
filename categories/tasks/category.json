@@ -26,6 +26,18 @@
       "to": [
         "palette.json:colors[].id"
       ]
+    },
+    {
+      "from": "smart-lists.json:lists[].filter.buckets[]",
+      "to": [
+        "due-buckets.json:buckets[].id"
+      ]
+    },
+    {
+      "from": "smart-lists.json:lists[].filter.priorities[]",
+      "to": [
+        "priorities.json:priorities[].id"
+      ]
     }
   ]
 }

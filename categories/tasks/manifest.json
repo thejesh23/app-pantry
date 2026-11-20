@@ -54,6 +54,12 @@
       }
     },
     {
+      "path": "data/smart-lists.json",
+      "collections": {
+        "lists": 8
+      }
+    },
+    {
       "path": "data/statuses.json",
       "collections": {
         "statuses": 5
