@@ -1,0 +1,82 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Quick add",
+  "description": "Words a task's text may end with to set its due date, priority and tags as it is typed: \"Pay rent by friday !high #home\". A date is `days` from today or the next `weekday` after today (0 is Monday). A joiner is a word dropped when it comes just before a date.",
+  "type": "object",
+  "required": [
+    "tag_prefix",
+    "joiners",
+    "dates",
+    "priorities"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "tag_prefix": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 1
+    },
+    "joiners": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "dates": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "phrase"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "phrase": {
+            "type": "string",
+            "minLength": 1
+          },
+          "days": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "weekday": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 6
+          }
+        }
+      },
+      "minItems": 1
+    },
+    "priorities": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "marker",
+          "priority"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "marker": {
+            "type": "string",
+            "minLength": 1
+          },
+          "priority": {
+            "$ref": "#/$defs/id"
+          }
+        }
+      },
+      "minItems": 1
+    }
+  },
+  "$defs": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    }
+  }
+}

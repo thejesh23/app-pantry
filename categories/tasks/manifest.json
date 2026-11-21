@@ -67,6 +67,14 @@
       }
     },
     {
+      "path": "data/quick-add.json",
+      "collections": {
+        "joiners": 3,
+        "dates": 11,
+        "priorities": 6
+      }
+    },
+    {
       "path": "data/recurrences.json",
       "collections": {
         "units": 4,

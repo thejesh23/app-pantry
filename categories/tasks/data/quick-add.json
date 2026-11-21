@@ -1,0 +1,80 @@
+{
+  "tag_prefix": "#",
+  "joiners": [
+    "on",
+    "by",
+    "due"
+  ],
+  "dates": [
+    {
+      "phrase": "today",
+      "days": 0
+    },
+    {
+      "phrase": "tonight",
+      "days": 0
+    },
+    {
+      "phrase": "tomorrow",
+      "days": 1
+    },
+    {
+      "phrase": "next week",
+      "days": 7
+    },
+    {
+      "phrase": "monday",
+      "weekday": 0
+    },
+    {
+      "phrase": "tuesday",
+      "weekday": 1
+    },
+    {
+      "phrase": "wednesday",
+      "weekday": 2
+    },
+    {
+      "phrase": "thursday",
+      "weekday": 3
+    },
+    {
+      "phrase": "friday",
+      "weekday": 4
+    },
+    {
+      "phrase": "saturday",
+      "weekday": 5
+    },
+    {
+      "phrase": "sunday",
+      "weekday": 6
+    }
+  ],
+  "priorities": [
+    {
+      "marker": "!low",
+      "priority": "low"
+    },
+    {
+      "marker": "!medium",
+      "priority": "medium"
+    },
+    {
+      "marker": "!high",
+      "priority": "high"
+    },
+    {
+      "marker": "!",
+      "priority": "low"
+    },
+    {
+      "marker": "!!",
+      "priority": "medium"
+    },
+    {
+      "marker": "!!!",
+      "priority": "high"
+    }
+  ]
+}
