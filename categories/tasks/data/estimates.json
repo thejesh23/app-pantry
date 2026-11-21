@@ -1,0 +1,39 @@
+{
+  "estimates": [
+    {
+      "id": "5-minutes",
+      "name": "5 minutes",
+      "minutes": 5
+    },
+    {
+      "id": "15-minutes",
+      "name": "15 minutes",
+      "minutes": 15
+    },
+    {
+      "id": "30-minutes",
+      "name": "30 minutes",
+      "minutes": 30
+    },
+    {
+      "id": "1-hour",
+      "name": "1 hour",
+      "minutes": 60
+    },
+    {
+      "id": "2-hours",
+      "name": "2 hours",
+      "minutes": 120
+    },
+    {
+      "id": "half-day",
+      "name": "Half a day",
+      "minutes": 240
+    },
+    {
+      "id": "full-day",
+      "name": "A full day",
+      "minutes": 480
+    }
+  ]
+}

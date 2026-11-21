@@ -4,6 +4,7 @@
   "counts": {
     "areas": 12,
     "contexts": 10,
+    "estimates": 7,
     "priorities": 4,
     "recurrences": 11,
     "reminders": 9,
@@ -27,6 +28,12 @@
       "path": "data/due-buckets.json",
       "collections": {
         "buckets": 6
+      }
+    },
+    {
+      "path": "data/estimates.json",
+      "collections": {
+        "estimates": 7
       }
     },
     {
