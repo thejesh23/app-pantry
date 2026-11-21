@@ -1,0 +1,65 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Urgent-important matrix",
+  "description": "Four quadrants for deciding what to do with a task. A task is urgent when it is overdue or due within `urgent_within_days` days, and important when its priority is `important_from` or higher.",
+  "type": "object",
+  "required": [
+    "urgent_within_days",
+    "important_from",
+    "quadrants"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "urgent_within_days": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "important_from": {
+      "$ref": "#/$defs/id"
+    },
+    "quadrants": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "urgent",
+          "important",
+          "color",
+          "action"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "$ref": "#/$defs/id"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "urgent": {
+            "type": "boolean"
+          },
+          "important": {
+            "type": "boolean"
+          },
+          "color": {
+            "$ref": "#/$defs/id"
+          },
+          "action": {
+            "type": "string",
+            "minLength": 5
+          }
+        }
+      },
+      "minItems": 4
+    }
+  },
+  "$defs": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    }
+  }
+}

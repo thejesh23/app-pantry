@@ -35,6 +35,12 @@
       }
     },
     {
+      "path": "data/matrix.json",
+      "collections": {
+        "quadrants": 4
+      }
+    },
+    {
       "path": "data/palette.json",
       "collections": {
         "colors": 12

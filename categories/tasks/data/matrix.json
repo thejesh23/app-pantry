@@ -1,0 +1,38 @@
+{
+  "urgent_within_days": 2,
+  "important_from": "medium",
+  "quadrants": [
+    {
+      "id": "do-first",
+      "name": "Do first",
+      "urgent": true,
+      "important": true,
+      "color": "red",
+      "action": "Do it today."
+    },
+    {
+      "id": "schedule",
+      "name": "Schedule",
+      "urgent": false,
+      "important": true,
+      "color": "blue",
+      "action": "Give it a date and protect the time."
+    },
+    {
+      "id": "delegate",
+      "name": "Delegate",
+      "urgent": true,
+      "important": false,
+      "color": "amber",
+      "action": "Hand it over, or do it quickly and move on."
+    },
+    {
+      "id": "drop",
+      "name": "Drop",
+      "urgent": false,
+      "important": false,
+      "color": "slate",
+      "action": "Let it go, or keep it for a quiet day."
+    }
+  ]
+}

@@ -38,6 +38,18 @@
       "to": [
         "priorities.json:priorities[].id"
       ]
+    },
+    {
+      "from": "matrix.json:important_from",
+      "to": [
+        "priorities.json:priorities[].id"
+      ]
+    },
+    {
+      "from": "matrix.json:quadrants[].color",
+      "to": [
+        "palette.json:colors[].id"
+      ]
     }
   ]
 }
