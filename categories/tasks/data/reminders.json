@@ -1,0 +1,50 @@
+{
+  "day_reminder_minutes": 540,
+  "reminders": [
+    {
+      "id": "at-time",
+      "name": "At the time",
+      "minutes_before": 0
+    },
+    {
+      "id": "5-minutes",
+      "name": "5 minutes before",
+      "minutes_before": 5
+    },
+    {
+      "id": "15-minutes",
+      "name": "15 minutes before",
+      "minutes_before": 15
+    },
+    {
+      "id": "30-minutes",
+      "name": "30 minutes before",
+      "minutes_before": 30
+    },
+    {
+      "id": "1-hour",
+      "name": "1 hour before",
+      "minutes_before": 60
+    },
+    {
+      "id": "2-hours",
+      "name": "2 hours before",
+      "minutes_before": 120
+    },
+    {
+      "id": "1-day",
+      "name": "1 day before",
+      "minutes_before": 1440
+    },
+    {
+      "id": "2-days",
+      "name": "2 days before",
+      "minutes_before": 2880
+    },
+    {
+      "id": "1-week",
+      "name": "1 week before",
+      "minutes_before": 10080
+    }
+  ]
+}

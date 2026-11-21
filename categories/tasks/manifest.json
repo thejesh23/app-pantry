@@ -6,6 +6,7 @@
     "contexts": 10,
     "priorities": 4,
     "recurrences": 11,
+    "reminders": 9,
     "statuses": 5,
     "visuals": {}
   },
@@ -57,6 +58,12 @@
       "collections": {
         "units": 4,
         "recurrences": 11
+      }
+    },
+    {
+      "path": "data/reminders.json",
+      "collections": {
+        "reminders": 9
       }
     },
     {

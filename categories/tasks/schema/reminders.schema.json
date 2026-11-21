@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Reminders",
+  "description": "Choices for when to be reminded of a task that has a time. A task with a date and no time is reminded at `day_reminder_minutes` after midnight on its due day: 540 is 9:00.",
+  "type": "object",
+  "required": [
+    "day_reminder_minutes",
+    "reminders"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "day_reminder_minutes": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 1439
+    },
+    "reminders": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "minutes_before"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "$ref": "#/$defs/id"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minutes_before": {
+            "type": "integer",
+            "minimum": 0
+          }
+        }
+      },
+      "minItems": 1
+    }
+  },
+  "$defs": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    }
+  }
+}
