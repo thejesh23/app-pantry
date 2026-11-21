@@ -1,0 +1,113 @@
+{
+  "methods": [
+    {
+      "id": "urgent-important",
+      "name": "Urgent and important",
+      "summary": "Sort tasks by whether they are urgent and whether they matter, and treat each kind differently.",
+      "good_for": "A long list where everything feels pressing.",
+      "steps": [
+        "Ask of each task: is it urgent, and is it important?",
+        "Do the urgent and important ones first.",
+        "Give the important but not urgent ones a date.",
+        "Hand over or hurry through the urgent but unimportant ones.",
+        "Drop the rest."
+      ]
+    },
+    {
+      "id": "one-three-five",
+      "name": "One, three, five",
+      "summary": "Plan a day as one big task, three medium ones and five small ones.",
+      "good_for": "Days that get over-planned.",
+      "steps": [
+        "Pick the one big thing the day is for.",
+        "Add three medium tasks.",
+        "Add five small ones.",
+        "Stop adding. Anything else waits for tomorrow."
+      ]
+    },
+    {
+      "id": "hardest-first",
+      "name": "Hardest first",
+      "summary": "Do the task you least want to do before anything else.",
+      "good_for": "A task you keep putting off.",
+      "steps": [
+        "The evening before, name the task you are avoiding.",
+        "Start it first thing, before messages or meetings.",
+        "Work on it until it is done or a set time is up."
+      ]
+    },
+    {
+      "id": "time-blocking",
+      "name": "Time blocking",
+      "summary": "Give every task a slot in the calendar instead of keeping a loose list.",
+      "good_for": "Weeks where the list grows and the days disappear.",
+      "steps": [
+        "Estimate how long each task will take.",
+        "Put each one in the calendar as a block.",
+        "Leave gaps for the unexpected.",
+        "When a block overruns, move the next one rather than squeezing it."
+      ]
+    },
+    {
+      "id": "focus-sessions",
+      "name": "Focus sessions",
+      "summary": "Work in short timed sessions with a break after each.",
+      "good_for": "Getting started, and staying off distractions.",
+      "steps": [
+        "Choose one task.",
+        "Set a timer and work on only that until it rings.",
+        "Take a short break.",
+        "After a few sessions, take a longer break."
+      ]
+    },
+    {
+      "id": "two-minute-rule",
+      "name": "Two-minute rule",
+      "summary": "If something takes less than two minutes, do it now instead of writing it down.",
+      "good_for": "Small tasks that clutter a list.",
+      "steps": [
+        "When a task turns up, ask how long it would take.",
+        "Under two minutes: do it straight away.",
+        "Longer: write it down and carry on."
+      ]
+    },
+    {
+      "id": "weekly-review",
+      "name": "Weekly review",
+      "summary": "Once a week, empty the inbox, look at every list and choose what matters next.",
+      "good_for": "Trusting your lists again.",
+      "steps": [
+        "Empty the inbox: file, date or delete each item.",
+        "Look back at last week's calendar for loose ends.",
+        "Look ahead at the next two weeks.",
+        "Go through each list and drop what no longer matters.",
+        "Pick the few things next week is for."
+      ]
+    },
+    {
+      "id": "three-columns",
+      "name": "Three columns",
+      "summary": "Show tasks in three columns, to do, doing and done, and limit how many are in the middle.",
+      "good_for": "Seeing work in progress, alone or as a team.",
+      "steps": [
+        "Put every task in the first column.",
+        "Move a task to the middle when you start it.",
+        "Keep no more than three in the middle.",
+        "Move it to the last column when it is finished."
+      ]
+    },
+    {
+      "id": "must-should-could",
+      "name": "Must, should, could",
+      "summary": "Label each task as a must, a should or a could, and finish the musts before touching the rest.",
+      "good_for": "A deadline with more work than time.",
+      "steps": [
+        "List everything the deadline could include.",
+        "Mark what must happen for it to count.",
+        "Mark what should happen if there is time.",
+        "Everything else is a could.",
+        "Do them in that order."
+      ]
+    }
+  ]
+}
