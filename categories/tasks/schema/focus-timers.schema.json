@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Focus timers",
+  "description": "Presets for working in timed sessions with breaks between. After every `sessions_before_long_break` sessions the break is the long one.",
+  "type": "object",
+  "required": [
+    "timers"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "timers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "work_minutes",
+          "break_minutes",
+          "long_break_minutes",
+          "sessions_before_long_break",
+          "description"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "$ref": "#/$defs/id"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "work_minutes": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "break_minutes": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "long_break_minutes": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "sessions_before_long_break": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "description": {
+            "type": "string",
+            "minLength": 5
+          }
+        }
+      },
+      "minItems": 1
+    }
+  },
+  "$defs": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    }
+  }
+}

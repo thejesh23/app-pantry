@@ -37,6 +37,12 @@
       }
     },
     {
+      "path": "data/focus-timers.json",
+      "collections": {
+        "timers": 4
+      }
+    },
+    {
       "path": "data/list-icons.json",
       "collections": {
         "icons": 36

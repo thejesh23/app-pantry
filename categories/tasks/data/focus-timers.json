@@ -1,0 +1,40 @@
+{
+  "timers": [
+    {
+      "id": "classic",
+      "name": "Classic",
+      "work_minutes": 25,
+      "break_minutes": 5,
+      "long_break_minutes": 15,
+      "sessions_before_long_break": 4,
+      "description": "Twenty-five minutes on, five off, and a longer break after four sessions."
+    },
+    {
+      "id": "short",
+      "name": "Short",
+      "work_minutes": 15,
+      "break_minutes": 3,
+      "long_break_minutes": 10,
+      "sessions_before_long_break": 4,
+      "description": "Brief sessions for getting started, or for work you have been avoiding."
+    },
+    {
+      "id": "long",
+      "name": "Long",
+      "work_minutes": 50,
+      "break_minutes": 10,
+      "long_break_minutes": 30,
+      "sessions_before_long_break": 2,
+      "description": "Longer sessions for work that takes a while to get into."
+    },
+    {
+      "id": "deep",
+      "name": "Deep",
+      "work_minutes": 90,
+      "break_minutes": 20,
+      "long_break_minutes": 30,
+      "sessions_before_long_break": 2,
+      "description": "One and a half hours at a stretch, for demanding work with no interruptions."
+    }
+  ]
+}
