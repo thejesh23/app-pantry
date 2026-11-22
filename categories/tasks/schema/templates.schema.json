@@ -1,0 +1,90 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "List templates",
+  "description": "Ready-made lists, one per file. A `checklist` is ticked off and reused, a `routine` repeats on its `recurrence`, and a `project` is done once around an `anchor` date: each of its items has an `offset` in days from that date, negative for before. Items may be grouped under a `section`.",
+  "type": "object",
+  "required": [
+    "id",
+    "name",
+    "description",
+    "kind",
+    "area",
+    "icon",
+    "items"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "$ref": "#/$defs/id"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "description": {
+      "type": "string",
+      "minLength": 5
+    },
+    "kind": {
+      "type": "string",
+      "enum": [
+        "checklist",
+        "routine",
+        "project"
+      ]
+    },
+    "area": {
+      "$ref": "#/$defs/id"
+    },
+    "icon": {
+      "$ref": "#/$defs/id"
+    },
+    "recurrence": {
+      "$ref": "#/$defs/id"
+    },
+    "anchor": {
+      "type": "object",
+      "required": [
+        "label"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "label": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "text"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "text": {
+            "type": "string",
+            "minLength": 3,
+            "maxLength": 80
+          },
+          "section": {
+            "type": "string",
+            "minLength": 1
+          },
+          "offset": {
+            "type": "integer"
+          }
+        }
+      },
+      "minItems": 3
+    }
+  },
+  "$defs": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    }
+  }
+}
