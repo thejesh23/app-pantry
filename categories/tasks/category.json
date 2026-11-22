@@ -56,6 +56,24 @@
       "to": [
         "priorities.json:priorities[].id"
       ]
+    },
+    {
+      "from": "templates/*.json:area",
+      "to": [
+        "areas.json:areas[].id"
+      ]
+    },
+    {
+      "from": "templates/*.json:icon",
+      "to": [
+        "list-icons.json:icons[].id"
+      ]
+    },
+    {
+      "from": "templates/*.json:recurrence",
+      "to": [
+        "recurrences.json:recurrences[].id"
+      ]
     }
   ]
 }

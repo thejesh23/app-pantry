@@ -1,0 +1,74 @@
+{
+  "id": "weekend-trip-packing",
+  "name": "Weekend away",
+  "description": "What to pack for two nights away.",
+  "kind": "checklist",
+  "area": "travel",
+  "icon": "packing",
+  "items": [
+    {
+      "text": "Two changes of clothes",
+      "section": "Clothes"
+    },
+    {
+      "text": "Underwear and socks",
+      "section": "Clothes"
+    },
+    {
+      "text": "Something to sleep in",
+      "section": "Clothes"
+    },
+    {
+      "text": "A warm layer",
+      "section": "Clothes"
+    },
+    {
+      "text": "Comfortable shoes",
+      "section": "Clothes"
+    },
+    {
+      "text": "Toothbrush and toothpaste",
+      "section": "Wash bag"
+    },
+    {
+      "text": "Deodorant",
+      "section": "Wash bag"
+    },
+    {
+      "text": "Any medication you take",
+      "section": "Wash bag"
+    },
+    {
+      "text": "Hairbrush or comb",
+      "section": "Wash bag"
+    },
+    {
+      "text": "Phone charger",
+      "section": "Tech"
+    },
+    {
+      "text": "Headphones",
+      "section": "Tech"
+    },
+    {
+      "text": "Power bank",
+      "section": "Tech"
+    },
+    {
+      "text": "Wallet and cards",
+      "section": "Essentials"
+    },
+    {
+      "text": "Keys",
+      "section": "Essentials"
+    },
+    {
+      "text": "Tickets or booking details",
+      "section": "Essentials"
+    },
+    {
+      "text": "Water bottle",
+      "section": "Essentials"
+    }
+  ]
+}
