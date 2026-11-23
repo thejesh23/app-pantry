@@ -1,0 +1,35 @@
+{
+  "id": "monthly-home-check",
+  "name": "Monthly home check",
+  "description": "Small checks that catch problems while they are cheap.",
+  "kind": "routine",
+  "area": "home",
+  "icon": "repairs",
+  "recurrence": "monthly",
+  "items": [
+    {
+      "text": "Test smoke alarms"
+    },
+    {
+      "text": "Check under sinks for leaks"
+    },
+    {
+      "text": "Clean the washing machine filter and run a hot wash"
+    },
+    {
+      "text": "Clean the cooker hood filter"
+    },
+    {
+      "text": "Clear the shower and sink drains"
+    },
+    {
+      "text": "Check the first aid kit"
+    },
+    {
+      "text": "Wipe the fridge seals"
+    },
+    {
+      "text": "Look round outside for anything loose or blocked"
+    }
+  ]
+}
