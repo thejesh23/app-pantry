@@ -2,7 +2,7 @@
   "category": "tasks",
   "generated_by": "scripts/build_index.py",
   "counts": {
-    "templates": 23,
+    "templates": 24,
     "areas": 12,
     "contexts": 10,
     "estimates": 7,
@@ -147,6 +147,12 @@
       "path": "data/templates/digital-tidy.json",
       "collections": {
         "items": 9
+      }
+    },
+    {
+      "path": "data/templates/dinner-party.json",
+      "collections": {
+        "items": 14
       }
     },
     {

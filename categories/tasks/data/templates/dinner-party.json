@@ -1,0 +1,69 @@
+{
+  "id": "dinner-party",
+  "name": "Dinner party",
+  "description": "Two weeks of planning for a relaxed evening.",
+  "kind": "project",
+  "area": "friends",
+  "icon": "cooking",
+  "anchor": {
+    "label": "The dinner"
+  },
+  "items": [
+    {
+      "text": "Invite guests and ask about allergies and diets",
+      "offset": -14
+    },
+    {
+      "text": "Plan the menu",
+      "offset": -10
+    },
+    {
+      "text": "Check you have enough plates, glasses and chairs",
+      "offset": -7
+    },
+    {
+      "text": "Write the shopping list",
+      "offset": -5
+    },
+    {
+      "text": "Shop for drinks and anything that keeps",
+      "offset": -3
+    },
+    {
+      "text": "Clean the rooms guests will use",
+      "offset": -2
+    },
+    {
+      "text": "Shop for fresh food",
+      "offset": -1
+    },
+    {
+      "text": "Cook anything that can be made ahead",
+      "offset": -1
+    },
+    {
+      "text": "Chill the drinks",
+      "offset": -1
+    },
+    {
+      "text": "Lay the table",
+      "offset": 0
+    },
+    {
+      "text": "Prepare starters and nibbles",
+      "offset": 0
+    },
+    {
+      "text": "Put out drinks and glasses",
+      "offset": 0
+    },
+    {
+      "text": "Light candles and put on music",
+      "offset": 0
+    },
+    {
+      "text": "Finish the washing-up and return anything borrowed",
+      "offset": 1
+    }
+  ]
+}
