@@ -1,0 +1,188 @@
+{
+  "contexts": [
+    {
+      "id": "due-soon",
+      "name": "Due soon",
+      "description": "A task is coming up."
+    },
+    {
+      "id": "overdue",
+      "name": "Overdue",
+      "description": "Tasks have passed their date. States the fact and offers a way out; never scolds."
+    },
+    {
+      "id": "morning-plan",
+      "name": "Morning plan",
+      "description": "A summary at the start of the day."
+    },
+    {
+      "id": "task-done",
+      "name": "Task done",
+      "description": "Shown right after a task is ticked off."
+    },
+    {
+      "id": "list-cleared",
+      "name": "List cleared",
+      "description": "Every task in a list, or in Today, is done."
+    },
+    {
+      "id": "weekly-review",
+      "name": "Weekly review",
+      "description": "A prompt to look over the week."
+    },
+    {
+      "id": "welcome-back",
+      "name": "Welcome back",
+      "description": "Shown on returning after a gap, often to a pile of overdue tasks."
+    }
+  ],
+  "placeholders": [
+    {
+      "id": "title",
+      "description": "A task's title."
+    },
+    {
+      "id": "count",
+      "description": "A number of tasks."
+    },
+    {
+      "id": "list",
+      "description": "A list's name."
+    },
+    {
+      "id": "days",
+      "description": "A number of days."
+    },
+    {
+      "id": "done",
+      "description": "A number of completed tasks."
+    }
+  ],
+  "messages": [
+    {
+      "id": "due-soon-1",
+      "context": "due-soon",
+      "text": "{title} is due today."
+    },
+    {
+      "id": "due-soon-2",
+      "context": "due-soon",
+      "text": "Due tomorrow: {title}."
+    },
+    {
+      "id": "due-soon-3",
+      "context": "due-soon",
+      "text": "{count} tasks are due today."
+    },
+    {
+      "id": "due-soon-4",
+      "context": "due-soon",
+      "text": "Coming up in {days} days: {title}."
+    },
+    {
+      "id": "overdue-1",
+      "context": "overdue",
+      "text": "{title} was due {days} days ago. Do it, move it or drop it?"
+    },
+    {
+      "id": "overdue-2",
+      "context": "overdue",
+      "text": "{count} tasks are past their date. Want to reschedule them?"
+    },
+    {
+      "id": "overdue-3",
+      "context": "overdue",
+      "text": "Still on the list: {title}."
+    },
+    {
+      "id": "morning-plan-1",
+      "context": "morning-plan",
+      "text": "{count} tasks for today."
+    },
+    {
+      "id": "morning-plan-2",
+      "context": "morning-plan",
+      "text": "Today: {count} tasks, starting with {title}."
+    },
+    {
+      "id": "morning-plan-3",
+      "context": "morning-plan",
+      "text": "Nothing is due today. Pick something from Someday?"
+    },
+    {
+      "id": "morning-plan-4",
+      "context": "morning-plan",
+      "text": "Good morning. What is the one thing today is for?"
+    },
+    {
+      "id": "task-done-1",
+      "context": "task-done",
+      "text": "Done."
+    },
+    {
+      "id": "task-done-2",
+      "context": "task-done",
+      "text": "{title}: done."
+    },
+    {
+      "id": "task-done-3",
+      "context": "task-done",
+      "text": "That makes {done} today."
+    },
+    {
+      "id": "task-done-4",
+      "context": "task-done",
+      "text": "One less thing to think about."
+    },
+    {
+      "id": "list-cleared-1",
+      "context": "list-cleared",
+      "text": "All done in {list}."
+    },
+    {
+      "id": "list-cleared-2",
+      "context": "list-cleared",
+      "text": "Nothing left for today."
+    },
+    {
+      "id": "list-cleared-3",
+      "context": "list-cleared",
+      "text": "{list} is finished. {done} tasks completed."
+    },
+    {
+      "id": "list-cleared-4",
+      "context": "list-cleared",
+      "text": "All clear. Enjoy the rest of the day."
+    },
+    {
+      "id": "weekly-review-1",
+      "context": "weekly-review",
+      "text": "You completed {done} tasks this week."
+    },
+    {
+      "id": "weekly-review-2",
+      "context": "weekly-review",
+      "text": "Time for a weekly review? {count} tasks need a look."
+    },
+    {
+      "id": "weekly-review-3",
+      "context": "weekly-review",
+      "text": "{count} tasks have waited more than {days} days. Still worth doing?"
+    },
+    {
+      "id": "welcome-back-1",
+      "context": "welcome-back",
+      "text": "Welcome back. Start with one task, not all of them."
+    },
+    {
+      "id": "welcome-back-2",
+      "context": "welcome-back",
+      "text": "It has been {days} days. Move everything overdue to today and start fresh?"
+    },
+    {
+      "id": "welcome-back-3",
+      "context": "welcome-back",
+      "text": "Lists do not mind being left. Pick up from here."
+    }
+  ]
+}

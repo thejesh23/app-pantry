@@ -6,6 +6,7 @@
     "areas": 12,
     "contexts": 10,
     "estimates": 7,
+    "messages": 25,
     "methods": 9,
     "priorities": 4,
     "recurrences": 11,
@@ -54,6 +55,14 @@
       "path": "data/matrix.json",
       "collections": {
         "quadrants": 4
+      }
+    },
+    {
+      "path": "data/messages.json",
+      "collections": {
+        "contexts": 7,
+        "placeholders": 5,
+        "messages": 25
       }
     },
     {

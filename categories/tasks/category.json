@@ -74,6 +74,12 @@
       "to": [
         "recurrences.json:recurrences[].id"
       ]
+    },
+    {
+      "from": "messages.json:messages[].context",
+      "to": [
+        "messages.json:contexts[].id"
+      ]
     }
   ]
 }
