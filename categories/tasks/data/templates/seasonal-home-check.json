@@ -1,0 +1,41 @@
+{
+  "id": "seasonal-home-check",
+  "name": "Seasonal home check",
+  "description": "Bigger jobs to do as each season turns.",
+  "kind": "routine",
+  "area": "home",
+  "icon": "repairs",
+  "recurrence": "quarterly",
+  "items": [
+    {
+      "text": "Clear gutters and drains"
+    },
+    {
+      "text": "Look at the roof from the ground for slipped tiles"
+    },
+    {
+      "text": "Test the heating before you need it"
+    },
+    {
+      "text": "Check window and door seals"
+    },
+    {
+      "text": "Wash windows outside"
+    },
+    {
+      "text": "Check outdoor taps and pipes"
+    },
+    {
+      "text": "Sweep paths and look for trip hazards"
+    },
+    {
+      "text": "Check the loft or cellar for damp"
+    },
+    {
+      "text": "Replace batteries in alarms and torches"
+    },
+    {
+      "text": "Book a boiler service, once a year"
+    }
+  ]
+}
