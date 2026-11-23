@@ -1,0 +1,102 @@
+{
+  "id": "beach-holiday-packing",
+  "name": "Beach holiday",
+  "description": "What to pack for a week in the sun.",
+  "kind": "checklist",
+  "area": "travel",
+  "icon": "packing",
+  "items": [
+    {
+      "text": "Swimwear",
+      "section": "Clothes"
+    },
+    {
+      "text": "Light tops and shorts",
+      "section": "Clothes"
+    },
+    {
+      "text": "Sandals or flip-flops",
+      "section": "Clothes"
+    },
+    {
+      "text": "Sun hat",
+      "section": "Clothes"
+    },
+    {
+      "text": "A cover-up for the evening",
+      "section": "Clothes"
+    },
+    {
+      "text": "Underwear",
+      "section": "Clothes"
+    },
+    {
+      "text": "Beach towel",
+      "section": "Beach"
+    },
+    {
+      "text": "Sunscreen",
+      "section": "Beach"
+    },
+    {
+      "text": "Sunglasses",
+      "section": "Beach"
+    },
+    {
+      "text": "After-sun lotion",
+      "section": "Beach"
+    },
+    {
+      "text": "A book",
+      "section": "Beach"
+    },
+    {
+      "text": "Beach bag",
+      "section": "Beach"
+    },
+    {
+      "text": "Toothbrush and toothpaste",
+      "section": "Wash bag"
+    },
+    {
+      "text": "Deodorant",
+      "section": "Wash bag"
+    },
+    {
+      "text": "Any medication you take",
+      "section": "Wash bag"
+    },
+    {
+      "text": "Insect repellent",
+      "section": "Wash bag"
+    },
+    {
+      "text": "Passport or ID",
+      "section": "Documents"
+    },
+    {
+      "text": "Travel insurance details",
+      "section": "Documents"
+    },
+    {
+      "text": "Booking confirmations",
+      "section": "Documents"
+    },
+    {
+      "text": "Bank card and some cash",
+      "section": "Documents"
+    },
+    {
+      "text": "Phone charger",
+      "section": "Tech"
+    },
+    {
+      "text": "Travel plug adaptor",
+      "section": "Tech"
+    },
+    {
+      "text": "Headphones",
+      "section": "Tech"
+    }
+  ]
+}
