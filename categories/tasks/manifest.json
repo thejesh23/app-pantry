@@ -2,7 +2,7 @@
   "category": "tasks",
   "generated_by": "scripts/build_index.py",
   "counts": {
-    "templates": 26,
+    "templates": 27,
     "areas": 12,
     "contexts": 10,
     "estimates": 7,
@@ -171,6 +171,12 @@
       "path": "data/templates/evening-shutdown.json",
       "collections": {
         "items": 9
+      }
+    },
+    {
+      "path": "data/templates/exam-prep.json",
+      "collections": {
+        "items": 14
       }
     },
     {

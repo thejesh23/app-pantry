@@ -1,0 +1,69 @@
+{
+  "id": "exam-prep",
+  "name": "Exam preparation",
+  "description": "Six weeks of revision, planned backwards from the exam.",
+  "kind": "project",
+  "area": "learning",
+  "icon": "study",
+  "anchor": {
+    "label": "Exam day"
+  },
+  "items": [
+    {
+      "text": "List every topic the exam covers",
+      "offset": -42
+    },
+    {
+      "text": "Gather notes, past papers and the marking scheme",
+      "offset": -42
+    },
+    {
+      "text": "Make a revision timetable with days off",
+      "offset": -35
+    },
+    {
+      "text": "Work through the hardest topics first",
+      "offset": -28
+    },
+    {
+      "text": "Try a past paper without notes",
+      "offset": -21
+    },
+    {
+      "text": "Go over what the past paper showed you do not know",
+      "offset": -14
+    },
+    {
+      "text": "Summarise each topic on one page",
+      "offset": -10
+    },
+    {
+      "text": "Sit a timed past paper",
+      "offset": -7
+    },
+    {
+      "text": "Review your one-page summaries",
+      "offset": -3
+    },
+    {
+      "text": "Check the time, place and what you may bring",
+      "offset": -2
+    },
+    {
+      "text": "Pack pens, ID and water",
+      "offset": -1
+    },
+    {
+      "text": "Stop early and get a full night's sleep",
+      "offset": -1
+    },
+    {
+      "text": "Eat breakfast and leave with time to spare",
+      "offset": 0
+    },
+    {
+      "text": "Read every question before starting",
+      "offset": 0
+    }
+  ]
+}
