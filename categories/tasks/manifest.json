@@ -2,7 +2,7 @@
   "category": "tasks",
   "generated_by": "scripts/build_index.py",
   "counts": {
-    "templates": 5,
+    "templates": 6,
     "areas": 12,
     "contexts": 10,
     "estimates": 7,
@@ -123,6 +123,12 @@
       "path": "data/templates/camping-packing.json",
       "collections": {
         "items": 27
+      }
+    },
+    {
+      "path": "data/templates/day-hike-pack.json",
+      "collections": {
+        "items": 13
       }
     },
     {

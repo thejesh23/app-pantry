@@ -1,0 +1,49 @@
+{
+  "id": "day-hike-pack",
+  "name": "Day hike",
+  "description": "What to carry on a day's walk in the hills.",
+  "kind": "checklist",
+  "area": "hobbies",
+  "icon": "outdoors",
+  "items": [
+    {
+      "text": "Water, more than you think"
+    },
+    {
+      "text": "Lunch and snacks"
+    },
+    {
+      "text": "Waterproof jacket"
+    },
+    {
+      "text": "Warm layer"
+    },
+    {
+      "text": "Map or offline route"
+    },
+    {
+      "text": "Fully charged phone"
+    },
+    {
+      "text": "Sunscreen and hat"
+    },
+    {
+      "text": "Small first aid kit"
+    },
+    {
+      "text": "Torch"
+    },
+    {
+      "text": "Whistle"
+    },
+    {
+      "text": "Blister plasters"
+    },
+    {
+      "text": "A bag for rubbish"
+    },
+    {
+      "text": "Tell someone your route and when you will be back"
+    }
+  ]
+}
