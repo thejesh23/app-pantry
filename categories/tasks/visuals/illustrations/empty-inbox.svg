@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" role="img" aria-label="An empty tray with a sparkle above it">
+  <title>Inbox empty</title>
+  <ellipse cx="120" cy="92" rx="98" ry="64" fill="#E6FCF5"/>
+  <ellipse cx="120" cy="158" rx="60" ry="6" fill="#C3FAE8"/>
+  <path d="M60 98l18-46h84l18 46v38a8 8 0 0 1-8 8H68a8 8 0 0 1-8-8z" fill="#FFFFFF" stroke="#20C997" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M60 98h36l8 16h32l8-16h36" fill="none" stroke="#20C997" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M120 60v18M111 69h18" fill="none" stroke="#FFD43B" stroke-width="4" stroke-linecap="round"/>
+  <path d="M190 44v12M184 50h12M48 60v10M43 65h10" fill="none" stroke="#63E6BE" stroke-width="3" stroke-linecap="round"/>
+</svg>

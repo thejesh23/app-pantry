@@ -16,7 +16,8 @@
     "tips": 24,
     "visuals": {
       "badges": 24,
-      "icons": 91
+      "icons": 91,
+      "illustrations": 1
     }
   },
   "data_files": [
@@ -1007,6 +1008,12 @@
       "kind": "icons/ui",
       "name": "tag",
       "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/illustrations/empty-inbox.svg",
+      "kind": "illustrations",
+      "name": "empty-inbox",
+      "view_box": "0 0 240 180"
     }
   ]
 }
