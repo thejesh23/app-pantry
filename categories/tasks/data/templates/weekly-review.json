@@ -1,0 +1,35 @@
+{
+  "id": "weekly-review",
+  "name": "Weekly review",
+  "description": "Look over every list once a week and choose what matters next.",
+  "kind": "routine",
+  "area": "personal",
+  "icon": "calendar",
+  "recurrence": "weekly",
+  "items": [
+    {
+      "text": "Empty the inbox: file, date or delete each item"
+    },
+    {
+      "text": "Go through loose notes and photos of things to do"
+    },
+    {
+      "text": "Look back at last week's calendar"
+    },
+    {
+      "text": "Look ahead at the next two weeks"
+    },
+    {
+      "text": "Check each list and drop what no longer matters"
+    },
+    {
+      "text": "Chase anything you are waiting on"
+    },
+    {
+      "text": "Choose three things next week is for"
+    },
+    {
+      "text": "Plan the first task for Monday"
+    }
+  ]
+}

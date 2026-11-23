@@ -2,7 +2,7 @@
   "category": "tasks",
   "generated_by": "scripts/build_index.py",
   "counts": {
-    "templates": 15,
+    "templates": 16,
     "areas": 12,
     "contexts": 10,
     "estimates": 7,
@@ -189,6 +189,12 @@
       "path": "data/templates/weekly-clean.json",
       "collections": {
         "items": 11
+      }
+    },
+    {
+      "path": "data/templates/weekly-review.json",
+      "collections": {
+        "items": 8
       }
     },
     {
