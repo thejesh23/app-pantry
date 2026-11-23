@@ -16,7 +16,7 @@
     "tips": 24,
     "visuals": {
       "badges": 24,
-      "icons": 26
+      "icons": 31
     }
   },
   "data_files": [
@@ -553,15 +553,45 @@
       "view_box": "0 0 24 24"
     },
     {
+      "path": "visuals/icons/contexts/deep-focus.svg",
+      "kind": "icons/contexts",
+      "name": "deep-focus",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/contexts/low-energy.svg",
+      "kind": "icons/contexts",
+      "name": "low-energy",
+      "view_box": "0 0 24 24"
+    },
+    {
       "path": "visuals/icons/contexts/on-phone.svg",
       "kind": "icons/contexts",
       "name": "on-phone",
       "view_box": "0 0 24 24"
     },
     {
+      "path": "visuals/icons/contexts/online.svg",
+      "kind": "icons/contexts",
+      "name": "online",
+      "view_box": "0 0 24 24"
+    },
+    {
       "path": "visuals/icons/contexts/out-and-about.svg",
       "kind": "icons/contexts",
       "name": "out-and-about",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/contexts/quick-win.svg",
+      "kind": "icons/contexts",
+      "name": "quick-win",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/contexts/waiting-on-someone.svg",
+      "kind": "icons/contexts",
+      "name": "waiting-on-someone",
       "view_box": "0 0 24 24"
     },
     {

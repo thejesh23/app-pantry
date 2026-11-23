@@ -153,6 +153,12 @@
         "areas.json:areas[].id"
       ],
       "file": "visuals/icons/areas/{id}.svg"
+    },
+    {
+      "ids": [
+        "contexts.json:contexts[].id"
+      ],
+      "file": "visuals/icons/contexts/{id}.svg"
     }
   ]
 }
