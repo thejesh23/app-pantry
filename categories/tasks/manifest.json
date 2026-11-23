@@ -16,7 +16,7 @@
     "tips": 24,
     "visuals": {
       "badges": 24,
-      "icons": 15
+      "icons": 21
     }
   },
   "data_files": [
@@ -463,6 +463,12 @@
       "view_box": "0 0 96 96"
     },
     {
+      "path": "visuals/icons/areas/community.svg",
+      "kind": "icons/areas",
+      "name": "community",
+      "view_box": "0 0 24 24"
+    },
+    {
       "path": "visuals/icons/areas/errands.svg",
       "kind": "icons/areas",
       "name": "errands",
@@ -475,9 +481,21 @@
       "view_box": "0 0 24 24"
     },
     {
+      "path": "visuals/icons/areas/friends.svg",
+      "kind": "icons/areas",
+      "name": "friends",
+      "view_box": "0 0 24 24"
+    },
+    {
       "path": "visuals/icons/areas/health.svg",
       "kind": "icons/areas",
       "name": "health",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/areas/hobbies.svg",
+      "kind": "icons/areas",
+      "name": "hobbies",
       "view_box": "0 0 24 24"
     },
     {
@@ -487,9 +505,27 @@
       "view_box": "0 0 24 24"
     },
     {
+      "path": "visuals/icons/areas/learning.svg",
+      "kind": "icons/areas",
+      "name": "learning",
+      "view_box": "0 0 24 24"
+    },
+    {
       "path": "visuals/icons/areas/money.svg",
       "kind": "icons/areas",
       "name": "money",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/areas/personal.svg",
+      "kind": "icons/areas",
+      "name": "personal",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/areas/travel.svg",
+      "kind": "icons/areas",
+      "name": "travel",
       "view_box": "0 0 24 24"
     },
     {

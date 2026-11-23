@@ -141,6 +141,12 @@
         "statuses.json:statuses[].id"
       ],
       "file": "visuals/icons/statuses/{id}.svg"
+    },
+    {
+      "ids": [
+        "areas.json:areas[].id"
+      ],
+      "file": "visuals/icons/areas/{id}.svg"
     }
   ]
 }
