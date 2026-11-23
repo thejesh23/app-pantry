@@ -1,0 +1,35 @@
+{
+  "id": "monthly-money-check",
+  "name": "Monthly money check",
+  "description": "Half an hour a month to stay on top of your money.",
+  "kind": "routine",
+  "area": "money",
+  "icon": "money",
+  "recurrence": "monthly",
+  "items": [
+    {
+      "text": "Check every account for payments you do not recognise"
+    },
+    {
+      "text": "Note what came in and what went out"
+    },
+    {
+      "text": "Compare spending with your budget"
+    },
+    {
+      "text": "Pay or schedule any bills due"
+    },
+    {
+      "text": "Move money to savings"
+    },
+    {
+      "text": "Cancel a subscription you no longer use"
+    },
+    {
+      "text": "File or photograph receipts worth keeping"
+    },
+    {
+      "text": "Check upcoming renewals"
+    }
+  ]
+}
