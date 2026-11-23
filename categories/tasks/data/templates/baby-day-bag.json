@@ -1,0 +1,66 @@
+{
+  "id": "baby-day-bag",
+  "name": "Baby day bag",
+  "description": "What to take for a day out with a baby.",
+  "kind": "checklist",
+  "area": "family",
+  "icon": "baby",
+  "items": [
+    {
+      "text": "Nappies, with spares",
+      "section": "Changing"
+    },
+    {
+      "text": "Wipes",
+      "section": "Changing"
+    },
+    {
+      "text": "Changing mat",
+      "section": "Changing"
+    },
+    {
+      "text": "Nappy bags",
+      "section": "Changing"
+    },
+    {
+      "text": "Nappy cream",
+      "section": "Changing"
+    },
+    {
+      "text": "Spare outfit",
+      "section": "Changing"
+    },
+    {
+      "text": "Milk or feeding kit",
+      "section": "Feeding"
+    },
+    {
+      "text": "Muslin cloths",
+      "section": "Feeding"
+    },
+    {
+      "text": "Bib",
+      "section": "Feeding"
+    },
+    {
+      "text": "Snacks and water, if weaning",
+      "section": "Feeding"
+    },
+    {
+      "text": "Dummy or comforter",
+      "section": "Comfort"
+    },
+    {
+      "text": "A small toy or book",
+      "section": "Comfort"
+    },
+    {
+      "text": "Sun hat or warm hat",
+      "section": "Comfort"
+    },
+    {
+      "text": "Spare top for you",
+      "section": "Comfort"
+    }
+  ]
+}
