@@ -2,7 +2,7 @@
   "category": "tasks",
   "generated_by": "scripts/build_index.py",
   "counts": {
-    "templates": 3,
+    "templates": 4,
     "areas": 12,
     "contexts": 10,
     "estimates": 7,
@@ -111,6 +111,12 @@
       "path": "data/templates/beach-holiday-packing.json",
       "collections": {
         "items": 23
+      }
+    },
+    {
+      "path": "data/templates/business-trip-packing.json",
+      "collections": {
+        "items": 19
       }
     },
     {

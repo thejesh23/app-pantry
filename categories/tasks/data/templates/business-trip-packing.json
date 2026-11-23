@@ -1,0 +1,86 @@
+{
+  "id": "business-trip-packing",
+  "name": "Business trip",
+  "description": "What to pack for a few days of work away from home.",
+  "kind": "checklist",
+  "area": "work",
+  "icon": "packing",
+  "items": [
+    {
+      "text": "Laptop and charger",
+      "section": "Work"
+    },
+    {
+      "text": "Notebook and pen",
+      "section": "Work"
+    },
+    {
+      "text": "Presentation, saved offline",
+      "section": "Work"
+    },
+    {
+      "text": "Business cards",
+      "section": "Work"
+    },
+    {
+      "text": "Work ID or pass",
+      "section": "Work"
+    },
+    {
+      "text": "Work outfits, one per day",
+      "section": "Clothes"
+    },
+    {
+      "text": "Smart shoes",
+      "section": "Clothes"
+    },
+    {
+      "text": "Something comfortable for the evening",
+      "section": "Clothes"
+    },
+    {
+      "text": "Underwear and socks",
+      "section": "Clothes"
+    },
+    {
+      "text": "Something to sleep in",
+      "section": "Clothes"
+    },
+    {
+      "text": "Toothbrush and toothpaste",
+      "section": "Wash bag"
+    },
+    {
+      "text": "Deodorant",
+      "section": "Wash bag"
+    },
+    {
+      "text": "Razor or grooming kit",
+      "section": "Wash bag"
+    },
+    {
+      "text": "Any medication you take",
+      "section": "Wash bag"
+    },
+    {
+      "text": "Tickets or boarding pass",
+      "section": "Travel"
+    },
+    {
+      "text": "Hotel booking",
+      "section": "Travel"
+    },
+    {
+      "text": "Phone charger",
+      "section": "Travel"
+    },
+    {
+      "text": "Headphones",
+      "section": "Travel"
+    },
+    {
+      "text": "Envelope for receipts",
+      "section": "Travel"
+    }
+  ]
+}
