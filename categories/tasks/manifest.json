@@ -16,7 +16,7 @@
     "tips": 24,
     "visuals": {
       "badges": 24,
-      "icons": 37
+      "icons": 43
     }
   },
   "data_files": [
@@ -595,9 +595,33 @@
       "view_box": "0 0 24 24"
     },
     {
+      "path": "visuals/icons/lists/books.svg",
+      "kind": "icons/lists",
+      "name": "books",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/lists/car.svg",
+      "kind": "icons/lists",
+      "name": "car",
+      "view_box": "0 0 24 24"
+    },
+    {
       "path": "visuals/icons/lists/check.svg",
       "kind": "icons/lists",
       "name": "check",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/lists/gifts.svg",
+      "kind": "icons/lists",
+      "name": "gifts",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/lists/groceries.svg",
+      "kind": "icons/lists",
+      "name": "groceries",
       "view_box": "0 0 24 24"
     },
     {
@@ -619,9 +643,21 @@
       "view_box": "0 0 24 24"
     },
     {
+      "path": "visuals/icons/lists/shopping.svg",
+      "kind": "icons/lists",
+      "name": "shopping",
+      "view_box": "0 0 24 24"
+    },
+    {
       "path": "visuals/icons/lists/star.svg",
       "kind": "icons/lists",
       "name": "star",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/lists/travel.svg",
+      "kind": "icons/lists",
+      "name": "travel",
       "view_box": "0 0 24 24"
     },
     {
