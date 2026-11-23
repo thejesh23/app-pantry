@@ -16,7 +16,7 @@
     "tips": 24,
     "visuals": {
       "badges": 24,
-      "icons": 31
+      "icons": 37
     }
   },
   "data_files": [
@@ -592,6 +592,42 @@
       "path": "visuals/icons/contexts/waiting-on-someone.svg",
       "kind": "icons/contexts",
       "name": "waiting-on-someone",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/lists/check.svg",
+      "kind": "icons/lists",
+      "name": "check",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/lists/heart.svg",
+      "kind": "icons/lists",
+      "name": "heart",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/lists/home.svg",
+      "kind": "icons/lists",
+      "name": "home",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/lists/list.svg",
+      "kind": "icons/lists",
+      "name": "list",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/lists/star.svg",
+      "kind": "icons/lists",
+      "name": "star",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/lists/work.svg",
+      "kind": "icons/lists",
+      "name": "work",
       "view_box": "0 0 24 24"
     },
     {

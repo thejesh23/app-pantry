@@ -133,6 +133,12 @@
       "ids": [
         "contexts.json:contexts[].id"
       ]
+    },
+    {
+      "files": "visuals/icons/lists/*.svg",
+      "ids": [
+        "list-icons.json:icons[].id"
+      ]
     }
   ],
   "one_each": [
