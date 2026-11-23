@@ -1,0 +1,118 @@
+{
+  "id": "camping-packing",
+  "name": "Camping",
+  "description": "What to pack for a few nights under canvas.",
+  "kind": "checklist",
+  "area": "travel",
+  "icon": "outdoors",
+  "items": [
+    {
+      "text": "Tent, poles and pegs",
+      "section": "Shelter"
+    },
+    {
+      "text": "Mallet",
+      "section": "Shelter"
+    },
+    {
+      "text": "Groundsheet",
+      "section": "Shelter"
+    },
+    {
+      "text": "Sleeping bag",
+      "section": "Shelter"
+    },
+    {
+      "text": "Sleeping mat",
+      "section": "Shelter"
+    },
+    {
+      "text": "Pillow",
+      "section": "Shelter"
+    },
+    {
+      "text": "Stove and fuel",
+      "section": "Cooking"
+    },
+    {
+      "text": "Lighter or matches",
+      "section": "Cooking"
+    },
+    {
+      "text": "Pan and kettle",
+      "section": "Cooking"
+    },
+    {
+      "text": "Plates, bowls and mugs",
+      "section": "Cooking"
+    },
+    {
+      "text": "Cutlery",
+      "section": "Cooking"
+    },
+    {
+      "text": "Washing-up bowl and sponge",
+      "section": "Cooking"
+    },
+    {
+      "text": "Water carrier",
+      "section": "Cooking"
+    },
+    {
+      "text": "Cool box",
+      "section": "Cooking"
+    },
+    {
+      "text": "Rubbish bags",
+      "section": "Cooking"
+    },
+    {
+      "text": "Waterproof jacket",
+      "section": "Clothes"
+    },
+    {
+      "text": "Warm layers",
+      "section": "Clothes"
+    },
+    {
+      "text": "Walking boots",
+      "section": "Clothes"
+    },
+    {
+      "text": "Spare socks",
+      "section": "Clothes"
+    },
+    {
+      "text": "Hat",
+      "section": "Clothes"
+    },
+    {
+      "text": "Torch and spare batteries",
+      "section": "Essentials"
+    },
+    {
+      "text": "First aid kit",
+      "section": "Essentials"
+    },
+    {
+      "text": "Sunscreen",
+      "section": "Essentials"
+    },
+    {
+      "text": "Insect repellent",
+      "section": "Essentials"
+    },
+    {
+      "text": "Toilet roll",
+      "section": "Essentials"
+    },
+    {
+      "text": "Power bank",
+      "section": "Essentials"
+    },
+    {
+      "text": "Map of the area",
+      "section": "Essentials"
+    }
+  ]
+}
