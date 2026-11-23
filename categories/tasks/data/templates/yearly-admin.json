@@ -1,0 +1,44 @@
+{
+  "id": "yearly-admin",
+  "name": "Yearly admin",
+  "description": "Paperwork and renewals worth a look once a year.",
+  "kind": "routine",
+  "area": "money",
+  "icon": "calendar",
+  "recurrence": "yearly",
+  "items": [
+    {
+      "text": "Check passport and ID expiry dates"
+    },
+    {
+      "text": "Review insurance policies before they renew"
+    },
+    {
+      "text": "Compare energy, phone and broadband deals"
+    },
+    {
+      "text": "List the subscriptions you are paying for"
+    },
+    {
+      "text": "Gather papers for your tax return"
+    },
+    {
+      "text": "Check pension and savings statements"
+    },
+    {
+      "text": "Update emergency contacts"
+    },
+    {
+      "text": "Book dental and eye check-ups"
+    },
+    {
+      "text": "Check smoke alarm expiry dates"
+    },
+    {
+      "text": "Review who has spare keys"
+    },
+    {
+      "text": "Update your will if life has changed"
+    }
+  ]
+}
