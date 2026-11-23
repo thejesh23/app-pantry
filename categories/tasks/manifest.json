@@ -17,7 +17,7 @@
     "visuals": {
       "badges": 24,
       "icons": 91,
-      "illustrations": 1
+      "illustrations": 2
     }
   },
   "data_files": [
@@ -1013,6 +1013,12 @@
       "path": "visuals/illustrations/empty-inbox.svg",
       "kind": "illustrations",
       "name": "empty-inbox",
+      "view_box": "0 0 240 180"
+    },
+    {
+      "path": "visuals/illustrations/empty-list.svg",
+      "kind": "illustrations",
+      "name": "empty-list",
       "view_box": "0 0 240 180"
     }
   ]
