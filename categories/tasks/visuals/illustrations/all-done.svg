@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" role="img" aria-label="A large tick with confetti around it">
+  <title>Everything done</title>
+  <ellipse cx="120" cy="92" rx="98" ry="64" fill="#E6FCF5"/>
+  <ellipse cx="120" cy="158" rx="60" ry="6" fill="#C3FAE8"/>
+  <circle cx="120" cy="90" r="46" fill="#12B886"/>
+  <path d="M98 92l16 16 30-34" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M52 56l8 6M184 46l-6 8M190 110l10 2M44 116l10-4" fill="none" stroke="#FFD43B" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="66" cy="38" r="4" fill="#FF8787"/>
+  <circle cx="198" cy="78" r="4" fill="#74C0FC"/>
+  <circle cx="60" cy="140" r="4" fill="#74C0FC"/>
+  <circle cx="180" cy="140" r="4" fill="#FF8787"/>
+</svg>
