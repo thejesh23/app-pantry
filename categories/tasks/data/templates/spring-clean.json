@@ -1,0 +1,86 @@
+{
+  "id": "spring-clean",
+  "name": "Spring clean",
+  "description": "A deep clean of the whole home, room by room.",
+  "kind": "checklist",
+  "area": "home",
+  "icon": "home",
+  "items": [
+    {
+      "text": "Empty and wipe the fridge",
+      "section": "Kitchen"
+    },
+    {
+      "text": "Clean the oven",
+      "section": "Kitchen"
+    },
+    {
+      "text": "Wipe cupboard fronts",
+      "section": "Kitchen"
+    },
+    {
+      "text": "Descale the kettle",
+      "section": "Kitchen"
+    },
+    {
+      "text": "Clear out-of-date food",
+      "section": "Kitchen"
+    },
+    {
+      "text": "Clean behind the bins",
+      "section": "Kitchen"
+    },
+    {
+      "text": "Scrub tiles and grout",
+      "section": "Bathroom"
+    },
+    {
+      "text": "Descale taps and shower head",
+      "section": "Bathroom"
+    },
+    {
+      "text": "Wash the shower curtain or screen",
+      "section": "Bathroom"
+    },
+    {
+      "text": "Clear out old toiletries",
+      "section": "Bathroom"
+    },
+    {
+      "text": "Turn or rotate mattresses",
+      "section": "Bedrooms"
+    },
+    {
+      "text": "Wash duvets and pillows",
+      "section": "Bedrooms"
+    },
+    {
+      "text": "Sort clothes to keep, mend or give away",
+      "section": "Bedrooms"
+    },
+    {
+      "text": "Dust under the beds",
+      "section": "Bedrooms"
+    },
+    {
+      "text": "Wash windows inside",
+      "section": "Living areas"
+    },
+    {
+      "text": "Dust skirting boards and lampshades",
+      "section": "Living areas"
+    },
+    {
+      "text": "Vacuum under furniture",
+      "section": "Living areas"
+    },
+    {
+      "text": "Wipe light switches and door handles",
+      "section": "Living areas"
+    },
+    {
+      "text": "Wash cushion covers and throws",
+      "section": "Living areas"
+    }
+  ]
+}
