@@ -109,6 +109,20 @@
       "ids": [
         "achievements.json:achievements[].id"
       ]
+    },
+    {
+      "files": "visuals/icons/priorities/*.svg",
+      "ids": [
+        "priorities.json:priorities[].id"
+      ]
+    }
+  ],
+  "one_each": [
+    {
+      "ids": [
+        "priorities.json:priorities[].id"
+      ],
+      "file": "visuals/icons/priorities/{id}.svg"
     }
   ]
 }

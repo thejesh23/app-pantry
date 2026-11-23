@@ -15,7 +15,8 @@
     "statuses": 5,
     "tips": 24,
     "visuals": {
-      "badges": 24
+      "badges": 24,
+      "icons": 4
     }
   },
   "data_files": [
@@ -460,6 +461,30 @@
       "kind": "badges",
       "name": "templates-3",
       "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/icons/priorities/high.svg",
+      "kind": "icons/priorities",
+      "name": "high",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/priorities/low.svg",
+      "kind": "icons/priorities",
+      "name": "low",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/priorities/medium.svg",
+      "kind": "icons/priorities",
+      "name": "medium",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/priorities/none.svg",
+      "kind": "icons/priorities",
+      "name": "none",
+      "view_box": "0 0 24 24"
     }
   ]
 }
