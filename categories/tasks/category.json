@@ -80,6 +80,12 @@
       "to": [
         "messages.json:contexts[].id"
       ]
+    },
+    {
+      "from": "tips.json:tips[].topic",
+      "to": [
+        "tips.json:topics[].id"
+      ]
     }
   ]
 }

@@ -12,6 +12,7 @@
     "recurrences": 11,
     "reminders": 9,
     "statuses": 5,
+    "tips": 24,
     "visuals": {}
   },
   "data_files": [
@@ -294,6 +295,13 @@
       "path": "data/templates/yearly-admin.json",
       "collections": {
         "items": 11
+      }
+    },
+    {
+      "path": "data/tips.json",
+      "collections": {
+        "topics": 4,
+        "tips": 24
       }
     }
   ],

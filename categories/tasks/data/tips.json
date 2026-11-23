@@ -1,0 +1,146 @@
+{
+  "topics": [
+    {
+      "id": "capturing",
+      "name": "Capturing",
+      "description": "Getting tasks out of your head and written down well."
+    },
+    {
+      "id": "planning",
+      "name": "Planning",
+      "description": "Deciding what to do and when."
+    },
+    {
+      "id": "doing",
+      "name": "Doing",
+      "description": "Getting on with it."
+    },
+    {
+      "id": "reviewing",
+      "name": "Reviewing",
+      "description": "Keeping lists you can trust."
+    }
+  ],
+  "tips": [
+    {
+      "id": "capturing-1",
+      "topic": "capturing",
+      "text": "Write a task down the moment it turns up. Your head is for thinking, not for storing."
+    },
+    {
+      "id": "capturing-2",
+      "topic": "capturing",
+      "text": "Start every task with a verb: \"Call the dentist\", not \"Dentist\"."
+    },
+    {
+      "id": "capturing-3",
+      "topic": "capturing",
+      "text": "If a task has more than one step, it is a project. Write down the next step."
+    },
+    {
+      "id": "capturing-4",
+      "topic": "capturing",
+      "text": "One inbox is enough. Empty it every day or two."
+    },
+    {
+      "id": "capturing-5",
+      "topic": "capturing",
+      "text": "Put the detail in the task: the phone number, the link, the size."
+    },
+    {
+      "id": "capturing-6",
+      "topic": "capturing",
+      "text": "If it takes less than two minutes, do it now and skip the list."
+    },
+    {
+      "id": "planning-1",
+      "topic": "planning",
+      "text": "A day holds fewer tasks than you think. Plan for half of it."
+    },
+    {
+      "id": "planning-2",
+      "topic": "planning",
+      "text": "Give a task a date only if it truly has one. Made-up deadlines teach you to ignore real ones."
+    },
+    {
+      "id": "planning-3",
+      "topic": "planning",
+      "text": "Choose tomorrow's first task before you stop today."
+    },
+    {
+      "id": "planning-4",
+      "topic": "planning",
+      "text": "Put the hardest task where your energy is highest."
+    },
+    {
+      "id": "planning-5",
+      "topic": "planning",
+      "text": "Leave room. Something unplanned always arrives."
+    },
+    {
+      "id": "planning-6",
+      "topic": "planning",
+      "text": "Break anything you keep avoiding into a first step small enough to start."
+    },
+    {
+      "id": "doing-1",
+      "topic": "doing",
+      "text": "Work on one task at a time. Switching costs more than it seems."
+    },
+    {
+      "id": "doing-2",
+      "topic": "doing",
+      "text": "Close what you do not need: tabs, messages, the door."
+    },
+    {
+      "id": "doing-3",
+      "topic": "doing",
+      "text": "Stuck? Work on it for ten minutes, then decide."
+    },
+    {
+      "id": "doing-4",
+      "topic": "doing",
+      "text": "Group small tasks of the same kind and do them in one go."
+    },
+    {
+      "id": "doing-5",
+      "topic": "doing",
+      "text": "When interrupted, note where you were before you look up."
+    },
+    {
+      "id": "doing-6",
+      "topic": "doing",
+      "text": "Done is allowed to be imperfect."
+    },
+    {
+      "id": "reviewing-1",
+      "topic": "reviewing",
+      "text": "A list you do not trust is a list you stop using. Review it weekly."
+    },
+    {
+      "id": "reviewing-2",
+      "topic": "reviewing",
+      "text": "Delete tasks you will never do. Nobody is checking."
+    },
+    {
+      "id": "reviewing-3",
+      "topic": "reviewing",
+      "text": "If a task has been moved three times, change it, hand it over or drop it."
+    },
+    {
+      "id": "reviewing-4",
+      "topic": "reviewing",
+      "text": "Look at what you finished, not only at what is left."
+    },
+    {
+      "id": "reviewing-5",
+      "topic": "reviewing",
+      "text": "Notice which tasks you avoid. They usually need rewriting, not willpower."
+    },
+    {
+      "id": "reviewing-6",
+      "topic": "reviewing",
+      "text": "Fewer lists are easier to keep up than many."
+    }
+  ]
+}
