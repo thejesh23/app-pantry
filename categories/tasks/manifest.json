@@ -16,7 +16,7 @@
     "tips": 24,
     "visuals": {
       "badges": 24,
-      "icons": 55
+      "icons": 61
     }
   },
   "data_files": [
@@ -607,6 +607,18 @@
       "view_box": "0 0 24 24"
     },
     {
+      "path": "visuals/icons/lists/calendar.svg",
+      "kind": "icons/lists",
+      "name": "calendar",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/lists/calls.svg",
+      "kind": "icons/lists",
+      "name": "calls",
+      "view_box": "0 0 24 24"
+    },
+    {
       "path": "visuals/icons/lists/car.svg",
       "kind": "icons/lists",
       "name": "car",
@@ -616,6 +628,12 @@
       "path": "visuals/icons/lists/check.svg",
       "kind": "icons/lists",
       "name": "check",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/lists/computer.svg",
+      "kind": "icons/lists",
+      "name": "computer",
       "view_box": "0 0 24 24"
     },
     {
@@ -649,6 +667,12 @@
       "view_box": "0 0 24 24"
     },
     {
+      "path": "visuals/icons/lists/goals.svg",
+      "kind": "icons/lists",
+      "name": "goals",
+      "view_box": "0 0 24 24"
+    },
+    {
       "path": "visuals/icons/lists/groceries.svg",
       "kind": "icons/lists",
       "name": "groceries",
@@ -673,6 +697,12 @@
       "view_box": "0 0 24 24"
     },
     {
+      "path": "visuals/icons/lists/ideas.svg",
+      "kind": "icons/lists",
+      "name": "ideas",
+      "view_box": "0 0 24 24"
+    },
+    {
       "path": "visuals/icons/lists/list.svg",
       "kind": "icons/lists",
       "name": "list",
@@ -688,6 +718,12 @@
       "path": "visuals/icons/lists/music.svg",
       "kind": "icons/lists",
       "name": "music",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/lists/packing.svg",
+      "kind": "icons/lists",
+      "name": "packing",
       "view_box": "0 0 24 24"
     },
     {
