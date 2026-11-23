@@ -1,0 +1,66 @@
+{
+  "id": "emergency-kit",
+  "name": "Home emergency kit",
+  "description": "Things to keep together in case of a power cut, a flood warning or a night away at short notice.",
+  "kind": "checklist",
+  "area": "home",
+  "icon": "home",
+  "items": [
+    {
+      "text": "Bottled water",
+      "section": "Supplies"
+    },
+    {
+      "text": "Tinned or dried food for three days",
+      "section": "Supplies"
+    },
+    {
+      "text": "Tin opener",
+      "section": "Supplies"
+    },
+    {
+      "text": "Torch and spare batteries",
+      "section": "Supplies"
+    },
+    {
+      "text": "Battery or wind-up radio",
+      "section": "Supplies"
+    },
+    {
+      "text": "First aid kit",
+      "section": "Supplies"
+    },
+    {
+      "text": "A week of any regular medication",
+      "section": "Supplies"
+    },
+    {
+      "text": "Power bank, kept charged",
+      "section": "Supplies"
+    },
+    {
+      "text": "Candles and matches",
+      "section": "Supplies"
+    },
+    {
+      "text": "Warm blankets",
+      "section": "Supplies"
+    },
+    {
+      "text": "Copies of ID and insurance documents",
+      "section": "Papers"
+    },
+    {
+      "text": "Emergency contacts, written on paper",
+      "section": "Papers"
+    },
+    {
+      "text": "Some cash",
+      "section": "Papers"
+    },
+    {
+      "text": "Spare keys",
+      "section": "Papers"
+    }
+  ]
+}
