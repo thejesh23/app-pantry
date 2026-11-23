@@ -16,7 +16,7 @@
     "tips": 24,
     "visuals": {
       "badges": 24,
-      "icons": 49
+      "icons": 55
     }
   },
   "data_files": [
@@ -619,6 +619,12 @@
       "view_box": "0 0 24 24"
     },
     {
+      "path": "visuals/icons/lists/cooking.svg",
+      "kind": "icons/lists",
+      "name": "cooking",
+      "view_box": "0 0 24 24"
+    },
+    {
       "path": "visuals/icons/lists/fitness.svg",
       "kind": "icons/lists",
       "name": "fitness",
@@ -631,6 +637,12 @@
       "view_box": "0 0 24 24"
     },
     {
+      "path": "visuals/icons/lists/garden.svg",
+      "kind": "icons/lists",
+      "name": "garden",
+      "view_box": "0 0 24 24"
+    },
+    {
       "path": "visuals/icons/lists/gifts.svg",
       "kind": "icons/lists",
       "name": "gifts",
@@ -640,6 +652,12 @@
       "path": "visuals/icons/lists/groceries.svg",
       "kind": "icons/lists",
       "name": "groceries",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/lists/health.svg",
+      "kind": "icons/lists",
+      "name": "health",
       "view_box": "0 0 24 24"
     },
     {
@@ -661,9 +679,21 @@
       "view_box": "0 0 24 24"
     },
     {
+      "path": "visuals/icons/lists/money.svg",
+      "kind": "icons/lists",
+      "name": "money",
+      "view_box": "0 0 24 24"
+    },
+    {
       "path": "visuals/icons/lists/music.svg",
       "kind": "icons/lists",
       "name": "music",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/lists/people.svg",
+      "kind": "icons/lists",
+      "name": "people",
       "view_box": "0 0 24 24"
     },
     {
@@ -688,6 +718,12 @@
       "path": "visuals/icons/lists/star.svg",
       "kind": "icons/lists",
       "name": "star",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/lists/study.svg",
+      "kind": "icons/lists",
+      "name": "study",
       "view_box": "0 0 24 24"
     },
     {
