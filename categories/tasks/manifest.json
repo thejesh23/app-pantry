@@ -16,7 +16,7 @@
     "tips": 24,
     "visuals": {
       "badges": 24,
-      "icons": 75
+      "icons": 83
     }
   },
   "data_files": [
@@ -910,6 +910,54 @@
       "path": "visuals/icons/statuses/waiting.svg",
       "kind": "icons/statuses",
       "name": "waiting",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/ui/add.svg",
+      "kind": "icons/ui",
+      "name": "add",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/ui/attach.svg",
+      "kind": "icons/ui",
+      "name": "attach",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/ui/due-date.svg",
+      "kind": "icons/ui",
+      "name": "due-date",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/ui/note.svg",
+      "kind": "icons/ui",
+      "name": "note",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/ui/reminder.svg",
+      "kind": "icons/ui",
+      "name": "reminder",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/ui/repeat.svg",
+      "kind": "icons/ui",
+      "name": "repeat",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/ui/subtask.svg",
+      "kind": "icons/ui",
+      "name": "subtask",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/ui/tag.svg",
+      "kind": "icons/ui",
+      "name": "tag",
       "view_box": "0 0 24 24"
     }
   ]
