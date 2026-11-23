@@ -2,7 +2,7 @@
   "category": "tasks",
   "generated_by": "scripts/build_index.py",
   "counts": {
-    "templates": 28,
+    "templates": 29,
     "areas": 12,
     "contexts": 10,
     "estimates": 7,
@@ -219,6 +219,12 @@
       "path": "data/templates/new-job.json",
       "collections": {
         "items": 15
+      }
+    },
+    {
+      "path": "data/templates/new-pet.json",
+      "collections": {
+        "items": 12
       }
     },
     {

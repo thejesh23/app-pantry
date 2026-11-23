@@ -1,0 +1,61 @@
+{
+  "id": "new-pet",
+  "name": "Bringing a pet home",
+  "description": "Getting ready for a new animal and settling it in.",
+  "kind": "project",
+  "area": "family",
+  "icon": "pets",
+  "anchor": {
+    "label": "Arrival day"
+  },
+  "items": [
+    {
+      "text": "Agree at home who feeds, walks and cleans",
+      "offset": -21
+    },
+    {
+      "text": "Find and register with a vet",
+      "offset": -14
+    },
+    {
+      "text": "Look into pet insurance",
+      "offset": -14
+    },
+    {
+      "text": "Buy food, bowls, a bed and a carrier or lead",
+      "offset": -10
+    },
+    {
+      "text": "Make the home safe: wires, plants, small objects, gaps",
+      "offset": -7
+    },
+    {
+      "text": "Choose a quiet spot for the bed",
+      "offset": -3
+    },
+    {
+      "text": "Plan a calm journey home",
+      "offset": -1
+    },
+    {
+      "text": "Show them food, water and bed, then give them space",
+      "offset": 0
+    },
+    {
+      "text": "Start a feeding and toilet routine",
+      "offset": 1
+    },
+    {
+      "text": "Book a first check-up with the vet",
+      "offset": 3
+    },
+    {
+      "text": "Put your contact details on a tag or microchip record",
+      "offset": 7
+    },
+    {
+      "text": "Introduce new people and places gradually",
+      "offset": 14
+    }
+  ]
+}
