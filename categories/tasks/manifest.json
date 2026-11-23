@@ -17,7 +17,7 @@
     "visuals": {
       "badges": 24,
       "icons": 91,
-      "illustrations": 4
+      "illustrations": 5
     }
   },
   "data_files": [
@@ -1031,6 +1031,12 @@
       "path": "visuals/illustrations/first-task.svg",
       "kind": "illustrations",
       "name": "first-task",
+      "view_box": "0 0 240 180"
+    },
+    {
+      "path": "visuals/illustrations/focus.svg",
+      "kind": "illustrations",
+      "name": "focus",
       "view_box": "0 0 240 180"
     }
   ]
