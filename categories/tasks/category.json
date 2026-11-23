@@ -121,6 +121,12 @@
       "ids": [
         "statuses.json:statuses[].id"
       ]
+    },
+    {
+      "files": "visuals/icons/areas/*.svg",
+      "ids": [
+        "areas.json:areas[].id"
+      ]
     }
   ],
   "one_each": [

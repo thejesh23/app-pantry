@@ -16,7 +16,7 @@
     "tips": 24,
     "visuals": {
       "badges": 24,
-      "icons": 9
+      "icons": 15
     }
   },
   "data_files": [
@@ -461,6 +461,42 @@
       "kind": "badges",
       "name": "templates-3",
       "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/icons/areas/errands.svg",
+      "kind": "icons/areas",
+      "name": "errands",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/areas/family.svg",
+      "kind": "icons/areas",
+      "name": "family",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/areas/health.svg",
+      "kind": "icons/areas",
+      "name": "health",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/areas/home.svg",
+      "kind": "icons/areas",
+      "name": "home",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/areas/money.svg",
+      "kind": "icons/areas",
+      "name": "money",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/areas/work.svg",
+      "kind": "icons/areas",
+      "name": "work",
+      "view_box": "0 0 24 24"
     },
     {
       "path": "visuals/icons/priorities/high.svg",
