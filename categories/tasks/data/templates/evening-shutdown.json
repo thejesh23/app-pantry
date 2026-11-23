@@ -1,0 +1,38 @@
+{
+  "id": "evening-shutdown",
+  "name": "End of the working day",
+  "description": "Close the working day properly so it does not follow you home.",
+  "kind": "routine",
+  "area": "work",
+  "icon": "work",
+  "recurrence": "weekdays",
+  "items": [
+    {
+      "text": "Clear the inbox down to what needs a reply"
+    },
+    {
+      "text": "Write down anything still in your head"
+    },
+    {
+      "text": "Tick off what got done"
+    },
+    {
+      "text": "Move what did not to another day"
+    },
+    {
+      "text": "Check tomorrow's calendar"
+    },
+    {
+      "text": "Choose tomorrow's first task"
+    },
+    {
+      "text": "Tidy the desk"
+    },
+    {
+      "text": "Close every tab and window"
+    },
+    {
+      "text": "Say \"done for today\" and stop"
+    }
+  ]
+}

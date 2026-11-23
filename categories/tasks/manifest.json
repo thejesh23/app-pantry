@@ -2,7 +2,7 @@
   "category": "tasks",
   "generated_by": "scripts/build_index.py",
   "counts": {
-    "templates": 13,
+    "templates": 14,
     "areas": 12,
     "contexts": 10,
     "estimates": 7,
@@ -147,6 +147,12 @@
       "path": "data/templates/emergency-kit.json",
       "collections": {
         "items": 14
+      }
+    },
+    {
+      "path": "data/templates/evening-shutdown.json",
+      "collections": {
+        "items": 9
       }
     },
     {
