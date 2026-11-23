@@ -16,7 +16,7 @@
     "tips": 24,
     "visuals": {
       "badges": 24,
-      "icons": 43
+      "icons": 49
     }
   },
   "data_files": [
@@ -595,6 +595,12 @@
       "view_box": "0 0 24 24"
     },
     {
+      "path": "visuals/icons/lists/art.svg",
+      "kind": "icons/lists",
+      "name": "art",
+      "view_box": "0 0 24 24"
+    },
+    {
       "path": "visuals/icons/lists/books.svg",
       "kind": "icons/lists",
       "name": "books",
@@ -610,6 +616,18 @@
       "path": "visuals/icons/lists/check.svg",
       "kind": "icons/lists",
       "name": "check",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/lists/fitness.svg",
+      "kind": "icons/lists",
+      "name": "fitness",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/lists/games.svg",
+      "kind": "icons/lists",
+      "name": "games",
       "view_box": "0 0 24 24"
     },
     {
@@ -640,6 +658,24 @@
       "path": "visuals/icons/lists/list.svg",
       "kind": "icons/lists",
       "name": "list",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/lists/music.svg",
+      "kind": "icons/lists",
+      "name": "music",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/lists/pets.svg",
+      "kind": "icons/lists",
+      "name": "pets",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/lists/repairs.svg",
+      "kind": "icons/lists",
+      "name": "repairs",
       "view_box": "0 0 24 24"
     },
     {
