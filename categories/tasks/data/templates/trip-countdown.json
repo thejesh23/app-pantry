@@ -1,0 +1,77 @@
+{
+  "id": "trip-countdown",
+  "name": "Trip countdown",
+  "description": "Everything to sort out before a trip abroad.",
+  "kind": "project",
+  "area": "travel",
+  "icon": "travel",
+  "anchor": {
+    "label": "Departure day"
+  },
+  "items": [
+    {
+      "text": "Check passports are valid for the whole trip",
+      "offset": -60
+    },
+    {
+      "text": "Check visa and entry requirements",
+      "offset": -60
+    },
+    {
+      "text": "Book travel insurance",
+      "offset": -45
+    },
+    {
+      "text": "Book transport to and from the airport or station",
+      "offset": -30
+    },
+    {
+      "text": "Check whether any vaccinations are advised",
+      "offset": -21
+    },
+    {
+      "text": "Arrange care for pets and plants",
+      "offset": -14
+    },
+    {
+      "text": "Tell your bank you are travelling, if it asks you to",
+      "offset": -7
+    },
+    {
+      "text": "Download maps, tickets and bookings for offline use",
+      "offset": -7
+    },
+    {
+      "text": "Check the weather and start packing",
+      "offset": -3
+    },
+    {
+      "text": "Get some local currency",
+      "offset": -2
+    },
+    {
+      "text": "Check in online",
+      "offset": -1
+    },
+    {
+      "text": "Charge everything",
+      "offset": -1
+    },
+    {
+      "text": "Empty the bins and the fridge",
+      "offset": -1
+    },
+    {
+      "text": "Lock windows and doors",
+      "offset": 0
+    },
+    {
+      "text": "Passport, tickets, wallet, phone",
+      "offset": 0
+    },
+    {
+      "text": "Tell someone when you have arrived",
+      "offset": 0
+    }
+  ]
+}

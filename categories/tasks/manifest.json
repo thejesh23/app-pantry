@@ -2,7 +2,7 @@
   "category": "tasks",
   "generated_by": "scripts/build_index.py",
   "counts": {
-    "templates": 22,
+    "templates": 23,
     "areas": 12,
     "contexts": 10,
     "estimates": 7,
@@ -207,6 +207,12 @@
       "path": "data/templates/spring-clean.json",
       "collections": {
         "items": 19
+      }
+    },
+    {
+      "path": "data/templates/trip-countdown.json",
+      "collections": {
+        "items": 16
       }
     },
     {
