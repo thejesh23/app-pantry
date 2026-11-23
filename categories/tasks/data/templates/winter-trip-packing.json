@@ -1,0 +1,78 @@
+{
+  "id": "winter-trip-packing",
+  "name": "Winter trip",
+  "description": "What to pack for somewhere cold.",
+  "kind": "checklist",
+  "area": "travel",
+  "icon": "packing",
+  "items": [
+    {
+      "text": "Warm coat",
+      "section": "Clothes"
+    },
+    {
+      "text": "Jumpers",
+      "section": "Clothes"
+    },
+    {
+      "text": "Thermal layers",
+      "section": "Clothes"
+    },
+    {
+      "text": "Warm socks",
+      "section": "Clothes"
+    },
+    {
+      "text": "Waterproof boots",
+      "section": "Clothes"
+    },
+    {
+      "text": "Hat, scarf and gloves",
+      "section": "Clothes"
+    },
+    {
+      "text": "Something to sleep in",
+      "section": "Clothes"
+    },
+    {
+      "text": "Toothbrush and toothpaste",
+      "section": "Wash bag"
+    },
+    {
+      "text": "Lip balm",
+      "section": "Wash bag"
+    },
+    {
+      "text": "Moisturiser",
+      "section": "Wash bag"
+    },
+    {
+      "text": "Any medication you take",
+      "section": "Wash bag"
+    },
+    {
+      "text": "Passport or ID",
+      "section": "Documents"
+    },
+    {
+      "text": "Travel insurance details",
+      "section": "Documents"
+    },
+    {
+      "text": "Booking confirmations",
+      "section": "Documents"
+    },
+    {
+      "text": "Phone charger",
+      "section": "Tech"
+    },
+    {
+      "text": "Travel plug adaptor",
+      "section": "Tech"
+    },
+    {
+      "text": "Power bank",
+      "section": "Tech"
+    }
+  ]
+}

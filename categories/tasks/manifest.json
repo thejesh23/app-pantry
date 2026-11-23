@@ -2,7 +2,7 @@
   "category": "tasks",
   "generated_by": "scripts/build_index.py",
   "counts": {
-    "templates": 2,
+    "templates": 3,
     "areas": 12,
     "contexts": 10,
     "estimates": 7,
@@ -117,6 +117,12 @@
       "path": "data/templates/weekend-trip-packing.json",
       "collections": {
         "items": 16
+      }
+    },
+    {
+      "path": "data/templates/winter-trip-packing.json",
+      "collections": {
+        "items": 17
       }
     }
   ],
