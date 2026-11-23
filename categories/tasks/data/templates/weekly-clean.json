@@ -1,0 +1,44 @@
+{
+  "id": "weekly-clean",
+  "name": "Weekly clean",
+  "description": "The jobs that keep a home ticking over.",
+  "kind": "routine",
+  "area": "home",
+  "icon": "home",
+  "recurrence": "weekly",
+  "items": [
+    {
+      "text": "Change the bed sheets"
+    },
+    {
+      "text": "Do the laundry"
+    },
+    {
+      "text": "Vacuum the floors"
+    },
+    {
+      "text": "Mop hard floors"
+    },
+    {
+      "text": "Clean the bathroom"
+    },
+    {
+      "text": "Wipe kitchen surfaces"
+    },
+    {
+      "text": "Empty all the bins"
+    },
+    {
+      "text": "Clear the fridge of leftovers"
+    },
+    {
+      "text": "Dust surfaces"
+    },
+    {
+      "text": "Water the plants"
+    },
+    {
+      "text": "Tidy the hallway"
+    }
+  ]
+}
