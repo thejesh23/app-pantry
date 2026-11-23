@@ -1,0 +1,73 @@
+{
+  "id": "new-job",
+  "name": "Starting a new job",
+  "description": "The fortnight before a first day and the month after.",
+  "kind": "project",
+  "area": "work",
+  "icon": "work",
+  "anchor": {
+    "label": "First day"
+  },
+  "items": [
+    {
+      "text": "Return the signed contract and paperwork",
+      "offset": -14
+    },
+    {
+      "text": "Plan your route and how long it takes",
+      "offset": -7
+    },
+    {
+      "text": "Check what to bring and what to wear",
+      "offset": -7
+    },
+    {
+      "text": "Set up any accounts or equipment you have been sent",
+      "offset": -3
+    },
+    {
+      "text": "Lay out clothes and pack your bag",
+      "offset": -1
+    },
+    {
+      "text": "Set an alarm with time to spare",
+      "offset": -1
+    },
+    {
+      "text": "Arrive early",
+      "offset": 0
+    },
+    {
+      "text": "Write down every name you hear",
+      "offset": 0
+    },
+    {
+      "text": "Get your logins, pass and equipment working",
+      "offset": 0
+    },
+    {
+      "text": "Ask what a good first month looks like",
+      "offset": 1
+    },
+    {
+      "text": "Meet each person you will work with most",
+      "offset": 2
+    },
+    {
+      "text": "Write down questions as they come, and ask them in batches",
+      "offset": 5
+    },
+    {
+      "text": "Ask for feedback on your first week",
+      "offset": 7
+    },
+    {
+      "text": "Find out how decisions get made and who to ask",
+      "offset": 14
+    },
+    {
+      "text": "Agree goals for the next three months with your manager",
+      "offset": 30
+    }
+  ]
+}

@@ -2,7 +2,7 @@
   "category": "tasks",
   "generated_by": "scripts/build_index.py",
   "counts": {
-    "templates": 25,
+    "templates": 26,
     "areas": 12,
     "contexts": 10,
     "estimates": 7,
@@ -201,6 +201,12 @@
       "path": "data/templates/moving-house.json",
       "collections": {
         "items": 23
+      }
+    },
+    {
+      "path": "data/templates/new-job.json",
+      "collections": {
+        "items": 15
       }
     },
     {
