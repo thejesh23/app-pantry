@@ -2,7 +2,7 @@
   "category": "tasks",
   "generated_by": "scripts/build_index.py",
   "counts": {
-    "templates": 19,
+    "templates": 20,
     "areas": 12,
     "contexts": 10,
     "estimates": 7,
@@ -141,6 +141,12 @@
       "path": "data/templates/day-hike-pack.json",
       "collections": {
         "items": 13
+      }
+    },
+    {
+      "path": "data/templates/digital-tidy.json",
+      "collections": {
+        "items": 9
       }
     },
     {

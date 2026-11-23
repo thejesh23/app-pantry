@@ -1,0 +1,38 @@
+{
+  "id": "digital-tidy",
+  "name": "Digital tidy",
+  "description": "Keep your phone and computer backed up and uncluttered.",
+  "kind": "routine",
+  "area": "personal",
+  "icon": "computer",
+  "recurrence": "monthly",
+  "items": [
+    {
+      "text": "Back up your phone and computer"
+    },
+    {
+      "text": "Install waiting updates"
+    },
+    {
+      "text": "Clear the downloads folder"
+    },
+    {
+      "text": "Delete apps you have not opened"
+    },
+    {
+      "text": "Unsubscribe from five mailing lists"
+    },
+    {
+      "text": "Sort the last month of photos"
+    },
+    {
+      "text": "Empty the bin"
+    },
+    {
+      "text": "Check storage space"
+    },
+    {
+      "text": "Change one old or reused password"
+    }
+  ]
+}
