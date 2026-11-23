@@ -1,0 +1,38 @@
+{
+  "id": "morning-routine",
+  "name": "Morning routine",
+  "description": "A steady start to the day.",
+  "kind": "routine",
+  "area": "personal",
+  "icon": "check",
+  "recurrence": "daily",
+  "items": [
+    {
+      "text": "Make the bed"
+    },
+    {
+      "text": "Drink a glass of water"
+    },
+    {
+      "text": "Open the curtains"
+    },
+    {
+      "text": "Stretch for five minutes"
+    },
+    {
+      "text": "Eat breakfast"
+    },
+    {
+      "text": "Look at today's list"
+    },
+    {
+      "text": "Pick the one thing today is for"
+    },
+    {
+      "text": "Check the calendar"
+    },
+    {
+      "text": "Pack what you need for the day"
+    }
+  ]
+}
