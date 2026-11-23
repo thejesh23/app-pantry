@@ -1,0 +1,74 @@
+{
+  "id": "picnic",
+  "name": "Picnic",
+  "description": "Food and kit for eating outdoors.",
+  "kind": "checklist",
+  "area": "friends",
+  "icon": "outdoors",
+  "items": [
+    {
+      "text": "Sandwiches or wraps",
+      "section": "Food"
+    },
+    {
+      "text": "Fruit",
+      "section": "Food"
+    },
+    {
+      "text": "Crisps and snacks",
+      "section": "Food"
+    },
+    {
+      "text": "Something sweet",
+      "section": "Food"
+    },
+    {
+      "text": "Cold drinks",
+      "section": "Food"
+    },
+    {
+      "text": "Water",
+      "section": "Food"
+    },
+    {
+      "text": "Picnic blanket",
+      "section": "Kit"
+    },
+    {
+      "text": "Plates and cups",
+      "section": "Kit"
+    },
+    {
+      "text": "Cutlery",
+      "section": "Kit"
+    },
+    {
+      "text": "Napkins",
+      "section": "Kit"
+    },
+    {
+      "text": "Cool bag and ice packs",
+      "section": "Kit"
+    },
+    {
+      "text": "Bottle opener",
+      "section": "Kit"
+    },
+    {
+      "text": "Sharp knife and small board",
+      "section": "Kit"
+    },
+    {
+      "text": "Rubbish bag",
+      "section": "Kit"
+    },
+    {
+      "text": "Wet wipes",
+      "section": "Kit"
+    },
+    {
+      "text": "Sunscreen",
+      "section": "Kit"
+    }
+  ]
+}
