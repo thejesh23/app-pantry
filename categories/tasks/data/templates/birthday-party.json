@@ -1,0 +1,73 @@
+{
+  "id": "birthday-party",
+  "name": "Birthday party",
+  "description": "From choosing a date to writing the thank-yous.",
+  "kind": "project",
+  "area": "family",
+  "icon": "party",
+  "anchor": {
+    "label": "The party"
+  },
+  "items": [
+    {
+      "text": "Choose a date, time and place",
+      "offset": -28
+    },
+    {
+      "text": "Set a budget",
+      "offset": -28
+    },
+    {
+      "text": "Send invitations with a reply-by date",
+      "offset": -21
+    },
+    {
+      "text": "Plan food and drink",
+      "offset": -14
+    },
+    {
+      "text": "Order or plan the cake",
+      "offset": -14
+    },
+    {
+      "text": "Plan games, music or activities",
+      "offset": -10
+    },
+    {
+      "text": "Chase replies and confirm numbers",
+      "offset": -7
+    },
+    {
+      "text": "Buy decorations, candles and tableware",
+      "offset": -5
+    },
+    {
+      "text": "Buy party bags or thank-you gifts",
+      "offset": -3
+    },
+    {
+      "text": "Shop for food and drink",
+      "offset": -2
+    },
+    {
+      "text": "Decorate and set out tables",
+      "offset": -1
+    },
+    {
+      "text": "Charge the camera or phone",
+      "offset": -1
+    },
+    {
+      "text": "Collect or finish the cake",
+      "offset": 0
+    },
+    {
+      "text": "Put out food and drink",
+      "offset": 0
+    },
+    {
+      "text": "Write thank-you messages",
+      "offset": 1
+    }
+  ]
+}
