@@ -2,7 +2,7 @@
   "category": "tasks",
   "generated_by": "scripts/build_index.py",
   "counts": {
-    "templates": 9,
+    "templates": 10,
     "areas": 12,
     "contexts": 10,
     "estimates": 7,
@@ -129,6 +129,12 @@
       "path": "data/templates/camping-packing.json",
       "collections": {
         "items": 27
+      }
+    },
+    {
+      "path": "data/templates/car-kit.json",
+      "collections": {
+        "items": 14
       }
     },
     {

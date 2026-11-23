@@ -1,0 +1,52 @@
+{
+  "id": "car-kit",
+  "name": "Car kit",
+  "description": "Things worth keeping in the car all year.",
+  "kind": "checklist",
+  "area": "travel",
+  "icon": "car",
+  "items": [
+    {
+      "text": "Ice scraper and de-icer"
+    },
+    {
+      "text": "Torch"
+    },
+    {
+      "text": "Jump leads"
+    },
+    {
+      "text": "Warning triangle"
+    },
+    {
+      "text": "High-visibility vest"
+    },
+    {
+      "text": "First aid kit"
+    },
+    {
+      "text": "Blanket"
+    },
+    {
+      "text": "Bottle of water"
+    },
+    {
+      "text": "Phone charging cable"
+    },
+    {
+      "text": "Paper map"
+    },
+    {
+      "text": "Spare bulbs and fuses"
+    },
+    {
+      "text": "Tyre pressure gauge"
+    },
+    {
+      "text": "Breakdown cover details"
+    },
+    {
+      "text": "Reusable shopping bags"
+    }
+  ]
+}
