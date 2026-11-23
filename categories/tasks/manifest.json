@@ -2,7 +2,7 @@
   "category": "tasks",
   "generated_by": "scripts/build_index.py",
   "counts": {
-    "templates": 21,
+    "templates": 22,
     "areas": 12,
     "contexts": 10,
     "estimates": 7,
@@ -183,6 +183,12 @@
       "path": "data/templates/morning-routine.json",
       "collections": {
         "items": 9
+      }
+    },
+    {
+      "path": "data/templates/moving-house.json",
+      "collections": {
+        "items": 23
       }
     },
     {

@@ -1,0 +1,105 @@
+{
+  "id": "moving-house",
+  "name": "Moving house",
+  "description": "Eight weeks of jobs before a move and two after.",
+  "kind": "project",
+  "area": "home",
+  "icon": "home",
+  "anchor": {
+    "label": "Moving day"
+  },
+  "items": [
+    {
+      "text": "Decide what is coming with you and what is not",
+      "offset": -56
+    },
+    {
+      "text": "Get quotes from removal firms or for van hire",
+      "offset": -56
+    },
+    {
+      "text": "Book the removal firm or van",
+      "offset": -42
+    },
+    {
+      "text": "Give notice to your landlord, if renting",
+      "offset": -42
+    },
+    {
+      "text": "Start collecting boxes, tape and packing paper",
+      "offset": -35
+    },
+    {
+      "text": "Tell your bank, employer and insurers your new address",
+      "offset": -28
+    },
+    {
+      "text": "Arrange for post to be redirected",
+      "offset": -28
+    },
+    {
+      "text": "Arrange broadband for the new home",
+      "offset": -21
+    },
+    {
+      "text": "Pack rooms and things you rarely use",
+      "offset": -21
+    },
+    {
+      "text": "Tell utility suppliers your moving date",
+      "offset": -14
+    },
+    {
+      "text": "Arrange time off work, and care for children or pets",
+      "offset": -14
+    },
+    {
+      "text": "Pack everything except daily essentials",
+      "offset": -7
+    },
+    {
+      "text": "Run down the freezer",
+      "offset": -7
+    },
+    {
+      "text": "Confirm times with the removal firm",
+      "offset": -3
+    },
+    {
+      "text": "Pack a box of first-night essentials",
+      "offset": -2
+    },
+    {
+      "text": "Defrost the freezer and charge your phone",
+      "offset": -1
+    },
+    {
+      "text": "Read the meters and photograph them",
+      "offset": 0
+    },
+    {
+      "text": "Check every room and cupboard before leaving",
+      "offset": 0
+    },
+    {
+      "text": "Hand over and collect keys",
+      "offset": 0
+    },
+    {
+      "text": "Unpack the kitchen and beds first",
+      "offset": 1
+    },
+    {
+      "text": "Register with a doctor and dentist nearby",
+      "offset": 3
+    },
+    {
+      "text": "Update your address on official records and ID",
+      "offset": 7
+    },
+    {
+      "text": "Recycle the boxes",
+      "offset": 14
+    }
+  ]
+}
