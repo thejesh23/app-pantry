@@ -2,7 +2,7 @@
   "category": "tasks",
   "generated_by": "scripts/build_index.py",
   "counts": {
-    "templates": 27,
+    "templates": 28,
     "areas": 12,
     "contexts": 10,
     "estimates": 7,
@@ -183,6 +183,12 @@
       "path": "data/templates/gym-bag.json",
       "collections": {
         "items": 11
+      }
+    },
+    {
+      "path": "data/templates/leaving-a-job.json",
+      "collections": {
+        "items": 14
       }
     },
     {

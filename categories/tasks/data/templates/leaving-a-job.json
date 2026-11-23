@@ -1,0 +1,69 @@
+{
+  "id": "leaving-a-job",
+  "name": "Leaving a job",
+  "description": "A tidy handover from notice to last day.",
+  "kind": "project",
+  "area": "work",
+  "icon": "work",
+  "anchor": {
+    "label": "Last day"
+  },
+  "items": [
+    {
+      "text": "Hand in your notice in writing",
+      "offset": -28
+    },
+    {
+      "text": "Agree your last day and remaining leave",
+      "offset": -28
+    },
+    {
+      "text": "List everything you are responsible for",
+      "offset": -21
+    },
+    {
+      "text": "Write handover notes for each responsibility",
+      "offset": -14
+    },
+    {
+      "text": "Agree who takes over each one",
+      "offset": -14
+    },
+    {
+      "text": "Introduce your replacements to key contacts",
+      "offset": -10
+    },
+    {
+      "text": "Save personal files and contacts you are allowed to keep",
+      "offset": -7
+    },
+    {
+      "text": "Finish or hand over open work",
+      "offset": -5
+    },
+    {
+      "text": "Collect references and personal contact details",
+      "offset": -3
+    },
+    {
+      "text": "Clear your desk",
+      "offset": -2
+    },
+    {
+      "text": "Set an out-of-office reply saying who to contact",
+      "offset": -1
+    },
+    {
+      "text": "Return your pass, keys and equipment",
+      "offset": 0
+    },
+    {
+      "text": "Say goodbye and thank you",
+      "offset": 0
+    },
+    {
+      "text": "Check your final pay and paperwork",
+      "offset": 7
+    }
+  ]
+}
