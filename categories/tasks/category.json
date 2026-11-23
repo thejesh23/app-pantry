@@ -139,6 +139,12 @@
       "ids": [
         "list-icons.json:icons[].id"
       ]
+    },
+    {
+      "files": "visuals/icons/smart-lists/*.svg",
+      "ids": [
+        "smart-lists.json:lists[].id"
+      ]
     }
   ],
   "one_each": [
@@ -171,6 +177,12 @@
         "list-icons.json:icons[].id"
       ],
       "file": "visuals/icons/lists/{id}.svg"
+    },
+    {
+      "ids": [
+        "smart-lists.json:lists[].id"
+      ],
+      "file": "visuals/icons/smart-lists/{id}.svg"
     }
   ]
 }

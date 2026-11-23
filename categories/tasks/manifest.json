@@ -16,7 +16,7 @@
     "tips": 24,
     "visuals": {
       "badges": 24,
-      "icons": 67
+      "icons": 75
     }
   },
   "data_files": [
@@ -832,6 +832,54 @@
       "path": "visuals/icons/priorities/none.svg",
       "kind": "icons/priorities",
       "name": "none",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/smart-lists/all.svg",
+      "kind": "icons/smart-lists",
+      "name": "all",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/smart-lists/completed.svg",
+      "kind": "icons/smart-lists",
+      "name": "completed",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/smart-lists/important.svg",
+      "kind": "icons/smart-lists",
+      "name": "important",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/smart-lists/inbox.svg",
+      "kind": "icons/smart-lists",
+      "name": "inbox",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/smart-lists/overdue.svg",
+      "kind": "icons/smart-lists",
+      "name": "overdue",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/smart-lists/someday.svg",
+      "kind": "icons/smart-lists",
+      "name": "someday",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/smart-lists/today.svg",
+      "kind": "icons/smart-lists",
+      "name": "today",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/smart-lists/upcoming.svg",
+      "kind": "icons/smart-lists",
+      "name": "upcoming",
       "view_box": "0 0 24 24"
     },
     {
