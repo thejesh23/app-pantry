@@ -127,6 +127,12 @@
       "ids": [
         "areas.json:areas[].id"
       ]
+    },
+    {
+      "files": "visuals/icons/contexts/*.svg",
+      "ids": [
+        "contexts.json:contexts[].id"
+      ]
     }
   ],
   "one_each": [

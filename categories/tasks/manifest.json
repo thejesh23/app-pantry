@@ -16,7 +16,7 @@
     "tips": 24,
     "visuals": {
       "badges": 24,
-      "icons": 21
+      "icons": 26
     }
   },
   "data_files": [
@@ -532,6 +532,36 @@
       "path": "visuals/icons/areas/work.svg",
       "kind": "icons/areas",
       "name": "work",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/contexts/at-computer.svg",
+      "kind": "icons/contexts",
+      "name": "at-computer",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/contexts/at-home.svg",
+      "kind": "icons/contexts",
+      "name": "at-home",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/contexts/at-work.svg",
+      "kind": "icons/contexts",
+      "name": "at-work",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/contexts/on-phone.svg",
+      "kind": "icons/contexts",
+      "name": "on-phone",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/contexts/out-and-about.svg",
+      "kind": "icons/contexts",
+      "name": "out-and-about",
       "view_box": "0 0 24 24"
     },
     {
