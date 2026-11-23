@@ -3,6 +3,7 @@
   "generated_by": "scripts/build_index.py",
   "counts": {
     "templates": 30,
+    "achievements": 24,
     "areas": 12,
     "contexts": 10,
     "estimates": 7,
@@ -13,9 +14,19 @@
     "reminders": 9,
     "statuses": 5,
     "tips": 24,
-    "visuals": {}
+    "visuals": {
+      "badges": 24
+    }
   },
   "data_files": [
+    {
+      "path": "data/achievements.json",
+      "collections": {
+        "tiers": 4,
+        "metrics": 7,
+        "achievements": 24
+      }
+    },
     {
       "path": "data/areas.json",
       "collections": {
@@ -305,5 +316,150 @@
       }
     }
   ],
-  "visuals": []
+  "visuals": [
+    {
+      "path": "visuals/badges/clear-1.svg",
+      "kind": "badges",
+      "name": "clear-1",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/clear-30.svg",
+      "kind": "badges",
+      "name": "clear-30",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/clear-7.svg",
+      "kind": "badges",
+      "name": "clear-7",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/first-task.svg",
+      "kind": "badges",
+      "name": "first-task",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/focus-10.svg",
+      "kind": "badges",
+      "name": "focus-10",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/focus-100.svg",
+      "kind": "badges",
+      "name": "focus-100",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/focus-500.svg",
+      "kind": "badges",
+      "name": "focus-500",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/lists-1.svg",
+      "kind": "badges",
+      "name": "lists-1",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/lists-10.svg",
+      "kind": "badges",
+      "name": "lists-10",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/lists-50.svg",
+      "kind": "badges",
+      "name": "lists-50",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/on-time-10.svg",
+      "kind": "badges",
+      "name": "on-time-10",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/on-time-250.svg",
+      "kind": "badges",
+      "name": "on-time-250",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/on-time-50.svg",
+      "kind": "badges",
+      "name": "on-time-50",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/streak-100.svg",
+      "kind": "badges",
+      "name": "streak-100",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/streak-3.svg",
+      "kind": "badges",
+      "name": "streak-3",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/streak-30.svg",
+      "kind": "badges",
+      "name": "streak-30",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/streak-7.svg",
+      "kind": "badges",
+      "name": "streak-7",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/tasks-10.svg",
+      "kind": "badges",
+      "name": "tasks-10",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/tasks-100.svg",
+      "kind": "badges",
+      "name": "tasks-100",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/tasks-2500.svg",
+      "kind": "badges",
+      "name": "tasks-2500",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/tasks-500.svg",
+      "kind": "badges",
+      "name": "tasks-500",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/templates-10.svg",
+      "kind": "badges",
+      "name": "templates-10",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/templates-20.svg",
+      "kind": "badges",
+      "name": "templates-20",
+      "view_box": "0 0 96 96"
+    },
+    {
+      "path": "visuals/badges/templates-3.svg",
+      "kind": "badges",
+      "name": "templates-3",
+      "view_box": "0 0 96 96"
+    }
+  ]
 }

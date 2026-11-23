@@ -2,6 +2,9 @@
   "id": "tasks",
   "name": "Tasks",
   "summary": "To-do lists, checklists and planners",
+  "features": [
+    "badges"
+  ],
   "references": [
     {
       "from": "priorities.json:priorities[].color",
@@ -85,6 +88,26 @@
       "from": "tips.json:tips[].topic",
       "to": [
         "tips.json:topics[].id"
+      ]
+    },
+    {
+      "from": "achievements.json:achievements[].tier",
+      "to": [
+        "achievements.json:tiers[].id"
+      ]
+    },
+    {
+      "from": "achievements.json:achievements[].metric",
+      "to": [
+        "achievements.json:metrics[].id"
+      ]
+    }
+  ],
+  "named_after": [
+    {
+      "files": "visuals/badges/*.svg",
+      "ids": [
+        "achievements.json:achievements[].id"
       ]
     }
   ]

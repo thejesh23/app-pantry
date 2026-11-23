@@ -1,0 +1,279 @@
+{
+  "tiers": [
+    {
+      "id": "bronze",
+      "name": "Bronze",
+      "color": "#B4733A"
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "color": "#8A94A3"
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "color": "#D4A017"
+    },
+    {
+      "id": "platinum",
+      "name": "Platinum",
+      "color": "#3B82C4"
+    }
+  ],
+  "metrics": [
+    {
+      "id": "tasks-completed",
+      "name": "Tasks completed",
+      "description": "Total number of tasks marked done."
+    },
+    {
+      "id": "completion-streak",
+      "name": "Completion streak",
+      "description": "Days in a row with at least one task completed."
+    },
+    {
+      "id": "on-time",
+      "name": "On time",
+      "description": "Tasks completed on or before their due date."
+    },
+    {
+      "id": "lists-finished",
+      "name": "Lists finished",
+      "description": "Lists or projects with every task done."
+    },
+    {
+      "id": "templates-used",
+      "name": "Templates used",
+      "description": "Number of different templates started at least once."
+    },
+    {
+      "id": "focus-sessions",
+      "name": "Focus sessions",
+      "description": "Focus sessions run to the end."
+    },
+    {
+      "id": "clear-days",
+      "name": "Clear days",
+      "description": "Days that ended with nothing overdue and nothing left in Today."
+    }
+  ],
+  "achievements": [
+    {
+      "id": "first-task",
+      "name": "First Tick",
+      "description": "Complete your first task.",
+      "tier": "bronze",
+      "metric": "tasks-completed",
+      "threshold": 1,
+      "label": "1"
+    },
+    {
+      "id": "tasks-10",
+      "name": "Getting Going",
+      "description": "Complete 10 tasks.",
+      "tier": "bronze",
+      "metric": "tasks-completed",
+      "threshold": 10,
+      "label": "10"
+    },
+    {
+      "id": "tasks-100",
+      "name": "Hundred Done",
+      "description": "Complete 100 tasks.",
+      "tier": "silver",
+      "metric": "tasks-completed",
+      "threshold": 100,
+      "label": "100"
+    },
+    {
+      "id": "tasks-500",
+      "name": "Five Hundred",
+      "description": "Complete 500 tasks.",
+      "tier": "gold",
+      "metric": "tasks-completed",
+      "threshold": 500,
+      "label": "500"
+    },
+    {
+      "id": "tasks-2500",
+      "name": "Unstoppable",
+      "description": "Complete 2,500 tasks.",
+      "tier": "platinum",
+      "metric": "tasks-completed",
+      "threshold": 2500,
+      "label": "2.5K"
+    },
+    {
+      "id": "streak-3",
+      "name": "Three in a Row",
+      "description": "Complete a task on 3 days in a row.",
+      "tier": "bronze",
+      "metric": "completion-streak",
+      "threshold": 3,
+      "label": "3"
+    },
+    {
+      "id": "streak-7",
+      "name": "Full Week",
+      "description": "Complete a task on 7 days in a row.",
+      "tier": "bronze",
+      "metric": "completion-streak",
+      "threshold": 7,
+      "label": "7"
+    },
+    {
+      "id": "streak-30",
+      "name": "Month of Momentum",
+      "description": "Complete a task on 30 days in a row.",
+      "tier": "silver",
+      "metric": "completion-streak",
+      "threshold": 30,
+      "label": "30"
+    },
+    {
+      "id": "streak-100",
+      "name": "Hundred Days",
+      "description": "Complete a task on 100 days in a row.",
+      "tier": "gold",
+      "metric": "completion-streak",
+      "threshold": 100,
+      "label": "100"
+    },
+    {
+      "id": "on-time-10",
+      "name": "On Time",
+      "description": "Complete 10 tasks on or before their due date.",
+      "tier": "bronze",
+      "metric": "on-time",
+      "threshold": 10,
+      "label": "10"
+    },
+    {
+      "id": "on-time-50",
+      "name": "Reliable",
+      "description": "Complete 50 tasks on or before their due date.",
+      "tier": "silver",
+      "metric": "on-time",
+      "threshold": 50,
+      "label": "50"
+    },
+    {
+      "id": "on-time-250",
+      "name": "Clockwork",
+      "description": "Complete 250 tasks on or before their due date.",
+      "tier": "gold",
+      "metric": "on-time",
+      "threshold": 250,
+      "label": "250"
+    },
+    {
+      "id": "lists-1",
+      "name": "List Cleared",
+      "description": "Finish every task in a list.",
+      "tier": "bronze",
+      "metric": "lists-finished",
+      "threshold": 1,
+      "label": "1"
+    },
+    {
+      "id": "lists-10",
+      "name": "Finisher",
+      "description": "Finish 10 lists.",
+      "tier": "silver",
+      "metric": "lists-finished",
+      "threshold": 10,
+      "label": "10"
+    },
+    {
+      "id": "lists-50",
+      "name": "Closer",
+      "description": "Finish 50 lists.",
+      "tier": "gold",
+      "metric": "lists-finished",
+      "threshold": 50,
+      "label": "50"
+    },
+    {
+      "id": "templates-3",
+      "name": "Borrowed Plan",
+      "description": "Start 3 different templates.",
+      "tier": "bronze",
+      "metric": "templates-used",
+      "threshold": 3,
+      "label": "3"
+    },
+    {
+      "id": "templates-10",
+      "name": "Well Prepared",
+      "description": "Start 10 different templates.",
+      "tier": "silver",
+      "metric": "templates-used",
+      "threshold": 10,
+      "label": "10"
+    },
+    {
+      "id": "templates-20",
+      "name": "Ready for Anything",
+      "description": "Start 20 different templates.",
+      "tier": "gold",
+      "metric": "templates-used",
+      "threshold": 20,
+      "label": "20"
+    },
+    {
+      "id": "focus-10",
+      "name": "Heads Down",
+      "description": "Finish 10 focus sessions.",
+      "tier": "bronze",
+      "metric": "focus-sessions",
+      "threshold": 10,
+      "label": "10"
+    },
+    {
+      "id": "focus-100",
+      "name": "Deep Worker",
+      "description": "Finish 100 focus sessions.",
+      "tier": "silver",
+      "metric": "focus-sessions",
+      "threshold": 100,
+      "label": "100"
+    },
+    {
+      "id": "focus-500",
+      "name": "In the Zone",
+      "description": "Finish 500 focus sessions.",
+      "tier": "gold",
+      "metric": "focus-sessions",
+      "threshold": 500,
+      "label": "500"
+    },
+    {
+      "id": "clear-1",
+      "name": "Clean Slate",
+      "description": "End a day with nothing overdue and nothing left in Today.",
+      "tier": "bronze",
+      "metric": "clear-days",
+      "threshold": 1,
+      "label": "1"
+    },
+    {
+      "id": "clear-7",
+      "name": "Clear Week",
+      "description": "End 7 days with nothing overdue.",
+      "tier": "silver",
+      "metric": "clear-days",
+      "threshold": 7,
+      "label": "7"
+    },
+    {
+      "id": "clear-30",
+      "name": "Clear Month",
+      "description": "End 30 days with nothing overdue.",
+      "tier": "gold",
+      "metric": "clear-days",
+      "threshold": 30,
+      "label": "30"
+    }
+  ]
+}
