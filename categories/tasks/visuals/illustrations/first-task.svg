@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" role="img" aria-label="A list with its first task ticked off">
+  <title>First task done</title>
+  <ellipse cx="120" cy="92" rx="98" ry="64" fill="#E6FCF5"/>
+  <ellipse cx="120" cy="158" rx="60" ry="6" fill="#C3FAE8"/>
+  <rect x="62" y="42" width="116" height="106" rx="10" fill="#FFFFFF" stroke="#20C997" stroke-width="3"/>
+  <circle cx="86" cy="70" r="9" fill="#12B886"/>
+  <path d="M81.5 70.5l3 3 5.5-6.5" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M106 70h52" fill="none" stroke="#63E6BE" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="86" cy="96" r="7.5" fill="none" stroke="#CED4DA" stroke-width="3"/>
+  <circle cx="86" cy="122" r="7.5" fill="none" stroke="#CED4DA" stroke-width="3"/>
+  <path d="M106 96h40M106 122h46" fill="none" stroke="#DEE2E6" stroke-width="5" stroke-linecap="round"/>
+  <path d="M196 60v12M190 66h12M44 92v10M39 97h10" fill="none" stroke="#63E6BE" stroke-width="3" stroke-linecap="round"/>
+</svg>
