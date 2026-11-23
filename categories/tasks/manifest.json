@@ -16,7 +16,7 @@
     "tips": 24,
     "visuals": {
       "badges": 24,
-      "icons": 83
+      "icons": 91
     }
   },
   "data_files": [
@@ -925,9 +925,33 @@
       "view_box": "0 0 24 24"
     },
     {
+      "path": "visuals/icons/ui/delete.svg",
+      "kind": "icons/ui",
+      "name": "delete",
+      "view_box": "0 0 24 24"
+    },
+    {
       "path": "visuals/icons/ui/due-date.svg",
       "kind": "icons/ui",
       "name": "due-date",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/ui/filter.svg",
+      "kind": "icons/ui",
+      "name": "filter",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/ui/focus-timer.svg",
+      "kind": "icons/ui",
+      "name": "focus-timer",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/ui/move.svg",
+      "kind": "icons/ui",
+      "name": "move",
       "view_box": "0 0 24 24"
     },
     {
@@ -943,9 +967,33 @@
       "view_box": "0 0 24 24"
     },
     {
+      "path": "visuals/icons/ui/reorder.svg",
+      "kind": "icons/ui",
+      "name": "reorder",
+      "view_box": "0 0 24 24"
+    },
+    {
       "path": "visuals/icons/ui/repeat.svg",
       "kind": "icons/ui",
       "name": "repeat",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/ui/search.svg",
+      "kind": "icons/ui",
+      "name": "search",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/ui/share.svg",
+      "kind": "icons/ui",
+      "name": "share",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/ui/sort.svg",
+      "kind": "icons/ui",
+      "name": "sort",
       "view_box": "0 0 24 24"
     },
     {
