@@ -1,0 +1,65 @@
+{
+  "id": "giving-a-talk",
+  "name": "Giving a talk",
+  "description": "Three weeks from blank page to presentation.",
+  "kind": "project",
+  "area": "work",
+  "icon": "people",
+  "anchor": {
+    "label": "The talk"
+  },
+  "items": [
+    {
+      "text": "Find out who the audience is and how long you have",
+      "offset": -21
+    },
+    {
+      "text": "Write the one sentence you want people to remember",
+      "offset": -21
+    },
+    {
+      "text": "Outline the talk in five or six points",
+      "offset": -14
+    },
+    {
+      "text": "Draft slides or notes",
+      "offset": -10
+    },
+    {
+      "text": "Rehearse out loud and time it",
+      "offset": -7
+    },
+    {
+      "text": "Cut whatever overran",
+      "offset": -5
+    },
+    {
+      "text": "Rehearse in front of someone and ask what was unclear",
+      "offset": -3
+    },
+    {
+      "text": "Check the room and screen, or test your call setup",
+      "offset": -2
+    },
+    {
+      "text": "Save a copy offline and on a memory stick",
+      "offset": -1
+    },
+    {
+      "text": "Prepare answers to three likely questions",
+      "offset": -1
+    },
+    {
+      "text": "Arrive early and test the equipment",
+      "offset": 0
+    },
+    {
+      "text": "Have water within reach",
+      "offset": 0
+    },
+    {
+      "text": "Send the slides and follow up on questions",
+      "offset": 1
+    }
+  ]
+}

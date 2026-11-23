@@ -2,7 +2,7 @@
   "category": "tasks",
   "generated_by": "scripts/build_index.py",
   "counts": {
-    "templates": 29,
+    "templates": 30,
     "areas": 12,
     "contexts": 10,
     "estimates": 7,
@@ -177,6 +177,12 @@
       "path": "data/templates/exam-prep.json",
       "collections": {
         "items": 14
+      }
+    },
+    {
+      "path": "data/templates/giving-a-talk.json",
+      "collections": {
+        "items": 13
       }
     },
     {
