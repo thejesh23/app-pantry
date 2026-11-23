@@ -16,7 +16,7 @@
     "tips": 24,
     "visuals": {
       "badges": 24,
-      "icons": 61
+      "icons": 67
     }
   },
   "data_files": [
@@ -601,6 +601,12 @@
       "view_box": "0 0 24 24"
     },
     {
+      "path": "visuals/icons/lists/baby.svg",
+      "kind": "icons/lists",
+      "name": "baby",
+      "view_box": "0 0 24 24"
+    },
+    {
       "path": "visuals/icons/lists/books.svg",
       "kind": "icons/lists",
       "name": "books",
@@ -628,6 +634,12 @@
       "path": "visuals/icons/lists/check.svg",
       "kind": "icons/lists",
       "name": "check",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/lists/clothes.svg",
+      "kind": "icons/lists",
+      "name": "clothes",
       "view_box": "0 0 24 24"
     },
     {
@@ -721,9 +733,21 @@
       "view_box": "0 0 24 24"
     },
     {
+      "path": "visuals/icons/lists/outdoors.svg",
+      "kind": "icons/lists",
+      "name": "outdoors",
+      "view_box": "0 0 24 24"
+    },
+    {
       "path": "visuals/icons/lists/packing.svg",
       "kind": "icons/lists",
       "name": "packing",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/lists/party.svg",
+      "kind": "icons/lists",
+      "name": "party",
       "view_box": "0 0 24 24"
     },
     {
@@ -769,9 +793,21 @@
       "view_box": "0 0 24 24"
     },
     {
+      "path": "visuals/icons/lists/watch.svg",
+      "kind": "icons/lists",
+      "name": "watch",
+      "view_box": "0 0 24 24"
+    },
+    {
       "path": "visuals/icons/lists/work.svg",
       "kind": "icons/lists",
       "name": "work",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/lists/writing.svg",
+      "kind": "icons/lists",
+      "name": "writing",
       "view_box": "0 0 24 24"
     },
     {

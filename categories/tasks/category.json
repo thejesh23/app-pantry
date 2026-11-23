@@ -165,6 +165,12 @@
         "contexts.json:contexts[].id"
       ],
       "file": "visuals/icons/contexts/{id}.svg"
+    },
+    {
+      "ids": [
+        "list-icons.json:icons[].id"
+      ],
+      "file": "visuals/icons/lists/{id}.svg"
     }
   ]
 }
