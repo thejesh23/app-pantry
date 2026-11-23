@@ -1,0 +1,43 @@
+{
+  "id": "gym-bag",
+  "name": "Gym bag",
+  "description": "What to pack for a workout.",
+  "kind": "checklist",
+  "area": "health",
+  "icon": "fitness",
+  "items": [
+    {
+      "text": "Trainers"
+    },
+    {
+      "text": "Workout clothes"
+    },
+    {
+      "text": "Spare socks and underwear"
+    },
+    {
+      "text": "Water bottle"
+    },
+    {
+      "text": "Towel"
+    },
+    {
+      "text": "Padlock for the locker"
+    },
+    {
+      "text": "Headphones"
+    },
+    {
+      "text": "Membership card or app"
+    },
+    {
+      "text": "Shower gel and deodorant"
+    },
+    {
+      "text": "A snack for afterwards"
+    },
+    {
+      "text": "Bag for wet kit"
+    }
+  ]
+}
