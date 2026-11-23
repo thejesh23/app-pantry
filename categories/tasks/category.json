@@ -115,6 +115,12 @@
       "ids": [
         "priorities.json:priorities[].id"
       ]
+    },
+    {
+      "files": "visuals/icons/statuses/*.svg",
+      "ids": [
+        "statuses.json:statuses[].id"
+      ]
     }
   ],
   "one_each": [
@@ -123,6 +129,12 @@
         "priorities.json:priorities[].id"
       ],
       "file": "visuals/icons/priorities/{id}.svg"
+    },
+    {
+      "ids": [
+        "statuses.json:statuses[].id"
+      ],
+      "file": "visuals/icons/statuses/{id}.svg"
     }
   ]
 }

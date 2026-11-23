@@ -16,7 +16,7 @@
     "tips": 24,
     "visuals": {
       "badges": 24,
-      "icons": 4
+      "icons": 9
     }
   },
   "data_files": [
@@ -484,6 +484,36 @@
       "path": "visuals/icons/priorities/none.svg",
       "kind": "icons/priorities",
       "name": "none",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/statuses/cancelled.svg",
+      "kind": "icons/statuses",
+      "name": "cancelled",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/statuses/done.svg",
+      "kind": "icons/statuses",
+      "name": "done",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/statuses/in-progress.svg",
+      "kind": "icons/statuses",
+      "name": "in-progress",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/statuses/to-do.svg",
+      "kind": "icons/statuses",
+      "name": "to-do",
+      "view_box": "0 0 24 24"
+    },
+    {
+      "path": "visuals/icons/statuses/waiting.svg",
+      "kind": "icons/statuses",
+      "name": "waiting",
       "view_box": "0 0 24 24"
     }
   ]
