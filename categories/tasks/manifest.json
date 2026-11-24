@@ -15,6 +15,7 @@
     "statuses": 5,
     "tips": 24,
     "visuals": {
+      "app-icon": 1,
       "badges": 24,
       "icons": 91,
       "illustrations": 5
@@ -319,6 +320,12 @@
     }
   ],
   "visuals": [
+    {
+      "path": "visuals/app-icon/tick.svg",
+      "kind": "app-icon",
+      "name": "tick",
+      "view_box": "0 0 1024 1024"
+    },
     {
       "path": "visuals/badges/clear-1.svg",
       "kind": "badges",
