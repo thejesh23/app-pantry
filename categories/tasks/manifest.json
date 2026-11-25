@@ -15,7 +15,7 @@
     "statuses": 5,
     "tips": 24,
     "visuals": {
-      "app-icon": 2,
+      "app-icon": 3,
       "badges": 24,
       "icons": 91,
       "illustrations": 5
@@ -320,6 +320,12 @@
     }
   ],
   "visuals": [
+    {
+      "path": "visuals/app-icon/flag.svg",
+      "kind": "app-icon",
+      "name": "flag",
+      "view_box": "0 0 1024 1024"
+    },
     {
       "path": "visuals/app-icon/list.svg",
       "kind": "app-icon",
