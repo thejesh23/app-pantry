@@ -319,6 +319,298 @@
       }
     }
   ],
+  "templates": [
+    {
+      "id": "baby-day-bag",
+      "name": "Baby day bag",
+      "kind": "checklist",
+      "area": "family",
+      "items": 14
+    },
+    {
+      "id": "beach-holiday-packing",
+      "name": "Beach holiday",
+      "kind": "checklist",
+      "area": "travel",
+      "items": 23
+    },
+    {
+      "id": "birthday-party",
+      "name": "Birthday party",
+      "kind": "project",
+      "area": "family",
+      "items": 15
+    },
+    {
+      "id": "business-trip-packing",
+      "name": "Business trip",
+      "kind": "checklist",
+      "area": "work",
+      "items": 19
+    },
+    {
+      "id": "camping-packing",
+      "name": "Camping",
+      "kind": "checklist",
+      "area": "travel",
+      "items": 27
+    },
+    {
+      "id": "car-kit",
+      "name": "Car kit",
+      "kind": "checklist",
+      "area": "travel",
+      "items": 14
+    },
+    {
+      "id": "day-hike-pack",
+      "name": "Day hike",
+      "kind": "checklist",
+      "area": "hobbies",
+      "items": 13
+    },
+    {
+      "id": "digital-tidy",
+      "name": "Digital tidy",
+      "kind": "routine",
+      "area": "personal",
+      "items": 9
+    },
+    {
+      "id": "dinner-party",
+      "name": "Dinner party",
+      "kind": "project",
+      "area": "friends",
+      "items": 14
+    },
+    {
+      "id": "emergency-kit",
+      "name": "Home emergency kit",
+      "kind": "checklist",
+      "area": "home",
+      "items": 14
+    },
+    {
+      "id": "evening-shutdown",
+      "name": "End of the working day",
+      "kind": "routine",
+      "area": "work",
+      "items": 9
+    },
+    {
+      "id": "exam-prep",
+      "name": "Exam preparation",
+      "kind": "project",
+      "area": "learning",
+      "items": 14
+    },
+    {
+      "id": "giving-a-talk",
+      "name": "Giving a talk",
+      "kind": "project",
+      "area": "work",
+      "items": 13
+    },
+    {
+      "id": "gym-bag",
+      "name": "Gym bag",
+      "kind": "checklist",
+      "area": "health",
+      "items": 11
+    },
+    {
+      "id": "leaving-a-job",
+      "name": "Leaving a job",
+      "kind": "project",
+      "area": "work",
+      "items": 14
+    },
+    {
+      "id": "monthly-home-check",
+      "name": "Monthly home check",
+      "kind": "routine",
+      "area": "home",
+      "items": 8
+    },
+    {
+      "id": "monthly-money-check",
+      "name": "Monthly money check",
+      "kind": "routine",
+      "area": "money",
+      "items": 8
+    },
+    {
+      "id": "morning-routine",
+      "name": "Morning routine",
+      "kind": "routine",
+      "area": "personal",
+      "items": 9
+    },
+    {
+      "id": "moving-house",
+      "name": "Moving house",
+      "kind": "project",
+      "area": "home",
+      "items": 23
+    },
+    {
+      "id": "new-job",
+      "name": "Starting a new job",
+      "kind": "project",
+      "area": "work",
+      "items": 15
+    },
+    {
+      "id": "new-pet",
+      "name": "Bringing a pet home",
+      "kind": "project",
+      "area": "family",
+      "items": 12
+    },
+    {
+      "id": "picnic",
+      "name": "Picnic",
+      "kind": "checklist",
+      "area": "friends",
+      "items": 16
+    },
+    {
+      "id": "seasonal-home-check",
+      "name": "Seasonal home check",
+      "kind": "routine",
+      "area": "home",
+      "items": 10
+    },
+    {
+      "id": "spring-clean",
+      "name": "Spring clean",
+      "kind": "checklist",
+      "area": "home",
+      "items": 19
+    },
+    {
+      "id": "trip-countdown",
+      "name": "Trip countdown",
+      "kind": "project",
+      "area": "travel",
+      "items": 16
+    },
+    {
+      "id": "weekend-trip-packing",
+      "name": "Weekend away",
+      "kind": "checklist",
+      "area": "travel",
+      "items": 16
+    },
+    {
+      "id": "weekly-clean",
+      "name": "Weekly clean",
+      "kind": "routine",
+      "area": "home",
+      "items": 11
+    },
+    {
+      "id": "weekly-review",
+      "name": "Weekly review",
+      "kind": "routine",
+      "area": "personal",
+      "items": 8
+    },
+    {
+      "id": "winter-trip-packing",
+      "name": "Winter trip",
+      "kind": "checklist",
+      "area": "travel",
+      "items": 17
+    },
+    {
+      "id": "yearly-admin",
+      "name": "Yearly admin",
+      "kind": "routine",
+      "area": "money",
+      "items": 11
+    }
+  ],
+  "recurrences": [
+    {
+      "id": "daily",
+      "name": "Every day"
+    },
+    {
+      "id": "every-other-day",
+      "name": "Every other day"
+    },
+    {
+      "id": "weekdays",
+      "name": "Every weekday"
+    },
+    {
+      "id": "weekends",
+      "name": "Every weekend day"
+    },
+    {
+      "id": "weekly",
+      "name": "Every week"
+    },
+    {
+      "id": "fortnightly",
+      "name": "Every two weeks"
+    },
+    {
+      "id": "monthly",
+      "name": "Every month"
+    },
+    {
+      "id": "every-two-months",
+      "name": "Every two months"
+    },
+    {
+      "id": "quarterly",
+      "name": "Every three months"
+    },
+    {
+      "id": "twice-a-year",
+      "name": "Every six months"
+    },
+    {
+      "id": "yearly",
+      "name": "Every year"
+    }
+  ],
+  "smart_lists": [
+    {
+      "id": "inbox",
+      "name": "Inbox"
+    },
+    {
+      "id": "today",
+      "name": "Today"
+    },
+    {
+      "id": "upcoming",
+      "name": "Upcoming"
+    },
+    {
+      "id": "overdue",
+      "name": "Overdue"
+    },
+    {
+      "id": "important",
+      "name": "Important"
+    },
+    {
+      "id": "someday",
+      "name": "Someday"
+    },
+    {
+      "id": "all",
+      "name": "All"
+    },
+    {
+      "id": "completed",
+      "name": "Completed"
+    }
+  ],
   "visuals": [
     {
       "path": "visuals/app-icon/flag.svg",
