@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tasks</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Tasks</h1>
+    <nav id="tabs" aria-label="Sections">
+      <button type="button" data-tab="tasks" aria-pressed="true">Tasks</button>
+      <button type="button" data-tab="repeats" aria-pressed="false">Repeats</button>
+      <button type="button" data-tab="templates" aria-pressed="false">Templates</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="tasks">
+      <form id="add" class="add" autocomplete="off">
+        <label for="new-task">Add a task</label>
+        <div class="add-row">
+          <input id="new-task" type="text" placeholder="Pay rent by friday !high #home">
+          <button type="submit" class="primary">Add</button>
+        </div>
+        <div id="understood" class="chips" aria-live="polite"></div>
+      </form>
+      <div class="columns side">
+        <ul id="smart-lists" class="list"></ul>
+        <article class="detail">
+          <div class="progress-line">
+            <h2 id="list-name"></h2>
+            <p id="progress" class="meta" aria-live="polite"></p>
+          </div>
+          <p id="list-about" class="meta"></p>
+          <div id="task-groups"></div>
+          <p id="status" class="status" aria-live="polite"></p>
+        </article>
+      </div>
+    </section>
+
+    <section id="repeats" hidden>
+      <div class="columns">
+        <article class="detail">
+          <div class="filters">
+            <label>First date
+              <input id="repeat-start" type="date">
+            </label>
+            <label>Repeats
+              <select id="repeat-rule"></select>
+            </label>
+          </div>
+          <p id="repeat-about" class="meta"></p>
+          <ol id="repeat-dates" class="dates"></ol>
+        </article>
+        <aside class="detail">
+          <h3 class="first">Why the first date matters</h3>
+          <p>Every date is counted from the first one, never from the one before. A monthly task that starts on the 31st falls on the last day of shorter months and comes back to the 31st.</p>
+          <h3>Focus timers</h3>
+          <ul id="timers" class="plain"></ul>
+        </aside>
+      </div>
+    </section>
+
+    <section id="templates" hidden>
+      <div class="columns side">
+        <ul id="template-list" class="list"></ul>
+        <article id="template-detail" class="detail" aria-live="polite"></article>
+      </div>
+    </section>
+  </main>
+
+  <footer id="tip"></footer>
+  <p id="error" hidden></p>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
