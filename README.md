@@ -115,6 +115,8 @@ copy and audio.
 
 ## Licence
 
-Original assets are CC0 (public domain), scripts are MIT, and third-party
-files keep their own licences. See [LICENSE.md](LICENSE.md) and
+Everything original here is CC0 (public domain): the data, the artwork, the
+reference code and the guides. You can use it in any app, commercial or not,
+with no attribution. The build scripts under `scripts/` are MIT, and
+third-party files keep their own licences. See [LICENSE.md](LICENSE.md) and
 [SOURCES.yaml](SOURCES.yaml).
