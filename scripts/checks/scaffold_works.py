@@ -22,7 +22,7 @@ NAME = "scaffold-check"
 
 def validate(copy, mode):
     """Run the copy's own validator. Returns its error lines, or [] if it passed."""
-    env = dict(os.environ, APP_ASSETS_NESTED=mode)
+    env = dict(os.environ, APP_PANTRY_NESTED=mode)
     result = subprocess.run([sys.executable, str(copy / "scripts" / "validate.py")], capture_output=True, text=True, env=env)
     if result.returncode == 0:
         return []
@@ -31,7 +31,7 @@ def validate(copy, mode):
 
 
 def run():
-    if os.environ.get("APP_ASSETS_NESTED"):  # we are the copy: do not copy again
+    if os.environ.get("APP_PANTRY_NESTED"):  # we are the copy: do not copy again
         return []
     errors = []
     with tempfile.TemporaryDirectory() as folder:

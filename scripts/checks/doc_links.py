@@ -20,7 +20,7 @@ SKIPPED_TOP = {"templates", "third_party"}
 
 
 def run():
-    if os.environ.get("APP_ASSETS_NESTED") == "alone":
+    if os.environ.get("APP_PANTRY_NESTED") == "alone":
         return []
     errors = []
     for path in walk("*.md"):
