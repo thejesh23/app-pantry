@@ -10,6 +10,11 @@ words, list icons, messages, and the date arithmetic behind a repeating task.
 - [manifest.json](manifest.json) is a machine-readable index of everything.
 - [BLUEPRINT.md](BLUEPRINT.md) describes the app around the assets: screens,
   the data your app stores, the rules, tone and privacy.
+- [platforms/](../../platforms/) has a guide and an export for web, iOS,
+  Android, Flutter and React Native. The tasks code those steps use is in
+  [platforms/](platforms/) here: typed models, the date arithmetic and quick
+  add in each language, icon helpers and a runnable
+  [web example](platforms/web/example/).
 
 Ids are stable kebab-case strings. Store ids in your app, not names, so you
 can localise names later.
@@ -86,8 +91,11 @@ sorting a task into its due bucket, smart lists and matrix quadrant, honest
 progress percentages, the length of a run of focus sessions, and reading
 quick-add text. The checks and the catalogue use it, and the
 [blueprint](BLUEPRINT.md) explains each rule.
-[tools/checks/tasks_examples.py](tools/checks/tasks_examples.py) compares it
-with Python's own calendar and with a fixed set of examples.
+The Swift, Kotlin, Dart and TypeScript versions under
+[platforms/](platforms/) are tested against the same examples and against
+each platform's own calendar;
+[tools/checks/tasks_examples.py](tools/checks/tasks_examples.py) holds this
+one to them and to Python's calendar.
 
 ## Visuals
 
