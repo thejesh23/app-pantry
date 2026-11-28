@@ -39,6 +39,8 @@ CLAIMS = [
     ("categories/tasks/README.md", "{illustrations} empty-state and celebration illustrations"),
     ("categories/tasks/README.md", "{badges} achievement badges"),
     ("categories/tasks/BLUEPRINT.md", "recompute the {metrics} metrics"),
+    ("README.md", "{templates} list templates with {items} items, {recurrences} recurrences, {smart_lists} smart lists, {methods} methods, {achievements} achievements"),
+    ("README.md", "{icons} icons, {illustrations} illustrations, {badges} badges"),
 ]
 WORDS = {7: "seven"}
 
