@@ -159,7 +159,9 @@ type-check only. The components have not been rendered in a running app, so
 treat their output as unconfirmed until you see it on screen. Logic with no
 components in it can be run: a harness may hold `*.test.ts` files, which the
 check runs with Node after the type-check. The
-[budget arithmetic](../categories/budget/platforms/react-native/budgetMoney.ts)
-and the
+[budget arithmetic](../categories/budget/platforms/react-native/budgetMoney.ts),
+the
 [journal arithmetic](../categories/journal/platforms/react-native/journalDays.ts)
+and the
+[tasks arithmetic](../categories/tasks/platforms/react-native/tasksLogic.ts)
 are tested that way.

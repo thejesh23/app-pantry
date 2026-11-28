@@ -25,10 +25,11 @@ The output lands in `build/<platform>/`, which git ignores.
 The table links to the fitness code. The other categories have the same set,
 checked the same way: [habits](../categories/habits/platforms/),
 [recipes](../categories/recipes/platforms/),
-[budget](../categories/budget/platforms/) and
-[journal](../categories/journal/platforms/). Export one with, for example,
+[budget](../categories/budget/platforms/),
+[journal](../categories/journal/platforms/) and
+[tasks](../categories/tasks/platforms/). Export one with, for example,
 `make export PLATFORM=ios CATEGORY=recipes`. The TypeScript arithmetic of
-the budget and journal categories is also run with Node, not only
+the budget, journal and tasks categories is also run with Node, not only
 type-checked.
 
 Before writing screens, read the category's blueprint, which says what a
@@ -37,7 +38,8 @@ complete app needs beyond these assets:
 [habits blueprint](../categories/habits/BLUEPRINT.md),
 [recipes blueprint](../categories/recipes/BLUEPRINT.md),
 [budget blueprint](../categories/budget/BLUEPRINT.md),
-[journal blueprint](../categories/journal/BLUEPRINT.md).
+[journal blueprint](../categories/journal/BLUEPRINT.md),
+[tasks blueprint](../categories/tasks/BLUEPRINT.md).
 
 `make check-platforms` repeats all of those checks: it exports the assets,
 drops the reference code into the small harness projects in
