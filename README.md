@@ -1,4 +1,4 @@
-# app-assets
+# app-pantry
 
 Ready-made assets for building apps, organised by app category. Pick a
 category, copy what you need, and start from real data and artwork instead of
