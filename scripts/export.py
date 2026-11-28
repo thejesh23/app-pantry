@@ -226,7 +226,7 @@ def notices_text(export):
     lines = [
         "# Notices",
         "",
-        f"The {name.lower()} data and artwork in this export come from app-assets and",
+        f"The {name.lower()} data and artwork in this export come from app-pantry and",
         "are dedicated to the public domain (CC0 1.0). No attribution is required.",
     ]
     for title, body in export.notices:
