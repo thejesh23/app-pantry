@@ -11,6 +11,7 @@ outside it knows its name. The shared scripts treat every category the same.
 | [recipes](recipes/) | Cookbooks, meal planners and shopping-list apps |
 | [budget](budget/) | Expense trackers, budget planners and savings-goal apps |
 | [journal](journal/) | Journals, mood trackers and gratitude apps |
+| [tasks](tasks/) | To-do lists, checklists and planners |
 
 ## Starting a category
 
